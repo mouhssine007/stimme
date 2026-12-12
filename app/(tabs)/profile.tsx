@@ -1,3 +1,4 @@
+import { FritzDevPanel } from '@/components/companion/FritzDevPanel';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, Switch, View } from 'react-native';
@@ -108,6 +109,7 @@ export default function Profile() {
           />
         </View>
       </PremiumCard>
+      <FritzDevPanel />
     </PremiumScreen>
   );
 }

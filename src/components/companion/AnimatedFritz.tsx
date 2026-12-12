@@ -28,6 +28,22 @@ const POSE_ID: Record<FritzState, IllustrationId> = {
   encouraging: 'FR-06',
 };
 
+/**
+ * The delivered poses are drawn at slightly different scales and ground
+ * lines. These factors (measured from the frames' ear-to-ground height and
+ * head width) bring every pose to the size and footing of FR-02 studying,
+ * so Fritz does not grow or jump when he reacts. Offsets are fractions of
+ * the frame size.
+ */
+const POSE_FIT: Record<FritzState, { scale: number; dx: number; dy: number }> = {
+  studying: { scale: 1, dx: 0, dy: 0 },
+  welcome: { scale: 0.89, dx: 0.028, dy: -0.025 },
+  listening: { scale: 0.89, dx: 0.012, dy: -0.025 },
+  speaking: { scale: 0.9, dx: 0.015, dy: -0.022 },
+  celebrating: { scale: 0.9, dx: 0, dy: -0.03 },
+  encouraging: { scale: 0.9, dx: 0, dy: -0.012 },
+};
+
 const BLINK_ID: Partial<Record<FritzState, IllustrationId>> = { welcome: 'FR-01B', studying: 'FR-02B' };
 
 type Props = {
@@ -119,7 +135,9 @@ export function AnimatedFritz({ restPose, size, style, reactive = true }: Props)
   return (
     <View style={[{ width: size, height: size }, style]}>
       <Animated.View style={[StyleSheet.absoluteFill, body]}>
-        <FritzMascot state={pose} size={size} />
+        <View style={[StyleSheet.absoluteFill, fitStyle(pose, size)]}>
+          <FritzMascot state={pose} size={size} />
+        </View>
         {canBlink ? (
           <Animated.View style={[StyleSheet.absoluteFill, blinkStyle]} pointerEvents="none">
             <Illustration id={blinkId!} style={{ width: size, height: size }} contentFit="contain" />
@@ -167,4 +185,9 @@ function play(motion: FritzMotion, { ty, rot, scale }: Values) {
       rot.value = withSequence(t(-5, 180), t(5, 220), t(-3, 200), t(0, 180));
       break;
   }
+}
+
+function fitStyle(pose: FritzState, size: number): ViewStyle {
+  const f = POSE_FIT[pose];
+  return { transform: [{ translateX: f.dx * size }, { translateY: f.dy * size }, { scale: f.scale }] };
 }

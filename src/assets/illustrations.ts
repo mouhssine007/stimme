@@ -39,18 +39,48 @@ export type IllustrationEntry = {
 };
 
 export const ILLUSTRATIONS: Record<IllustrationId, IllustrationEntry> = {
-  'FR-01': { file: 'fritz-welcome.webp', master: '1080×1080', kind: 'character' },
+  'FR-01': {
+    file: 'fritz-welcome.webp',
+    master: '1080×1080',
+    kind: 'character',
+    source: require('../../assets/illustrations/fritz/fritz-welcome.webp'),
+  },
   'FR-02': {
     file: 'fritz-studying.webp',
     master: '1080×1080',
     kind: 'character',
     source: require('../../assets/illustrations/fritz/fritz-studying.webp'),
   },
-  'FR-03': { file: 'fritz-listening.webp', master: '1080×1080', kind: 'character' },
-  'FR-04': { file: 'fritz-speaking.webp', master: '1080×1080', kind: 'character' },
-  'FR-05': { file: 'fritz-celebrating.webp', master: '1080×1080', kind: 'character' },
-  'FR-06': { file: 'fritz-encouraging.webp', master: '1080×1080', kind: 'character' },
-  /** Eyes-closed blink frames, pixel-aligned with FR-01 / FR-02. */
+  'FR-03': {
+    file: 'fritz-listening.webp',
+    master: '1080×1080',
+    kind: 'character',
+    source: require('../../assets/illustrations/fritz/fritz-listening.webp'),
+  },
+  'FR-04': {
+    file: 'fritz-speaking.webp',
+    master: '1080×1080',
+    kind: 'character',
+    source: require('../../assets/illustrations/fritz/fritz-speaking.webp'),
+  },
+  'FR-05': {
+    file: 'fritz-celebrating.webp',
+    master: '1080×1080',
+    kind: 'character',
+    source: require('../../assets/illustrations/fritz/fritz-celebrating.webp'),
+  },
+  'FR-06': {
+    file: 'fritz-encouraging.webp',
+    master: '1080×1080',
+    kind: 'character',
+    source: require('../../assets/illustrations/fritz/fritz-encouraging.webp'),
+  },
+  /**
+   * Eyes-closed blink frames, must be pixel-aligned with FR-01 / FR-02.
+   * fritz-studying-blink.webp was delivered (2026-12-12) but is not wired:
+   * it is drawn at a different scale than FR-02, and FR-02 already has
+   * closed, smiling eyes, so there is no open-eye frame to blink from.
+   */
   'FR-01B': { file: 'fritz-welcome-blink.webp', master: '1080×1080', kind: 'character' },
   'FR-02B': { file: 'fritz-studying-blink.webp', master: '1080×1080', kind: 'character' },
   'WC-01': { file: 'onboarding/willkommen.webp', master: '1080×1350', kind: 'scene' },
