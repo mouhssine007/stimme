@@ -2,6 +2,7 @@ import type { SQLiteDatabase } from 'expo-sqlite';
 
 export type LearnerStats = {
   completedLessons: number;
+  completedLessonIds: string[];
   inProgressLessonIds: string[];
   studyMinutesToday: number;
   dueCards: number;
@@ -13,7 +14,7 @@ export type LearnerStats = {
 export async function loadLearnerStats(db: SQLiteDatabase, now: Date = new Date()): Promise<LearnerStats> {
   const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
   const [completed, inProgress, study, due, saved, vocab] = await Promise.all([
-    db.getFirstAsync<{ n: number }>("SELECT COUNT(*) AS n FROM lesson_progress WHERE status = 'completed'"),
+    db.getAllAsync<{ lesson_id: string }>("SELECT lesson_id FROM lesson_progress WHERE status = 'completed'"),
     db.getAllAsync<{ lesson_id: string }>(
       "SELECT lesson_id FROM lesson_progress WHERE status = 'in_progress' ORDER BY updated_at DESC",
     ),
@@ -26,7 +27,8 @@ export async function loadLearnerStats(db: SQLiteDatabase, now: Date = new Date(
     db.getFirstAsync<{ n: number }>('SELECT COUNT(*) AS n FROM vocabulary_index'),
   ]);
   return {
-    completedLessons: completed?.n ?? 0,
+    completedLessons: completed.length,
+    completedLessonIds: completed.map((r) => r.lesson_id),
     inProgressLessonIds: inProgress.map((r) => r.lesson_id),
     studyMinutesToday: Math.floor((study?.s ?? 0) / 60),
     dueCards: due?.n ?? 0,
