@@ -3,7 +3,7 @@ import { colors, fontFamilies, textStyle, type TextVariant } from '@/theme';
 
 export type GermanTextProps = TextProps & {
   variant?: TextVariant;
-  /** Editorial serif for featured German content; sans for dense lists. */
+  /** Opt-in editorial serif for a featured German word; lesson content stays sans. */
   editorial?: boolean;
   center?: boolean;
 };
@@ -12,7 +12,7 @@ export type GermanTextProps = TextProps & {
  * German learning content: always left-to-right, Latin typography, German
  * language tag for screen readers, even inside an Arabic RTL interface.
  */
-export function GermanText({ variant = 'bodyLarge', editorial = true, center, style, ...rest }: GermanTextProps) {
+export function GermanText({ variant = 'bodyLarge', editorial = false, center, style, ...rest }: GermanTextProps) {
   const base = textStyle(variant, 'latin');
   return (
     <View style={{ direction: 'ltr', alignSelf: 'stretch' }}>
@@ -22,7 +22,7 @@ export function GermanText({ variant = 'bodyLarge', editorial = true, center, st
         {...rest}
         style={[
           base,
-          editorial && { fontFamily: fontFamilies.serif, fontSize: (base.fontSize ?? 16) + 2 },
+          editorial && { fontFamily: fontFamilies.serif },
           { color: colors.textPrimary, writingDirection: 'ltr', textAlign: center ? 'center' : 'left' },
           style,
         ]}

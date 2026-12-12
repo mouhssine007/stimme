@@ -56,7 +56,7 @@ export default function TabsLayout() {
           tabBarItemStyle: styles.item,
           tabBarBackground: TabBarBackground,
           tabBarLabelStyle: {
-            fontFamily: isArabic ? fontFamilies.arabicSemiBold : fontFamilies.sansMedium,
+            fontFamily: isArabic ? fontFamilies.arabicMedium : fontFamilies.sansMedium,
             fontSize: 11,
           },
           tabBarAllowFontScaling: false,

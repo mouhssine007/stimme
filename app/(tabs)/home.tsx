@@ -20,7 +20,7 @@ import { useLearnerStats } from '@/hooks/useLearnerStats';
 import { useCurriculumStore } from '@/stores/curriculumStore';
 import { useLanguageStore } from '@/stores/languageStore';
 import { usePreferencesStore } from '@/stores/preferencesStore';
-import { colors, fontFamilies, radii, shadows, spacing } from '@/theme';
+import { colors, fontFamilies, letterSpacings, radii, shadows, spacing } from '@/theme';
 
 /** Layout constants taken from the Home board (dp on a 360–390 dp phone). */
 const GREETING_BAND = 68; // greeting on plain parchment, above the picture
@@ -124,7 +124,7 @@ export default function Home() {
           <View style={styles.journeyTop}>
             <View style={styles.flex}>
               <AppText variant="caption" style={styles.eyebrow}>{t('home.heroEyebrow')}</AppText>
-              <AppText variant="title" style={styles.journeyTitle}>
+              <AppText variant="headline" style={styles.journeyTitle}>
                 {t('home.journeyTitle')}
               </AppText>
             </View>
@@ -267,9 +267,9 @@ const styles = StyleSheet.create({
   },
   wordmark: {
     fontFamily: fontFamilies.serifBold,
-    fontSize: 28,
+    fontSize: 26,
     lineHeight: 34,
-    letterSpacing: 3,
+    letterSpacing: letterSpacings.eyebrow + 1,
     color: colors.primary,
     writingDirection: 'ltr',
   },
@@ -299,7 +299,7 @@ const styles = StyleSheet.create({
     end: spacing.lg,
     gap: 2,
   },
-  greetingTitle: { color: colors.primary, fontSize: 26, lineHeight: 34 },
+  greetingTitle: { color: colors.primary, fontSize: 24, lineHeight: 30 },
   statusScrim: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: colors.background },
 
   journey: {
@@ -319,12 +319,12 @@ const styles = StyleSheet.create({
   eyebrow: {
     fontSize: 12,
     lineHeight: 16,
-    letterSpacing: 1.6,
+    letterSpacing: letterSpacings.eyebrow,
     color: IVORY_72,
     textTransform: 'uppercase',
     marginBottom: spacing.xs,
   },
-  journeyTitle: { color: colors.onPrimary, fontSize: 25, lineHeight: 30 },
+  journeyTitle: { color: colors.onPrimary, fontSize: 22, lineHeight: 28 },
   onPrimary: { color: colors.onPrimary },
   ivoryMuted: { color: IVORY_72 },
   journeyDayRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
@@ -355,10 +355,10 @@ const styles = StyleSheet.create({
   },
   tileArt: { width: 20, height: 20 },
   tileLabel: { flex: 1, fontSize: 13, lineHeight: 18 },
-  tileValue: { fontSize: 30, lineHeight: 36 },
+  tileValue: { fontSize: 26, lineHeight: 32 },
 
   section: { marginTop: spacing.xl, marginHorizontal: spacing.lg, gap: spacing.md },
-  sectionTitle: { fontSize: 18, lineHeight: 24 },
+  sectionTitle: { fontSize: 17, lineHeight: 24 },
   continueCard: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -371,8 +371,8 @@ const styles = StyleSheet.create({
     ...shadows.card,
   },
   thumb: { width: 104, height: 84, borderRadius: radii.md },
-  continueDay: { fontSize: 20, lineHeight: 24 },
-  continueTitle: { fontSize: 20, lineHeight: 24 },
+  continueDay: { fontSize: 14, lineHeight: 20, color: colors.textSecondary },
+  continueTitle: { fontSize: 17, lineHeight: 23 },
   playButton: {
     width: 44,
     height: 44,

@@ -65,5 +65,5 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     elevation: 4,
   },
-  number: { fontFamily: fontFamilies.serifBold, fontSize: 19, lineHeight: 23, writingDirection: 'ltr' },
+  number: { fontFamily: fontFamilies.sansSemiBold, fontSize: 15, lineHeight: 20, writingDirection: 'ltr' },
 });

@@ -4,6 +4,7 @@ import {
   colors,
   fontFamilies,
   fontSizes,
+  letterSpacings,
   lineHeights,
 } from './tokens';
 
@@ -12,18 +13,35 @@ export type TextVariant = 'display' | 'headline' | 'title' | 'bodyLarge' | 'body
 /** Script of the text being rendered, not the interface language. */
 export type TextScript = 'latin' | 'arabic';
 
+const v = (fontFamily: string, key: TextVariant): TextStyle => ({
+  fontFamily,
+  fontSize: fontSizes[key === 'label' ? 'body' : key],
+  lineHeight: lineHeights[key === 'label' ? 'body' : key],
+  letterSpacing: letterSpacings[key],
+});
+
+/** Serif only for display and headline; every other variant is Manrope. */
 const base: Record<TextVariant, TextStyle> = {
-  display: { fontFamily: fontFamilies.serifBold, fontSize: fontSizes.display, lineHeight: lineHeights.display },
-  headline: { fontFamily: fontFamilies.serif, fontSize: fontSizes.headline, lineHeight: lineHeights.headline },
-  title: { fontFamily: fontFamilies.serif, fontSize: fontSizes.title, lineHeight: lineHeights.title },
-  bodyLarge: { fontFamily: fontFamilies.sans, fontSize: fontSizes.bodyLarge, lineHeight: lineHeights.bodyLarge },
-  body: { fontFamily: fontFamilies.sans, fontSize: fontSizes.body, lineHeight: lineHeights.body },
-  small: { fontFamily: fontFamilies.sans, fontSize: fontSizes.small, lineHeight: lineHeights.small },
-  caption: { fontFamily: fontFamilies.sansMedium, fontSize: fontSizes.caption, lineHeight: lineHeights.caption },
-  label: { fontFamily: fontFamilies.sansSemiBold, fontSize: fontSizes.body, lineHeight: lineHeights.body },
+  display: v(fontFamilies.serifBold, 'display'),
+  headline: v(fontFamilies.serif, 'headline'),
+  title: v(fontFamilies.sansSemiBold, 'title'),
+  bodyLarge: v(fontFamilies.sans, 'bodyLarge'),
+  body: v(fontFamilies.sans, 'body'),
+  small: v(fontFamilies.sans, 'small'),
+  caption: v(fontFamilies.sansMedium, 'caption'),
+  label: v(fontFamilies.sansSemiBold, 'label'),
 };
 
-const isSerif = (v: TextVariant) => v === 'display' || v === 'headline' || v === 'title';
+const arabicFamily: Record<TextVariant, string> = {
+  display: fontFamilies.arabicSemiBold,
+  headline: fontFamilies.arabicSemiBold,
+  title: fontFamilies.arabicSemiBold,
+  label: fontFamilies.arabicSemiBold,
+  caption: fontFamilies.arabicMedium,
+  bodyLarge: fontFamilies.arabic,
+  body: fontFamilies.arabic,
+  small: fontFamilies.arabic,
+};
 
 /**
  * Resolve a text style. Arabic text uses Noto Sans Arabic with a taller line
@@ -33,10 +51,10 @@ const isSerif = (v: TextVariant) => v === 'display' || v === 'headline' || v ===
 export function textStyle(variant: TextVariant, script: TextScript = 'latin'): TextStyle {
   const style = { color: colors.textPrimary, ...base[variant] };
   if (script === 'arabic') {
-    const strong = isSerif(variant) || variant === 'label';
     return {
       ...style,
-      fontFamily: strong ? fontFamilies.arabicSemiBold : fontFamilies.arabic,
+      fontFamily: arabicFamily[variant],
+      letterSpacing: 0, // tracking breaks Arabic joining
       lineHeight: Math.round((style.lineHeight ?? fontSizes.body) * arabicLineHeightFactor),
     };
   }

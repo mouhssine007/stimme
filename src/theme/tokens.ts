@@ -53,18 +53,22 @@ export const borders = {
   emphasis: 1.5,
 } as const;
 
+/**
+ * Typography: about 20 % editorial serif (brand, screen headings, hero
+ * titles) and 80 % functional sans (interface, lessons, cards, navigation).
+ */
 export const fontFamilies = {
-  /** Editorial serif: headings and German learning content. */
-  serif: 'CormorantGaramond_600SemiBold',
-  serifBold: 'CormorantGaramond_700Bold',
-  serifItalic: 'CormorantGaramond_500Medium_Italic',
-  /** Interface text. */
-  sans: 'Inter_400Regular',
-  sansMedium: 'Inter_500Medium',
-  sansSemiBold: 'Inter_600SemiBold',
-  /** Arabic interface and explanations. */
-  arabic: 'NotoSansArabic_400Regular',
-  arabicSemiBold: 'NotoSansArabic_600SemiBold',
+  /** Bodoni Moda: wordmark, screen headings, editorial hero titles only. */
+  serif: 'BodoniModa_500Medium',
+  serifBold: 'BodoniModa_600SemiBold',
+  /** Manrope: everything functional. */
+  sans: 'Manrope_400Regular',
+  sansMedium: 'Manrope_500Medium',
+  sansSemiBold: 'Manrope_600SemiBold',
+  /** IBM Plex Sans Arabic: Arabic interface and explanations. */
+  arabic: 'IBMPlexSansArabic_400Regular',
+  arabicMedium: 'IBMPlexSansArabic_500Medium',
+  arabicSemiBold: 'IBMPlexSansArabic_600SemiBold',
 } as const;
 
 export const fontSizes = {
@@ -72,9 +76,9 @@ export const fontSizes = {
   small: 14,
   body: 16,
   bodyLarge: 18,
-  title: 22,
-  headline: 28,
-  display: 34,
+  title: 18,
+  headline: 24,
+  display: 30,
 } as const;
 
 /** Line heights paired with font sizes; Arabic needs extra vertical room. */
@@ -83,9 +87,23 @@ export const lineHeights = {
   small: 20,
   body: 24,
   bodyLarge: 26,
-  title: 28,
-  headline: 34,
-  display: 40,
+  title: 24,
+  headline: 30,
+  display: 36,
+} as const;
+
+/** Tracking per variant: tighter for large serif, slightly open for small caps-like labels. */
+export const letterSpacings = {
+  display: -0.4,
+  headline: -0.2,
+  title: -0.1,
+  bodyLarge: 0,
+  body: 0,
+  small: 0,
+  caption: 0.2,
+  label: 0.1,
+  /** Uppercase eyebrows and the wordmark. */
+  eyebrow: 1.6,
 } as const;
 
 export const arabicLineHeightFactor = 1.25;
@@ -130,6 +148,7 @@ export const theme = {
   fontFamilies,
   fontSizes,
   lineHeights,
+  letterSpacings,
   iconSizes,
   touchTarget,
   durations,

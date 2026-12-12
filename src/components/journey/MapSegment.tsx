@@ -86,7 +86,7 @@ function MapSegmentImpl({ week, width, titles, language, onDayPress }: Props) {
           {!reachable ? <View style={styles.thumbVeil} /> : null}
         </View>
         <View style={styles.flex}>
-          <AppText variant="display" style={styles.weekTitle} numberOfLines={1}>
+          <AppText variant="headline" style={styles.weekTitle} numberOfLines={1}>
             {t('learn.week', { week: week.week })}
           </AppText>
           <AppText variant="small" tone="secondary" numberOfLines={1}>
@@ -210,7 +210,7 @@ const styles = StyleSheet.create({
   },
   thumbFallback: { width: '78%', height: '78%' },
   thumbVeil: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(245, 240, 228, 0.45)' },
-  weekTitle: { fontSize: 24, lineHeight: 30, color: colors.textPrimary },
+  weekTitle: { fontSize: 22, lineHeight: 28, color: colors.textPrimary },
   theme: { color: colors.primary },
   weekChip: {
     width: 30,

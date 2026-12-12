@@ -17,9 +17,11 @@ Source of truth in code: `src/theme/tokens.ts`. Palette values are the **exact**
 | textSecondary | #666A62 | Captions, secondary text |
 
 ## Typography
-- Headings and featured German: **Cormorant Garamond** 600/700 (+500 italic).
-- Interface: **Inter** 400/500/600.
-- Arabic: **Noto Sans Arabic** 400/600, line height × 1.25. Serif headings fall back to Noto Sans Arabic in Arabic (no Arabic glyphs in the serif).
+- Typography (2026-12-12, German-Swiss editorial): about 20 % serif, 80 % sans.
+- Editorial serif: **Bodoni Moda** 500/600, only for the wordmark, screen headings and selected hero titles (`display`, `headline` variants; `GermanText editorial` for a featured word).
+- Interface, lessons, cards, buttons, navigation: **Manrope** 400/500/600 (`title`, `bodyLarge`, `body`, `small`, `caption`, `label`).
+- Arabic: **IBM Plex Sans Arabic** 400/500/600, line height × 1.25, no letter spacing. Serif variants use Plex Arabic SemiBold in Arabic.
+- Sizes, line heights and letter spacing live in `src/theme/tokens.ts` (`fontSizes`, `lineHeights`, `letterSpacings`); only these weights are bundled (`src/theme/fonts.ts`, per-weight imports).
 - Sizes/line heights: caption 12/16, small 14/20, body 16/24, bodyLarge 18/26, title 22/28, headline 28/34, display 34/40. Font scaling allowed up to 1.6×.
 - Licenses: all SIL Open Font License 1.1.
 

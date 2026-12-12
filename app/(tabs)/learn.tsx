@@ -188,7 +188,7 @@ const styles = StyleSheet.create({
   listContent: { paddingBottom: spacing.xxl + spacing.xl },
   leaves: { position: 'absolute', end: -24, width: 190, height: 53, opacity: 0.9, transform: [{ rotate: '-8deg' }] },
   titleBlock: { height: HEADER_TEXT_HEIGHT, paddingHorizontal: spacing.xl, justifyContent: 'center' },
-  title: { fontSize: 42, lineHeight: 50, color: colors.primary },
+  title: { fontSize: 34, lineHeight: 40, color: colors.primary },
   subtitleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.md },
   subtitle: { flexShrink: 1, color: colors.textPrimary, fontSize: 15 },
   daysChip: {
