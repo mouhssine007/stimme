@@ -1,0 +1,53 @@
+import type { ManifestLesson } from '@/schemas/manifest';
+import { A1_TOTAL_DAYS, DAYS_PER_WEEK, isAssessmentDay, weekOfDay } from './framework';
+
+/**
+ * Checkpoint state on the A1 Heidelberg map.
+ * - completed: lesson finished on this device.
+ * - available: published and every earlier day is completed (the current day).
+ * - locked: published, but an earlier day is not completed yet.
+ * - unpublished: not in the curriculum manifest, so not playable.
+ */
+export type DayState = 'completed' | 'available' | 'locked' | 'unpublished';
+
+export type JourneyDay = {
+  day: number;
+  week: number;
+  kind: 'lesson' | 'assessment';
+  lessonId?: string;
+  state: DayState;
+  /** The first available day: where the learner is now. */
+  current: boolean;
+};
+
+export type JourneyWeek = { week: number; from: number; to: number; days: JourneyDay[] };
+
+/** Real states from the manifest and local progress only; nothing is invented. */
+export function buildJourney(lessons: readonly ManifestLesson[], completedIds: ReadonlySet<string>): JourneyWeek[] {
+  const byDay = new Map(lessons.map((l) => [l.day, l]));
+  const days: JourneyDay[] = [];
+  let allEarlierCompleted = true;
+  let currentFound = false;
+
+  for (let day = 1; day <= A1_TOTAL_DAYS; day++) {
+    const entry = byDay.get(day);
+    const kind = entry?.kind ?? (isAssessmentDay(day) ? 'assessment' : 'lesson');
+    let state: DayState;
+    if (!entry) state = 'unpublished';
+    else if (completedIds.has(entry.id)) state = 'completed';
+    else state = allEarlierCompleted ? 'available' : 'locked';
+
+    const current = state === 'available' && !currentFound;
+    if (current) currentFound = true;
+    if (state !== 'completed') allEarlierCompleted = false;
+
+    days.push({ day, week: weekOfDay(day), kind, lessonId: entry?.id, state, current });
+  }
+
+  return Array.from({ length: A1_TOTAL_DAYS / DAYS_PER_WEEK }, (_, i) => ({
+    week: i + 1,
+    from: i * DAYS_PER_WEEK + 1,
+    to: (i + 1) * DAYS_PER_WEEK,
+    days: days.slice(i * DAYS_PER_WEEK, (i + 1) * DAYS_PER_WEEK),
+  }));
+}

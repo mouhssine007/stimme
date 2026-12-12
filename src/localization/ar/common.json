@@ -152,7 +152,25 @@
       "transport": "المواصلات والطلبات العملية",
       "healthLeisure": "الصحة والطقس وأوقات الفراغ",
       "consolidation": "تثبيت المستوى A1 والتقييم"
-    }
+    },
+    "dayN": "اليوم {{day}}",
+    "assessmentShort": "التقييم الأسبوعي",
+    "state": {
+      "completed": "مكتمل",
+      "available": "متاح",
+      "locked": "مقفل",
+      "unpublished": "لم يُنشر بعد"
+    },
+    "lockedHint": "أكمل اليوم {{day}} لفتح هذا اليوم.",
+    "unpublishedHint": "لم يُنشر هذا اليوم بعد. سيظهر هنا عند إصدار المحتوى.",
+    "readyHint": "جاهز للبدء. سيصل مشغّل الدروس في التحديث القادم.",
+    "completedHint": "لقد أكملت هذا اليوم.",
+    "inThisLesson": "في هذا الدرس",
+    "close": "إغلاق",
+    "minutes": "{{count}} دقيقة",
+    "nodeA11y": "اليوم {{day}}، {{state}}",
+    "weekA11y": "الأسبوع {{week}}، الأيام من {{from}} إلى {{to}}، {{theme}}",
+    "youAreHere": "أنت هنا"
   },
   "speak": {
     "title": "تحدّث",

@@ -36,7 +36,7 @@ Status: ✅ corrected · 🟡 corrected layout, art missing · ⏳ waits for Hom
 | Onboarding 2 | Two text choices | Heidelberg bridge scene, 4 feature roundels, "A Complete Learning Journey" | WC-02 |
 | Onboarding 3 | Chips + checkboxes | Language rows with flags, goal rows with line icons, "Get Started" | WC-03 (leaf corner) |
 | Fritz welcome | Modal with monogram | Full-height Fritz in forest, "Hallo!" | FR-01 |
-| Learn | Vertical list of 10 week cards | Watercolor river map, week nodes (badge, lock) placed along a dotted path | WC-05 week 1, WC-06 |
+| Learn ✅ structure (art 🟡) | Vertical list of 10 week cards | Watercolor river map, week badges + cards on a dotted path; 70 day checkpoints, assessment every 7th day, states completed/available/locked/not published, Fritz at the current day, day sheet with real lesson data | WC-05-01…10, WC-06, CA-02…10 |
 | Speak | One read-only dialogue | Filter chips + illustrated conversation cards with level and duration, detail screen per conversation | CA thumbnails, FR-04 |
 | Listen | Script-only list | Header scene, filter chips, editorial list with icon roundels and play button | WC header, FR-03 (no fake audio: play only when audio exists) |
 | Library | Plain FlatList | Words library with search, level chips, illustrated category tiles | CA-01…10 |

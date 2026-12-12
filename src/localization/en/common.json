@@ -152,7 +152,25 @@
       "transport": "Transport and practical requests",
       "healthLeisure": "Health, weather and leisure",
       "consolidation": "A1 consolidation and assessment"
-    }
+    },
+    "dayN": "Day {{day}}",
+    "assessmentShort": "Weekly assessment",
+    "state": {
+      "completed": "Completed",
+      "available": "Available",
+      "locked": "Locked",
+      "unpublished": "Not yet published"
+    },
+    "lockedHint": "Complete Day {{day}} to unlock this day.",
+    "unpublishedHint": "This day isn't published yet. It will appear here when the content is released.",
+    "readyHint": "Ready to start. The lesson player arrives in the next update.",
+    "completedHint": "You completed this day.",
+    "inThisLesson": "In this lesson",
+    "close": "Close",
+    "minutes": "{{count}} min",
+    "nodeA11y": "Day {{day}}, {{state}}",
+    "weekA11y": "Week {{week}}, days {{from}} to {{to}}, {{theme}}",
+    "youAreHere": "You are here"
   },
   "speak": {
     "title": "Speak",

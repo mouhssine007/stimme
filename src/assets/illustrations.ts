@@ -22,9 +22,9 @@ export type IllustrationId =
   | 'WC-02'
   | 'WC-03'
   | 'WC-04'
-  | 'WC-05'
+  | `WC-05-${'01' | '02' | '03' | '04' | '05' | '06' | '07' | '08' | '09' | '10'}`
   | 'WC-06'
-  | 'CA-01';
+  | `CA-${'01' | '02' | '03' | '04' | '05' | '06' | '07' | '08' | '09' | '10'}`;
 
 export type IllustrationEntry = {
   /** Target file name from the manifest. */
@@ -57,7 +57,16 @@ export const ILLUSTRATIONS: Record<IllustrationId, IllustrationEntry> = {
     kind: 'scene',
     source: require('../../assets/illustrations/heidelberg/home-hero.webp'),
   },
-  'WC-05': { file: 'heidelberg/map-week-01.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-01': { file: 'heidelberg/map/map-week-01.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-02': { file: 'heidelberg/map/map-week-02.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-03': { file: 'heidelberg/map/map-week-03.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-04': { file: 'heidelberg/map/map-week-04.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-05': { file: 'heidelberg/map/map-week-05.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-06': { file: 'heidelberg/map/map-week-06.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-07': { file: 'heidelberg/map/map-week-07.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-08': { file: 'heidelberg/map/map-week-08.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-09': { file: 'heidelberg/map/map-week-09.webp', master: '1080×1620', kind: 'scene' },
+  'WC-05-10': { file: 'heidelberg/map/map-week-10.webp', master: '1080×1620', kind: 'scene' },
   'WC-06': { file: 'heidelberg/learn-header.webp', master: '1080×432', kind: 'scene' },
   'CA-01': {
     file: 'categories/cat-foundations.webp',
@@ -65,4 +74,13 @@ export const ILLUSTRATIONS: Record<IllustrationId, IllustrationEntry> = {
     kind: 'scene',
     source: require('../../assets/illustrations/categories/cat-foundations.webp'),
   },
+  'CA-02': { file: 'categories/cat-nouns.webp', master: '480×480', kind: 'scene' },
+  'CA-03': { file: 'categories/cat-verbs.webp', master: '480×480', kind: 'scene' },
+  'CA-04': { file: 'categories/cat-family.webp', master: '480×480', kind: 'scene' },
+  'CA-05': { file: 'categories/cat-routines.webp', master: '480×480', kind: 'scene' },
+  'CA-06': { file: 'categories/cat-food.webp', master: '480×480', kind: 'scene' },
+  'CA-07': { file: 'categories/cat-home.webp', master: '480×480', kind: 'scene' },
+  'CA-08': { file: 'categories/cat-transport.webp', master: '480×480', kind: 'scene' },
+  'CA-09': { file: 'categories/cat-health.webp', master: '480×480', kind: 'scene' },
+  'CA-10': { file: 'categories/cat-assessment.webp', master: '480×480', kind: 'scene' },
 };
