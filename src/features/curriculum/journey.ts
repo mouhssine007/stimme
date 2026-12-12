@@ -18,12 +18,18 @@ export type JourneyDay = {
   state: DayState;
   /** The first available day: where the learner is now. */
   current: boolean;
+  /** Started on this device but not finished (lesson_progress in_progress). Visual only. */
+  inProgress: boolean;
 };
 
 export type JourneyWeek = { week: number; from: number; to: number; days: JourneyDay[] };
 
 /** Real states from the manifest and local progress only; nothing is invented. */
-export function buildJourney(lessons: readonly ManifestLesson[], completedIds: ReadonlySet<string>): JourneyWeek[] {
+export function buildJourney(
+  lessons: readonly ManifestLesson[],
+  completedIds: ReadonlySet<string>,
+  inProgressIds: ReadonlySet<string> = new Set(),
+): JourneyWeek[] {
   const byDay = new Map(lessons.map((l) => [l.day, l]));
   const days: JourneyDay[] = [];
   let allEarlierCompleted = true;
@@ -41,7 +47,8 @@ export function buildJourney(lessons: readonly ManifestLesson[], completedIds: R
     if (current) currentFound = true;
     if (state !== 'completed') allEarlierCompleted = false;
 
-    days.push({ day, week: weekOfDay(day), kind, lessonId: entry?.id, state, current });
+    const inProgress = state === 'available' && !!entry && inProgressIds.has(entry.id);
+    days.push({ day, week: weekOfDay(day), kind, lessonId: entry?.id, state, current, inProgress });
   }
 
   return Array.from({ length: A1_TOTAL_DAYS / DAYS_PER_WEEK }, (_, i) => ({

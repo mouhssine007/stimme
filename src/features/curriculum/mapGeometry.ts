@@ -1,34 +1,23 @@
 /**
- * Geometry for one week segment of the Heidelberg map (1080×1620 art, 2:3).
- * The dotted path and checkpoints are drawn in code so they line up on every
- * screen size and in both interface directions. Coordinates are absolute
- * `left`/`top` dp: the map is a picture and is never mirrored in RTL.
+ * Fixed layout of one week section on the Learn journey (dp). Fixed heights
+ * let the list jump straight to the current day without measuring.
  */
+export const WEEK_PAD_TOP = 20;
+export const WEEK_CARD_HEIGHT = 104;
+export const WEEK_CARD_GAP = 14;
+export const DAY_ROW_HEIGHT = 62;
+export const WEEK_PAD_BOTTOM = 14;
+export const WEEK_SECTION_HEIGHT = WEEK_PAD_TOP + WEEK_CARD_HEIGHT + WEEK_CARD_GAP + 7 * DAY_ROW_HEIGHT + WEEK_PAD_BOTTOM;
+
+/** Checkpoint column: distance of the node's start edge from the screen's start edge. */
+export const NODE_START = 28;
+/** Gentle sway of the path, per day of the week (dp toward the end side). */
+export const NODE_SWAY = [6, 16, 22, 16, 6, 0, 6] as const;
+
+/** Offset of day `i` (0–6) row top inside its week section. */
+export const dayRowTop = (i: number) => WEEK_PAD_TOP + WEEK_CARD_HEIGHT + WEEK_CARD_GAP + i * DAY_ROW_HEIGHT;
+
 export type Point = { x: number; y: number };
-
-export const SEGMENT_ASPECT = 1620 / 1080;
-
-export type SegmentLayout = {
-  /** 1: the path swings right first; -1: left first. Alternates per week. */
-  side: 1 | -1;
-  badge: Point;
-  nodes: Point[];
-  path: string;
-};
-
-export function segmentLayout(width: number, height: number, week: number): SegmentLayout {
-  const side: 1 | -1 = week % 2 === 1 ? 1 : -1;
-  const cx = width / 2;
-  const badge = { x: cx - side * 0.2 * width, y: 0.11 * height };
-  // Seven checkpoints along one full S-curve: out, back through the centre, and out the other way.
-  const nodes = Array.from({ length: 7 }, (_, i) => ({
-    x: cx + side * 0.26 * width * Math.sin((Math.PI / 4) * (i + 1)),
-    y: height * (0.27 + i * 0.105),
-  }));
-  // Start and end on the centre line so consecutive segments join.
-  const path = smoothPath([{ x: cx, y: 0 }, badge, ...nodes, { x: cx, y: height }]);
-  return { side, badge, nodes, path };
-}
 
 /** Catmull-Rom spline through the points, as cubic Bézier SVG path data. */
 export function smoothPath(points: Point[]): string {

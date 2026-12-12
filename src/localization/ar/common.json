@@ -170,7 +170,11 @@
     "minutes": "{{count}} دقيقة",
     "nodeA11y": "اليوم {{day}}، {{state}}",
     "weekA11y": "الأسبوع {{week}}، الأيام من {{from}} إلى {{to}}، {{theme}}",
-    "youAreHere": "أنت هنا"
+    "youAreHere": "أنت هنا",
+    "journeyTitle": "A1 · رحلة هايدلبرغ",
+    "daysChip": "{{count}} يومًا",
+    "backToCurrent": "العودة إلى اليوم {{day}}",
+    "inProgress": "قيد التقدم"
   },
   "speak": {
     "title": "تحدّث",

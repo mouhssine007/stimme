@@ -170,7 +170,11 @@
     "minutes": "{{count}} min",
     "nodeA11y": "Day {{day}}, {{state}}",
     "weekA11y": "Week {{week}}, days {{from}} to {{to}}, {{theme}}",
-    "youAreHere": "You are here"
+    "youAreHere": "You are here",
+    "journeyTitle": "A1 · Heidelberg Journey",
+    "daysChip": "{{count}} days",
+    "backToCurrent": "Back to Day {{day}}",
+    "inProgress": "In progress"
   },
   "speak": {
     "title": "Speak",

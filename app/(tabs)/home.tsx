@@ -23,7 +23,8 @@ import { usePreferencesStore } from '@/stores/preferencesStore';
 import { colors, fontFamilies, radii, shadows, spacing } from '@/theme';
 
 /** Layout constants taken from the Home board (dp on a 360–390 dp phone). */
-const HERO_BODY = 244; // hero height below the status bar
+const GREETING_BAND = 68; // greeting on plain parchment, above the picture
+const HERO_IMAGE = 178; // the Heidelberg picture, its own block under the header
 const FRITZ_SIZE = 150;
 const CARD_OVERLAP = 44;
 /** How much of Fritz sits behind the journey card (his lower body). */
@@ -38,7 +39,6 @@ const DIVIDER = require('../../assets/decor/divider-ornament.png');
 const GOLD_SOFT = 'rgba(180, 147, 83, 0.16)';
 const IVORY_72 = 'rgba(255, 252, 245, 0.72)';
 const IVORY_18 = 'rgba(255, 252, 245, 0.18)';
-const PARCHMENT_VEIL = 'rgba(245, 240, 228, 0.86)';
 
 export default function Home() {
   const { t } = useTranslation();
@@ -74,41 +74,44 @@ export default function Home() {
     <View style={styles.root}>
       <Image source={PARCHMENT} style={StyleSheet.absoluteFill} contentFit="cover" accessible={false} />
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
-        {/* Hero: Heidelberg watercolor (WC-04) with Fritz (FR-02) and the greeting. */}
-        <View style={{ height: insets.top + HERO_BODY }}>
-          <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '62%', top: '40%' }} />
-          <Veil position="top" height={insets.top + 92} />
-          <Veil position="bottom" height={96} />
+        {/* Header on plain parchment: always readable, never over the picture. */}
+        <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
+          <AppText style={styles.wordmark} accessibilityRole="header">
+            STIMME
+          </AppText>
+          <View style={styles.headerActions}>
+            <LanguageSelector compact />
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t('home.profileShortcut')}
+              onPress={() => router.navigate('/(tabs)/profile')}
+              hitSlop={4}
+              style={({ pressed }) => [styles.profileButton, pressed && styles.pressed]}
+            >
+              <Icon icon={UserRound} size="sm" color={colors.primary} />
+            </Pressable>
+          </View>
+        </View>
 
-          <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
-            <AppText style={styles.wordmark} accessibilityRole="header">
-              STIMME
+        {/* Hero: greeting on parchment, then the Heidelberg picture (WC-04) as its own block; Fritz (FR-02) spans both. */}
+        <View style={styles.hero}>
+          <View style={styles.heroImage}>
+            <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '62%', top: '45%' }} />
+            <Veil position="top" height={40} />
+            <Veil position="bottom" height={84} />
+          </View>
+
+          <View style={styles.greeting}>
+            <AppText variant="display" style={styles.greetingTitle} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+              {prefs.learnerName ? t('home.greetingName', { name: prefs.learnerName }) : t('home.greeting')}
             </AppText>
-            <View style={styles.headerActions}>
-              <LanguageSelector compact />
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('home.profileShortcut')}
-                onPress={() => router.navigate('/(tabs)/profile')}
-                hitSlop={4}
-                style={({ pressed }) => [styles.profileButton, pressed && styles.pressed]}
-              >
-                <Icon icon={UserRound} size="md" color={colors.primary} />
-              </Pressable>
-            </View>
+            <AppText variant="small" tone="secondary" numberOfLines={1}>
+              {t('home.subtitle')}
+            </AppText>
           </View>
 
           {/* Fritz stands on the start side; his lower body tucks behind the journey card. */}
           <FritzMascot state="studying" size={FRITZ_SIZE} style={styles.fritz} />
-
-          <View style={styles.greeting}>
-            <AppText variant="headline" style={styles.greetingTitle} numberOfLines={2}>
-              {prefs.learnerName ? t('home.greetingName', { name: prefs.learnerName }) : t('home.greeting')}
-            </AppText>
-            <AppText variant="small" style={styles.greetingSubtitle}>
-              {t('home.subtitle')}
-            </AppText>
-          </View>
         </View>
 
         {/* Journey card overlapping the hero. */}
@@ -120,7 +123,7 @@ export default function Home() {
         >
           <View style={styles.journeyTop}>
             <View style={styles.flex}>
-              <AppText style={styles.eyebrow}>{t('home.heroEyebrow')}</AppText>
+              <AppText variant="caption" style={styles.eyebrow}>{t('home.heroEyebrow')}</AppText>
               <AppText variant="title" style={styles.journeyTitle}>
                 {t('home.journeyTitle')}
               </AppText>
@@ -208,6 +211,8 @@ export default function Home() {
 
         <Image source={DIVIDER} style={styles.divider} contentFit="contain" accessible={false} />
       </ScrollView>
+      {/* Keeps scrolled content out from under the clock and status icons. */}
+      <View style={[styles.statusScrim, { height: insets.top }]} pointerEvents="none" />
     </View>
   );
 }
@@ -218,7 +223,7 @@ function TileHeader({ art, label }: { art: ImageSource; label: string }) {
       <View style={styles.tileIcon}>
         <Image source={art} style={styles.tileArt} contentFit="contain" accessible={false} />
       </View>
-      <AppText variant="caption" style={styles.tileLabel} numberOfLines={2}>
+      <AppText variant="caption" style={styles.tileLabel} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
         {label}
       </AppText>
     </View>
@@ -238,8 +243,7 @@ function Veil({ position, height }: { position: 'top' | 'bottom'; height: number
     >
       <Defs>
         <LinearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
-          <Stop offset="0" stopColor={colors.background} stopOpacity={top ? 0.92 : 0} />
-          <Stop offset={top ? '0.6' : '0'} stopColor={colors.background} stopOpacity={top ? 0.7 : 0} />
+          <Stop offset="0" stopColor={colors.background} stopOpacity={top ? 1 : 0} />
           <Stop offset="1" stopColor={colors.background} stopOpacity={top ? 0 : 1} />
         </LinearGradient>
       </Defs>
@@ -269,11 +273,11 @@ const styles = StyleSheet.create({
     color: colors.primary,
     writingDirection: 'ltr',
   },
-  headerActions: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  headerActions: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   profileButton: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 38,
+    height: 38,
+    borderRadius: 19,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: colors.surface,
@@ -281,6 +285,8 @@ const styles = StyleSheet.create({
     borderColor: colors.accentGold,
   },
 
+  hero: { height: GREETING_BAND + HERO_IMAGE },
+  heroImage: { position: 'absolute', top: GREETING_BAND, left: 0, right: 0, bottom: 0 },
   fritz: {
     position: 'absolute',
     start: spacing.xs,
@@ -288,17 +294,13 @@ const styles = StyleSheet.create({
   },
   greeting: {
     position: 'absolute',
-    start: FRITZ_SIZE - spacing.sm,
+    top: spacing.sm,
+    start: FRITZ_SIZE - spacing.lg,
     end: spacing.lg,
-    top: '40%',
-    backgroundColor: PARCHMENT_VEIL,
-    borderRadius: radii.md,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
     gap: 2,
   },
-  greetingTitle: { color: colors.textPrimary },
-  greetingSubtitle: { color: colors.textPrimary },
+  greetingTitle: { color: colors.primary, fontSize: 26, lineHeight: 34 },
+  statusScrim: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: colors.background },
 
   journey: {
     marginTop: -CARD_OVERLAP,
@@ -315,7 +317,6 @@ const styles = StyleSheet.create({
   },
   journeyTop: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
   eyebrow: {
-    fontFamily: fontFamilies.sansMedium,
     fontSize: 12,
     lineHeight: 16,
     letterSpacing: 1.6,
@@ -343,17 +344,17 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
     ...shadows.card,
   },
-  tileHeader: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.xs },
+  tileHeader: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: spacing.xs },
   tileIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
+    width: 28,
+    height: 28,
+    borderRadius: 14,
     backgroundColor: GOLD_SOFT,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  tileArt: { width: 24, height: 24 },
-  tileLabel: { flex: 1, fontSize: 13, lineHeight: 16 },
+  tileArt: { width: 20, height: 20 },
+  tileLabel: { flex: 1, fontSize: 13, lineHeight: 18 },
   tileValue: { fontSize: 30, lineHeight: 36 },
 
   section: { marginTop: spacing.xl, marginHorizontal: spacing.lg, gap: spacing.md },

@@ -50,8 +50,8 @@ Boards also show Reading, Sleeping, Exam Prep and Career Prep states: **not V1**
 | WC-02 | "Your German journey" hero: river path toward the castle | 1080×1350 (4:5) | WebP | Onboarding screen 2 | `assets/illustrations/onboarding/journey.webp` | ❌ |
 | WC-03 | "Your learning goal" hero: Black Forest morning | 1080×810 (4:3) | WebP | Onboarding screen 3 header | `assets/illustrations/onboarding/goal.webp` | ❌ |
 | WC-04 | Home landscape hero: castle, old town, Neckar, Old Bridge | 1080×608 (16:9), full bleed behind status bar and header, cover-cropped with focal point center-right; no Fritz in the scene (FR-02 is layered on top); bottom fades to parchment in code | WebP ≤ 250 KB | Home hero (full width, ≈ 260 dp + status bar) | `assets/illustrations/heidelberg/home-hero.webp` | ✅ 1080×608 (2026-12-12) |
-| WC-05-01…10 | A1 Heidelberg learning map | 10 vertical segments, each 1080×1620 (2:3), seamless top/bottom edges. **No path, nodes or text baked in**: the dotted path, week badge, 7 checkpoints and labels are drawn in code over the art (S-curve through the centre, alternating side per week) | WebP | Learn tab map (one segment per week) | `assets/illustrations/heidelberg/map/map-week-01.webp` … `-10` (bundled; may move to R2 later) | ❌ |
-| WC-06 (not needed: home-hero reused) | Learn tab header strip | 1080×432 (5:2) | WebP | Learn tab top | `assets/illustrations/heidelberg/learn-header.webp` | ❌ |
+| WC-05-01…10 | A1 Heidelberg learning map | 10 vertical segments, each 1080×1760, seamless top/bottom edges; scenery on the left and right edges, calm light centre (cards cover 12–95 % of the width). **No path, nodes or text baked in**: the dotted path, week badge, 7 checkpoints and labels are drawn in code over the art (S-curve through the centre, alternating side per week) | WebP | Learn tab map (one segment per week) | `assets/illustrations/heidelberg/map/map-week-01.webp` … `-10` (bundled; may move to R2 later) | ❌ |
+| WC-06 | Learn tab header strip (must differ from the Home hero) | 1080×432 (5:2) | WebP | Learn tab top | `assets/illustrations/heidelberg/learn-header.webp` | ❌ |
 
 ## 4. Reusable category artwork (one per curriculum theme, spec §30)
 
@@ -107,20 +107,28 @@ Simplified editorial vectors from the owner (SVG source + 480/1080 px PNG export
 | `assets/decor/divider-ornament.png` | Home, closing ornament |
 | `assets/decor/leaves-top.png`, `books-stack.png`, `compass.png` | Not on the Home board; kept for later screens |
 
-## 9. Asset audit (2026-12-12)
+## 9. Asset audit (2026-12-12, revised)
 
 | File | Used where |
 |---|---|
-| illustrations/heidelberg/home-hero.webp | Home hero; **reused** as the Learn header (replaces the separate WC-06 learn-header, no longer needed) |
-| illustrations/fritz/fritz-studying.webp | Home hero; Learn map "you are here" marker |
-| illustrations/categories/cat-foundations.webp | Home continue card; Learn week 1 badge |
-| backgrounds/bg-parchment.webp | Home page; Learn map background until week art exists |
+| illustrations/heidelberg/home-hero.webp | Home hero only (no longer reused on Learn, per owner feedback) |
+| illustrations/fritz/fritz-studying.webp | Home hero |
+| illustrations/categories/cat-foundations.webp | Home continue card; Learn week 1 card |
+| backgrounds/bg-parchment.webp | Home and Learn page background |
 | decor/daily-goal-illustration.png, word-of-the-day.png, divider-ornament.png | Home tiles and closing ornament |
-| decor/compass.png | Learn title emblem |
-| decor/books-stack.png | Learn week badge fallback (weeks 2–10) until category art exists |
-| decor/leaves-top.png | Unused: no fitting slot yet (Listen/Library headers are candidates) |
-| branding/logo-stimme.png | Unused until the splash and onboarding screens are corrected |
+| decor/leaves-top.png | Learn header corner |
+| decor/books-stack.png | Learn week card fallback (weeks 2–10) until category art exists |
+| decor/compass.png | Unused (was the Learn title emblem; replaced by the 70-days chip from the board) |
+| branding/logo-stimme.png | Reserved for splash and onboarding |
 | illustrations/fritz/fritz-studying.png | Unused duplicate of the WebP (kept; delete only with owner approval) |
 | *.svg sources | Source files only; the app ships the PNG/WebP exports |
 
-Genuinely missing for Learn: map-week-01…10 (1080×1620) and cat-nouns, cat-verbs, cat-family, cat-routines, cat-food, cat-home, cat-transport, cat-health, cat-assessment (480×480).
+Lock, check, play, clipboard and calendar marks on Learn are Lucide icons drawn in code, not image assets.
+
+### Genuinely missing for Learn (20 files)
+
+| File | Size | Placement |
+|---|---|---|
+| illustrations/heidelberg/learn-header.webp | 1080×432 | Under the "Learn" title. A different Heidelberg view from the Home hero (e.g. castle panorama). |
+| illustrations/heidelberg/map/map-week-01.webp … map-week-10.webp | 1080×1760 each | Behind each week section. Watercolor countryside matching the week's theme; trees, villages, castles, bridges on the left/right edges; light, low-detail centre; seamless top and bottom; no path, nodes or text. |
+| illustrations/categories/cat-nouns, cat-verbs, cat-family, cat-routines, cat-food, cat-home, cat-transport, cat-health, cat-assessment .webp | 480×480 each | Round art on the week 2–10 cards (shown in an 80 dp circle; keep the subject centred). |

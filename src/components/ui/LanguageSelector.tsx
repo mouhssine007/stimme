@@ -39,6 +39,7 @@ export function LanguageSelector({ compact = false }: { compact?: boolean }) {
             accessibilityState={{ selected }}
             onPress={() => choose(lang)}
             accessibilityLabel={t(`language.${lang}`)}
+            hitSlop={compact ? 4 : undefined}
             style={[styles.option, compact && styles.optionCompact, selected && styles.selected]}
           >
             <AppText variant={compact ? 'caption' : 'label'} tone={selected ? 'inverse' : 'primary'} center>
@@ -56,7 +57,8 @@ const SHORT: Record<InterfaceLanguage, string> = { en: 'EN', ar: 'ع' };
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: spacing.sm },
   rowCompact: { gap: spacing.xs },
-  optionCompact: { flex: 0, minWidth: 44, paddingHorizontal: spacing.sm },
+  // Compact: 36 dp circles (hitSlop keeps a 44 dp target), as on the Home board.
+  optionCompact: { flex: 0, width: 36, height: 36, minHeight: 36, borderRadius: 18, paddingHorizontal: 0, alignItems: 'center' },
   option: {
     flex: 1,
     minHeight: touchTarget.min,
