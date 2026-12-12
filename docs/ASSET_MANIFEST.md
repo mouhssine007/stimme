@@ -11,6 +11,16 @@ Conventions
 - Color profile sRGB. Max shipped file size per illustration ≈ 250 KB unless noted.
 - Folder = target path in the repo (`assets/…`) for bundled art, or R2 key (`stimme/german/illustrations/…`) for remote art.
 
+## 0. Temporary previews in the repo (do not ship)
+
+On 2026-12-12 the owner sent one combined image (1672×941) with the Home art. Three **low-resolution stand-ins** were cut from it into `assets/illustrations/_preview/` so Home can be reviewed on a device. They are flagged `preview: true` in `src/assets/illustrations.ts`. Each must be replaced by the full-size production file before release.
+
+| ID | Preview file | Preview size | Needed |
+|---|---|---|---|
+| WC-04 | `_preview/home-hero.webp` | 1208×436 | 1290×1080 (or wider art at ≥1080 px tall) |
+| FR-02 | `_preview/fritz-studying.webp` (background removed by flood fill) | 492×492 | 1080×1080 with true alpha |
+| CA-01 | `_preview/cat-foundations.webp` (has a baked "A1" badge) | 414×406 | 480×480, no text |
+
 ## 1. Branding and store
 
 | ID | Asset | Size (px) | Format | Placement | Folder | Status |

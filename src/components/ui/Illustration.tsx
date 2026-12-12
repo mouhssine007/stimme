@@ -1,4 +1,4 @@
-import { Image } from 'expo-image';
+import { Image, type ImageContentPosition } from 'expo-image';
 import { useId } from 'react';
 import { StyleSheet, Text, View, type ViewStyle } from 'react-native';
 import Svg, { Defs, Ellipse, LinearGradient, RadialGradient, Rect, Stop } from 'react-native-svg';
@@ -10,6 +10,8 @@ type Props = {
   style?: ViewStyle;
   /** Scene images fill their slot; characters keep their full figure. */
   contentFit?: 'cover' | 'contain';
+  /** Focal point for cover crops, e.g. { left: '75%', top: '40%' }. */
+  contentPosition?: ImageContentPosition;
   /** Decorative art is hidden from screen readers unless labelled. */
   accessibilityLabel?: string;
 };
@@ -19,7 +21,7 @@ type Props = {
  * placeholder that keeps the exact slot size and placement so the layout is
  * already final. Dev builds label the placeholder with the asset to deliver.
  */
-export function Illustration({ id, style, contentFit, accessibilityLabel }: Props) {
+export function Illustration({ id, style, contentFit, contentPosition, accessibilityLabel }: Props) {
   const entry = ILLUSTRATIONS[id];
   const a11y = accessibilityLabel
     ? { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel }
@@ -27,11 +29,12 @@ export function Illustration({ id, style, contentFit, accessibilityLabel }: Prop
 
   if (entry.source) {
     return (
-      <View style={style} {...a11y}>
+      <View style={[styles.slot, style]} {...a11y}>
         <Image
           source={entry.source}
           style={StyleSheet.absoluteFill}
           contentFit={contentFit ?? (entry.kind === 'scene' ? 'cover' : 'contain')}
+          contentPosition={contentPosition}
           transition={150}
         />
       </View>
