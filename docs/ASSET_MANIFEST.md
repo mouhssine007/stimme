@@ -15,7 +15,7 @@ Conventions
 
 | ID | Asset | Size (px) | Format | Placement | Folder | Status |
 |---|---|---|---|---|---|---|
-| BR-01 | STIMME wordmark + castle mark | vector; 1200×360 raster export | SVG + PNG (alpha) | Splash, onboarding screen 1, Home header | `assets/branding/` | ❌ |
+| BR-01 | STIMME wordmark + castle mark | vector; 1200×360 raster export | SVG + PNG (alpha) | Splash, onboarding screen 1, Home header | `assets/branding/logo-stimme.svg` + `.png` | ✅ delivered 2026-12-12 (splash/onboarding use pending) |
 | BR-02 | App icon (iOS / generic) | 1024×1024, no alpha, no rounded corners | PNG | Launcher, `expo.icon` | `assets/branding/icon.png` | 🟡 Expo template |
 | BR-03 | Android adaptive icon foreground | 1024×1024, content inside central 66 % safe zone | PNG (alpha) | Android launcher | `assets/branding/android-icon-foreground.png` | 🟡 Expo template |
 | BR-04 | Android adaptive icon background | 1024×1024 | PNG | Android launcher (currently flat `#F5F0E4`) | `assets/branding/android-icon-background.png` | 🟡 Expo template |
@@ -94,3 +94,15 @@ Day 1 JSON states: *"German TTS scripts only; no recorded audio assets."* Until 
 ## 7. Fonts (resolved)
 
 Cormorant Garamond, Inter, Noto Sans Arabic via `@expo-google-fonts/*` (SIL OFL 1.1). ✅ Bundled. Rendering on a real Android device still to be verified in Phase 2.
+
+## 8. Decor and backgrounds (delivered 2026-12-12)
+
+Simplified editorial vectors from the owner (SVG source + 480/1080 px PNG export). PNGs are used in the app; SVGs kept as sources.
+
+| File | Used on |
+|---|---|
+| `assets/backgrounds/bg-parchment.webp` (1080×1920) | Home page background |
+| `assets/decor/daily-goal-illustration.png` | Home, Daily goal tile icon |
+| `assets/decor/word-of-the-day.png` | Home, Word of the day tile icon |
+| `assets/decor/divider-ornament.png` | Home, closing ornament |
+| `assets/decor/leaves-top.png`, `books-stack.png`, `compass.png` | Not on the Home board; kept for later screens |
