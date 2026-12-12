@@ -1,0 +1,66 @@
+import { Alert, Pressable, StyleSheet, View } from 'react-native';
+import { useTranslation } from 'react-i18next';
+import { isRTL, SUPPORTED_LANGUAGES } from '@/localization/languages';
+import type { InterfaceLanguage } from '@/repositories/types';
+import { useLanguageStore } from '@/stores/languageStore';
+import { borders, colors, radii, spacing, touchTarget } from '@/theme';
+import { AppText } from './AppText';
+
+/**
+ * The single language control used by onboarding, Home and Settings.
+ * Switching between LTR and RTL needs a restart; the user confirms first.
+ * Learning progress is untouched by a language change.
+ */
+export function LanguageSelector() {
+  const { t } = useTranslation();
+  const language = useLanguageStore((s) => s.language);
+  const setLanguage = useLanguageStore((s) => s.setLanguage);
+
+  const choose = (next: InterfaceLanguage) => {
+    if (next === language) return;
+    if (isRTL(next) !== isRTL(language)) {
+      Alert.alert(t('language.restartTitle'), t('language.restartBody'), [
+        { text: t('language.cancel'), style: 'cancel' },
+        { text: t('language.restartConfirm'), onPress: () => void setLanguage(next) },
+      ]);
+    } else {
+      void setLanguage(next);
+    }
+  };
+
+  return (
+    <View accessibilityRole="radiogroup" accessibilityLabel={t('language.label')} style={styles.row}>
+      {SUPPORTED_LANGUAGES.map((lang) => {
+        const selected = lang === language;
+        return (
+          <Pressable
+            key={lang}
+            accessibilityRole="radio"
+            accessibilityState={{ selected }}
+            onPress={() => choose(lang)}
+            style={[styles.option, selected && styles.selected]}
+          >
+            <AppText variant="label" tone={selected ? 'inverse' : 'primary'} center>
+              {t(`language.${lang}`)}
+            </AppText>
+          </Pressable>
+        );
+      })}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  row: { flexDirection: 'row', gap: spacing.sm },
+  option: {
+    flex: 1,
+    minHeight: touchTarget.min,
+    borderRadius: radii.pill,
+    borderWidth: borders.hairline,
+    borderColor: colors.border,
+    backgroundColor: colors.surface,
+    justifyContent: 'center',
+    paddingHorizontal: spacing.lg,
+  },
+  selected: { backgroundColor: colors.primary, borderColor: colors.primary },
+});

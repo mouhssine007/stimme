@@ -1,0 +1,39 @@
+{
+  "app": {
+    "name": "STIMME",
+    "subtitle": "Learn & Speak German",
+    "tagline": "Learn German. Build your future."
+  },
+  "language": {
+    "label": "Interface language",
+    "en": "English",
+    "ar": "العربية",
+    "restartTitle": "Restart to switch layout",
+    "restartBody": "STIMME will restart to switch between left-to-right and right-to-left layout. Your progress is kept.",
+    "restartConfirm": "Restart now",
+    "cancel": "Cancel"
+  },
+  "states": {
+    "loading": "Loading…",
+    "emptyTitle": "Nothing here yet",
+    "errorTitle": "Something went wrong",
+    "retry": "Try again",
+    "offline": "You are offline. Downloaded lessons and your progress are still available.",
+    "contentNotAvailable": "This lesson is not available yet."
+  },
+  "foundation": {
+    "title": "Foundation check",
+    "intro": "Development-only screen for Phase 1. It is replaced by the splash and onboarding in Phase 2.",
+    "lesson": "Bundled lesson",
+    "source": "Source",
+    "vocabulary": "Vocabulary items",
+    "objectives": "Objectives",
+    "config": "Configuration",
+    "appwrite": "Appwrite",
+    "remoteContent": "Remote content (R2)",
+    "configured": "Configured",
+    "notConfigured": "Not configured (local mode)",
+    "database": "Local database",
+    "schemaVersion": "Schema version {{version}}"
+  }
+}
