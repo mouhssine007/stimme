@@ -14,3 +14,4 @@ export { IllustratedHero } from './IllustratedHero';
 export { ChoiceCard, Chip } from './Choice';
 export { TextField } from './TextField';
 export { StepDots } from './StepDots';
+export { Illustration } from './Illustration';

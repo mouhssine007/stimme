@@ -34,7 +34,7 @@ All states: **1080×1080 px master**, delivered as WebP with alpha, character ce
 | ID | State | Placements | Folder | Status |
 |---|---|---|---|---|
 | FR-01 | Welcome (waving) | First welcome after onboarding (240 dp), onboarding screen 1 accent | `assets/illustrations/fritz/fritz-welcome.webp` | ❌ |
-| FR-02 | Studying (with book) | Home greeting row (64 dp), lesson orientation, Learn tab header | `assets/illustrations/fritz/fritz-studying.webp` | ❌ |
+| FR-02 | Studying (backpack, scarf, book) | **Home hero, start side, 148 dp, feet hidden behind the journey card**; lesson orientation; Learn tab header | `assets/illustrations/fritz/fritz-studying.webp` | ❌ |
 | FR-03 | Listening (headphones) | Listen tab header (96 dp), listening exercise intro | `assets/illustrations/fritz/fritz-listening.webp` | ❌ |
 | FR-04 | Speaking (speech bubble) | Speak tab header (96 dp), shadowing intro | `assets/illustrations/fritz/fritz-speaking.webp` | ❌ |
 | FR-05 | Celebrating | Lesson complete, assessment result, unit complete (160 dp) | `assets/illustrations/fritz/fritz-celebrating.webp` | ❌ |
@@ -49,13 +49,13 @@ Boards also show Reading, Sleeping, Exam Prep and Career Prep states: **not V1**
 | WC-01 | Willkommen hero: Heidelberg castle and old town | 1080×1350 (4:5), top-weighted, calm lower 30 % for text overlap | WebP | Onboarding screen 1 | `assets/illustrations/onboarding/willkommen.webp` | ❌ |
 | WC-02 | "Your German journey" hero: river path toward the castle | 1080×1350 (4:5) | WebP | Onboarding screen 2 | `assets/illustrations/onboarding/journey.webp` | ❌ |
 | WC-03 | "Your learning goal" hero: Black Forest morning | 1080×810 (4:3) | WebP | Onboarding screen 3 header | `assets/illustrations/onboarding/goal.webp` | ❌ |
-| WC-04 | Home landscape hero: Old Bridge, castle, Neckar | 1080×608 (16:9), focal point center-right so it reads in RTL crop too | WebP | Home hero card | `assets/illustrations/heidelberg/home-hero.webp` | ❌ |
+| WC-04 | Home landscape hero: castle, old town, Neckar, Old Bridge | **1290×1080 (≈6:5), full bleed behind status bar and header**; calm sky in the top 40 % for header and greeting text; castle center-right; no Fritz in the scene (FR-02 is layered on top); bottom 20 % fades to parchment `#F5F0E4` | WebP ≤ 250 KB | Home hero (full width, ≈ 260 dp + status bar) | `assets/illustrations/heidelberg/home-hero.webp` | ❌ |
 | WC-05 | A1 Heidelberg learning map | 10 vertical segments, each 1080×1620 (2:3), seamless top/bottom edges, path drawn so nodes are placed by code (no baked-in node icons or text) | WebP | Learn tab map (one segment per week) | R2 `stimme/german/illustrations/heidelberg/map-week-01.webp` … `-10` (week 1 also bundled) | ❌ |
 | WC-06 | Learn tab header strip | 1080×432 (5:2) | WebP | Learn tab top | `assets/illustrations/heidelberg/learn-header.webp` | ❌ |
 
 ## 4. Reusable category artwork (one per curriculum theme, spec §30)
 
-Reused for unit cards, listening and speaking cards. **480×480 px** (shown ≤ 160 dp), square, soft vignette on parchment `#F5F0E4` (no alpha needed), WebP ≤ 80 KB each. Week 1 bundled, others on R2 `stimme/german/illustrations/categories/`.
+Reused for unit cards, listening and speaking cards, and the Home *Continue learning* thumbnail (104×84 dp, cover crop, so keep the subject centered). **480×480 px** (shown ≤ 160 dp), square, soft vignette on parchment `#F5F0E4` (no alpha needed), WebP ≤ 80 KB each. Week 1 bundled, others on R2 `stimme/german/illustrations/categories/`.
 
 | ID | Theme (A1 weeks) | File | Status |
 |---|---|---|---|

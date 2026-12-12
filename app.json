@@ -54,7 +54,8 @@
         }
       ],
       "expo-image",
-      "expo-asset"
+      "expo-asset",
+      "./plugins/withWindowsCmake"
     ],
     "experiments": {
       "typedRoutes": true

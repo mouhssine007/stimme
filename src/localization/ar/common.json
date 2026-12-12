@@ -117,7 +117,10 @@
     "assessmentTitle": "التقييم الأسبوعي",
     "assessmentWeek": "تقييم الأسبوع {{week}} في اليوم {{day}}.",
     "assessmentNotAvailable": "غير متاح على هذا الجهاز بعد.",
-    "profileShortcut": "افتح الملف الشخصي"
+    "profileShortcut": "افتح الملف الشخصي",
+    "journeyTitle": "رحلتك الألمانية",
+    "dayOf": "اليوم {{day}} من {{total}}",
+    "dayShort": "اليوم {{day}}"
   },
   "learn": {
     "title": "تعلّم",

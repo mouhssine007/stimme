@@ -117,7 +117,10 @@
     "assessmentTitle": "Weekly assessment",
     "assessmentWeek": "The Week {{week}} assessment is on day {{day}}.",
     "assessmentNotAvailable": "Not available on this device yet.",
-    "profileShortcut": "Open profile"
+    "profileShortcut": "Open profile",
+    "journeyTitle": "Your German Journey",
+    "dayOf": "Day {{day}} of {{total}}",
+    "dayShort": "Day {{day}}"
   },
   "learn": {
     "title": "Learn",

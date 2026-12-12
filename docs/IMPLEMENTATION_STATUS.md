@@ -50,3 +50,24 @@ See `PHASE0_REPORT.md`.
 
 ## Next: Phase 2 — Entry and Home
 Splash, three onboarding screens, language selection, Fritz first/daily welcome, Home, six-tab navigation, icon set decision (D-09), first Android development build + device check of fonts, RTL and Appwrite SDK.
+
+## Phase 2 status (2026-12-12): functional, visually REJECTED
+
+**Verified on device (Galaxy A12, Android 12, dev build):**
+- Native Android build works. Windows fix: CMake 3.31.6 (Ninja 1.12) from the Android SDK, selected by `plugins/withWindowsCmake.js` (Windows only; Ninja 1.10 in CMake 3.22.1 fails on >260-char paths).
+- Appwrite SDK: `[appwrite] ping ok` from the phone.
+- SQLite persistence: name and onboarding state survive an app restart.
+- Fonts (Cormorant Garamond, Inter, Noto Sans Arabic) render.
+- Onboarding (3 screens), Fritz first welcome, Home, Speak, Profile render with real data.
+
+**Not yet verified on device:** Learn, Listen, Library tabs, Arabic/RTL switch, offline mode.
+
+**Owner decision:** Phase 2 is not visually approved. The UI must follow the boards in `docs/design-references/` (Germanic Editorial Luxury 2027). Gaps are listed in `docs/VISUAL_AUDIT.md`.
+
+**Where we stopped:**
+- Home rebuilt to the board (full-bleed hero, Fritz greeting, green journey card, goal/word tiles, continue card) plus the dark-green tab bar. Not yet seen on the device.
+- Illustrated slots use the registry `src/assets/illustrations.ts` + `<Illustration id=…/>`; missing art shows a same-size placeholder labelled with its manifest ID in dev builds.
+- Waiting on the owner for art: WC-04 home-hero (1290×1080), FR-02 fritz-studying (1080×1080 alpha), CA-01 cat-foundations (480×480).
+- Next: owner reviews Home on the phone → approval → correct the remaining screens in VISUAL_AUDIT order. Do not start Phase 3.
+
+**How to run at home:** `npx expo run:android` from the project folder (needs Android SDK `cmake;3.31.6`, installed with `sdkmanager "cmake/3.31.6"`), or start Metro with `npx expo start --dev-client` if the dev build is already installed on the phone.
