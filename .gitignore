@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native (Continuous Native Generation)
+/ios
+/android
+.kotlin/
+*.orig.*
+
+# Signing material: never commit
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# macOS
+.DS_Store
+
+# Secrets: local env files (only .env.example is committed)
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# test coverage
+coverage/

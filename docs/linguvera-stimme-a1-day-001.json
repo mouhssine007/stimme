@@ -1,0 +1,1346 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "a1-day-001",
+  "level": "A1",
+  "week": 1,
+  "day": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Deine ersten deutschen Wörter",
+    "en": "Your first German words",
+    "ar": "كلماتك الألمانية الأولى"
+  },
+  "schedule": [
+    {
+      "section": "orientation",
+      "minutes": 10
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 25
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 15
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "listeningSpeaking",
+      "minutes": 15
+    },
+    {
+      "section": "exercises",
+      "minutes": 15
+    },
+    {
+      "section": "recall",
+      "minutes": 10
+    }
+  ],
+  "alphabet": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "Ä",
+    "Ö",
+    "Ü",
+    "ß"
+  ],
+  "pronunciation": [
+    {
+      "pattern": "W",
+      "explanation": {
+        "en": "Usually like English v",
+        "ar": "غالبا مثل صوت v الإنجليزي"
+      },
+      "example": "Wasser",
+      "examples": [
+        "Wasser",
+        "Winter",
+        "Wein"
+      ]
+    },
+    {
+      "pattern": "V",
+      "explanation": {
+        "en": "V often sounds like f in native words, but like v in some loanwords such as Video.",
+        "ar": "ينطق الحرف V غالباً مثل ف في الكلمات الألمانية الأصلية، لكنه قد ينطق بصوت احتكاكي مجهور في الكلمات الدخيلة مثل Video."
+      },
+      "example": "Vater",
+      "examples": [
+        "Vater",
+        "Vogel",
+        "vier",
+        "Video"
+      ]
+    },
+    {
+      "pattern": "J",
+      "explanation": {
+        "en": "Like English y in yes",
+        "ar": "مثل ي"
+      },
+      "example": "ja",
+      "examples": [
+        "ja",
+        "Jahr",
+        "jung"
+      ]
+    },
+    {
+      "pattern": "Z",
+      "explanation": {
+        "en": "Like ts",
+        "ar": "مثل تس"
+      },
+      "example": "Zeit",
+      "examples": [
+        "Zeit",
+        "zehn",
+        "Zimmer"
+      ]
+    },
+    {
+      "pattern": "sch",
+      "explanation": {
+        "en": "Like sh",
+        "ar": "مثل ش"
+      },
+      "example": "Schule",
+      "examples": [
+        "Schule",
+        "schön",
+        "schreiben"
+      ]
+    },
+    {
+      "pattern": "ei",
+      "explanation": {
+        "en": "Like the vowel in my",
+        "ar": "صوت مركب قريب من آي"
+      },
+      "example": "mein",
+      "examples": [
+        "mein",
+        "nein",
+        "eins"
+      ]
+    },
+    {
+      "pattern": "ie",
+      "explanation": {
+        "en": "Usually long i",
+        "ar": "غالبا ياء طويلة"
+      },
+      "example": "sie",
+      "examples": [
+        "sie",
+        "Liebe",
+        "sieben"
+      ]
+    },
+    {
+      "pattern": "eu",
+      "explanation": {
+        "en": "Like the vowel in boy",
+        "ar": "صوت مركب قريب من أوي"
+      },
+      "example": "Deutsch",
+      "examples": [
+        "Deutsch",
+        "heute",
+        "neu"
+      ]
+    },
+    {
+      "pattern": "ä",
+      "explanation": {
+        "en": "Often an open e sound",
+        "ar": "غالبا صوت قريب من e المفتوحة"
+      },
+      "example": "Käse",
+      "examples": [
+        "Mädchen",
+        "Käse"
+      ]
+    },
+    {
+      "pattern": "ö",
+      "explanation": {
+        "en": "Round lips with an e-like vowel",
+        "ar": "دوّر الشفتين مع إبقاء اللسان في وضع e"
+      },
+      "example": "schön",
+      "examples": [
+        "schön",
+        "hören"
+      ]
+    },
+    {
+      "pattern": "ü",
+      "explanation": {
+        "en": "Round lips with an i-like vowel",
+        "ar": "دوّر الشفتين مع إبقاء اللسان في وضع i"
+      },
+      "example": "Tür",
+      "examples": [
+        "Tür",
+        "müde"
+      ]
+    },
+    {
+      "pattern": "ß",
+      "explanation": {
+        "en": "Voiceless s",
+        "ar": "صوت س"
+      },
+      "example": "Straße",
+      "examples": [
+        "Straße",
+        "heißen"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "de": "Hallo",
+      "en": "Hello",
+      "ar": "مرحبا"
+    },
+    {
+      "de": "Guten Morgen",
+      "en": "Good morning",
+      "ar": "صباح الخير"
+    },
+    {
+      "de": "Guten Tag",
+      "en": "Good day",
+      "ar": "نهارك سعيد"
+    },
+    {
+      "de": "Guten Abend",
+      "en": "Good evening",
+      "ar": "مساء الخير"
+    },
+    {
+      "de": "Gute Nacht",
+      "en": "Good night",
+      "ar": "تصبح على خير"
+    },
+    {
+      "de": "Tschüss",
+      "en": "Bye",
+      "ar": "إلى اللقاء"
+    },
+    {
+      "de": "Auf Wiedersehen",
+      "en": "Goodbye",
+      "ar": "إلى اللقاء"
+    },
+    {
+      "de": "Bis später",
+      "en": "See you later",
+      "ar": "أراك لاحقا"
+    },
+    {
+      "de": "Danke",
+      "en": "Thank you",
+      "ar": "شكرا"
+    },
+    {
+      "de": "Vielen Dank",
+      "en": "Thank you very much",
+      "ar": "شكرا جزيلا"
+    },
+    {
+      "de": "Bitte",
+      "en": "Please / You are welcome",
+      "ar": "من فضلك / عفوا"
+    },
+    {
+      "de": "Entschuldigung",
+      "en": "Excuse me",
+      "ar": "المعذرة"
+    },
+    {
+      "de": "Ja",
+      "en": "Yes",
+      "ar": "نعم"
+    },
+    {
+      "de": "Nein",
+      "en": "No",
+      "ar": "لا"
+    },
+    {
+      "de": "Wie geht's?",
+      "en": "How are you?",
+      "ar": "كيف حالك؟"
+    },
+    {
+      "de": "Gut, danke",
+      "en": "Fine, thanks",
+      "ar": "بخير، شكرا"
+    }
+  ],
+  "nouns": [
+    {
+      "article": "der",
+      "singular": "Name",
+      "plural": "die Namen",
+      "meaning": {
+        "en": "name",
+        "ar": "الاسم"
+      }
+    },
+    {
+      "article": "der",
+      "singular": "Mann",
+      "plural": "die Männer",
+      "meaning": {
+        "en": "man",
+        "ar": "الرجل"
+      }
+    },
+    {
+      "article": "die",
+      "singular": "Frau",
+      "plural": "die Frauen",
+      "meaning": {
+        "en": "woman",
+        "ar": "المرأة"
+      }
+    },
+    {
+      "article": "das",
+      "singular": "Kind",
+      "plural": "die Kinder",
+      "meaning": {
+        "en": "child",
+        "ar": "الطفل"
+      }
+    },
+    {
+      "article": "das",
+      "singular": "Buch",
+      "plural": "die Bücher",
+      "meaning": {
+        "en": "book",
+        "ar": "الكتاب"
+      }
+    },
+    {
+      "article": "die",
+      "singular": "Sprache",
+      "plural": "die Sprachen",
+      "meaning": {
+        "en": "language",
+        "ar": "اللغة"
+      }
+    }
+  ],
+  "grammar": {
+    "explanation": {
+      "en": "Like English am, are and is, German sein changes according to the subject. Memorise ich bin and du bist as complete units. A basic statement here follows subject + verb + information. The adjective müde stays unchanged in Ich bin müde and Du bist müde.",
+      "ar": "في العربية نقول أنا متعب دون فعل ظاهر في الحاضر، لكن الألمانية تحتاج إلى الفعل sein. يتغير تصريفه حسب الفاعل: ich bin وdu bist. احفظ كل ضمير مع فعله. تتكون الجملة البسيطة هنا من الفاعل ثم الفعل ثم المعلومة. تبقى الصفة müde دون تغيير في المثالين."
+    },
+    "sein": {
+      "ich": "bin",
+      "du": "bist",
+      "er": "ist",
+      "sie": "ist",
+      "es": "ist",
+      "wir": "sind",
+      "ihr": "seid",
+      "sie (plural)": "sind",
+      "Sie": "sind"
+    },
+    "register": {
+      "en": "Use du with friends, family and people with whom informal address is established. Use Sie in formal interviews and with unfamiliar adults when appropriate. Formal Sie is capitalised.",
+      "ar": "استعمل du مع الأصدقاء والعائلة ومن اعتدت مخاطبتهم دون رسمية. استعمل Sie في المقابلات الرسمية ومع البالغين غير المألوفين عند الاقتضاء. يبدأ الضمير الرسمي Sie بحرف كبير."
+    },
+    "examples": [
+      {
+        "de": "Ich bin Mouhssine.",
+        "en": "I am Mouhssine.",
+        "ar": "أنا محسن."
+      },
+      {
+        "de": "Ich heiße Mouhssine.",
+        "en": "My name is Mouhssine.",
+        "ar": "اسمي محسن."
+      },
+      {
+        "de": "Ich komme aus Marokko.",
+        "en": "I come from Morocco.",
+        "ar": "أنا من المغرب."
+      },
+      {
+        "de": "Ich wohne in Casablanca.",
+        "en": "I live in Casablanca.",
+        "ar": "أسكن في الدار البيضاء."
+      },
+      {
+        "de": "Ich lerne Deutsch.",
+        "en": "I am learning German.",
+        "ar": "أتعلم الألمانية."
+      }
+    ],
+    "pronouns": [
+      {
+        "de": "ich",
+        "en": "I",
+        "ar": "أنا"
+      },
+      {
+        "de": "du",
+        "en": "you (informal singular)",
+        "ar": "أنت"
+      },
+      {
+        "de": "er",
+        "en": "he",
+        "ar": "هو"
+      },
+      {
+        "de": "sie",
+        "en": "she",
+        "ar": "هي"
+      },
+      {
+        "de": "es",
+        "en": "it",
+        "ar": "ضمير للمحايد"
+      },
+      {
+        "de": "wir",
+        "en": "we",
+        "ar": "نحن"
+      },
+      {
+        "de": "ihr",
+        "en": "you (informal plural)",
+        "ar": "أنتم"
+      },
+      {
+        "de": "sie",
+        "en": "they",
+        "ar": "هم"
+      },
+      {
+        "de": "Sie",
+        "en": "you (formal)",
+        "ar": "حضرتك / حضراتكم"
+      }
+    ],
+    "patternNote": {
+      "en": "Learn introductions as complete phrases today. Notice the -e ending in ich komme, ich wohne and ich lerne; full regular conjugation comes later.",
+      "ar": "احفظ عبارات التعريف بالنفس كوحدات كاملة اليوم. لاحظ النهاية e في ich komme وich wohne وich lerne؛ سندرس التصريف المنتظم لاحقاً."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": "Anna",
+      "de": "Hallo! Guten Morgen!",
+      "en": "Hello! Good morning!",
+      "ar": "مرحبا! صباح الخير!"
+    },
+    {
+      "speaker": "Student",
+      "de": "Hallo! Guten Morgen!",
+      "en": "Hello! Good morning!",
+      "ar": "مرحبا! صباح الخير!"
+    },
+    {
+      "speaker": "Anna",
+      "de": "Ich heiße Anna. Wie heißt du?",
+      "en": "My name is Anna. What is your name?",
+      "ar": "اسمي آنا. ما اسمك؟"
+    },
+    {
+      "speaker": "Student",
+      "de": "Ich heiße Mouhssine.",
+      "en": "My name is Mouhssine.",
+      "ar": "اسمي محسن."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Woher kommst du?",
+      "en": "Where are you from?",
+      "ar": "من أين أنت؟"
+    },
+    {
+      "speaker": "Student",
+      "de": "Ich komme aus Marokko.",
+      "en": "I come from Morocco.",
+      "ar": "أنا من المغرب."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Wie geht es dir?",
+      "en": "How are you?",
+      "ar": "كيف حالك؟"
+    },
+    {
+      "speaker": "Student",
+      "de": "Gut, danke. Und dir?",
+      "en": "Fine, thanks. And you?",
+      "ar": "بخير، شكرا. وأنت؟"
+    },
+    {
+      "speaker": "Anna",
+      "de": "Auch gut, danke!",
+      "en": "Fine too, thanks!",
+      "ar": "بخير أيضا، شكرا!"
+    },
+    {
+      "speaker": "Student",
+      "de": "Bis später!",
+      "en": "See you later!",
+      "ar": "أراك لاحقا!"
+    },
+    {
+      "speaker": "Anna",
+      "de": "Tschüss!",
+      "en": "Bye!",
+      "ar": "إلى اللقاء!"
+    }
+  ],
+  "listening": [
+    {
+      "id": "l1",
+      "transcript": {
+        "de": "Hallo! Ich heiße Sara. Ich komme aus Spanien. Ich wohne in Berlin. Ich lerne Deutsch. Danke!",
+        "en": "Hello! My name is Sara. I come from Spain. I live in Berlin. I am learning German. Thanks!",
+        "ar": "مرحبا! اسمي سارا. أنا من إسبانيا. أسكن في برلين. أتعلم الألمانية. شكرا!"
+      },
+      "answers": [
+        "Sara",
+        "Spanien",
+        "Berlin",
+        "Deutsch"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "What is her name?",
+            "ar": "ما اسمها؟"
+          },
+          "answer": "Sara"
+        },
+        {
+          "question": {
+            "en": "Which country is she from?",
+            "ar": "من أي بلد هي؟"
+          },
+          "answer": "Spanien"
+        },
+        {
+          "question": {
+            "en": "Where does she live?",
+            "ar": "أين تسكن؟"
+          },
+          "answer": "Berlin"
+        },
+        {
+          "question": {
+            "en": "Which language is she learning?",
+            "ar": "ما اللغة التي تتعلمها؟"
+          },
+          "answer": "Deutsch"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Hallo! Ich heiße Sara. Ich komme aus Spanien. Ich wohne in Berlin. Ich lerne Deutsch. Danke!"
+      }
+    },
+    {
+      "id": "l2",
+      "transcript": {
+        "de": "Guten Morgen! Wie heißt du? — Ich heiße Paul. Und du? — Ich heiße Emma. Wie geht es dir? — Gut, danke!",
+        "en": "Good morning! What is your name? — My name is Paul. And you? — My name is Emma. How are you? — Fine, thanks!",
+        "ar": "صباح الخير! ما اسمك؟ — اسمي بول. وأنت؟ — اسمي إيما. كيف حالك؟ — بخير، شكرا!"
+      },
+      "answers": [
+        "Paul, Emma",
+        "du",
+        "Gut, danke!"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "What are the two names?",
+            "ar": "ما الاسمان؟"
+          },
+          "answer": "Paul, Emma"
+        },
+        {
+          "question": {
+            "en": "Formal or informal?",
+            "ar": "هل الحوار رسمي أم غير رسمي؟"
+          },
+          "answer": "du"
+        },
+        {
+          "question": {
+            "en": "How does Paul say he is fine?",
+            "ar": "كيف يقول بول إنه بخير؟"
+          },
+          "answer": "Gut, danke!"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Guten Morgen! Wie heißt du? — Ich heiße Paul. Und du? — Ich heiße Emma. Wie geht es dir? — Gut, danke!"
+      }
+    }
+  ],
+  "speaking": [
+    {
+      "de": "Ich bin Mouhssine.",
+      "en": "I am Mouhssine.",
+      "ar": "أنا محسن."
+    },
+    {
+      "de": "Ich heiße Mouhssine.",
+      "en": "My name is Mouhssine.",
+      "ar": "اسمي محسن."
+    },
+    {
+      "de": "Ich komme aus Marokko.",
+      "en": "I come from Morocco.",
+      "ar": "أنا من المغرب."
+    },
+    {
+      "de": "Ich wohne in Casablanca.",
+      "en": "I live in Casablanca.",
+      "ar": "أسكن في الدار البيضاء."
+    },
+    {
+      "de": "Ich lerne Deutsch.",
+      "en": "I am learning German.",
+      "ar": "أتعلم الألمانية."
+    }
+  ],
+  "exercises": {
+    "sentenceOrder": [
+      {
+        "tokens": [
+          "bin",
+          "Ich",
+          "Mouhssine"
+        ],
+        "answer": "Ich bin Mouhssine."
+      },
+      {
+        "tokens": [
+          "müde",
+          "Du",
+          "bist"
+        ],
+        "answer": "Du bist müde."
+      },
+      {
+        "tokens": [
+          "aus",
+          "komme",
+          "Marokko",
+          "Ich"
+        ],
+        "answer": "Ich komme aus Marokko."
+      },
+      {
+        "tokens": [
+          "Deutsch",
+          "Ich",
+          "lerne"
+        ],
+        "answer": "Ich lerne Deutsch."
+      },
+      {
+        "tokens": [
+          "Casablanca",
+          "wohne",
+          "in",
+          "Ich"
+        ],
+        "answer": "Ich wohne in Casablanca."
+      }
+    ],
+    "translation": [
+      {
+        "de": "Guten Morgen!",
+        "en": "Good morning!",
+        "ar": "صباح الخير!"
+      },
+      {
+        "de": "Ich heiße Mouhssine.",
+        "en": "My name is Mouhssine.",
+        "ar": "اسمي محسن."
+      },
+      {
+        "de": "Ich bin müde.",
+        "en": "I am tired.",
+        "ar": "أنا متعب."
+      },
+      {
+        "de": "Vielen Dank!",
+        "en": "Thank you very much!",
+        "ar": "شكراً جزيلاً!"
+      },
+      {
+        "de": "Ich komme aus Marokko.",
+        "en": "I come from Morocco.",
+        "ar": "أنا من المغرب."
+      }
+    ],
+    "correction": [
+      {
+        "incorrect": "Ich bist müde.",
+        "answer": "Ich bin müde.",
+        "feedback": {
+          "en": "Use bin with ich.",
+          "ar": "استعمل bin مع الضمير ich."
+        }
+      },
+      {
+        "incorrect": "Du bin müde.",
+        "answer": "Du bist müde.",
+        "feedback": {
+          "en": "Use bist with du.",
+          "ar": "استعمل bist مع الضمير du."
+        }
+      },
+      {
+        "incorrect": "Er sind müde.",
+        "answer": "Er ist müde.",
+        "feedback": {
+          "en": "Use ist with er.",
+          "ar": "استعمل ist مع الضمير er."
+        }
+      },
+      {
+        "incorrect": "Wir ist müde.",
+        "answer": "Wir sind müde.",
+        "feedback": {
+          "en": "Use sind with wir.",
+          "ar": "استعمل sind مع الضمير wir."
+        }
+      },
+      {
+        "incorrect": "Ich lerne deutsch.",
+        "answer": "Ich lerne Deutsch.",
+        "feedback": {
+          "en": "Capitalise Deutsch when it names the language.",
+          "ar": "اكتب Deutsch بحرف كبير عندما يكون اسماً للغة."
+        }
+      }
+    ],
+    "writing": {
+      "en": "Write five sentences introducing yourself.",
+      "ar": "اكتب خمس جمل للتعريف بنفسك."
+    },
+    "instructions": {
+      "sentenceOrder": {
+        "en": "Put the words in order.",
+        "ar": "رتب الكلمات لتكوين جملة."
+      },
+      "translation": {
+        "en": "Translate into German.",
+        "ar": "ترجم إلى الألمانية."
+      },
+      "correction": {
+        "en": "Correct the error.",
+        "ar": "صحح الخطأ."
+      },
+      "multipleChoice": {
+        "en": "Choose one answer.",
+        "ar": "اختر إجابة واحدة."
+      }
+    },
+    "multipleChoice": [
+      {
+        "id": "mcq-01",
+        "question": {
+          "en": "Which greeting is used in the morning?",
+          "ar": "ما التحية المستخدمة صباحاً؟"
+        },
+        "options": [
+          "Gute Nacht",
+          "Guten Morgen",
+          "Guten Abend"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "en": "Guten Morgen is the morning greeting.",
+          "ar": "تستخدم Guten Morgen صباحاً."
+        }
+      },
+      {
+        "id": "mcq-02",
+        "question": {
+          "en": "Which German word means thank you?",
+          "ar": "أي كلمة ألمانية تعني شكراً؟"
+        },
+        "options": [
+          "Tschüss",
+          "Bitte",
+          "Danke"
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "en": "Danke expresses thanks.",
+          "ar": "تعبر Danke عن الشكر."
+        }
+      },
+      {
+        "id": "mcq-03",
+        "question": {
+          "en": "Complete: Ich ___ müde.",
+          "ar": "أكمل: Ich ___ müde."
+        },
+        "options": [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        "correctIndex": 0,
+        "feedback": {
+          "en": "Ich takes bin.",
+          "ar": "يأتي bin مع ich."
+        }
+      },
+      {
+        "id": "mcq-04",
+        "question": {
+          "en": "Complete: Du ___ müde.",
+          "ar": "أكمل: Du ___ müde."
+        },
+        "options": [
+          "sind",
+          "bist",
+          "bin"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "en": "Du takes bist.",
+          "ar": "يأتي bist مع du."
+        }
+      },
+      {
+        "id": "mcq-05",
+        "question": {
+          "en": "Complete: Er ___ müde.",
+          "ar": "أكمل: Er ___ müde."
+        },
+        "options": [
+          "seid",
+          "bin",
+          "ist"
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "en": "Er takes ist.",
+          "ar": "يأتي ist مع er."
+        }
+      },
+      {
+        "id": "mcq-06",
+        "question": {
+          "en": "Complete: Wir ___ müde.",
+          "ar": "أكمل: Wir ___ müde."
+        },
+        "options": [
+          "sind",
+          "ist",
+          "bist"
+        ],
+        "correctIndex": 0,
+        "feedback": {
+          "en": "Wir takes sind.",
+          "ar": "يأتي sind مع wir."
+        }
+      },
+      {
+        "id": "mcq-07",
+        "question": {
+          "en": "Which pronoun suits a formal interview?",
+          "ar": "أي ضمير يناسب المقابلة الرسمية؟"
+        },
+        "options": [
+          "du",
+          "Sie",
+          "ich"
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "en": "Sie is formal.",
+          "ar": "Sie ضمير المخاطبة الرسمية."
+        }
+      },
+      {
+        "id": "mcq-08",
+        "question": {
+          "en": "Which sentence is correct?",
+          "ar": "أي جملة صحيحة؟"
+        },
+        "options": [
+          "Ich bist Mouhssine.",
+          "Ich bin Mouhssine.",
+          "Ich sind Mouhssine."
+        ],
+        "correctIndex": 1,
+        "feedback": {
+          "en": "Ich requires bin.",
+          "ar": "يتطلب ich الصيغة bin."
+        }
+      },
+      {
+        "id": "mcq-09",
+        "question": {
+          "en": "Which sentence expresses origin?",
+          "ar": "أي جملة تعبر عن الأصل؟"
+        },
+        "options": [
+          "Ich wohne in Berlin.",
+          "Ich lerne Deutsch.",
+          "Ich komme aus Marokko."
+        ],
+        "correctIndex": 2,
+        "feedback": {
+          "en": "Komme aus expresses origin.",
+          "ar": "تعبر komme aus عن الأصل."
+        }
+      },
+      {
+        "id": "mcq-10",
+        "question": {
+          "en": "Which expression means see you later?",
+          "ar": "أي عبارة تعني أراك لاحقاً؟"
+        },
+        "options": [
+          "Bis später",
+          "Guten Tag",
+          "Vielen Dank"
+        ],
+        "correctIndex": 0,
+        "feedback": {
+          "en": "Bis später is a farewell.",
+          "ar": "Bis später عبارة وداع."
+        }
+      }
+    ],
+    "writingModel": [
+      {
+        "de": "Hallo!",
+        "en": "Hello!",
+        "ar": "مرحباً!"
+      },
+      {
+        "de": "Ich heiße Mouhssine.",
+        "en": "My name is Mouhssine.",
+        "ar": "اسمي محسن."
+      },
+      {
+        "de": "Ich komme aus Marokko.",
+        "en": "I come from Morocco.",
+        "ar": "أنا من المغرب."
+      },
+      {
+        "de": "Ich wohne in Casablanca.",
+        "en": "I live in Casablanca.",
+        "ar": "أسكن في الدار البيضاء."
+      },
+      {
+        "de": "Ich lerne Deutsch.",
+        "en": "I am learning German.",
+        "ar": "أتعلم الألمانية."
+      }
+    ]
+  },
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "audioStatus": "German TTS scripts only; no recorded audio assets.",
+  "integrationStatus": "Shared content schema proposal; existing web/mobile loaders not verified.",
+  "platforms": [
+    "web",
+    "mobile"
+  ],
+  "localization": {
+    "default": "en",
+    "directions": {
+      "de": "ltr",
+      "en": "ltr",
+      "ar": "rtl"
+    },
+    "audioLanguage": "de-DE"
+  },
+  "orientation": {
+    "explanation": {
+      "en": "German and English belong to the Germanic language family. Recognising similar words helps you learn, but recognition is not the same as producing a sentence. Learn a word in context, listen, repeat, use it and recall it without looking.",
+      "ar": "تنتمي الألمانية والإنجليزية إلى عائلة اللغات الجرمانية. تساعدك الكلمات المتشابهة على التعلم، لكن التعرف على الكلمة لا يعني القدرة على استخدامها. تعلمها في سياق، واستمع إليها وكررها ثم استعملها واسترجعها دون النظر إلى النص."
+    },
+    "falseFriends": [
+      {
+        "de": "bekommen",
+        "en": "to receive (not become)",
+        "ar": "يتلقى أو يحصل على"
+      },
+      {
+        "de": "Gift",
+        "en": "poison (not a present)",
+        "ar": "سمّ"
+      },
+      {
+        "de": "Chef",
+        "en": "boss",
+        "ar": "مدير"
+      }
+    ],
+    "cognates": [
+      {
+        "de": "der Name",
+        "en": "name",
+        "ar": "الاسم"
+      },
+      {
+        "de": "das Haus",
+        "en": "house",
+        "ar": "المنزل"
+      },
+      {
+        "de": "das Wasser",
+        "en": "water",
+        "ar": "الماء"
+      },
+      {
+        "de": "der Winter",
+        "en": "winter",
+        "ar": "الشتاء"
+      },
+      {
+        "de": "die Hand",
+        "en": "hand",
+        "ar": "اليد"
+      },
+      {
+        "de": "der Finger",
+        "en": "finger",
+        "ar": "الإصبع"
+      },
+      {
+        "de": "der Garten",
+        "en": "garden",
+        "ar": "الحديقة"
+      },
+      {
+        "de": "die Mutter",
+        "en": "mother",
+        "ar": "الأم"
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother",
+        "ar": "الأخ"
+      },
+      {
+        "de": "das Hotel",
+        "en": "hotel",
+        "ar": "الفندق"
+      }
+    ]
+  },
+  "objectives": {
+    "en": "Recognise the alphabet and common sounds; greet people; introduce yourself; distinguish du and Sie; use basic forms of sein; understand a short dialogue.",
+    "ar": "التعرف على الأبجدية والأصوات الشائعة، وإلقاء التحية والتعريف بالنفس والتمييز بين المخاطبة الرسمية وغير الرسمية واستعمال الصيغ الأساسية للفعل sein وفهم حوار قصير."
+  },
+  "alphabetNames": {
+    "A": "aː",
+    "B": "beː",
+    "C": "tseː",
+    "D": "deː",
+    "E": "eː",
+    "F": "ɛf",
+    "G": "ɡeː",
+    "H": "haː",
+    "I": "iː",
+    "J": "jɔt",
+    "K": "kaː",
+    "L": "ɛl",
+    "M": "ɛm",
+    "N": "ɛn",
+    "O": "oː",
+    "P": "peː",
+    "Q": "kuː",
+    "R": "ɛʁ",
+    "S": "ɛs",
+    "T": "teː",
+    "U": "uː",
+    "V": "faʊ̯",
+    "W": "veː",
+    "X": "ɪks",
+    "Y": "ˈʏpsilɔn",
+    "Z": "tsɛt"
+  },
+  "alphabetExplanation": {
+    "en": "Letter names are used when spelling a word. They are not necessarily the sounds inside words. Do not memorise IPA today.",
+    "ar": "تستخدم أسماء الحروف عند تهجئة الكلمات، وقد تختلف عن أصوات الحروف داخل الكلمات. لا يلزم حفظ رموز الأبجدية الصوتية الدولية اليوم."
+  },
+  "pronunciationNotes": {
+    "en": "Compare mein and sie: ei is a diphthong, while ie usually marks a long vowel. Umlauts can change meaning: schon means already, schön means beautiful. Practise slowly three times.",
+    "ar": "قارن بين mein وsie: المقطع ei صوت مزدوج، بينما يشير ie غالباً إلى حركة طويلة. قد تغير النقطتان معنى الكلمة: schon تعني بالفعل، وschön تعني جميل. كرر الكلمات ببطء ثلاث مرات."
+  },
+  "vocabularyExplanation": {
+    "en": "Use Guten Morgen in the morning, Guten Tag during the day, Guten Abend in the evening, and Gute Nacht when leaving at night or going to bed. Bitte means please when requesting and you are welcome when replying to thanks. Learn nouns with their articles; German nouns are capitalised. Articles are introduced for recognition, not full mastery today.",
+    "ar": "استعمل Guten Morgen صباحاً، وGuten Tag نهاراً، وGuten Abend مساءً، وGute Nacht عند الوداع ليلاً أو قبل النوم. تعني Bitte من فضلك عند الطلب وعفواً عند الرد على الشكر. تعلم الاسم مع أداة تعريفه؛ تبدأ الأسماء الألمانية بحرف كبير. المطلوب اليوم التعرف على الأدوات فقط دون إتقان قواعدها."
+  },
+  "reading": {
+    "title": {
+      "de": "Der erste Deutschkurs",
+      "en": "The first German class",
+      "ar": "درس الألمانية الأول"
+    },
+    "instructions": {
+      "en": "Read the dialogue with translation, then German only. Cover the student replies and respond aloud.",
+      "ar": "اقرأ الحوار مع الترجمة ثم بالألمانية فقط. أخف إجابات الطالب وحاول الرد شفهياً."
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "What is the woman’s name?",
+          "ar": "ما اسم المرأة؟"
+        },
+        "answer": "Anna"
+      },
+      {
+        "question": {
+          "en": "Where does the student come from?",
+          "ar": "من أين يأتي الطالب؟"
+        },
+        "answer": "Marokko"
+      },
+      {
+        "question": {
+          "en": "How does Anna ask for his name?",
+          "ar": "كيف تسأل آنا عن اسمه؟"
+        },
+        "answer": "Wie heißt du?"
+      },
+      {
+        "question": {
+          "en": "How does he say he is fine?",
+          "ar": "كيف يقول إنه بخير؟"
+        },
+        "answer": "Gut, danke."
+      },
+      {
+        "question": {
+          "en": "Which two farewells are used?",
+          "ar": "ما عبارتا الوداع؟"
+        },
+        "answer": "Bis später! / Tschüss!"
+      }
+    ]
+  },
+  "listeningInstructions": {
+    "en": "Listen twice without reading. Pause five seconds between sentences. Identify key information rather than translating every word.",
+    "ar": "استمع مرتين دون قراءة النص، مع توقف خمس ثوان بين الجمل. ركز على المعلومات الأساسية بدلاً من ترجمة كل كلمة."
+  },
+  "speakingInstructions": {
+    "en": "Listen, repeat slowly, repeat at a natural speed, then say each sentence without reading.",
+    "ar": "استمع ثم كرر ببطء ثم بسرعة طبيعية، وبعد ذلك قل كل جملة دون قراءة."
+  },
+  "speakingPrompts": [
+    {
+      "de": "Wie heißt du?",
+      "en": "What is your name?",
+      "ar": "ما اسمك؟"
+    },
+    {
+      "de": "Woher kommst du?",
+      "en": "Where are you from?",
+      "ar": "من أين أنت؟"
+    },
+    {
+      "de": "Wo wohnst du?",
+      "en": "Where do you live?",
+      "ar": "أين تسكن؟"
+    },
+    {
+      "de": "Wie geht es dir?",
+      "en": "How are you?",
+      "ar": "كيف حالك؟"
+    }
+  ],
+  "flashcards": [
+    {
+      "de": "Guten Morgen",
+      "en": "Good morning",
+      "ar": "صباح الخير"
+    },
+    {
+      "de": "Danke",
+      "en": "Thank you",
+      "ar": "شكراً"
+    },
+    {
+      "de": "Bitte",
+      "en": "Please / You are welcome",
+      "ar": "من فضلك / عفواً"
+    },
+    {
+      "de": "Tschüss",
+      "en": "Bye",
+      "ar": "إلى اللقاء"
+    },
+    {
+      "de": "Ich bin",
+      "en": "I am",
+      "ar": "أنا"
+    },
+    {
+      "de": "Du bist",
+      "en": "You are",
+      "ar": "أنت"
+    },
+    {
+      "de": "Wie heißt du?",
+      "en": "What is your name?",
+      "ar": "ما اسمك؟"
+    },
+    {
+      "de": "Ich heiße",
+      "en": "My name is",
+      "ar": "اسمي"
+    },
+    {
+      "de": "Woher kommst du?",
+      "en": "Where are you from?",
+      "ar": "من أين أنت؟"
+    },
+    {
+      "de": "Ich komme aus Marokko.",
+      "en": "I come from Morocco.",
+      "ar": "أنا من المغرب."
+    },
+    {
+      "de": "Ich lerne Deutsch.",
+      "en": "I learn German.",
+      "ar": "أتعلم الألمانية."
+    },
+    {
+      "de": "das Buch / die Bücher",
+      "en": "book / books",
+      "ar": "كتاب / كتب"
+    },
+    {
+      "de": "der Name / die Namen",
+      "en": "name / names",
+      "ar": "اسم / أسماء"
+    },
+    {
+      "de": "Entschuldigung",
+      "en": "Excuse me",
+      "ar": "المعذرة"
+    },
+    {
+      "de": "Bis später",
+      "en": "See you later",
+      "ar": "أراك لاحقاً"
+    }
+  ],
+  "recallInstructions": {
+    "en": "Close your notes, recall the meaning before flipping each card, and mark difficult cards for review.",
+    "ar": "أغلق ملاحظاتك واسترجع المعنى قبل قلب البطاقة وحدد البطاقات الصعبة للمراجعة."
+  },
+  "assessment": {
+    "maximumScore": 50,
+    "components": {
+      "multipleChoice": 10,
+      "sentenceOrderAndCorrection": 10,
+      "translation": 5,
+      "reading": 5,
+      "listening": 7,
+      "writing": 5,
+      "speaking": 8
+    },
+    "thresholds": [
+      {
+        "min": 45,
+        "max": 50,
+        "label": {
+          "en": "Ready to progress",
+          "ar": "جاهز للتقدم"
+        }
+      },
+      {
+        "min": 38,
+        "max": 44,
+        "label": {
+          "en": "Progress with review",
+          "ar": "التقدم مع مراجعة"
+        }
+      },
+      {
+        "min": 25,
+        "max": 37,
+        "label": {
+          "en": "More practice",
+          "ar": "مزيد من التدريب"
+        }
+      },
+      {
+        "min": 0,
+        "max": 24,
+        "label": {
+          "en": "Revisit foundations",
+          "ar": "مراجعة الأساسيات"
+        }
+      }
+    ],
+    "officialGoetheScore": false
+  }
+}

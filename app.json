@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "STIMME",
+    "slug": "stimme",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/branding/icon.png",
+    "scheme": [
+      "stimme",
+      "appwrite-callback-6b1d6c25000ad7d1e230"
+    ],
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.stimme.mrlazarus",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.stimme.mrlazarus",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F0E4",
+        "foregroundImage": "./assets/branding/android-icon-foreground.png",
+        "backgroundImage": "./assets/branding/android-icon-background.png",
+        "monochromeImage": "./assets/branding/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/branding/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/branding/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F5F0E4"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "STIMME uses the microphone only when you start a speaking or shadowing recording. Recordings stay on your device."
+        }
+      ],
+      "expo-image",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

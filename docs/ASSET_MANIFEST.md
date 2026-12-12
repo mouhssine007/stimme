@@ -1,0 +1,96 @@
+# ASSET_MANIFEST
+
+Status of every production asset STIMME V1 needs. **No production asset may be cropped from the composite design boards** in `docs/design-references/`; they are direction only.
+
+Legend: ❌ missing · 🟡 temporary placeholder in repo · ✅ delivered
+
+Conventions
+- Display sizes are in dp. Deliver raster art at **3×** the largest display size (1 dp = 3 px on xxhdpi phones).
+- Illustrations: deliver a lossless master (PNG or PSD) plus an optimized **WebP** (quality 80–85, alpha kept where noted). The app ships WebP.
+- Transparent characters: **WebP with alpha** (PNG master).
+- Color profile sRGB. Max shipped file size per illustration ≈ 250 KB unless noted.
+- Folder = target path in the repo (`assets/…`) for bundled art, or R2 key (`stimme/german/illustrations/…`) for remote art.
+
+## 1. Branding and store
+
+| ID | Asset | Size (px) | Format | Placement | Folder | Status |
+|---|---|---|---|---|---|---|
+| BR-01 | STIMME wordmark + castle mark | vector; 1200×360 raster export | SVG + PNG (alpha) | Splash, onboarding screen 1, Home header | `assets/branding/` | ❌ |
+| BR-02 | App icon (iOS / generic) | 1024×1024, no alpha, no rounded corners | PNG | Launcher, `expo.icon` | `assets/branding/icon.png` | 🟡 Expo template |
+| BR-03 | Android adaptive icon foreground | 1024×1024, content inside central 66 % safe zone | PNG (alpha) | Android launcher | `assets/branding/android-icon-foreground.png` | 🟡 Expo template |
+| BR-04 | Android adaptive icon background | 1024×1024 | PNG | Android launcher (currently flat `#F5F0E4`) | `assets/branding/android-icon-background.png` | 🟡 Expo template |
+| BR-05 | Android monochrome (themed) icon | 1024×1024, single color on transparent | PNG (alpha) | Android 13+ themed icons | `assets/branding/android-icon-monochrome.png` | 🟡 Expo template |
+| BR-06 | Splash mark | 1024×1024, transparent, shown at 200 dp wide on `#F5F0E4` | PNG (alpha) | Native splash screen | `assets/branding/splash-icon.png` | 🟡 Expo template |
+| BR-07 | Google Play icon | 512×512, 32-bit | PNG | Play Console listing | store only | ❌ |
+| BR-08 | Play feature graphic | 1024×500 | PNG or JPEG | Play Console listing | store only | ❌ |
+| BR-09 | Store screenshots (EN + AR) | 1080×1920 or 1080×2400, 4–8 per language | PNG | Play Console listing (Phase 7) | store only | ❌ |
+
+## 2. Fritz — learning companion (6 V1 states)
+
+One character sheet, same proportions, palette and watercolor style in every state (spec §14): reddish-orange fur, cream chest, dark expressive eyes, forest-green knitted scarf (`#244638` family).
+
+All states: **1080×1080 px master**, delivered as WebP with alpha, character centered with ≈ 8 % padding, shown at up to 240 dp (Fritz welcome modal) and 64–96 dp (inline). Bundled in the app (needed offline and on first launch).
+
+| ID | State | Placements | Folder | Status |
+|---|---|---|---|---|
+| FR-01 | Welcome (waving) | First welcome after onboarding (240 dp), onboarding screen 1 accent | `assets/illustrations/fritz/fritz-welcome.webp` | ❌ |
+| FR-02 | Studying (with book) | Home greeting row (64 dp), lesson orientation, Learn tab header | `assets/illustrations/fritz/fritz-studying.webp` | ❌ |
+| FR-03 | Listening (headphones) | Listen tab header (96 dp), listening exercise intro | `assets/illustrations/fritz/fritz-listening.webp` | ❌ |
+| FR-04 | Speaking (speech bubble) | Speak tab header (96 dp), shadowing intro | `assets/illustrations/fritz/fritz-speaking.webp` | ❌ |
+| FR-05 | Celebrating | Lesson complete, assessment result, unit complete (160 dp) | `assets/illustrations/fritz/fritz-celebrating.webp` | ❌ |
+| FR-06 | Encouraging | Daily welcome, "need review" feedback, empty and error states (120 dp) | `assets/illustrations/fritz/fritz-encouraging.webp` | ❌ |
+
+Boards also show Reading, Sleeping, Exam Prep and Career Prep states: **not V1**, do not commission now.
+
+## 3. Watercolor scenes (Heidelberg / Black Forest)
+
+| ID | Asset | Size (px) | Format | Placement | Folder | Status |
+|---|---|---|---|---|---|---|
+| WC-01 | Willkommen hero: Heidelberg castle and old town | 1080×1350 (4:5), top-weighted, calm lower 30 % for text overlap | WebP | Onboarding screen 1 | `assets/illustrations/onboarding/willkommen.webp` | ❌ |
+| WC-02 | "Your German journey" hero: river path toward the castle | 1080×1350 (4:5) | WebP | Onboarding screen 2 | `assets/illustrations/onboarding/journey.webp` | ❌ |
+| WC-03 | "Your learning goal" hero: Black Forest morning | 1080×810 (4:3) | WebP | Onboarding screen 3 header | `assets/illustrations/onboarding/goal.webp` | ❌ |
+| WC-04 | Home landscape hero: Old Bridge, castle, Neckar | 1080×608 (16:9), focal point center-right so it reads in RTL crop too | WebP | Home hero card | `assets/illustrations/heidelberg/home-hero.webp` | ❌ |
+| WC-05 | A1 Heidelberg learning map | 10 vertical segments, each 1080×1620 (2:3), seamless top/bottom edges, path drawn so nodes are placed by code (no baked-in node icons or text) | WebP | Learn tab map (one segment per week) | R2 `stimme/german/illustrations/heidelberg/map-week-01.webp` … `-10` (week 1 also bundled) | ❌ |
+| WC-06 | Learn tab header strip | 1080×432 (5:2) | WebP | Learn tab top | `assets/illustrations/heidelberg/learn-header.webp` | ❌ |
+
+## 4. Reusable category artwork (one per curriculum theme, spec §30)
+
+Reused for unit cards, listening and speaking cards. **480×480 px** (shown ≤ 160 dp), square, soft vignette on parchment `#F5F0E4` (no alpha needed), WebP ≤ 80 KB each. Week 1 bundled, others on R2 `stimme/german/illustrations/categories/`.
+
+| ID | Theme (A1 weeks) | File | Status |
+|---|---|---|---|
+| CA-01 | Foundations, greetings (days 1–7) | `cat-foundations.webp` | ❌ |
+| CA-02 | Nouns and articles (8–14) | `cat-nouns.webp` | ❌ |
+| CA-03 | Pronouns and basic verbs (15–21) | `cat-verbs.webp` | ❌ |
+| CA-04 | Family and personal information (22–28) | `cat-family.webp` | ❌ |
+| CA-05 | Daily routines and time (29–35) | `cat-routines.webp` | ❌ |
+| CA-06 | Food and shopping (36–42) | `cat-food.webp` | ❌ |
+| CA-07 | Home and directions (43–49) | `cat-home.webp` | ❌ |
+| CA-08 | Transport and practical requests (50–56) | `cat-transport.webp` | ❌ |
+| CA-09 | Health, weather and leisure (57–63) | `cat-health.webp` | ❌ |
+| CA-10 | A1 consolidation and assessment (64–70) | `cat-assessment.webp` | ❌ |
+
+No per-word photographs (spec §19).
+
+## 5. Icons
+
+| ID | Asset | Spec | Placement | Status |
+|---|---|---|---|---|
+| IC-01 | Tab icons: Home, Learn, Speak, Listen, Library, Profile | 24 dp, 1.75 px stroke, outline + filled-active pair, SVG | Bottom navigation | ❌ (decision D-09) |
+| IC-02 | UI icon set (play, pause, record, stop, speed, back, chevron, star/save, share, check, lock, search, settings, close) | 20/24 dp, same stroke family as IC-01, SVG | Throughout | ❌ (decision D-09) |
+| IC-03 | Learning-map node states: available, in progress, completed, locked, not yet available, assessment | 48 dp, SVG, must be distinguishable without color | Heidelberg map | ❌ (can be drawn in code from tokens) |
+
+## 6. Audio (R2, lazily downloaded)
+
+Day 1 JSON states: *"German TTS scripts only; no recorded audio assets."* Until recordings exist, listening items are shown as **script-only** (no fake play button or duration, spec §21).
+
+| ID | Asset | Format | Folder | Status |
+|---|---|---|---|---|
+| AU-01 | Vocabulary and phrase narration (per vocabulary ID) | MP3, mono, 44.1 kHz, 64–96 kbps, loudness ≈ −16 LUFS, 150 ms lead/trail silence | `stimme/german/audio/a1/day-001/vocab-<vocabularyId>.mp3` | ❌ |
+| AU-02 | Dialogue lines (per line, for shadowing) | same | `…/day-001/dialogue-<nn>.mp3` | ❌ |
+| AU-03 | Listening exercises `l1`, `l2` | same, 96 kbps | `…/day-001/listening-l1.mp3` | ❌ |
+| AU-04 | Speaking model sentences | same | `…/day-001/speaking-<nn>.mp3` | ❌ |
+
+## 7. Fonts (resolved)
+
+Cormorant Garamond, Inter, Noto Sans Arabic via `@expo-google-fonts/*` (SIL OFL 1.1). ✅ Bundled. Rendering on a real Android device still to be verified in Phase 2.
