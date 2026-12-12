@@ -4,6 +4,14 @@
     "subtitle": "Learn & Speak German",
     "tagline": "Learn German. Build your future."
   },
+  "actions": {
+    "continue": "Continue",
+    "back": "Back",
+    "close": "Close",
+    "notNow": "Not now",
+    "letsGo": "Let's go",
+    "save": "Save"
+  },
   "language": {
     "label": "Interface language",
     "en": "English",
@@ -19,21 +27,165 @@
     "errorTitle": "Something went wrong",
     "retry": "Try again",
     "offline": "You are offline. Downloaded lessons and your progress are still available.",
-    "contentNotAvailable": "This lesson is not available yet."
+    "contentNotAvailable": "This lesson is not available yet.",
+    "scriptOnly": "Script only · recorded audio is not available yet"
   },
-  "foundation": {
-    "title": "Foundation check",
-    "intro": "Development-only screen for Phase 1. It is replaced by the splash and onboarding in Phase 2.",
-    "lesson": "Bundled lesson",
-    "source": "Source",
-    "vocabulary": "Vocabulary items",
-    "objectives": "Objectives",
-    "config": "Configuration",
-    "appwrite": "Appwrite",
-    "remoteContent": "Remote content (R2)",
-    "configured": "Configured",
-    "notConfigured": "Not configured (local mode)",
-    "database": "Local database",
-    "schemaVersion": "Schema version {{version}}"
+  "onboarding": {
+    "step": "Step {{current}} of {{total}}",
+    "willkommen": {
+      "eyebrow": "Welcome to",
+      "body": "Your companion for learning German, from your very first word to confident everyday conversations.",
+      "languageTitle": "Choose your language",
+      "nameLabel": "Your name (optional)",
+      "namePlaceholder": "e.g. Sara",
+      "nameHint": "Used only for greetings on this device."
+    },
+    "journey": {
+      "title": "Your German journey",
+      "heroEyebrow": "A1 · Heidelberg",
+      "heroCaption": "70 learning days · 10 themes · an assessment every seventh day",
+      "body": "The A1 program follows a 70-day path through Heidelberg. Each day combines pronunciation, vocabulary, grammar, reading, listening, speaking and exercises. Shorter daily goals are fine: you can pause and resume any lesson.",
+      "choose": "Where are you starting?",
+      "absoluteBeginnerTitle": "Absolute beginner",
+      "absoluteBeginnerBody": "I am starting German from zero.",
+      "a1LearnerTitle": "A1 learner",
+      "a1LearnerBody": "I know a few words and want a structured A1 course."
+    },
+    "goal": {
+      "title": "Your learning goal",
+      "minutesTitle": "How much time can you study each day?",
+      "minutes": "{{count}} min",
+      "flexible": "Flexible",
+      "motivationTitle": "Why are you learning German?",
+      "motivationHint": "Choose all that apply.",
+      "start": "Start my journey",
+      "motivation": {
+        "goethe": "Goethe examination",
+        "ausbildung": "Ausbildung (vocational training)",
+        "employment": "Employment in Germany",
+        "study": "Study in Germany",
+        "integration": "Integration and everyday life",
+        "personal": "Personal interest"
+      }
+    }
+  },
+  "fritz": {
+    "name": "Fritz",
+    "a11y": "Fritz the fox, your learning companion",
+    "firstTitle": "Hallo! I'm Fritz.",
+    "firstBody": "I'm your German learning companion from the Black Forest. Together we'll discover German, one step at a time.",
+    "firstCta": "Start my journey",
+    "dailyTitle": "Welcome back{{name}}",
+    "dailyStatsTitle": "Your progress",
+    "dailyRecommend": "Recommended next",
+    "recStart": "Start Day {{day}}: {{title}}",
+    "recContinue": "Continue Day {{day}}: {{title}}",
+    "recReview": "Review {{count}} due cards",
+    "recAwait": "You're up to date. New lessons will appear here when they are available."
+  },
+  "tabs": {
+    "home": "Home",
+    "learn": "Learn",
+    "speak": "Speak",
+    "listen": "Listen",
+    "library": "Library",
+    "profile": "Profile"
+  },
+  "home": {
+    "greeting": "Hallo!",
+    "greetingName": "Hallo, {{name}}!",
+    "subtitle": "Ready for today's German?",
+    "heroEyebrow": "A1 · Heidelberg",
+    "heroTitle": "Heidelberg",
+    "heroCaption": "Your 70-day A1 journey",
+    "progressTitle": "Your A1 journey",
+    "progressCaption": "{{completed}} of {{total}} days completed",
+    "availableCaption": "{{available}} of {{total}} days available on this device",
+    "continueTitle": "Continue learning",
+    "dayLabel": "Day {{day}} · {{minutes}} min",
+    "openJourney": "Open your journey",
+    "dailyGoal": "Daily goal",
+    "goalMinutes": "{{count}} min",
+    "goalFlexible": "Flexible",
+    "today": "Today: {{count}} min",
+    "dailyWord": "Word of the day",
+    "shortcuts": "Quick access",
+    "listeningTitle": "Recommended listening",
+    "reviewTitle": "Vocabulary review",
+    "reviewNone": "No cards are due. Words from your lessons will appear here for review.",
+    "reviewDue": "{{count}} cards due today",
+    "assessmentTitle": "Weekly assessment",
+    "assessmentWeek": "The Week {{week}} assessment is on day {{day}}.",
+    "assessmentNotAvailable": "Not available on this device yet.",
+    "profileShortcut": "Open profile"
+  },
+  "learn": {
+    "title": "Learn",
+    "subtitle": "A1 · Heidelberg · 70 days",
+    "week": "Week {{week}}",
+    "days": "Days {{from}}–{{to}}",
+    "available": "Available",
+    "notAvailable": "Not yet available",
+    "assessmentDay": "Day {{day}} · Weekly assessment",
+    "daySections": "Today's sections",
+    "section": {
+      "orientation": "Orientation",
+      "pronunciation": "Pronunciation",
+      "vocabulary": "Vocabulary",
+      "grammar": "Grammar",
+      "reading": "Reading",
+      "listeningSpeaking": "Listening & speaking",
+      "exercises": "Exercises",
+      "recall": "Active recall"
+    },
+    "themes": {
+      "foundations": "Foundations",
+      "nounsArticles": "Nouns and articles",
+      "pronounsVerbs": "Pronouns and basic verbs",
+      "family": "Family and personal information",
+      "routines": "Daily routines and time",
+      "foodShopping": "Food and shopping",
+      "homeDirections": "Home and directions",
+      "transport": "Transport and practical requests",
+      "healthLeisure": "Health, weather and leisure",
+      "consolidation": "A1 consolidation and assessment"
+    }
+  },
+  "speak": {
+    "title": "Speak",
+    "subtitle": "Conversations · Shadowing",
+    "dialogueTitle": "Conversation · Day 1",
+    "sentencesTitle": "Practice sentences",
+    "promptsTitle": "Questions to answer aloud"
+  },
+  "listen": {
+    "title": "Listen",
+    "subtitle": "Real German · step by step",
+    "itemTitle": "Listening {{n}} · Day 1",
+    "showTranscript": "Show transcript",
+    "hideTranscript": "Hide transcript",
+    "questions": "Questions"
+  },
+  "library": {
+    "title": "Library",
+    "subtitle": "Vocabulary",
+    "count": "{{count}} words and phrases",
+    "noun": "Noun",
+    "phrase": "Phrase"
+  },
+  "profile": {
+    "title": "Profile",
+    "guest": "Guest learner",
+    "guestNote": "Your progress is saved on this device. No account is needed.",
+    "nameLabel": "Your name (optional)",
+    "statsTitle": "Your progress",
+    "statLessons": "Completed days",
+    "statWords": "Words available",
+    "statMinutes": "Minutes today",
+    "statSaved": "Saved words",
+    "preferencesTitle": "Preferences",
+    "dailyGoal": "Daily goal",
+    "companion": "Fritz daily welcome",
+    "companionNote": "A short welcome once a day with your real progress and next step."
   }
 }

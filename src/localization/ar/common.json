@@ -4,6 +4,14 @@
     "subtitle": "تعلّم الألمانية وتحدّثها",
     "tagline": "تعلّم الألمانية. ابنِ مستقبلك."
   },
+  "actions": {
+    "continue": "متابعة",
+    "back": "رجوع",
+    "close": "إغلاق",
+    "notNow": "ليس الآن",
+    "letsGo": "هيا بنا",
+    "save": "حفظ"
+  },
   "language": {
     "label": "لغة الواجهة",
     "en": "English",
@@ -19,21 +27,165 @@
     "errorTitle": "حدث خطأ ما",
     "retry": "حاول مجددًا",
     "offline": "أنت غير متصل بالإنترنت. الدروس المحمّلة وتقدّمك ما زالت متاحة.",
-    "contentNotAvailable": "هذا الدرس غير متاح بعد."
+    "contentNotAvailable": "هذا الدرس غير متاح بعد.",
+    "scriptOnly": "نص مكتوب فقط · التسجيل الصوتي غير متاح بعد"
   },
-  "foundation": {
-    "title": "فحص الأساس",
-    "intro": "شاشة للتطوير فقط في المرحلة الأولى، وستُستبدل بشاشة البداية والتعريف في المرحلة الثانية.",
-    "lesson": "الدرس المضمّن",
-    "source": "المصدر",
-    "vocabulary": "عدد المفردات",
-    "objectives": "الأهداف",
-    "config": "الإعدادات",
-    "appwrite": "Appwrite",
-    "remoteContent": "المحتوى البعيد (R2)",
-    "configured": "مُعدّ",
-    "notConfigured": "غير مُعدّ (وضع محلي)",
-    "database": "قاعدة البيانات المحلية",
-    "schemaVersion": "إصدار المخطط {{version}}"
+  "onboarding": {
+    "step": "الخطوة {{current}} من {{total}}",
+    "willkommen": {
+      "eyebrow": "مرحبًا بك في",
+      "body": "رفيقك في تعلّم الألمانية، من كلمتك الأولى حتى محادثات يومية بثقة.",
+      "languageTitle": "اختر لغتك",
+      "nameLabel": "اسمك (اختياري)",
+      "namePlaceholder": "مثلًا: سارة",
+      "nameHint": "يُستخدم للتحية فقط على هذا الجهاز."
+    },
+    "journey": {
+      "title": "رحلتك مع الألمانية",
+      "heroEyebrow": "A1 · هايدلبرغ",
+      "heroCaption": "70 يومًا تعليميًا · 10 مواضيع · تقييم كل سبعة أيام",
+      "body": "يتبع برنامج A1 مسارًا من 70 يومًا عبر هايدلبرغ. يجمع كل يوم بين النطق والمفردات والقواعد والقراءة والاستماع والتحدث والتمارين. لا بأس بهدف يومي أقصر، إذ يمكنك إيقاف أي درس ومتابعته لاحقًا.",
+      "choose": "من أين تبدأ؟",
+      "absoluteBeginnerTitle": "مبتدئ تمامًا",
+      "absoluteBeginnerBody": "أبدأ تعلّم الألمانية من الصفر.",
+      "a1LearnerTitle": "متعلّم في المستوى A1",
+      "a1LearnerBody": "أعرف بعض الكلمات وأريد دورة A1 منظمة."
+    },
+    "goal": {
+      "title": "هدفك التعليمي",
+      "minutesTitle": "كم من الوقت يمكنك الدراسة يوميًا؟",
+      "minutes": "{{count}} دقيقة",
+      "flexible": "مرن",
+      "motivationTitle": "لماذا تتعلّم الألمانية؟",
+      "motivationHint": "اختر كل ما ينطبق عليك.",
+      "start": "ابدأ رحلتي",
+      "motivation": {
+        "goethe": "امتحان معهد غوته",
+        "ausbildung": "التكوين المهني (Ausbildung)",
+        "employment": "العمل في ألمانيا",
+        "study": "الدراسة في ألمانيا",
+        "integration": "الاندماج والحياة اليومية",
+        "personal": "اهتمام شخصي"
+      }
+    }
+  },
+  "fritz": {
+    "name": "فريتس",
+    "a11y": "الثعلب فريتس، رفيقك في التعلّم",
+    "firstTitle": "Hallo! أنا فريتس.",
+    "firstBody": "أنا رفيقك في تعلّم الألمانية من الغابة السوداء. سنكتشف الألمانية معًا خطوة بخطوة.",
+    "firstCta": "ابدأ رحلتي",
+    "dailyTitle": "مرحبًا بعودتك{{name}}",
+    "dailyStatsTitle": "تقدّمك",
+    "dailyRecommend": "الخطوة التالية المقترحة",
+    "recStart": "ابدأ اليوم {{day}}: {{title}}",
+    "recContinue": "تابع اليوم {{day}}: {{title}}",
+    "recReview": "راجع {{count}} بطاقة مستحقة",
+    "recAwait": "أنت على اطلاع بكل شيء. ستظهر الدروس الجديدة هنا عند توفرها."
+  },
+  "tabs": {
+    "home": "الرئيسية",
+    "learn": "تعلّم",
+    "speak": "تحدّث",
+    "listen": "استمع",
+    "library": "المكتبة",
+    "profile": "الملف"
+  },
+  "home": {
+    "greeting": "Hallo!",
+    "greetingName": "Hallo، {{name}}!",
+    "subtitle": "هل أنت مستعد لألمانية اليوم؟",
+    "heroEyebrow": "A1 · هايدلبرغ",
+    "heroTitle": "هايدلبرغ",
+    "heroCaption": "رحلتك في المستوى A1 خلال 70 يومًا",
+    "progressTitle": "رحلتك في المستوى A1",
+    "progressCaption": "أكملت {{completed}} من {{total}} يومًا",
+    "availableCaption": "{{available}} من {{total}} يومًا متاحة على هذا الجهاز",
+    "continueTitle": "تابع التعلّم",
+    "dayLabel": "اليوم {{day}} · {{minutes}} دقيقة",
+    "openJourney": "افتح رحلتك",
+    "dailyGoal": "الهدف اليومي",
+    "goalMinutes": "{{count}} دقيقة",
+    "goalFlexible": "مرن",
+    "today": "اليوم: {{count}} دقيقة",
+    "dailyWord": "كلمة اليوم",
+    "shortcuts": "وصول سريع",
+    "listeningTitle": "استماع مقترح",
+    "reviewTitle": "مراجعة المفردات",
+    "reviewNone": "لا توجد بطاقات مستحقة. ستظهر هنا كلمات دروسك للمراجعة.",
+    "reviewDue": "{{count}} بطاقة مستحقة اليوم",
+    "assessmentTitle": "التقييم الأسبوعي",
+    "assessmentWeek": "تقييم الأسبوع {{week}} في اليوم {{day}}.",
+    "assessmentNotAvailable": "غير متاح على هذا الجهاز بعد.",
+    "profileShortcut": "افتح الملف الشخصي"
+  },
+  "learn": {
+    "title": "تعلّم",
+    "subtitle": "A1 · هايدلبرغ · 70 يومًا",
+    "week": "الأسبوع {{week}}",
+    "days": "الأيام {{from}}–{{to}}",
+    "available": "متاح",
+    "notAvailable": "غير متاح بعد",
+    "assessmentDay": "اليوم {{day}} · التقييم الأسبوعي",
+    "daySections": "أقسام اليوم",
+    "section": {
+      "orientation": "مدخل",
+      "pronunciation": "النطق",
+      "vocabulary": "المفردات",
+      "grammar": "القواعد",
+      "reading": "القراءة",
+      "listeningSpeaking": "الاستماع والتحدث",
+      "exercises": "التمارين",
+      "recall": "الاسترجاع النشط"
+    },
+    "themes": {
+      "foundations": "الأساسيات",
+      "nounsArticles": "الأسماء وأدوات التعريف",
+      "pronounsVerbs": "الضمائر والأفعال الأساسية",
+      "family": "العائلة والمعلومات الشخصية",
+      "routines": "الروتين اليومي والوقت",
+      "foodShopping": "الطعام والتسوّق",
+      "homeDirections": "المنزل والاتجاهات",
+      "transport": "المواصلات والطلبات العملية",
+      "healthLeisure": "الصحة والطقس وأوقات الفراغ",
+      "consolidation": "تثبيت المستوى A1 والتقييم"
+    }
+  },
+  "speak": {
+    "title": "تحدّث",
+    "subtitle": "محادثات · تكرار بالمحاكاة",
+    "dialogueTitle": "محادثة · اليوم 1",
+    "sentencesTitle": "جمل للتدريب",
+    "promptsTitle": "أسئلة للإجابة عنها بصوت عالٍ"
+  },
+  "listen": {
+    "title": "استمع",
+    "subtitle": "ألمانية حقيقية · خطوة بخطوة",
+    "itemTitle": "استماع {{n}} · اليوم 1",
+    "showTranscript": "أظهر النص",
+    "hideTranscript": "أخفِ النص",
+    "questions": "الأسئلة"
+  },
+  "library": {
+    "title": "المكتبة",
+    "subtitle": "المفردات",
+    "count": "{{count}} كلمة وعبارة",
+    "noun": "اسم",
+    "phrase": "عبارة"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "guest": "متعلّم ضيف",
+    "guestNote": "يُحفظ تقدّمك على هذا الجهاز. لا حاجة إلى حساب.",
+    "nameLabel": "اسمك (اختياري)",
+    "statsTitle": "تقدّمك",
+    "statLessons": "الأيام المكتملة",
+    "statWords": "الكلمات المتاحة",
+    "statMinutes": "دقائق اليوم",
+    "statSaved": "الكلمات المحفوظة",
+    "preferencesTitle": "التفضيلات",
+    "dailyGoal": "الهدف اليومي",
+    "companion": "ترحيب فريتس اليومي",
+    "companionNote": "ترحيب قصير مرة واحدة يوميًا مع تقدّمك الحقيقي وخطوتك التالية."
   }
 }

@@ -11,7 +11,7 @@ import { AppText } from './AppText';
  * Switching between LTR and RTL needs a restart; the user confirms first.
  * Learning progress is untouched by a language change.
  */
-export function LanguageSelector() {
+export function LanguageSelector({ compact = false }: { compact?: boolean }) {
   const { t } = useTranslation();
   const language = useLanguageStore((s) => s.language);
   const setLanguage = useLanguageStore((s) => s.setLanguage);
@@ -29,7 +29,7 @@ export function LanguageSelector() {
   };
 
   return (
-    <View accessibilityRole="radiogroup" accessibilityLabel={t('language.label')} style={styles.row}>
+    <View accessibilityRole="radiogroup" accessibilityLabel={t('language.label')} style={[styles.row, compact && styles.rowCompact]}>
       {SUPPORTED_LANGUAGES.map((lang) => {
         const selected = lang === language;
         return (
@@ -38,10 +38,11 @@ export function LanguageSelector() {
             accessibilityRole="radio"
             accessibilityState={{ selected }}
             onPress={() => choose(lang)}
-            style={[styles.option, selected && styles.selected]}
+            accessibilityLabel={t(`language.${lang}`)}
+            style={[styles.option, compact && styles.optionCompact, selected && styles.selected]}
           >
-            <AppText variant="label" tone={selected ? 'inverse' : 'primary'} center>
-              {t(`language.${lang}`)}
+            <AppText variant={compact ? 'caption' : 'label'} tone={selected ? 'inverse' : 'primary'} center>
+              {compact ? SHORT[lang] : t(`language.${lang}`)}
             </AppText>
           </Pressable>
         );
@@ -50,8 +51,12 @@ export function LanguageSelector() {
   );
 }
 
+const SHORT: Record<InterfaceLanguage, string> = { en: 'EN', ar: 'ع' };
+
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: spacing.sm },
+  rowCompact: { gap: spacing.xs },
+  optionCompact: { flex: 0, minWidth: 44, paddingHorizontal: spacing.sm },
   option: {
     flex: 1,
     minHeight: touchTarget.min,

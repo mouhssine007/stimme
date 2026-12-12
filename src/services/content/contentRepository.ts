@@ -2,6 +2,7 @@ import type { SQLiteDatabase } from 'expo-sqlite';
 import { LessonSchema, type Lesson } from '@/schemas/lesson';
 import { CurriculumManifestSchema, type CurriculumManifest } from '@/schemas/manifest';
 import type { CurriculumRepository, LessonRepository, LoadResult } from '@/repositories/types';
+import { extractVocabulary } from '@/features/curriculum/vocabularyIndex';
 import { bundledLessons, bundledManifest } from './bundled';
 
 type Config = {
@@ -87,6 +88,22 @@ export function createContentRepository(
       source,
       Date.now(),
     );
+    // Keep the de-duplicated vocabulary index in step with cached content.
+    for (const v of extractVocabulary(lesson)) {
+      await db.runAsync(
+        `INSERT OR IGNORE INTO vocabulary_index
+           (vocabulary_id, first_lesson_id, german, article, plural, part_of_speech, meaning_en, meaning_ar)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+        v.id,
+        v.lessonId,
+        v.de,
+        v.article ?? null,
+        v.plural ?? null,
+        v.partOfSpeech,
+        v.meaning.en,
+        v.meaning.ar,
+      );
+    }
   }
 
   async function getLesson(lessonId: string): Promise<LoadResult<Lesson>> {

@@ -31,3 +31,22 @@ export function getTablesDB(): TablesDB | null {
   const c = getAppwriteClient();
   return c && env.appwriteDatabaseId ? new TablesDB(c) : null;
 }
+
+/**
+ * Development-only reachability check (logged, never shown in the UI).
+ * Confirms the native SDK module loads and the platform is registered.
+ */
+export async function devPingAppwrite(): Promise<void> {
+  if (!__DEV__) return;
+  const c = getAppwriteClient();
+  if (!c) {
+    console.log('[appwrite] not configured, running in local guest mode');
+    return;
+  }
+  try {
+    await c.ping();
+    console.log('[appwrite] ping ok');
+  } catch (e) {
+    console.log('[appwrite] ping failed:', (e as Error).message);
+  }
+}
