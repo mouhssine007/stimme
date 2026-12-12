@@ -11,16 +11,6 @@ Conventions
 - Color profile sRGB. Max shipped file size per illustration ≈ 250 KB unless noted.
 - Folder = target path in the repo (`assets/…`) for bundled art, or R2 key (`stimme/german/illustrations/…`) for remote art.
 
-## 0. Temporary previews in the repo (do not ship)
-
-On 2026-12-12 the owner sent one combined image (1672×941) with the Home art. Three **low-resolution stand-ins** were cut from it into `assets/illustrations/_preview/` so Home can be reviewed on a device. They are flagged `preview: true` in `src/assets/illustrations.ts`. Each must be replaced by the full-size production file before release.
-
-| ID | Preview file | Preview size | Needed |
-|---|---|---|---|
-| WC-04 | `_preview/home-hero.webp` | 1208×436 | 1290×1080 (or wider art at ≥1080 px tall) |
-| FR-02 | `_preview/fritz-studying.webp` (background removed by flood fill) | 492×492 | 1080×1080 with true alpha |
-| CA-01 | `_preview/cat-foundations.webp` (has a baked "A1" badge) | 414×406 | 480×480, no text |
-
 ## 1. Branding and store
 
 | ID | Asset | Size (px) | Format | Placement | Folder | Status |
@@ -44,7 +34,7 @@ All states: **1080×1080 px master**, delivered as WebP with alpha, character ce
 | ID | State | Placements | Folder | Status |
 |---|---|---|---|---|
 | FR-01 | Welcome (waving) | First welcome after onboarding (240 dp), onboarding screen 1 accent | `assets/illustrations/fritz/fritz-welcome.webp` | ❌ |
-| FR-02 | Studying (backpack, scarf, book) | **Home hero, start side, 148 dp, feet hidden behind the journey card**; lesson orientation; Learn tab header | `assets/illustrations/fritz/fritz-studying.webp` | ❌ |
+| FR-02 | Studying (backpack, scarf, book) | **Home hero, start side, 148 dp, feet hidden behind the journey card**; lesson orientation; Learn tab header | `assets/illustrations/fritz/fritz-studying.webp` | ✅ 1080×1080 WebP alpha (2026-12-12) |
 | FR-03 | Listening (headphones) | Listen tab header (96 dp), listening exercise intro | `assets/illustrations/fritz/fritz-listening.webp` | ❌ |
 | FR-04 | Speaking (speech bubble) | Speak tab header (96 dp), shadowing intro | `assets/illustrations/fritz/fritz-speaking.webp` | ❌ |
 | FR-05 | Celebrating | Lesson complete, assessment result, unit complete (160 dp) | `assets/illustrations/fritz/fritz-celebrating.webp` | ❌ |
@@ -59,7 +49,7 @@ Boards also show Reading, Sleeping, Exam Prep and Career Prep states: **not V1**
 | WC-01 | Willkommen hero: Heidelberg castle and old town | 1080×1350 (4:5), top-weighted, calm lower 30 % for text overlap | WebP | Onboarding screen 1 | `assets/illustrations/onboarding/willkommen.webp` | ❌ |
 | WC-02 | "Your German journey" hero: river path toward the castle | 1080×1350 (4:5) | WebP | Onboarding screen 2 | `assets/illustrations/onboarding/journey.webp` | ❌ |
 | WC-03 | "Your learning goal" hero: Black Forest morning | 1080×810 (4:3) | WebP | Onboarding screen 3 header | `assets/illustrations/onboarding/goal.webp` | ❌ |
-| WC-04 | Home landscape hero: castle, old town, Neckar, Old Bridge | **1290×1080 (≈6:5), full bleed behind status bar and header**; calm sky in the top 40 % for header and greeting text; castle center-right; no Fritz in the scene (FR-02 is layered on top); bottom 20 % fades to parchment `#F5F0E4` | WebP ≤ 250 KB | Home hero (full width, ≈ 260 dp + status bar) | `assets/illustrations/heidelberg/home-hero.webp` | ❌ |
+| WC-04 | Home landscape hero: castle, old town, Neckar, Old Bridge | 1080×608 (16:9), full bleed behind status bar and header, cover-cropped with focal point center-right; no Fritz in the scene (FR-02 is layered on top); bottom fades to parchment in code | WebP ≤ 250 KB | Home hero (full width, ≈ 260 dp + status bar) | `assets/illustrations/heidelberg/home-hero.webp` | ✅ 1080×608 (2026-12-12) |
 | WC-05 | A1 Heidelberg learning map | 10 vertical segments, each 1080×1620 (2:3), seamless top/bottom edges, path drawn so nodes are placed by code (no baked-in node icons or text) | WebP | Learn tab map (one segment per week) | R2 `stimme/german/illustrations/heidelberg/map-week-01.webp` … `-10` (week 1 also bundled) | ❌ |
 | WC-06 | Learn tab header strip | 1080×432 (5:2) | WebP | Learn tab top | `assets/illustrations/heidelberg/learn-header.webp` | ❌ |
 
@@ -69,7 +59,7 @@ Reused for unit cards, listening and speaking cards, and the Home *Continue lear
 
 | ID | Theme (A1 weeks) | File | Status |
 |---|---|---|---|
-| CA-01 | Foundations, greetings (days 1–7) | `cat-foundations.webp` | ❌ |
+| CA-01 | Foundations, greetings (days 1–7) | `cat-foundations.webp` | ✅ 480×480, bundled in `assets/illustrations/categories/` (2026-12-12) |
 | CA-02 | Nouns and articles (8–14) | `cat-nouns.webp` | ❌ |
 | CA-03 | Pronouns and basic verbs (15–21) | `cat-verbs.webp` | ❌ |
 | CA-04 | Family and personal information (22–28) | `cat-family.webp` | ❌ |

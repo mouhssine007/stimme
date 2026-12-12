@@ -58,7 +58,7 @@ export default function Home() {
     <ScrollView style={styles.root} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
       {/* Hero: Heidelberg watercolor (WC-04) with Fritz (FR-02) and the greeting. */}
       <View style={{ height: insets.top + HERO_BODY }}>
-        <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '72%', top: '45%' }} />
+        <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '62%', top: '40%' }} />
         <BottomFade />
 
         <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
