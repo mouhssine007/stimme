@@ -132,3 +132,35 @@ Lock, check, play, clipboard and calendar marks on Learn are Lucide icons drawn 
 | illustrations/heidelberg/learn-header.webp | 1080×432 | Under the "Learn" title. A different Heidelberg view from the Home hero (e.g. castle panorama). |
 | illustrations/heidelberg/map/map-week-01.webp … map-week-10.webp | 1080×1760 each | Behind each week section. Watercolor countryside matching the week's theme; trees, villages, castles, bridges on the left/right edges; light, low-detail centre; seamless top and bottom; no path, nodes or text. |
 | illustrations/categories/cat-nouns, cat-verbs, cat-family, cat-routines, cat-food, cat-home, cat-transport, cat-health, cat-assessment .webp | 480×480 each | Round art on the week 2–10 cards (shown in an 80 dp circle; keep the subject centred). |
+
+## 10. Fritz animated companion (2026-12-12)
+
+Animation is code-only (Reanimated transforms on the delivered watercolor art). Poses swap between still frames; a pose whose art is missing is skipped and Fritz moves in his rest pose instead.
+
+### Missing character frames (transparent WebP, 1080×1080, same canvas, scale and ground line as `fritz-studying.webp`, so poses swap without jumping)
+
+| ID | File | Used for |
+|---|---|---|
+| FR-01 | illustrations/fritz/fritz-welcome.webp | Welcome, idle on welcome cards |
+| FR-01B | illustrations/fritz/fritz-welcome-blink.webp | Blink: FR-01 with eyes closed, nothing else changed |
+| FR-02B | illustrations/fritz/fritz-studying-blink.webp | Blink: FR-02 with eyes closed, nothing else changed |
+| FR-03 | illustrations/fritz/fritz-listening.webp | Listening |
+| FR-04 | illustrations/fritz/fritz-speaking.webp | Speaking prompts |
+| FR-05 | illustrations/fritz/fritz-celebrating.webp | Correct answer, lesson and weekly assessment completion |
+| FR-06 | illustrations/fritz/fritz-encouraging.webp | Encouragement after a wrong answer |
+
+### Missing voice lines (R2 `audio/fritz/`, MP3 mono 44.1 kHz 64 kbps, native German voice, about −16 LUFS, under 3 s, 100 ms silence trimmed)
+
+| File | German line |
+|---|---|
+| fritz-welcome-first.mp3 | Hallo! Ich bin Fritz. Schön, dass du da bist! |
+| fritz-welcome-back.mp3 | Willkommen zurück! |
+| fritz-lesson-start.mp3 | Los geht’s! |
+| fritz-listen.mp3 | Hör gut zu. |
+| fritz-speak.mp3 | Jetzt bist du dran. |
+| fritz-correct-1.mp3 / -2 / -3 | Richtig! · Sehr gut! · Genau! |
+| fritz-try-again-1.mp3 / -2 | Fast! Versuch es noch einmal. · Kein Problem. Weiter geht’s! |
+| fritz-lesson-complete.mp3 | Toll gemacht! Lektion geschafft. |
+| fritz-assessment-complete.mp3 | Glückwunsch! Du hast die Woche geschafft. |
+
+Lesson-specific audio keeps the paths declared in each lesson JSON (`AudioSource`) and plays through the same VoiceManager channel. The lines are listed in `src/features/fritz/voiceLines.ts`; change the wording there if the recordings differ.

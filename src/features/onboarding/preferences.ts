@@ -21,6 +21,8 @@ export const PreferencesSchema = z.object({
   motivations: z.array(z.enum(MOTIVATIONS)).default([]),
   fritzFirstWelcomeSeen: z.boolean().default(false),
   companionEnabled: z.boolean().default(true),
+  /** Fritz's prerecorded German voice lines (respects silent mode and screen readers). */
+  fritzVoiceEnabled: z.boolean().default(true),
   /** Local calendar date (YYYY-MM-DD) of the last daily welcome. */
   lastDailyWelcomeDate: z.string().nullable().default(null),
 });

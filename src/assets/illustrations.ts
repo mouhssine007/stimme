@@ -18,6 +18,8 @@ export type IllustrationId =
   | 'FR-04'
   | 'FR-05'
   | 'FR-06'
+  | 'FR-01B'
+  | 'FR-02B'
   | 'WC-01'
   | 'WC-02'
   | 'WC-03'
@@ -48,6 +50,9 @@ export const ILLUSTRATIONS: Record<IllustrationId, IllustrationEntry> = {
   'FR-04': { file: 'fritz-speaking.webp', master: '1080×1080', kind: 'character' },
   'FR-05': { file: 'fritz-celebrating.webp', master: '1080×1080', kind: 'character' },
   'FR-06': { file: 'fritz-encouraging.webp', master: '1080×1080', kind: 'character' },
+  /** Eyes-closed blink frames, pixel-aligned with FR-01 / FR-02. */
+  'FR-01B': { file: 'fritz-welcome-blink.webp', master: '1080×1080', kind: 'character' },
+  'FR-02B': { file: 'fritz-studying-blink.webp', master: '1080×1080', kind: 'character' },
   'WC-01': { file: 'onboarding/willkommen.webp', master: '1080×1350', kind: 'scene' },
   'WC-02': { file: 'onboarding/journey.webp', master: '1080×1350', kind: 'scene' },
   'WC-03': { file: 'onboarding/goal.webp', master: '1080×810', kind: 'scene' },

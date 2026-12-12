@@ -211,6 +211,8 @@
     "preferencesTitle": "Preferences",
     "dailyGoal": "Daily goal",
     "companion": "Fritz daily welcome",
-    "companionNote": "A short welcome once a day with your real progress and next step."
+    "companionNote": "A short welcome once a day with your real progress and next step.",
+    "fritzVoice": "Fritz's voice",
+    "fritzVoiceNote": "Short German phrases after answers and lessons. Silent mode and screen readers are respected."
   }
 }

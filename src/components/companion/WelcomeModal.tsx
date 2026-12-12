@@ -4,7 +4,8 @@ import { AccessibilityInfo, Modal, StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/ui/AppText';
 import { PrimaryButton, SecondaryButton } from '@/components/ui/Buttons';
 import { borders, colors, radii, spacing } from '@/theme';
-import { FritzMascot, type FritzState } from './FritzMascot';
+import { AnimatedFritz } from './AnimatedFritz';
+import type { FritzState } from './FritzMascot';
 
 type Props = {
   visible: boolean;
@@ -47,7 +48,7 @@ export function WelcomeModal({
     >
       <View style={styles.backdrop}>
         <View style={styles.card} accessibilityViewIsModal>
-          <FritzMascot state={fritz} size={112} />
+          <AnimatedFritz restPose={fritz} size={112} />
           <AppText variant="headline" center accessibilityRole="header">
             {title}
           </AppText>

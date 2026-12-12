@@ -1,6 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
+import { FritzController } from '@/features/fritz/FritzController';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/ui/AppText';
@@ -27,6 +28,13 @@ export function FritzWelcomes() {
 
   const showFirst = prefs.onboardingCompleted && !prefs.fritzFirstWelcomeSeen;
   const showDaily = shouldShowDailyWelcome(prefs, today);
+
+  // Greet once when a welcome actually appears (daily welcome waits for its data).
+  const dailyReady = showDaily && !!stats && !!manifest;
+  useEffect(() => {
+    if (showFirst) FritzController.emit('welcomeFirst');
+    else if (dailyReady) FritzController.emit('welcomeBack');
+  }, [showFirst, dailyReady]);
 
   useEffect(() => {
     if (!showDaily) return;

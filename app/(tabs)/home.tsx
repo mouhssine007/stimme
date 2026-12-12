@@ -10,7 +10,7 @@ import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import { AdBannerSlot } from '@/components/ads/AdBannerSlot';
-import { FritzMascot } from '@/components/companion';
+import { AnimatedFritz } from '@/components/companion';
 import { AppText, GermanText, Icon, Illustration, LanguageSelector } from '@/components/ui';
 import { A1_TOTAL_DAYS } from '@/features/curriculum/framework';
 import { extractVocabulary } from '@/features/curriculum/vocabularyIndex';
@@ -111,7 +111,7 @@ export default function Home() {
           </View>
 
           {/* Fritz stands on the start side; his lower body tucks behind the journey card. */}
-          <FritzMascot state="studying" size={FRITZ_SIZE} style={styles.fritz} />
+          <AnimatedFritz restPose="studying" size={FRITZ_SIZE} style={styles.fritz} />
         </View>
 
         {/* Journey card overlapping the hero. */}

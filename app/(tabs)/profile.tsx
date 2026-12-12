@@ -91,6 +91,22 @@ export default function Profile() {
             thumbColor={colors.surface}
           />
         </View>
+        <View style={styles.switchRow}>
+          <View style={styles.flex}>
+            <AppText variant="label">{t('profile.fritzVoice')}</AppText>
+            <AppText variant="small" tone="secondary">
+              {t('profile.fritzVoiceNote')}
+            </AppText>
+          </View>
+          <Switch
+            accessibilityLabel={t('profile.fritzVoice')}
+            value={prefs.fritzVoiceEnabled}
+            disabled={!prefs.companionEnabled}
+            onValueChange={(v) => void update({ fritzVoiceEnabled: v })}
+            trackColor={{ true: colors.primary, false: colors.border }}
+            thumbColor={colors.surface}
+          />
+        </View>
       </PremiumCard>
     </PremiumScreen>
   );
