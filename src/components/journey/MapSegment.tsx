@@ -4,7 +4,8 @@ import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
-import type { IllustrationId } from '@/assets/illustrations';
+import { Image } from 'expo-image';
+import { ILLUSTRATIONS, type IllustrationId } from '@/assets/illustrations';
 import { FritzMascot } from '@/components/companion';
 import { AppText, Icon, Illustration } from '@/components/ui';
 import { A1_WEEK_THEMES } from '@/features/curriculum/framework';
@@ -15,6 +16,9 @@ import { colors, fontFamilies, radii, shadows, spacing } from '@/theme';
 import { ASSESSMENT_NODE_SIZE, DayNode, NODE_SIZE } from './DayNode';
 
 const BADGE = 62;
+/** Reused owner decor while week art is pending (no new assets). */
+const PARCHMENT = require('../../../assets/backgrounds/bg-parchment.webp');
+const BOOKS = require('../../../assets/decor/books-stack.png');
 const FRITZ = 64;
 const pad = (n: number) => String(n).padStart(2, '0') as '01';
 
@@ -33,6 +37,8 @@ function MapSegmentImpl({ week, width, height, titles, language, onDayPress }: P
   const { t } = useTranslation();
   const { side, badge, nodes, path } = segmentLayout(width, height, week.week);
   const theme = A1_WEEK_THEMES[week.week - 1]!;
+  const mapId = `WC-05-${pad(week.week)}` as IllustrationId;
+  const badgeId = `CA-${pad(week.week)}` as IllustrationId;
   const reachable = week.days.some((d) => d.state === 'completed' || d.state === 'available');
   const done = week.days.every((d) => d.state === 'completed');
   const isCurrentWeek = week.days.some((d) => d.current);
@@ -44,7 +50,11 @@ function MapSegmentImpl({ week, width, height, titles, language, onDayPress }: P
 
   return (
     <View style={{ width, height }}>
-      <Illustration id={`WC-05-${pad(week.week)}`} style={StyleSheet.absoluteFill} />
+      {ILLUSTRATIONS[mapId].source ? (
+        <Illustration id={mapId} style={StyleSheet.absoluteFill} />
+      ) : (
+        <Image source={PARCHMENT} style={StyleSheet.absoluteFill} contentFit="cover" accessible={false} />
+      )}
 
       <Svg style={StyleSheet.absoluteFill} width={width} height={height} pointerEvents="none">
         <Path d={path} stroke="rgba(245, 240, 228, 0.75)" strokeWidth={8} fill="none" strokeLinecap="round" />
@@ -82,7 +92,11 @@ function MapSegmentImpl({ week, width, height, titles, language, onDayPress }: P
         accessibilityElementsHidden
         importantForAccessibility="no-hide-descendants"
       >
-        <Illustration id={`CA-${pad(week.week)}` as IllustrationId} style={styles.badgeArt} />
+        {ILLUSTRATIONS[badgeId].source ? (
+          <Illustration id={badgeId} style={styles.badgeArt} />
+        ) : (
+          <Image source={BOOKS} style={styles.badgeFallback} contentFit="contain" accessible={false} />
+        )}
         {!reachable ? <View style={styles.badgeVeil} /> : null}
         {done || !reachable ? (
           <View style={[styles.badgeChip, done ? styles.chipDone : styles.chipLocked]}>
@@ -166,6 +180,7 @@ const styles = StyleSheet.create({
     ...shadows.card,
   },
   badgeCurrent: { borderColor: colors.burgundy },
+  badgeFallback: { width: '100%', height: '100%', transform: [{ scale: 0.8 }] },
   badgeArt: { width: '100%', height: '100%', borderRadius: BADGE / 2 },
   badgeVeil: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, borderRadius: BADGE / 2, backgroundColor: 'rgba(245, 240, 228, 0.55)' },
   badgeChip: {

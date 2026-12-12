@@ -1,3 +1,4 @@
+import { Image } from 'expo-image';
 import { useCallback, useId, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FlatList, StyleSheet, View, useWindowDimensions } from 'react-native';
@@ -15,6 +16,7 @@ import { useLanguageStore } from '@/stores/languageStore';
 import { colors, fontFamilies, spacing } from '@/theme';
 
 const HEADER_ASPECT = 432 / 1080;
+const COMPASS = require('../../assets/decor/compass.png');
 
 /**
  * Learn: the illustrated A1 Heidelberg journey map. Ten week segments,
@@ -71,12 +73,17 @@ export default function Learn() {
         showsVerticalScrollIndicator={false}
         ListHeaderComponent={
           <View style={{ height: headerHeight }}>
-            <Illustration id="WC-06" style={StyleSheet.absoluteFill} />
+            {/* Reuses the delivered Heidelberg scene (WC-04) instead of a separate header file. */}
+            <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '80%', top: '20%' }} />
+            <BottomVeil />
             <TopVeil height={insets.top + 110} />
             <View style={[styles.titleBlock, { paddingTop: insets.top + spacing.md }]}>
-              <AppText variant="display" style={styles.title} accessibilityRole="header">
-                {t('learn.title')}
-              </AppText>
+              <View style={styles.titleRow}>
+                <AppText variant="display" style={styles.title} accessibilityRole="header">
+                  {t('learn.title')}
+                </AppText>
+                <Image source={COMPASS} style={styles.compass} contentFit="contain" accessible={false} />
+              </View>
               <AppText variant="small" style={styles.subtitle}>
                 {t('learn.subtitle')}
               </AppText>
@@ -91,6 +98,21 @@ export default function Learn() {
         onClose={() => setSelected(null)}
       />
     </View>
+  );
+}
+
+function BottomVeil() {
+  const gid = useId();
+  return (
+    <Svg style={[styles.veil, styles.bottomVeil]} preserveAspectRatio="none" viewBox="0 0 100 100" pointerEvents="none">
+      <Defs>
+        <LinearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
+          <Stop offset="0" stopColor={colors.background} stopOpacity={0} />
+          <Stop offset="1" stopColor={colors.background} stopOpacity={1} />
+        </LinearGradient>
+      </Defs>
+      <Rect x="0" y="0" width="100" height="100" fill={`url(#${gid})`} />
+    </Svg>
   );
 }
 
@@ -113,6 +135,9 @@ function TopVeil({ height }: { height: number }) {
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.background },
   veil: { position: 'absolute', top: 0, left: 0, right: 0 },
+  bottomVeil: { top: undefined, bottom: 0, height: 72 },
+  titleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  compass: { width: 52, height: 52 },
   titleBlock: { paddingHorizontal: spacing.xl, gap: 2 },
   title: { fontFamily: fontFamilies.serifBold, fontSize: 40, lineHeight: 46, color: colors.primary },
   subtitle: { color: colors.textPrimary },
