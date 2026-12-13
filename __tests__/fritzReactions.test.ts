@@ -38,3 +38,21 @@ describe('Fritz reactions', () => {
     expect(big.voice).toBe('assessmentComplete');
   });
 });
+
+jest.mock('expo-audio', () => ({}));
+jest.mock('expo-file-system', () => ({}));
+jest.mock('@/config/env', () => ({ env: {} }));
+
+describe('Fritz voice paths', () => {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const { encodePath, localPath, remotePath } = require('@/features/fritz/VoiceManager');
+  it('encodes the uploaded German file names for the R2 URL', () => {
+    expect(encodePath(remotePath({ kind: 'line', id: 'welcomeBack' }))).toBe('audio/fritz/Willkommen%20zur%C3%BCck!.wav');
+    expect(encodePath(remotePath({ kind: 'line', id: 'tryAgain2' }))).toBe(
+      'audio/fritz/Kein%20Problem.%20Weiter%20geht%E2%80%99s.wav',
+    );
+  });
+  it('caches voice lines under ASCII names', () => {
+    expect(localPath({ kind: 'line', id: 'assessmentComplete' })).toBe('audio/fritz/assessmentComplete.wav');
+  });
+});

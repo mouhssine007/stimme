@@ -6,9 +6,24 @@ import { VOICE_LINES, type VoiceLineId } from './voiceLines';
 
 export type AudioRequest = { kind: 'line'; id: VoiceLineId } | { kind: 'content'; path: string };
 
-/** Relative R2 path for a request (under EXPO_PUBLIC_CONTENT_BASE_URL). */
+/** Relative R2 path for a request (under EXPO_PUBLIC_CONTENT_BASE_URL), unencoded. */
 export function remotePath(req: AudioRequest): string {
   return req.kind === 'line' ? `audio/fritz/${VOICE_LINES[req.id].file}` : req.path.replace(/^\/+/, '');
+}
+
+/** URL-encode each path segment (file names contain spaces, umlauts, ’ and !). */
+export function encodePath(rel: string): string {
+  return rel.split('/').map(encodeURIComponent).join('/');
+}
+
+/**
+ * Local cache location. Voice lines use their ASCII id (`audio/fritz/correct1.wav`)
+ * so file names with punctuation never reach the file system.
+ */
+export function localPath(req: AudioRequest): string {
+  if (req.kind === 'content') return remotePath(req);
+  const ext = VOICE_LINES[req.id].file.split('.').pop() ?? 'wav';
+  return `audio/fritz/${req.id}.${ext}`;
 }
 
 /**
@@ -35,8 +50,9 @@ class VoiceManagerImpl {
   /** Local file URI for the request, downloading it once if needed. */
   async resolve(req: AudioRequest): Promise<string | null> {
     const rel = remotePath(req);
-    const dir = new Directory(Paths.document, 'audio', ...rel.split('/').slice(0, -1));
-    const file = new File(dir, rel.split('/').pop()!);
+    const local = localPath(req).split('/');
+    const dir = new Directory(Paths.document, ...local.slice(0, -1));
+    const file = new File(dir, local[local.length - 1]!);
     if (file.exists) return file.uri;
     const base = env.contentBaseUrl;
     if (!base) return null;
@@ -46,7 +62,7 @@ class VoiceManagerImpl {
     const job = (async () => {
       try {
         if (!dir.exists) dir.create({ intermediates: true, idempotent: true });
-        const url = `${base.replace(/\/+$/, '')}/${rel}`;
+        const url = `${base.replace(/\/+$/, '')}/${encodePath(rel)}`;
         const out = await File.downloadFileAsync(url, file);
         return out.exists ? out.uri : null;
       } catch {

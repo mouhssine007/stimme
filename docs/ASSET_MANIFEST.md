@@ -149,18 +149,8 @@ Animation is code-only (Reanimated transforms on the delivered watercolor art). 
 | FR-05 | illustrations/fritz/fritz-celebrating.webp | Correct answer, lesson and weekly assessment completion |
 | FR-06 | illustrations/fritz/fritz-encouraging.webp | Encouragement after a wrong answer |
 
-### Missing voice lines (R2 `audio/fritz/`, MP3 mono 44.1 kHz 64 kbps, native German voice, about −16 LUFS, under 3 s, 100 ms silence trimmed)
+### Voice lines ✅ delivered (verified 2026-12-13)
 
-| File | German line |
-|---|---|
-| fritz-welcome-first.mp3 | Hallo! Ich bin Fritz. Schön, dass du da bist! |
-| fritz-welcome-back.mp3 | Willkommen zurück! |
-| fritz-lesson-start.mp3 | Los geht’s! |
-| fritz-listen.mp3 | Hör gut zu. |
-| fritz-speak.mp3 | Jetzt bist du dran. |
-| fritz-correct-1.mp3 / -2 / -3 | Richtig! · Sehr gut! · Genau! |
-| fritz-try-again-1.mp3 / -2 | Fast! Versuch es noch einmal. · Kein Problem. Weiter geht’s! |
-| fritz-lesson-complete.mp3 | Toll gemacht! Lektion geschafft. |
-| fritz-assessment-complete.mp3 | Glückwunsch! Du hast die Woche geschafft. |
+All 12 are in R2 bucket `voce-media` under `audio/fritz/`, WAV mono 24 kHz, named by their German text (e.g. `Willkommen zurück!.wav`, `Glückwunsch! Du hast die Woche geschafft..wav`), served from the bucket's public r2.dev URL set as `EXPO_PUBLIC_CONTENT_BASE_URL` in the local `.env`. The id → file mapping is in `src/features/fritz/voiceLines.ts`; the app URL-encodes names and caches each file once as `audio/fritz/<id>.wav`.
 
 Lesson-specific audio keeps the paths declared in each lesson JSON (`AudioSource`) and plays through the same VoiceManager channel. The lines are listed in `src/features/fritz/voiceLines.ts`; change the wording there if the recordings differ.
