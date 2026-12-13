@@ -27,7 +27,7 @@ const IVORY_72 = 'rgba(255, 252, 245, 0.72)';
 const IVORY_14 = 'rgba(255, 252, 245, 0.14)';
 
 function TabIcon({ icon, focused }: { icon: LucideIcon; focused: boolean }) {
-  return <Icon icon={icon} size="lg" color={focused ? colors.onPrimary : IVORY_72} />;
+  return <Icon icon={icon} size="lg" color={focused ? '#FFDA80' : IVORY_72} />;
 }
 
 /** Deep forest-green bar with rounded top corners over the parchment page. */
@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
     paddingTop: 8,
     paddingHorizontal: 6,
   },
-  item: { borderRadius: radii.lg, marginHorizontal: 2, marginBottom: 6, overflow: 'hidden', paddingTop: 6 },
+  item: { borderRadius: radii.pill, marginHorizontal: 2, marginBottom: 6, overflow: 'hidden', paddingTop: 6 },
   barBackdrop: { flex: 1, backgroundColor: colors.background },
   barSurface: { flex: 1, backgroundColor: colors.primary, borderTopLeftRadius: 24, borderTopRightRadius: 24 },
 });

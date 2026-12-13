@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react-native';
-import { I18nManager } from 'react-native';
+import { useLanguageStore } from '@/stores/languageStore';
 import { colors, iconSizes } from '@/theme';
 
 /** One stroke weight for every Lucide icon in the app (D-09). */
@@ -14,13 +14,14 @@ type Props = {
 };
 
 export function Icon({ icon: Glyph, size = 'lg', color = colors.textPrimary, directional }: Props) {
+  const rtl = useLanguageStore(s => s.isRTL);
   return (
     <Glyph
       size={iconSizes[size]}
       color={color}
       strokeWidth={ICON_STROKE}
       absoluteStrokeWidth
-      style={directional && I18nManager.isRTL ? { transform: [{ scaleX: -1 }] } : undefined}
+      style={directional && rtl ? { transform: [{ scaleX: -1 }] } : undefined}
       accessibilityElementsHidden
       importantForAccessibility="no"
     />

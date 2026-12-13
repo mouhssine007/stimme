@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AppText, ChoiceCard, IllustratedHero, SectionHeader } from '@/components/ui';
+import { AppText, ChoiceCard, SectionHeader } from '@/components/ui';
 import { OnboardingFrame } from '@/features/onboarding/OnboardingFrame';
 import type { StartingPoint } from '@/features/onboarding/preferences';
 import { usePreferencesStore } from '@/stores/preferencesStore';
@@ -22,16 +22,10 @@ export default function Journey() {
 
   return (
     <OnboardingFrame step={2} ctaLabel={t('actions.continue')} onCta={() => void next()} ctaDisabled={!choice}>
-      <AppText variant="headline" accessibilityRole="header">
+      <AppText center variant="display" accessibilityRole="header">
         {t('onboarding.journey.title')}
       </AppText>
-      <IllustratedHero
-        compact
-        eyebrow={t('onboarding.journey.heroEyebrow')}
-        title="Heidelberg"
-        caption={t('onboarding.journey.heroCaption')}
-      />
-      <AppText tone="secondary">{t('onboarding.journey.body')}</AppText>
+      <AppText center>{t('onboarding.journey.body')}</AppText>
       <SectionHeader title={t('onboarding.journey.choose')} />
       <ChoiceCard
         title={t('onboarding.journey.absoluteBeginnerTitle')}

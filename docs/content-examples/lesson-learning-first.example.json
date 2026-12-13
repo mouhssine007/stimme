@@ -1,0 +1,951 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-002",
+  "level": "A1",
+  "week": 1,
+  "day": 2,
+  "category": "<category key>",
+  "illustration": "<illustration ref>",
+  "prerequisites": [],
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "<lesson title in German>",
+    "en": "<lesson title in English>",
+    "ar": "<lesson title in Arabic>"
+  },
+  "objectives": {
+    "en": "<objective 1; objective 2 in English>",
+    "ar": "<objective 1; objective 2 in Arabic>"
+  },
+  "schedule": [
+    {
+      "section": "orientation",
+      "minutes": 5
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 15
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "example-word",
+        "de": "<word in German>",
+        "en": "<word in English>",
+        "ar": "<word in Arabic>",
+        "article": "das",
+        "plural": "<plural>",
+        "part": {
+          "en": "<part of speech in English>",
+          "ar": "<part of speech in Arabic>"
+        },
+        "ipa": "<IPA>",
+        "audio": "audio/<file>.mp3",
+        "illustration": "<illustration ref>",
+        "examples": [
+          {
+            "de": "<example sentence in German>",
+            "en": "<example sentence in English>",
+            "ar": "<example sentence in Arabic>"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "<rule title in English>",
+          "ar": "<rule title in Arabic>"
+        },
+        "body": {
+          "en": "<rule body in English>",
+          "ar": "<rule body in Arabic>"
+        },
+        "examples": [
+          {
+            "de": "<example in German>",
+            "en": "<example in English>",
+            "ar": "<example in Arabic>"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "<table title in English>",
+          "ar": "<table title in Arabic>"
+        },
+        "rows": [
+          [
+            "<header 1>",
+            "<header 2>",
+            "<header 3>"
+          ],
+          [
+            "<cell>",
+            "<cell>",
+            "<cell>"
+          ]
+        ]
+      },
+      {
+        "type": "diagram",
+        "title": {
+          "en": "<diagram title in English>",
+          "ar": "<diagram title in Arabic>"
+        },
+        "parts": [
+          "<subject>",
+          "<verb>",
+          "<rest>"
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "<common mistake in English>",
+          "ar": "<common mistake in Arabic>"
+        },
+        "incorrect": "<incorrect sentence>",
+        "examples": [
+          {
+            "de": "<correct sentence in German>",
+            "en": "<correct sentence in English>",
+            "ar": "<correct sentence in Arabic>"
+          }
+        ]
+      },
+      {
+        "type": "exception",
+        "title": {
+          "en": "<exception in English>",
+          "ar": "<exception in Arabic>"
+        },
+        "body": {
+          "en": "<exception body in English>",
+          "ar": "<exception body in Arabic>"
+        }
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "<tip in English>",
+          "ar": "<tip in Arabic>"
+        },
+        "body": {
+          "en": "<tip body in English>",
+          "ar": "<tip body in Arabic>"
+        }
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "<Fritz guidance in English>",
+          "ar": "<Fritz guidance in Arabic>"
+        },
+        "body": {
+          "en": "<guidance body in English>",
+          "ar": "<guidance body in Arabic>"
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "id": "example-sound",
+        "target": "<letter or word>",
+        "ipa": "<IPA>",
+        "syllables": [
+          "<syl 1>",
+          "<syl 2>"
+        ],
+        "stress": 0,
+        "instructions": {
+          "en": "<articulation in English>",
+          "ar": "<articulation in Arabic>"
+        },
+        "audio": "audio/<file>.mp3",
+        "contrast": "<minimal pair word>",
+        "contrastAudio": "audio/<file>.mp3",
+        "illustration": "<mouth illustration ref>"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "example-track",
+        "title": {
+          "en": "<track title in English>",
+          "ar": "<track title in Arabic>"
+        },
+        "instructions": {
+          "en": "<listening instructions in English>",
+          "ar": "<listening instructions in Arabic>"
+        },
+        "audio": "audio/<file>.mp3",
+        "illustration": "<illustration ref>",
+        "speakers": [
+          "<speaker 1>",
+          "<speaker 2>"
+        ],
+        "cues": [
+          {
+            "start": 0,
+            "end": 2.5,
+            "speaker": "<speaker 1>",
+            "de": "<German line>"
+          }
+        ],
+        "transcript": {
+          "de": "<transcript in German>",
+          "en": "<transcript in English>",
+          "ar": "<transcript in Arabic>"
+        },
+        "questions": [
+          {
+            "id": "ex-listening",
+            "type": "listening",
+            "prompt": {
+              "en": "<prompt in English>",
+              "ar": "<prompt in Arabic>"
+            },
+            "explanation": {
+              "en": "<explanation in English>",
+              "ar": "<explanation in Arabic>"
+            },
+            "skill": "listening",
+            "audio": "audio/a1/week-01/<file>.mp3",
+            "options": [
+              "<option A>",
+              "<option B>",
+              "<option C>"
+            ],
+            "accepted": [
+              [
+                "<option B>"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "example-passage",
+        "category": {
+          "en": "<text category in English>",
+          "ar": "<text category in Arabic>"
+        },
+        "title": {
+          "de": "<passage title in German>",
+          "en": "<passage title in English>",
+          "ar": "<passage title in Arabic>"
+        },
+        "illustration": "<illustration ref>",
+        "audio": "audio/<file>.mp3",
+        "paragraphs": [
+          {
+            "de": "<paragraph in German>",
+            "en": "<paragraph in English>",
+            "ar": "<paragraph in Arabic>"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "example-speaking",
+      "instructions": {
+        "en": "<instructions in English>",
+        "ar": "<instructions in Arabic>"
+      },
+      "objectives": {
+        "en": "<objectives in English>",
+        "ar": "<objectives in Arabic>"
+      },
+      "rubric": [
+        {
+          "en": "<rubric criterion in English>",
+          "ar": "<rubric criterion in Arabic>"
+        }
+      ],
+      "starters": [
+        "<German sentence starter>"
+      ],
+      "hints": [
+        {
+          "de": "<hint word in German>",
+          "en": "<hint word in English>",
+          "ar": "<hint word in Arabic>"
+        }
+      ],
+      "fields": [
+        {
+          "en": "<field label in English>",
+          "ar": "<field label in Arabic>"
+        }
+      ],
+      "model": [
+        {
+          "de": "<model sentence in German>",
+          "en": "<model sentence in English>",
+          "ar": "<model sentence in Arabic>"
+        }
+      ],
+      "correction": {
+        "en": "<correction note in English>",
+        "ar": "<correction note in Arabic>"
+      },
+      "lines": [
+        {
+          "de": "<dialogue line in German>",
+          "en": "<dialogue line in English>",
+          "ar": "<dialogue line in Arabic>",
+          "speaker": "<speaker>",
+          "audio": "audio/<file>.mp3"
+        }
+      ]
+    },
+    "writing": {
+      "id": "example-writing",
+      "instructions": {
+        "en": "<instructions in English>",
+        "ar": "<instructions in Arabic>"
+      },
+      "objectives": {
+        "en": "<objectives in English>",
+        "ar": "<objectives in Arabic>"
+      },
+      "rubric": [
+        {
+          "en": "<rubric criterion in English>",
+          "ar": "<rubric criterion in Arabic>"
+        }
+      ],
+      "starters": [
+        "<German sentence starter>"
+      ],
+      "hints": [
+        {
+          "de": "<hint word in German>",
+          "en": "<hint word in English>",
+          "ar": "<hint word in Arabic>"
+        }
+      ],
+      "fields": [
+        {
+          "en": "<field label in English>",
+          "ar": "<field label in Arabic>"
+        }
+      ],
+      "model": [
+        {
+          "de": "<model sentence in German>",
+          "en": "<model sentence in English>",
+          "ar": "<model sentence in Arabic>"
+        }
+      ],
+      "correction": {
+        "en": "<correction note in English>",
+        "ar": "<correction note in Arabic>"
+      }
+    },
+    "practice": [
+      {
+        "id": "ex-single",
+        "type": "single",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "options": [
+          "<option A>",
+          "<option B>",
+          "<option C>"
+        ],
+        "accepted": [
+          [
+            "<option A>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-multiple",
+        "type": "multiple",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "options": [
+          "<option A>",
+          "<option B>",
+          "<option C>"
+        ],
+        "accepted": [
+          [
+            "<option A>"
+          ],
+          [
+            "<option C>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-boolean",
+        "type": "boolean",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<German statement>",
+        "options": [
+          "richtig",
+          "falsch"
+        ],
+        "accepted": [
+          [
+            "falsch"
+          ]
+        ]
+      },
+      {
+        "id": "ex-blank",
+        "type": "blank",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<German sentence with ___>",
+        "accepted": [
+          [
+            "<answer>",
+            "<accepted alternative>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-blanks",
+        "type": "blanks",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "prompts": [
+          "<label 1>",
+          "<label 2>"
+        ],
+        "accepted": [
+          [
+            "<answer 1>"
+          ],
+          [
+            "<answer 2>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-matching",
+        "type": "matching",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "prompts": [
+          "<left 1>",
+          "<left 2>"
+        ],
+        "options": [
+          "<right 1>",
+          "<right 2>"
+        ],
+        "accepted": [
+          [
+            "<right 1>"
+          ],
+          [
+            "<right 2>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-image-matching",
+        "type": "imageMatching",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "images": [
+          "<illustration ref 1>",
+          "<illustration ref 2>"
+        ],
+        "options": [
+          "<word 1>",
+          "<word 2>"
+        ],
+        "accepted": [
+          [
+            "<word 1>"
+          ],
+          [
+            "<word 2>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-article",
+        "type": "article",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<noun>",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "das"
+          ]
+        ]
+      },
+      {
+        "id": "ex-plural",
+        "type": "plural",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<noun singular>",
+        "options": [
+          "<plural A>",
+          "<plural B>"
+        ],
+        "accepted": [
+          [
+            "<plural A>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-conjugation",
+        "type": "conjugation",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<pronoun> ___",
+        "options": [
+          "<form A>",
+          "<form B>"
+        ],
+        "accepted": [
+          [
+            "<form A>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-sentence-order",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "options": [
+          "<token 1>",
+          "<token 2>",
+          "<token 3>"
+        ],
+        "accepted": [
+          [
+            "<token 1> <token 2> <token 3>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-word-order",
+        "type": "wordOrder",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "options": [
+          "<token 1>",
+          "<token 2>"
+        ],
+        "accepted": [
+          [
+            "<token 1> <token 2>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-translation",
+        "type": "translation",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "accepted": [
+          [
+            "<German translation>",
+            "<accepted alternative>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-listening",
+        "type": "listening",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "skill": "listening",
+        "audio": "audio/a1/week-01/<file>.mp3",
+        "options": [
+          "<option A>",
+          "<option B>",
+          "<option C>"
+        ],
+        "accepted": [
+          [
+            "<option B>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-reading",
+        "type": "reading",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "skill": "reading",
+        "de": "<German text excerpt>",
+        "options": [
+          "<option A>",
+          "<option B>",
+          "<option C>"
+        ],
+        "accepted": [
+          [
+            "<option C>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-dictation",
+        "type": "dictation",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "skill": "listening",
+        "audio": "audio/a1/week-01/<file>.mp3",
+        "accepted": [
+          [
+            "<exact German sentence>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-short-answer",
+        "type": "shortAnswer",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "accepted": [
+          [
+            "<answer>"
+          ]
+        ],
+        "caseSensitive": false
+      },
+      {
+        "id": "ex-form",
+        "type": "form",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "prompts": [
+          "<field label 1>",
+          "<field label 2>"
+        ],
+        "accepted": [
+          [
+            "<value 1>"
+          ],
+          [
+            "<value 2>"
+          ]
+        ]
+      },
+      {
+        "id": "ex-correction",
+        "type": "correction",
+        "prompt": {
+          "en": "<prompt in English>",
+          "ar": "<prompt in Arabic>"
+        },
+        "explanation": {
+          "en": "<explanation in English>",
+          "ar": "<explanation in Arabic>"
+        },
+        "de": "<incorrect German sentence>",
+        "accepted": [
+          [
+            "<corrected German sentence>"
+          ]
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "example-review",
+        "kind": "vocabulary",
+        "de": "<review card in German>",
+        "en": "<review card in English>",
+        "ar": "<review card in Arabic>",
+        "audio": "audio/<file>.mp3"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "<assessment instructions in English>",
+        "ar": "<assessment instructions in Arabic>"
+      },
+      "durationSeconds": 900,
+      "questions": [
+        {
+          "id": "ex-single",
+          "type": "single",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option A>"
+            ]
+          ]
+        },
+        {
+          "id": "ex-listening",
+          "type": "listening",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week-01/<file>.mp3",
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option B>"
+            ]
+          ]
+        },
+        {
+          "id": "ex-reading",
+          "type": "reading",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "skill": "reading",
+          "de": "<German text excerpt>",
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option C>"
+            ]
+          ]
+        }
+      ],
+      "writing": {
+        "id": "example-mastery-writing",
+        "instructions": {
+          "en": "<instructions in English>",
+          "ar": "<instructions in Arabic>"
+        },
+        "objectives": {
+          "en": "<objectives in English>",
+          "ar": "<objectives in Arabic>"
+        },
+        "rubric": [
+          {
+            "en": "<rubric criterion in English>",
+            "ar": "<rubric criterion in Arabic>"
+          }
+        ],
+        "starters": [
+          "<German sentence starter>"
+        ],
+        "hints": [
+          {
+            "de": "<hint word in German>",
+            "en": "<hint word in English>",
+            "ar": "<hint word in Arabic>"
+          }
+        ],
+        "fields": [
+          {
+            "en": "<field label in English>",
+            "ar": "<field label in Arabic>"
+          }
+        ],
+        "model": [
+          {
+            "de": "<model sentence in German>",
+            "en": "<model sentence in English>",
+            "ar": "<model sentence in Arabic>"
+          }
+        ],
+        "correction": {
+          "en": "<correction note in English>",
+          "ar": "<correction note in Arabic>"
+        }
+      },
+      "retry": true,
+      "minimumPercent": 60,
+      "requireHumanReview": false
+    }
+  }
+}

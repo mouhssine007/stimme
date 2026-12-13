@@ -1,0 +1,23 @@
+{
+  "manifestVersion": "<manifest version>",
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2027-01-01T00:00:00Z",
+  "level": "A1",
+  "totalDays": 70,
+  "lessons": [
+    {
+      "id": "a1-day-002",
+      "day": 2,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "<content version>",
+      "path": "curriculum/v1/a1/week-01/a1-day-002.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bundled": false,
+      "status": "draft",
+      "prerequisites": [
+        "a1-day-001"
+      ]
+    }
+  ]
+}

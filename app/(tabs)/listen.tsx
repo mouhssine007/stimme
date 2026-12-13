@@ -1,9 +1,10 @@
+import { PracticeCard, PracticeHeader } from '@/components/ui/Practice';
 import Eye from 'lucide-react-native/icons/eye';
 import EyeOff from 'lucide-react-native/icons/eye-off';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, View } from 'react-native';
-import { AppText, EditorialHeader, GermanText, Icon, PremiumCard, PremiumScreen } from '@/components/ui';
+import { AppText, GermanText, Icon, PremiumScreen } from '@/components/ui';
 import { useCurriculumStore } from '@/stores/curriculumStore';
 import { useLanguageStore } from '@/stores/languageStore';
 import { colors, spacing, touchTarget } from '@/theme';
@@ -19,16 +20,13 @@ export default function Listen() {
   const [open, setOpen] = useState<Record<string, boolean>>({});
 
   return (
-    <PremiumScreen header={<EditorialHeader title={t('listen.title')} subtitle={t('listen.subtitle')} />}>
+    <PremiumScreen>
+      <PracticeHeader title={t('listen.title')} subtitle={t('listen.subtitle')} />
       {lesson ? <AppText tone="secondary">{lesson.listeningInstructions[language]}</AppText> : null}
       {lesson?.listening.map((item, i) => {
         const shown = !!open[item.id];
         return (
-          <PremiumCard key={item.id}>
-            <AppText variant="label">{t('listen.itemTitle', { n: i + 1 })}</AppText>
-            <AppText variant="caption" tone="secondary">
-              {t('states.scriptOnly')}
-            </AppText>
+          <PracticeCard key={item.id} title={t('listen.itemTitle', { n: i + 1 })} caption={t('states.scriptOnly')}>
             <AppText variant="label">{t('listen.questions')}</AppText>
             {item.questions.map((q, qi) => (
               <AppText key={qi} variant="small">
@@ -54,7 +52,7 @@ export default function Listen() {
                 </AppText>
               </View>
             ) : null}
-          </PremiumCard>
+          </PracticeCard>
         );
       })}
     </PremiumScreen>

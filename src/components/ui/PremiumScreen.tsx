@@ -1,3 +1,4 @@
+import { Image } from 'expo-image';
 import type { ReactNode } from 'react';
 import { ScrollView, StyleSheet, View, type ViewStyle } from 'react-native';
 import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
@@ -16,6 +17,7 @@ type Props = {
 export function PremiumScreen({ children, scroll = true, edges = ['top', 'left', 'right'], contentStyle, header }: Props) {
   return (
     <SafeAreaView style={styles.root} edges={edges}>
+      <Image source={require('../../../assets/backgrounds/bg-parchment.webp')} style={StyleSheet.absoluteFill} accessible={false} />
       {header}
       {scroll ? (
         <ScrollView contentContainerStyle={[styles.content, contentStyle]} keyboardShouldPersistTaps="handled">

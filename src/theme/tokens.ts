@@ -6,9 +6,9 @@
 import { Platform } from 'react-native';
 
 export const palette = {
-  background: '#F5F0E4',
-  surface: '#FFFCF5',
-  primary: '#244638',
+  background: '#FFF1D9',
+  surface: '#FFF9EC',
+  primary: '#153D2A',
   navy: '#192C3D',
   accentGold: '#B49353',
   burgundy: '#793D45',
@@ -59,8 +59,8 @@ export const borders = {
  */
 export const fontFamilies = {
   /** Bodoni Moda: wordmark, screen headings, editorial hero titles only. */
-  serif: 'BodoniModa_500Medium',
-  serifBold: 'BodoniModa_600SemiBold',
+  serif: 'BodoniModa_600SemiBold',
+  serifBold: 'BodoniModa_700Bold',
   /** Manrope: everything functional. */
   sans: 'Manrope_400Regular',
   sansMedium: 'Manrope_500Medium',

@@ -1,0 +1,425 @@
+[
+  {
+    "id": "ex-single",
+    "type": "single",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "options": [
+      "<option A>",
+      "<option B>",
+      "<option C>"
+    ],
+    "accepted": [
+      [
+        "<option A>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-multiple",
+    "type": "multiple",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "options": [
+      "<option A>",
+      "<option B>",
+      "<option C>"
+    ],
+    "accepted": [
+      [
+        "<option A>"
+      ],
+      [
+        "<option C>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-boolean",
+    "type": "boolean",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<German statement>",
+    "options": [
+      "richtig",
+      "falsch"
+    ],
+    "accepted": [
+      [
+        "falsch"
+      ]
+    ]
+  },
+  {
+    "id": "ex-blank",
+    "type": "blank",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<German sentence with ___>",
+    "accepted": [
+      [
+        "<answer>",
+        "<accepted alternative>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-blanks",
+    "type": "blanks",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "prompts": [
+      "<label 1>",
+      "<label 2>"
+    ],
+    "accepted": [
+      [
+        "<answer 1>"
+      ],
+      [
+        "<answer 2>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-matching",
+    "type": "matching",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "prompts": [
+      "<left 1>",
+      "<left 2>"
+    ],
+    "options": [
+      "<right 1>",
+      "<right 2>"
+    ],
+    "accepted": [
+      [
+        "<right 1>"
+      ],
+      [
+        "<right 2>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-image-matching",
+    "type": "imageMatching",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "images": [
+      "<illustration ref 1>",
+      "<illustration ref 2>"
+    ],
+    "options": [
+      "<word 1>",
+      "<word 2>"
+    ],
+    "accepted": [
+      [
+        "<word 1>"
+      ],
+      [
+        "<word 2>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-article",
+    "type": "article",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<noun>",
+    "options": [
+      "der",
+      "die",
+      "das"
+    ],
+    "accepted": [
+      [
+        "das"
+      ]
+    ]
+  },
+  {
+    "id": "ex-plural",
+    "type": "plural",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<noun singular>",
+    "options": [
+      "<plural A>",
+      "<plural B>"
+    ],
+    "accepted": [
+      [
+        "<plural A>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-conjugation",
+    "type": "conjugation",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<pronoun> ___",
+    "options": [
+      "<form A>",
+      "<form B>"
+    ],
+    "accepted": [
+      [
+        "<form A>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-sentence-order",
+    "type": "sentenceOrder",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "options": [
+      "<token 1>",
+      "<token 2>",
+      "<token 3>"
+    ],
+    "accepted": [
+      [
+        "<token 1> <token 2> <token 3>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-word-order",
+    "type": "wordOrder",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "options": [
+      "<token 1>",
+      "<token 2>"
+    ],
+    "accepted": [
+      [
+        "<token 1> <token 2>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-translation",
+    "type": "translation",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "accepted": [
+      [
+        "<German translation>",
+        "<accepted alternative>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-listening",
+    "type": "listening",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "skill": "listening",
+    "audio": "audio/a1/week-01/<file>.mp3",
+    "options": [
+      "<option A>",
+      "<option B>",
+      "<option C>"
+    ],
+    "accepted": [
+      [
+        "<option B>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-reading",
+    "type": "reading",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "skill": "reading",
+    "de": "<German text excerpt>",
+    "options": [
+      "<option A>",
+      "<option B>",
+      "<option C>"
+    ],
+    "accepted": [
+      [
+        "<option C>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-dictation",
+    "type": "dictation",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "skill": "listening",
+    "audio": "audio/a1/week-01/<file>.mp3",
+    "accepted": [
+      [
+        "<exact German sentence>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-short-answer",
+    "type": "shortAnswer",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "accepted": [
+      [
+        "<answer>"
+      ]
+    ],
+    "caseSensitive": false
+  },
+  {
+    "id": "ex-form",
+    "type": "form",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "prompts": [
+      "<field label 1>",
+      "<field label 2>"
+    ],
+    "accepted": [
+      [
+        "<value 1>"
+      ],
+      [
+        "<value 2>"
+      ]
+    ]
+  },
+  {
+    "id": "ex-correction",
+    "type": "correction",
+    "prompt": {
+      "en": "<prompt in English>",
+      "ar": "<prompt in Arabic>"
+    },
+    "explanation": {
+      "en": "<explanation in English>",
+      "ar": "<explanation in Arabic>"
+    },
+    "de": "<incorrect German sentence>",
+    "accepted": [
+      [
+        "<corrected German sentence>"
+      ]
+    ]
+  }
+]

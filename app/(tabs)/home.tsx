@@ -24,11 +24,11 @@ import { colors, fontFamilies, letterSpacings, radii, shadows, spacing } from '@
 
 /** Layout constants taken from the Home board (dp on a 360–390 dp phone). */
 const GREETING_BAND = 68; // greeting on plain parchment, above the picture
-const HERO_IMAGE = 178; // the Heidelberg picture, its own block under the header
-const FRITZ_SIZE = 150;
+const HERO_IMAGE = 158; // the Heidelberg picture, its own block under the header
+const FRITZ_SIZE = 225;
 const CARD_OVERLAP = 44;
 /** How much of Fritz sits behind the journey card (his lower body). */
-const FRITZ_TUCK = 26;
+const FRITZ_TUCK = 32;
 
 /** Owner-supplied Home decor (assets/backgrounds, assets/decor). */
 const PARCHMENT = require('../../assets/backgrounds/bg-parchment.webp');
@@ -76,7 +76,7 @@ export default function Home() {
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         {/* Header on plain parchment: always readable, never over the picture. */}
         <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
-          <AppText style={styles.wordmark} accessibilityRole="header">
+          <AppText style={styles.wordmark} numberOfLines={1} adjustsFontSizeToFit accessibilityRole="header">
             STIMME
           </AppText>
           <View style={styles.headerActions}>
@@ -97,8 +97,8 @@ export default function Home() {
         <View style={styles.hero}>
           <View style={styles.heroImage}>
             <Illustration id="WC-04" style={StyleSheet.absoluteFill} contentPosition={{ left: '62%', top: '45%' }} />
-            <Veil position="top" height={40} />
-            <Veil position="bottom" height={84} />
+            <Veil position="top" height={77} />
+            <Veil position="bottom" height={42} />
           </View>
 
           <View style={styles.greeting}>
@@ -185,7 +185,7 @@ export default function Home() {
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={`${t('home.dayShort', { day: nextLesson.day })}, ${nextLesson.title[language]}`}
-              onPress={openLearn}
+              onPress={() => router.push({ pathname: '/(tabs)/learn', params: { lesson: String(nextLesson.day) } })}
               style={({ pressed }) => [styles.continueCard, pressed && styles.pressed]}
             >
               <Illustration id="CA-01" style={styles.thumb} />
@@ -266,9 +266,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.lg,
   },
   wordmark: {
+    flexShrink: 1,
     fontFamily: fontFamilies.serifBold,
     fontSize: 26,
-    lineHeight: 34,
+    lineHeight: 36,
     letterSpacing: letterSpacings.eyebrow + 1,
     color: colors.primary,
     writingDirection: 'ltr',
@@ -289,13 +290,13 @@ const styles = StyleSheet.create({
   heroImage: { position: 'absolute', top: GREETING_BAND, left: 0, right: 0, bottom: 0 },
   fritz: {
     position: 'absolute',
-    start: spacing.xs,
+    start: -36,
     bottom: CARD_OVERLAP - FRITZ_TUCK,
   },
   greeting: {
     position: 'absolute',
     top: spacing.sm,
-    start: FRITZ_SIZE - spacing.lg,
+    start: 143,
     end: spacing.lg,
     gap: 2,
   },
@@ -304,14 +305,14 @@ const styles = StyleSheet.create({
 
   journey: {
     marginTop: -CARD_OVERLAP,
-    marginHorizontal: spacing.lg,
+    marginHorizontal: 12,
     backgroundColor: colors.primary,
     borderRadius: 22,
     borderWidth: 1,
     borderColor: 'rgba(180, 147, 83, 0.45)',
     paddingHorizontal: spacing.xl,
-    paddingTop: spacing.lg + 2,
-    paddingBottom: spacing.lg + 4,
+    paddingTop: 16,
+    paddingBottom: 16,
     gap: spacing.md,
     ...shadows.card,
   },
@@ -324,7 +325,7 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
     marginBottom: spacing.xs,
   },
-  journeyTitle: { color: colors.onPrimary, fontSize: 22, lineHeight: 28 },
+  journeyTitle: { color: colors.onPrimary, fontSize: 25, lineHeight: 28 },
   onPrimary: { color: colors.onPrimary },
   ivoryMuted: { color: IVORY_72 },
   journeyDayRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
@@ -332,7 +333,7 @@ const styles = StyleSheet.create({
   track: { height: 6, borderRadius: radii.pill, backgroundColor: IVORY_18, overflow: 'hidden' },
   fill: { height: '100%', borderRadius: radii.pill, backgroundColor: colors.accentGold },
 
-  pair: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.lg, marginHorizontal: spacing.lg },
+  pair: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.lg, marginHorizontal: 12 },
   tile: {
     flex: 1,
     backgroundColor: colors.surface,
@@ -355,9 +356,9 @@ const styles = StyleSheet.create({
   },
   tileArt: { width: 20, height: 20 },
   tileLabel: { flex: 1, fontSize: 13, lineHeight: 18 },
-  tileValue: { fontSize: 26, lineHeight: 32 },
+  tileValue: { fontSize: 30, lineHeight: 32 },
 
-  section: { marginTop: spacing.xl, marginHorizontal: spacing.lg, gap: spacing.md },
+  section: { marginTop: spacing.xl, marginHorizontal: 12, gap: spacing.md },
   sectionTitle: { fontSize: 17, lineHeight: 24 },
   continueCard: {
     flexDirection: 'row',

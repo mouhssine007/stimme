@@ -1,3 +1,5 @@
+import { dayPlan } from '@/features/curriculum/framework';
+import { LessonReader } from './LessonReader';
 import X from 'lucide-react-native/icons/x';
 import { useTranslation } from 'react-i18next';
 import { Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -12,10 +14,13 @@ type Props = {
   lesson?: Lesson;
   language: 'en' | 'ar';
   onClose: () => void;
+  sections: string[];
+  version?: string;
+  onSaved: () => void;
 };
 
 /** Checkpoint details: real lesson data for published days, honest status otherwise. */
-export function DaySheet({ day, lesson, language, onClose }: Props) {
+export function DaySheet({ day, lesson, language, onClose, sections, version, onSaved }: Props) {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   if (!day) return null;
@@ -57,6 +62,7 @@ export function DaySheet({ day, lesson, language, onClose }: Props) {
         </View>
 
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent}>
+          {!lesson && <AppText variant="title">{dayPlan[day.day - 1]![language]}</AppText>}
           {lesson ? (
             <>
               <GermanText variant="title">{lesson.title.de}</GermanText>
@@ -78,9 +84,13 @@ export function DaySheet({ day, lesson, language, onClose }: Props) {
               </View>
             </>
           ) : null}
-          <View style={[styles.hint, day.state === 'available' && styles.hintReady]}>
-            <AppText variant="small">{hint}</AppText>
-          </View>
+          {lesson && version && (day.current || day.state === 'completed') ? (
+            <LessonReader lesson={lesson} version={version} language={language} sections={sections}
+              started={day.inProgress} review={day.state === 'completed'} exam={day.kind === 'assessment'}
+              onSaved={onSaved} onClose={onClose} />
+          ) : (
+            <View style={styles.hint}><AppText variant="small">{hint}</AppText></View>
+          )}
         </ScrollView>
       </View>
     </Modal>

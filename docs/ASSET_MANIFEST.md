@@ -125,13 +125,7 @@ Simplified editorial vectors from the owner (SVG source + 480/1080 px PNG export
 
 Lock, check, play, clipboard and calendar marks on Learn are Lucide icons drawn in code, not image assets.
 
-### Genuinely missing for Learn (20 files)
-
-| File | Size | Placement |
-|---|---|---|
-| illustrations/heidelberg/learn-header.webp | 1080×432 | Under the "Learn" title. A different Heidelberg view from the Home hero (e.g. castle panorama). |
-| illustrations/heidelberg/map/map-week-01.webp … map-week-10.webp | 1080×1760 each | Behind each week section. Watercolor countryside matching the week's theme; trees, villages, castles, bridges on the left/right edges; light, low-detail centre; seamless top and bottom; no path, nodes or text. |
-| illustrations/categories/cat-nouns, cat-verbs, cat-family, cat-routines, cat-food, cat-home, cat-transport, cat-health, cat-assessment .webp | 480×480 each | Round art on the week 2–10 cards (shown in an 80 dp circle; keep the subject centred). |
+The current A1 inventory and production requirements are in section 11. Earlier category names and counts above describe the legacy pack.
 
 ## 10. Fritz animated companion (2026-12-12)
 
@@ -154,3 +148,95 @@ Animation is code-only (Reanimated transforms on the delivered watercolor art). 
 All 12 are in R2 bucket `voce-media` under `audio/fritz/`, WAV mono 24 kHz, named by their German text (e.g. `Willkommen zurück!.wav`, `Glückwunsch! Du hast die Woche geschafft..wav`), served from the bucket's public r2.dev URL set as `EXPO_PUBLIC_CONTENT_BASE_URL` in the local `.env`. The id → file mapping is in `src/features/fritz/voiceLines.ts`; the app URL-encodes names and caches each file once as `audio/fritz/<id>.wav`.
 
 Lesson-specific audio keeps the paths declared in each lesson JSON (`AudioSource`) and plays through the same VoiceManager channel. The lines are listed in `src/features/fritz/voiceLines.ts`; change the wording there if the recordings differ.
+
+## 11. A1 course and journey production inventory
+
+This section supersedes the legacy Learn tables. The supplied week and lesson artwork exists as reusable windows in two sheets. The separate production files below are missing. Use the existing art wherever indicated instead of commissioning duplicate paintings. Do not ship the full sheets as screen backgrounds. The renderer selects illustration regions only.
+
+**Art direction** — Use transparent layered watercolor pigments, fine sepia ink, warm ivory highlights, muted forest green shadows and restrained antique gold. Keep silhouettes clear at 48 dp. No lettering, numbers, flags with words, overlays, app controls, labels, grades or official exam branding. Square vignettes have a 7% transparent margin with natural, lightly feathered edges. Scenery is edge-to-edge, has a pale quiet middle for native cards and aligns with the next segment at both edges. Never draw paths, badges, timeline dots or text into the scenery.
+
+### Existing sources
+
+| Exact repository path | Status | Actual pixels | Background | Current bytes / maximum | Contents and usage |
+|---|---|---|---|---|---|
+| `assets/illustrations/course-art.png` | Existing | 841 × 1870 | opaque | 2,606,499 / 2546 KiB | Supplied A1 board. Artwork selects ten watercolor subjects, castle, forest, river and graduation cap for A1CourseOverview and week lessons. |
+| `assets/illustrations/week-art.png` | Existing | 841 × 1870 | opaque | 2,400,270 / 2345 KiB | Supplied weekly board. WeekJourneyScreen selects castle, book, mountains, revision books and trophy. |
+| `assets/illustrations/heidelberg/journey.png` | Existing | 724 × 2172 | opaque | 3,826,647 / 3737 KiB | Continuous Heidelberg river and winding trail painting. Optional course map behind the interactive trail. |
+| `assets/backgrounds/bg-parchment.webp` | Existing | 1080 × 1920 | opaque | 5,354 / 6 KiB | Ivory paper texture. Map base. |
+| `assets/decor/leaves-top.png` | Existing | 1080 × 300 | transparent | 24,327 / 24 KiB | Olive foliage. Map header. |
+| `assets/illustrations/fritz/fritz-welcome.webp` | Existing | 1080 × 1080 | transparent | 285,836 / 280 KiB | Waving fox with green scarf. WeekGuide on the course map. |
+
+### Production queue — 47 exact missing destinations
+
+The filename is the last component of each path. Limits are per file. Week artwork is used by WeekCard and the weekly subject fallback. Lesson icons are used in the day timeline and assessment card. Map panels are optional upgrades to the continuous course map. Category keys are lowercase icon filenames without the prefix and extension. Until separate exports arrive, the app uses the matching subject or the week illustration, and a trophy for assessments.
+
+| Destination | Status | Pixels | Background | Maximum | Component | Subject and production notes |
+|---|---|---|---|---|---|---|
+| `assets/illustrations/weeks/week-01-foundations.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Brandenburg Gate framed by two trees in morning sun, symmetrical sandstone columns. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-02-family.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Three family members walking together under soft foliage, rear view. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-03-daily-life.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Sage green twin-bell alarm clock with brass feet and soft shadow. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-04-food.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Bavarian pretzel, sandwich and a glass of apple juice on linen. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-05-home.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Cream half-timbered house, russet roof, small garden and ivy. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-06-transport.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Red regional train on a curved track with a village platform. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-07-work-leisure.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Open laptop, stacked novels and headphones on a writing table. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-08-health.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Vintage red medical bag with a plain white cross and stethoscope. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-09-shopping-travel.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Wicker shopping basket with apples beside a leather suitcase. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/weeks/week-10-exam.webp` | Missing | 720 × 576 | transparent | 140 KiB | WeekCard / WeekJourneyScreen | Unlettered practice booklet with gold ribbon and small laurel branches. Export from the matching course sheet subject or use that composition at higher resolution. |
+| `assets/illustrations/lesson-icons/icon-greetings.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Two neighbors raising a hand in greeting near a garden arch. |
+| `assets/illustrations/lesson-icons/icon-alphabet.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Wooden alphabet blocks with abstract strokes beside a fountain pen. |
+| `assets/illustrations/lesson-icons/icon-countries.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Small tabletop globe with brass axis, no borders or words. |
+| `assets/illustrations/lesson-icons/icon-numbers.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Abacus with alternating green and ochre beads. |
+| `assets/illustrations/lesson-icons/icon-languages.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Overlapping speech bubbles with small colored brush marks. |
+| `assets/illustrations/lesson-icons/icon-classroom.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Chalkboard, chalk and a worn wooden school desk. |
+| `assets/illustrations/lesson-icons/icon-family.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Three family members walking together under soft foliage, rear view. |
+| `assets/illustrations/lesson-icons/icon-people.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Two friends in conversation with contrasting coats. |
+| `assets/illustrations/lesson-icons/icon-calendar.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Ring-bound desk calendar with blank date squares. |
+| `assets/illustrations/lesson-icons/icon-clock.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Sage green twin-bell alarm clock with brass feet and soft shadow. |
+| `assets/illustrations/lesson-icons/icon-food.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Warm pretzel beside a sliced bread roll. |
+| `assets/illustrations/lesson-icons/icon-drinks.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Glass of juice and ceramic coffee cup with light steam. |
+| `assets/illustrations/lesson-icons/icon-restaurant.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Cafe table with checked napkin, plate and cutlery. |
+| `assets/illustrations/lesson-icons/icon-home.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Cream half-timbered house, russet roof, small garden and ivy. |
+| `assets/illustrations/lesson-icons/icon-furniture.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Upholstered forest-green chair beside a floor lamp. |
+| `assets/illustrations/lesson-icons/icon-transport.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Red regional train on a curved track with a village platform. |
+| `assets/illustrations/lesson-icons/icon-directions.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Forked wooden signpost with empty arrows and compass. |
+| `assets/illustrations/lesson-icons/icon-work.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Open satchel, notebook and pencil. |
+| `assets/illustrations/lesson-icons/icon-hobbies.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Violin and folded sheet music with abstract marks. |
+| `assets/illustrations/lesson-icons/icon-health.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Vintage red medical bag with a plain white cross and stethoscope. |
+| `assets/illustrations/lesson-icons/icon-shopping.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Basket of fruit and small coin purse. |
+| `assets/illustrations/lesson-icons/icon-travel.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Suitcase with brass clasps and a folded map. |
+| `assets/illustrations/lesson-icons/icon-weather.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Sun emerging from pale rain clouds above fir trees. |
+| `assets/illustrations/lesson-icons/icon-grammar.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Three stacked grammar books with bookmark tabs. |
+| `assets/illustrations/lesson-icons/icon-revision.webp` | Missing | 480 × 480 | transparent | 80 KiB | LessonCard | Open reference book with a curved ribbon. |
+| `assets/illustrations/lesson-icons/icon-assessment.webp` | Missing | 480 × 480 | transparent | 80 KiB | AssessmentCard | Gold trophy framed by two restrained laurel sprigs, reuse weekly sheet trophy. |
+| `assets/illustrations/lesson-icons/icon-certificate.webp` | Missing | 480 × 480 | transparent | 80 KiB | A1 milestone | Graduation cap framed by laurel sprigs, reuse milestone artwork without official seals. |
+| `assets/illustrations/heidelberg/map/map-week-01.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Heidelberg castle on a wooded hill at sunrise. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-02.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Two family houses with a garden gate and climbing roses. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-03.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Old clock tower above a morning village market. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-04.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Bakery and cafe terraces by the river. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-05.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Half-timbered homes and gardens in an old quarter. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-06.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Stone bridge beside a riverside rail station. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-07.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | University library and park benches in late afternoon. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-08.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Spa gardens with a distant alpine clinic. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-09.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Market stalls and sailboats by a railway viaduct. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+| `assets/illustrations/heidelberg/map/map-week-10.webp` | Missing | 1080 × 1760 | opaque | 350 KiB | Learn map | Amber university courtyard opening onto a mountain vista. Frame both edges with trees, keep central paper clear and blend the upper and lower washes. |
+
+## 12. Lesson overview module artwork
+
+**Registry (2026-12-13):** `src/assets/moduleIllustrations.ts` holds IDs MOD-01 … MOD-10 in the order of the table below (vocabulary, grammar, pronunciation, listening, reading, speaking, writing, exercises, revision, mastery). `ModuleArt` shows a delivered file first; until then it falls back to the interim window of `module-art.png`. To wire a delivered file, add `source: require('../../assets/illustrations/modules/<file>.webp')` to its entry. No other code change is needed.
+
+Note: the interim fallback is a crop of the supplied reference sheet. It should be replaced by the ten standalone files before release.
+
+The supplied 841 x 1870 opaque reference is stored at `assets/illustrations/module-art.png`. ModuleArt selects only artwork windows. All UI text, progress, controls and duration values are native. No standalone exports are required to preview the UI. These are optional replacement exports for higher resolution. Use the same art direction as section 11.
+
+| Destination | Status | Dimensions | Alpha | Limit | Used by | Description |
+|---|---|---|---|---|---|---|
+| `assets/illustrations/modules/module-vocabulary.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / vocabulary | Open illustrated vocabulary cards with a brass clip and green ribbon, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-grammar.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / grammar | Burgundy grammar book beside a slim fountain pen, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-pronunciation.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / pronunciation | Forest green and brass vintage headphones, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-listening.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / listening | Wooden tube radio with bronze tuning dial, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-reading.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / reading | Open paper book with a simple green bookmark, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-speaking.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / speaking | Brass condenser microphone on a small stand, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-writing.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / writing | Cream notebook with a fountain pen, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-exercises.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / exercises | Wooden checklist with green ticks, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-revision.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / revision | Flashcards against a desk calendar without digits, warm watercolor with fine sepia edges, no letters or UI. |
+| `assets/illustrations/modules/module-mastery.webp` | Missing standalone | 480 x 480 | Transparent | 80 KiB | LessonOverviewScreen / mastery | Golden trophy with two laurel branches, warm watercolor with fine sepia edges, no letters or UI. |

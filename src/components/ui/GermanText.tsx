@@ -14,6 +14,7 @@ export type GermanTextProps = TextProps & {
  */
 export function GermanText({ variant = 'bodyLarge', editorial = false, center, style, ...rest }: GermanTextProps) {
   const base = textStyle(variant, 'latin');
+  if (rest.children === '' || rest.children == null) return null;
   return (
     <View style={{ direction: 'ltr', alignSelf: 'stretch' }}>
       <Text

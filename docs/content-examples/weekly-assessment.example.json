@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-007",
+  "level": "A1",
+  "week": 1,
+  "day": 7,
+  "category": "<category key>",
+  "illustration": "<illustration ref>",
+  "prerequisites": [],
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "<weekly assessment title in German>",
+    "en": "<weekly assessment title in English>",
+    "ar": "<weekly assessment title in Arabic>"
+  },
+  "objectives": {
+    "en": "<objective 1; objective 2 in English>",
+    "ar": "<objective 1; objective 2 in Arabic>"
+  },
+  "schedule": [
+    {
+      "section": "mastery",
+      "minutes": 60
+    }
+  ],
+  "learning": {
+    "mastery": {
+      "instructions": {
+        "en": "<weekly instructions in English>",
+        "ar": "<weekly instructions in Arabic>"
+      },
+      "durationSeconds": 3600,
+      "questions": [
+        {
+          "id": "w-hoeren-1",
+          "type": "listening",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week-01/<file>.mp3",
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option B>"
+            ]
+          ]
+        },
+        {
+          "id": "w-lesen-1",
+          "type": "reading",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "skill": "reading",
+          "de": "<German text excerpt>",
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option C>"
+            ]
+          ]
+        },
+        {
+          "id": "w-sprache-1",
+          "type": "single",
+          "prompt": {
+            "en": "<prompt in English>",
+            "ar": "<prompt in Arabic>"
+          },
+          "explanation": {
+            "en": "<explanation in English>",
+            "ar": "<explanation in Arabic>"
+          },
+          "options": [
+            "<option A>",
+            "<option B>",
+            "<option C>"
+          ],
+          "accepted": [
+            [
+              "<option A>"
+            ]
+          ]
+        }
+      ],
+      "writing": {
+        "id": "example-weekly-writing",
+        "instructions": {
+          "en": "<instructions in English>",
+          "ar": "<instructions in Arabic>"
+        },
+        "objectives": {
+          "en": "<objectives in English>",
+          "ar": "<objectives in Arabic>"
+        },
+        "rubric": [
+          {
+            "en": "<rubric criterion in English>",
+            "ar": "<rubric criterion in Arabic>"
+          }
+        ],
+        "starters": [
+          "<German sentence starter>"
+        ],
+        "hints": [
+          {
+            "de": "<hint word in German>",
+            "en": "<hint word in English>",
+            "ar": "<hint word in Arabic>"
+          }
+        ],
+        "fields": [
+          {
+            "en": "<field label in English>",
+            "ar": "<field label in Arabic>"
+          }
+        ],
+        "model": [
+          {
+            "de": "<model sentence in German>",
+            "en": "<model sentence in English>",
+            "ar": "<model sentence in Arabic>"
+          }
+        ],
+        "correction": {
+          "en": "<correction note in English>",
+          "ar": "<correction note in Arabic>"
+        }
+      },
+      "speaking": {
+        "id": "example-weekly-speaking",
+        "instructions": {
+          "en": "<instructions in English>",
+          "ar": "<instructions in Arabic>"
+        },
+        "objectives": {
+          "en": "<objectives in English>",
+          "ar": "<objectives in Arabic>"
+        },
+        "rubric": [
+          {
+            "en": "<rubric criterion in English>",
+            "ar": "<rubric criterion in Arabic>"
+          }
+        ],
+        "starters": [
+          "<German sentence starter>"
+        ],
+        "hints": [
+          {
+            "de": "<hint word in German>",
+            "en": "<hint word in English>",
+            "ar": "<hint word in Arabic>"
+          }
+        ],
+        "fields": [
+          {
+            "en": "<field label in English>",
+            "ar": "<field label in Arabic>"
+          }
+        ],
+        "model": [
+          {
+            "de": "<model sentence in German>",
+            "en": "<model sentence in English>",
+            "ar": "<model sentence in Arabic>"
+          }
+        ],
+        "correction": {
+          "en": "<correction note in English>",
+          "ar": "<correction note in Arabic>"
+        }
+      },
+      "retry": true,
+      "minimumPercent": 60,
+      "requireHumanReview": false
+    }
+  }
+}

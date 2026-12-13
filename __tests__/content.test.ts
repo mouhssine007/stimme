@@ -24,8 +24,8 @@ describe('Day 1 content contract', () => {
 
   it('assessment component points add up to the maximum score', () => {
     const lesson = LessonSchema.parse(day001);
-    const total = Object.values(lesson.assessment.components).reduce((s, x) => s + x, 0);
-    expect(total).toBe(lesson.assessment.maximumScore);
+    const total = Object.values(lesson.assessment!.components).reduce((s, x) => s + x, 0);
+    expect(total).toBe(lesson.assessment!.maximumScore);
   });
 
   it('rejects a lesson with an out-of-range multiple-choice answer', () => {

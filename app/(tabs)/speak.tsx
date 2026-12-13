@@ -1,6 +1,7 @@
+import { PracticeCard, PracticeHeader } from '@/components/ui/Practice';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
-import { AppText, EditorialHeader, GermanText, PremiumCard, PremiumScreen, SectionHeader } from '@/components/ui';
+import { AppText, GermanText, PremiumScreen } from '@/components/ui';
 import { useCurriculumStore } from '@/stores/curriculumStore';
 import { useLanguageStore } from '@/stores/languageStore';
 import { colors, spacing } from '@/theme';
@@ -12,12 +13,11 @@ export default function Speak() {
   const lesson = Object.values(useCurriculumStore((s) => s.lessons))[0];
 
   return (
-    <PremiumScreen header={<EditorialHeader title={t('speak.title')} subtitle={t('speak.subtitle')} />}>
+    <PremiumScreen>
+      <PracticeHeader title={t('speak.title')} subtitle={t('speak.subtitle')} speak />
       {lesson ? (
         <>
-          <AppText tone="secondary">{lesson.speakingInstructions[language]}</AppText>
-          <SectionHeader title={t('speak.dialogueTitle')} />
-          <PremiumCard>
+          <PracticeCard title={t('speak.dialogueTitle')} caption={lesson.title[language]} scene="meeting">
             {lesson.dialogue.map((line, i) => (
               <View key={i} style={[styles.line, i > 0 && styles.divider]}>
                 <AppText variant="caption" tone="accent">
@@ -29,9 +29,8 @@ export default function Speak() {
                 </AppText>
               </View>
             ))}
-          </PremiumCard>
-          <SectionHeader title={t('speak.sentencesTitle')} />
-          <PremiumCard>
+          </PracticeCard>
+          <PracticeCard title={t('speak.sentencesTitle')} caption={lesson.title[language]} scene="market">
             {lesson.speaking.map((s, i) => (
               <View key={i} style={[styles.line, i > 0 && styles.divider]}>
                 <GermanText variant="body">{s.de}</GermanText>
@@ -40,9 +39,8 @@ export default function Speak() {
                 </AppText>
               </View>
             ))}
-          </PremiumCard>
-          <SectionHeader title={t('speak.promptsTitle')} />
-          <PremiumCard>
+          </PracticeCard>
+          <PracticeCard title={t('speak.promptsTitle')} caption={lesson.title[language]} scene="cafe">
             {lesson.speakingPrompts.map((s, i) => (
               <View key={i} style={[styles.line, i > 0 && styles.divider]}>
                 <GermanText variant="body">{s.de}</GermanText>
@@ -51,7 +49,8 @@ export default function Speak() {
                 </AppText>
               </View>
             ))}
-          </PremiumCard>
+          </PracticeCard>
+          <AppText tone="secondary">{lesson.speakingInstructions[language]}</AppText>
         </>
       ) : null}
     </PremiumScreen>

@@ -49,6 +49,7 @@ const BLINK_ID: Partial<Record<FritzState, IllustrationId>> = { welcome: 'FR-01B
 type Props = {
   /** Pose when nothing is happening (e.g. studying on Home). */
   restPose: FritzState;
+  bounce?: boolean;
   size: number;
   style?: ViewStyle;
   /** Follow FritzController reactions (default true). */
@@ -64,7 +65,7 @@ const t = (v: number, ms: number) => withTiming(v, { duration: ms, easing: ease 
  * learning events. Reduced motion, or the companion switched off, keeps him
  * still; pose changes still show.
  */
-export function AnimatedFritz({ restPose, size, style, reactive = true }: Props) {
+export function AnimatedFritz({ restPose, size, style, reactive = true, bounce = false }: Props) {
   const reduced = useReducedMotion();
   const enabled = usePreferencesStore((s) => s.prefs.companionEnabled);
   const reaction = useFritzController((s) => s.current);
@@ -89,6 +90,19 @@ export function AnimatedFritz({ restPose, size, style, reactive = true }: Props)
     const id = setTimeout(() => setEndedSeq(reaction.seq), Math.max(0, reaction.until - Date.now()));
     return () => clearTimeout(id);
   }, [reaction]);
+
+  const hop = useSharedValue(0);
+  useEffect(() => {
+    if (!bounce || still) {
+      hop.value = 0;
+      return;
+    }
+    hop.value = withRepeat(withSequence(
+      t(-0.18, 170), t(1, 270), t(0, 270), t(0.38, 160), t(0, 180),
+      withDelay(3200, t(0, 1)),
+    ), -1);
+    return () => cancelAnimation(hop);
+  }, [bounce, still, hop]);
 
   // Idle breathing.
   useEffect(() => {
@@ -125,8 +139,8 @@ export function AnimatedFritz({ restPose, size, style, reactive = true }: Props)
 
   const body = useAnimatedStyle(() => ({
     transform: [
-      { translateY: ty.value },
-      { rotate: `${rot.value}deg` },
+      { translateY: ty.value - 9 * hop.value },
+      { rotate: `${rot.value - 7 * hop.value}deg` },
       { scale: scale.value * breath.value },
     ],
   }));

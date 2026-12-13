@@ -21,6 +21,8 @@ export type AppTextProps = TextProps & { variant?: TextVariant; tone?: Tone; cen
  */
 export function AppText({ variant = 'body', tone = 'primary', center, style, ...rest }: AppTextProps) {
   const isArabic = useLanguageStore((s) => s.language === 'ar');
+  // Optional content fields may be empty; render nothing instead of a blank line.
+  if (rest.children === '' || rest.children == null) return null;
   return (
     <Text
       maxFontSizeMultiplier={1.6}

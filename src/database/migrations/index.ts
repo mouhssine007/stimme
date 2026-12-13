@@ -111,6 +111,9 @@ CREATE TABLE IF NOT EXISTS sync_queue (
 );
 `,
   },
+  { version: 2, name: 'learning_records', sql: `
+CREATE TABLE IF NOT EXISTS learning_records (id TEXT PRIMARY KEY NOT NULL, payload TEXT NOT NULL, updated_at INTEGER NOT NULL);
+` },
 ];
 
 export const LATEST_SCHEMA_VERSION = migrations[migrations.length - 1]?.version ?? 0;

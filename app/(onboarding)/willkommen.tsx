@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AppText, GermanText, IllustratedHero, LanguageSelector, SectionHeader, TextField } from '@/components/ui';
+import { AppText, GermanText, LanguageSelector, SectionHeader, TextField } from '@/components/ui';
 import { OnboardingFrame } from '@/features/onboarding/OnboardingFrame';
 import { usePreferencesStore } from '@/stores/preferencesStore';
 
@@ -21,9 +21,8 @@ export default function Willkommen() {
 
   return (
     <OnboardingFrame step={1} ctaLabel={t('actions.continue')} onCta={() => void next()}>
-      <IllustratedHero eyebrow={t('onboarding.willkommen.eyebrow')} title={t('app.name')} caption={t('app.tagline')} />
-      <GermanText variant="headline">Willkommen!</GermanText>
-      <AppText tone="secondary">{t('onboarding.willkommen.body')}</AppText>
+      <GermanText center variant="display">Willkommen bei STIMME</GermanText>
+      <AppText center>{t('onboarding.willkommen.body')}</AppText>
       <SectionHeader title={t('onboarding.willkommen.languageTitle')} />
       <LanguageSelector />
       <TextField

@@ -26,11 +26,12 @@ export type JourneyWeek = { week: number; from: number; to: number; days: Journe
 
 /** Real states from the manifest and local progress only; nothing is invented. */
 export function buildJourney(
-  lessons: readonly ManifestLesson[],
+  lessons: readonly (Pick<ManifestLesson, 'id' | 'day' | 'kind'> & Partial<Pick<ManifestLesson, 'status' | 'prerequisites'>>)[],
   completedIds: ReadonlySet<string>,
   inProgressIds: ReadonlySet<string> = new Set(),
 ): JourneyWeek[] {
-  const byDay = new Map(lessons.map((l) => [l.day, l]));
+  // Drafts are never playable: they render exactly like an unpublished day.
+  const byDay = new Map(lessons.filter((l) => (l.status ?? 'published') === 'published').map((l) => [l.day, l]));
   const days: JourneyDay[] = [];
   let allEarlierCompleted = true;
   let currentFound = false;
@@ -41,7 +42,10 @@ export function buildJourney(
     let state: DayState;
     if (!entry) state = 'unpublished';
     else if (completedIds.has(entry.id)) state = 'completed';
-    else state = allEarlierCompleted ? 'available' : 'locked';
+    else {
+      const prerequisitesMet = (entry.prerequisites ?? []).every((id) => completedIds.has(id));
+      state = allEarlierCompleted && prerequisitesMet ? 'available' : 'locked';
+    }
 
     const current = state === 'available' && !currentFound;
     if (current) currentFound = true;

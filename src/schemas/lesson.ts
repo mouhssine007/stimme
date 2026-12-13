@@ -4,6 +4,7 @@
  * that file as it is; it does not invent fields. Gaps are documented in
  * docs/CONTENT_SCHEMA.md.
  */
+import { learningSchema } from './learning';
 import { z } from 'zod';
 
 const nonEmpty = z.string().trim().min(1);
@@ -22,7 +23,21 @@ export const ScheduleSection = z.enum([
   'listeningSpeaking',
   'exercises',
   'recall',
+  // v1.1: modules may also be scheduled one by one (learning-first lessons).
+  'listening',
+  'speaking',
+  'writing',
+  'mastery',
 ]);
+
+/**
+ * v1.1 compatibility: every v1.0.0 (Day 1) block is still accepted exactly as
+ * before, but a learning-first lesson may omit it and supply `learning`
+ * instead. An omitted block becomes an empty value that the renderers treat
+ * as "no content" (it is never shown as filler).
+ */
+const none = { en: '', ar: '' };
+const legacy = <T extends z.ZodType>(schema: T, empty: z.output<T>) => schema.default(empty as never);
 
 const TtsAudio = z.object({ type: z.literal('tts'), locale: nonEmpty, text: nonEmpty });
 const FileAudio = z.object({ type: z.literal('file'), url: nonEmpty, durationSeconds: z.number().positive().optional() });
@@ -36,6 +51,12 @@ export const LessonSchema = z.object({
   level: z.literal('A1'),
   week: z.number().int().min(1).max(10),
   day: z.number().int().min(1).max(70),
+  category: nonEmpty.optional(),
+  /** Topic illustration reference (bundled registry key or https URL). */
+  illustration: nonEmpty.optional(),
+  /** Lesson ids that must be completed first (in addition to the day order). */
+  prerequisites: z.array(z.string().regex(/^a1-day-\d{3}$/)).default([]),
+  learning: learningSchema.optional(),
   durationMinutes: z.number().int().positive(),
   targetLanguage: z.literal('de'),
   supportLanguages: z.array(z.enum(['en', 'ar'])).min(1),
@@ -43,53 +64,53 @@ export const LessonSchema = z.object({
   schedule: z.array(z.object({ section: ScheduleSection, minutes: z.number().int().positive() })).min(1),
   objectives: LocalizedText,
 
-  orientation: z.object({
+  orientation: legacy(z.object({
     explanation: LocalizedText,
     falseFriends: z.array(TrilingualText),
     cognates: z.array(TrilingualText),
-  }),
+  }), { explanation: none, falseFriends: [], cognates: [] }),
 
-  alphabet: z.array(nonEmpty),
-  alphabetNames: z.record(z.string(), z.string()),
-  alphabetExplanation: LocalizedText,
-  pronunciation: z.array(
+  alphabet: legacy(z.array(nonEmpty), []),
+  alphabetNames: legacy(z.record(z.string(), z.string()), {}),
+  alphabetExplanation: legacy(LocalizedText, none),
+  pronunciation: legacy(z.array(
     z.object({
       pattern: nonEmpty,
       explanation: LocalizedText,
       example: nonEmpty,
       examples: z.array(nonEmpty).min(1),
     }),
-  ),
-  pronunciationNotes: LocalizedText,
+  ), []),
+  pronunciationNotes: legacy(LocalizedText, none),
 
-  vocabulary: z.array(TrilingualText).min(1),
-  vocabularyExplanation: LocalizedText,
-  nouns: z.array(
+  vocabulary: legacy(z.array(TrilingualText).min(1), []),
+  vocabularyExplanation: legacy(LocalizedText, none),
+  nouns: legacy(z.array(
     z.object({
       article: z.enum(['der', 'die', 'das']),
       singular: nonEmpty,
       plural: nonEmpty,
       meaning: LocalizedText,
     }),
-  ),
+  ), []),
 
-  grammar: z.object({
+  grammar: legacy(z.object({
     explanation: LocalizedText,
     sein: z.record(z.string(), nonEmpty),
     register: LocalizedText,
     examples: z.array(TrilingualText),
     pronouns: z.array(TrilingualText),
     patternNote: LocalizedText,
-  }),
+  }), { explanation: none, sein: {}, register: none, examples: [], pronouns: [], patternNote: none }),
 
-  dialogue: z.array(TrilingualText.extend({ speaker: nonEmpty })).min(1),
-  reading: z.object({
+  dialogue: legacy(z.array(TrilingualText.extend({ speaker: nonEmpty })).min(1), []),
+  reading: legacy(z.object({
     title: TrilingualText,
     instructions: LocalizedText,
     questions: z.array(OpenQuestion),
-  }),
+  }), { title: { de: '', ...none }, instructions: none, questions: [] }),
 
-  listening: z.array(
+  listening: legacy(z.array(
     z.object({
       id: nonEmpty,
       transcript: TrilingualText,
@@ -97,14 +118,14 @@ export const LessonSchema = z.object({
       questions: z.array(OpenQuestion).min(1),
       audio: AudioSource,
     }),
-  ),
-  listeningInstructions: LocalizedText,
+  ), []),
+  listeningInstructions: legacy(LocalizedText, none),
 
-  speaking: z.array(TrilingualText),
-  speakingInstructions: LocalizedText,
-  speakingPrompts: z.array(TrilingualText),
+  speaking: legacy(z.array(TrilingualText), []),
+  speakingInstructions: legacy(LocalizedText, none),
+  speakingPrompts: legacy(z.array(TrilingualText), []),
 
-  exercises: z.object({
+  exercises: legacy(z.object({
     instructions: z.object({
       sentenceOrder: LocalizedText,
       translation: LocalizedText,
@@ -127,11 +148,14 @@ export const LessonSchema = z.object({
     ),
     writing: LocalizedText,
     writingModel: z.array(TrilingualText),
+  }), {
+    instructions: { sentenceOrder: none, translation: none, correction: none, multipleChoice: none },
+    sentenceOrder: [], translation: [], correction: [], multipleChoice: [], writing: none, writingModel: [],
   }),
 
-  flashcards: z.array(TrilingualText),
-  recallInstructions: LocalizedText,
-  reviewOffsetsDays: z.array(z.number().int().positive()).min(1),
+  flashcards: legacy(z.array(TrilingualText), []),
+  recallInstructions: legacy(LocalizedText, none),
+  reviewOffsetsDays: z.array(z.number().int().positive()).min(1).default([1, 3, 7, 14, 30]),
 
   assessment: z.object({
     maximumScore: z.number().int().positive(),
@@ -140,7 +164,7 @@ export const LessonSchema = z.object({
       z.object({ min: z.number().int(), max: z.number().int(), label: LocalizedText }),
     ),
     officialGoetheScore: z.literal(false),
-  }),
+  }).optional(),
 
   audioStatus: z.string().optional(),
   integrationStatus: z.string().optional(),

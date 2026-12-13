@@ -34,7 +34,8 @@
       [
         "expo-localization",
         {
-          "supportsRTL": true
+          "supportsRTL": true,
+          "supportedLocales": ["en", "ar"]
         }
       ],
       "expo-font",

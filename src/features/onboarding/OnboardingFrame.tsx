@@ -1,3 +1,4 @@
+import { Watercolor } from '@/components/ui/Watercolor';
 import ArrowLeft from 'lucide-react-native/icons/arrow-left';
 import { useRouter } from 'expo-router';
 import type { ReactNode } from 'react';
@@ -27,6 +28,9 @@ export function OnboardingFrame({ step, children, ctaLabel, onCta, ctaDisabled }
         )}
         <StepDots total={3} current={step} label={t('onboarding.step', { current: step, total: 3 })} />
         <View style={styles.spacer} />
+      </View>
+      <View style={{ marginHorizontal: -spacing.lg, height: step === 1 ? 357 : step === 2 ? 295 : 110, overflow: 'hidden' }}>
+        <Watercolor scene={step === 1 ? 'welcome' : step === 2 ? 'journey' : 'hills'} />
       </View>
       {children}
       <PrimaryButton label={ctaLabel} onPress={onCta} disabled={ctaDisabled} />

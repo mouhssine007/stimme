@@ -2,6 +2,8 @@ import { buildJourney } from '@/features/curriculum/journey';
 import type { ManifestLesson } from '@/schemas/manifest';
 
 const lesson = (day: number, kind: 'lesson' | 'assessment' = 'lesson'): ManifestLesson => ({
+  status: 'published',
+  prerequisites: [],
   id: `a1-day-${String(day).padStart(3, '0')}`,
   day,
   week: Math.ceil(day / 7),

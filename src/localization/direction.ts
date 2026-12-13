@@ -26,7 +26,7 @@ export function readPersistedLanguage(): InterfaceLanguage {
 /** Make the native layout direction match the language. Returns true if a reload is needed. */
 export function applyLayoutDirection(language: InterfaceLanguage): boolean {
   const wantRTL = isRTL(language);
-  I18nManager.allowRTL(true);
+  I18nManager.allowRTL(wantRTL);
   I18nManager.swapLeftAndRightInRTL(true);
   if (I18nManager.isRTL !== wantRTL) {
     I18nManager.forceRTL(wantRTL);
