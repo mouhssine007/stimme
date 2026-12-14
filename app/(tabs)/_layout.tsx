@@ -19,7 +19,7 @@ const TABS: { name: string; icon: LucideIcon }[] = [
   { name: 'learn', icon: MapIcon },
   { name: 'speak', icon: Mic },
   { name: 'listen', icon: Headphones },
-  { name: 'library', icon: LibraryBig },
+  { name: 'stories', icon: LibraryBig },
   { name: 'profile', icon: CircleUserRound },
 ];
 
@@ -67,6 +67,9 @@ export default function TabsLayout() {
           <Tabs.Screen
             key={name}
             name={name}
+            listeners={name==='learn'?({navigation,route})=>({
+              tabPress:()=>{ if (route.params && 'lesson' in route.params && route.params.lesson) navigation.setParams({lesson:'',fromWeek:''}); },
+            }):undefined}
             options={{
               title: t(`tabs.${name}`),
               tabBarIcon: ({ focused }) => <TabIcon icon={icon} focused={focused} />,

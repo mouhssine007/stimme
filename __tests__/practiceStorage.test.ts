@@ -3,7 +3,9 @@ import { migrations } from '@/database/migrations';
 import { saveSection, readAnswers, rateCard } from '@/repositories/practiceRepository';
 import { loadLearnerStats } from '@/repositories/statsRepository';
 import { LessonSchema } from '@/schemas/lesson';
-import { bundledLessons } from '@/services/content/bundled';
+import { bundledLessons, bundledManifest } from '@/services/content/bundled';
+import { createContentRepository } from '@/services/content/contentRepository';
+import { CurriculumManifestSchema } from '@/schemas/manifest';
 
 const lesson = LessonSchema.parse(bundledLessons['a1-day-001']);
 const sqlite = process.getBuiltinModule('node:sqlite');
@@ -30,6 +32,19 @@ sqliteTest('real in-memory SQLite resumes, schedules reviews, and protects compl
     const stats = await loadLearnerStats(db);
     expect(stats.sections?.[lesson.id]).toEqual([ids[0]]);
     expect(stats.completedLessons).toBe(0);
+    const manifest = CurriculumManifestSchema.parse(bundledManifest);
+    const slot = manifest.lessons[0]!;
+    slot.contentVersion = 'updated';
+    slot.bundled = false;
+    const repo = createContentRepository(db, {
+      contentBaseUrl: 'https://example.invalid', manifestUrl: 'https://example.invalid/latest.json',
+      fetchImpl: async url => new Response(JSON.stringify(String(url).endsWith('latest.json')
+        ? manifest : bundledLessons[lesson.id])),
+    });
+    expect((await repo.refreshManifest()).ok).toBe(true);
+    expect((await loadLearnerStats(db)).sections?.[lesson.id]).toEqual([ids[0]]);
+    const offline = createContentRepository(db);
+    expect(await offline.getLesson(lesson.id)).toMatchObject({ ok:true, source:'cache' });
     const answers = Object.fromEntries(lesson.exercises.multipleChoice.map(q => [q.id, q.correctIndex]));
     await saveSection(db, lesson, '1', ids, -1, answers, started);
     await saveSection(db, lesson, '1', [], 0, {}, started);

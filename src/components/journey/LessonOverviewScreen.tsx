@@ -55,14 +55,14 @@ export function LessonOverviewScreen(props: Props) {
   const [saving, setSaving] = useState(false);
   const [startedAt] = useState(Date.now);
   const order = modules(lesson).filter(m => moduleAvailable(lesson, m.section));
-  const following = section ? order[order.findIndex(m => m.section === section) + 1]?.section : undefined;
+  const following = order.find(m => !done.includes(m.section))?.section;
   async function completeSection(quiet = false) {
     if (!section || saving || (quiet && done.includes(section))) return;
     setSaving(true);
     try {
       const ids = completeModule(lesson, stored, section);
-      const next = nextPart(lesson, ids);
-      await saveSection(db, lesson, version, ids, next, await readAnswers(db, lesson, version), startedAt);
+      const next = lesson.learning ? order.findIndex(m => !ids.includes(m.section)) : nextPart(lesson, ids);
+      await saveSection(db, lesson, version, ids, next, await readAnswers(db, lesson, version), startedAt, lesson.learning ? order[next]?.section ?? null : undefined);
       setStored(ids);
       onSaved();
       fail(false);
@@ -95,7 +95,7 @@ export function LessonOverviewScreen(props: Props) {
   }
   // Modules open in place (not as a modal) so the six-tab bar stays visible, as in the reference.
   if (section) return <>
-      <ModuleFrame section={section} language={language} back={label} onBack={close}>
+      <ModuleFrame key={section} section={section} language={language} back={ui.backToLesson} onBack={close}>
         {finished ? <CompletionCard kind={finished} language={language} subtitle={ui[section]} lines={[
           { label: ui.modulesDone, value: `${order.filter(m => done.includes(m.section)).length} / ${order.length}` },
         ]}>
@@ -104,9 +104,11 @@ export function LessonOverviewScreen(props: Props) {
           <SecondaryButton label={ui.backToLesson} onPress={close} />
         </CompletionCard> : moduleAvailable(lesson, section) ? <>
           <ModuleBody lesson={lesson} language={language} section={section}
-            onResult={review ? undefined : () => void completeSection(true)} />
+            onResult={review ? undefined : (passed) => { if (passed) void completeSection(true); }} />
           {error && <AppText>{t('learn.saveError')}</AppText>}
-          {!review && !done.includes(section) && section !== 'mastery' &&
+          {section === 'orientation' && !orientation && !!order.length &&
+            <PrimaryButton label={ui.nextSection} onPress={() => open(following ?? order[0]!.section)} />}
+          {!review && order.some(m => m.section === section) && !done.includes(section) && section !== 'mastery' &&
             <PrimaryButton label={ui.completeSection} loading={saving} onPress={() => void completeSection()} />}
           {!review && done.includes(section) && <AppText center variant="label" style={s.doneText}>✓ {ui.completed}</AppText>}
         </> : <AppText>{ui.emptyModule}</AppText>}
@@ -182,7 +184,12 @@ export function LessonOverviewScreen(props: Props) {
           <ProgressBar value={fraction} accessibilityLabel={ui.progress} />
         </View>
         <View style={s.flex}>
-          <LessonReader key={readerKey} {...props} onClose={() => closeReader(k => k + 1)} />
+          {lesson.learning ? <PrimaryButton disabled={!order.length}
+            label={ui[review ? 'review' : props.exam ? 'startExam' : props.started || fraction ? 'continue' : 'start']}
+            onPress={() => {
+              const first = review ? order[0]?.section : following ?? order[0]?.section;
+              if (first) open(first);
+            }} /> : <LessonReader key={readerKey} {...props} onClose={() => closeReader(k => k + 1)} />}
         </View>
       </View>
     </ScrollView>

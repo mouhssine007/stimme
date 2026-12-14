@@ -1,38 +1,20 @@
-import { StyleSheet, Text, View } from 'react-native';
-import { FEATURES } from '@/config/features';
-import { colors, radii, spacing } from '@/theme';
+import type { ReactElement } from 'react';
+import { View } from 'react-native';
+import { AppText } from '@/components/ui';
+import { useTranslation } from 'react-i18next';
 
-type Placement = 'home';
+type Placement = 'home' | 'home-native' | 'home-bottom';
 
-/**
- * Adaptive banner placement (docs/ADMOB_PLACEMENTS.md). The AdMob SDK and
- * UMP consent arrive in Phase 6 behind FEATURES.bannerAds. Until then this
- * renders nothing in release builds; dev builds outline the reserved slot so
- * the placement can be reviewed. The container collapses on no-fill.
- */
-export function AdBannerSlot({ placement }: { placement: Placement }) {
-  if (FEATURES.bannerAds) {
-    // Phase 6: render the adaptive banner for this placement here.
-    return null;
-  }
-  if (!__DEV__) return null;
+/** Only mount a filled creative. Consent, loading and density policy belong to the future ad provider. */
+export function AdBannerSlot({ creative }: { placement: Placement; creative?: ReactElement }) {
+  const { t } = useTranslation();
+  if (!creative) return null;
   return (
-    <View style={styles.devSlot} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-      <Text style={styles.devText}>Ad · adaptive banner · {placement} (Phase 6)</Text>
+    <View style={{ marginVertical: 24, marginHorizontal: 16, gap: 6 }}>
+      <AppText variant="caption" tone="secondary">
+        {t('home.advertisement')}
+      </AppText>
+      {creative}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  devSlot: {
-    height: 56,
-    marginHorizontal: spacing.lg,
-    borderRadius: radii.sm,
-    borderWidth: 1,
-    borderStyle: 'dashed',
-    borderColor: colors.border,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  devText: { fontSize: 10, color: colors.textSecondary },
-});

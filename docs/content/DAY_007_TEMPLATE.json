@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-007",
+  "day": 7,
+  "week": 1,
+  "level": "A1",
+  "prerequisites": [
+    "a1-day-006"
+  ],
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "durationMinutes": 1,
+  "schedule": [
+    {
+      "section": "mastery",
+      "minutes": 1
+    }
+  ],
+  "title": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR",
+    "de": "PLACEHOLDER_DE"
+  },
+  "objectives": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "learning": {
+    "mastery": {
+      "instructions": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "durationSeconds": 60,
+      "questions": [
+        {
+          "id": "PLACEHOLDER_TEST_READ",
+          "type": "reading",
+          "prompt": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "instructions": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "de": "PLACEHOLDER_DE",
+          "accepted": [
+            [
+              "PLACEHOLDER_A"
+            ]
+          ],
+          "caseSensitive": true,
+          "ignorePunctuation": true,
+          "explanation": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "PLACEHOLDER_TEST_LISTEN",
+          "type": "listening",
+          "prompt": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "instructions": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "de": "PLACEHOLDER_DE",
+          "accepted": [
+            [
+              "PLACEHOLDER_A"
+            ]
+          ],
+          "caseSensitive": true,
+          "ignorePunctuation": true,
+          "explanation": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "skill": "listening",
+          "audio": "PLACEHOLDER_AUDIO"
+        }
+      ],
+      "writing": {
+        "id": "PLACEHOLDER_TEST_WRITE",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "objectives": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "rubric": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "model": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "starters": [
+          "PLACEHOLDER_DE"
+        ],
+        "fields": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "hints": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "correction": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      },
+      "speaking": {
+        "id": "PLACEHOLDER_TEST_SPEAK",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "objectives": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "rubric": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "model": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "starters": [
+          "PLACEHOLDER_DE"
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE",
+        "lines": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "speaker": "PLACEHOLDER_SPEAKER",
+            "audio": "PLACEHOLDER_AUDIO"
+          }
+        ]
+      },
+      "retry": true,
+      "minimumPercent": 1,
+      "requireHumanReview": false
+    }
+  }
+}

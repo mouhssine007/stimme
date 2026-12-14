@@ -1,0 +1,502 @@
+[
+  {
+    "id": "sentence-001",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "cheerful",
+    "de": "Guten Morgen, Lukas!",
+    "en": "Good morning, Lukas!",
+    "ar": "صباح الخير يا لوكاس!"
+  },
+  {
+    "id": "sentence-002",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "friendly",
+    "de": "Guten Morgen, Anna!",
+    "en": "Good morning, Anna!",
+    "ar": "صباح الخير يا آنا!"
+  },
+  {
+    "id": "sentence-003",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "friendly",
+    "de": "Wie geht es dir heute?",
+    "en": "How are you today?",
+    "ar": "كيف حالك اليوم؟"
+  },
+  {
+    "id": "sentence-004",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "relaxed",
+    "de": "Danke, gut.",
+    "en": "Fine, thanks.",
+    "ar": "بخير، شكراً."
+  },
+  {
+    "id": "sentence-005",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "relaxed",
+    "de": "Aber ich bin noch ein bisschen müde.",
+    "en": "But I am still a little tired.",
+    "ar": "لكنني ما زلت متعبة قليلاً."
+  },
+  {
+    "id": "sentence-006",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "mildly annoyed",
+    "de": "Oh nein, es regnet schon wieder!",
+    "en": "Oh no, it is raining again!",
+    "ar": "يا للأسف، إنها تمطر مجدداً!"
+  },
+  {
+    "id": "sentence-007",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "reassuring",
+    "de": "Ja, und es ist kalt.",
+    "en": "Yes, and it is cold.",
+    "ar": "نعم، والجو بارد."
+  },
+  {
+    "id": "sentence-008",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "reassuring",
+    "de": "Heute sind es nur acht Grad.",
+    "en": "Today it is only eight degrees.",
+    "ar": "درجة الحرارة اليوم ثماني درجات فقط."
+  },
+  {
+    "id": "sentence-009",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "curious",
+    "de": "Hast du einen Regenschirm?",
+    "en": "Do you have an umbrella?",
+    "ar": "هل لديك مظلة؟"
+  },
+  {
+    "id": "sentence-010",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "friendly",
+    "de": "Ja, hier in meiner Tasche.",
+    "en": "Yes, here in my bag.",
+    "ar": "نعم، هنا في حقيبتي."
+  },
+  {
+    "id": "sentence-011",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "friendly",
+    "de": "Komm, wir gehen ins Café.",
+    "en": "Come on, let's go to the café.",
+    "ar": "هيا بنا إلى المقهى."
+  },
+  {
+    "id": "sentence-012",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "pleased",
+    "de": "Gute Idee!",
+    "en": "Good idea!",
+    "ar": "فكرة جيدة!"
+  },
+  {
+    "id": "sentence-013",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "pleased",
+    "de": "Ich habe Hunger und brauche einen Kaffee.",
+    "en": "I am hungry and need a coffee.",
+    "ar": "أنا جائع وأحتاج إلى قهوة."
+  },
+  {
+    "id": "sentence-014",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Das Café hier ist klein, aber sehr schön.",
+    "en": "This café is small but very nice.",
+    "ar": "هذا المقهى صغير لكنه جميل جداً."
+  },
+  {
+    "id": "sentence-015",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Da ist ein Tisch frei.",
+    "en": "There is a free table over there.",
+    "ar": "هناك طاولة شاغرة."
+  },
+  {
+    "id": "sentence-016",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "curious",
+    "de": "Was möchtest du zum Frühstück?",
+    "en": "What would you like for breakfast?",
+    "ar": "ماذا تريدين على الفطور؟"
+  },
+  {
+    "id": "sentence-017",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Ein Brötchen mit Käse und einen Tee, bitte.",
+    "en": "A bread roll with cheese and a tea, please.",
+    "ar": "خبزة صغيرة مع الجبن وكوب شاي، من فضلك."
+  },
+  {
+    "id": "sentence-018",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Und du?",
+    "en": "And you?",
+    "ar": "وأنت؟"
+  },
+  {
+    "id": "sentence-019",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Ich nehme einen Kaffee und ein Stück Kuchen.",
+    "en": "I'll have a coffee and a piece of cake.",
+    "ar": "سآخذ قهوة وقطعة كعك."
+  },
+  {
+    "id": "sentence-020",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "curious",
+    "de": "Moment, wie viel kostet der Kaffee hier?",
+    "en": "Wait, how much does the coffee cost here?",
+    "ar": "لحظة، كم ثمن القهوة هنا؟"
+  },
+  {
+    "id": "sentence-021",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "surprised",
+    "de": "Vier Euro!",
+    "en": "Four euros!",
+    "ar": "أربعة يوروهات!"
+  },
+  {
+    "id": "sentence-022",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "surprised",
+    "de": "Das ist aber teuer!",
+    "en": "That really is expensive!",
+    "ar": "هذا غالٍ حقاً!"
+  },
+  {
+    "id": "sentence-023",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "amused, light natural chuckle before speech",
+    "de": "Dann trink deinen Kaffee ganz langsam!",
+    "en": "Then drink your coffee very slowly!",
+    "ar": "إذن اشرب قهوتك ببطء شديد!"
+  },
+  {
+    "id": "sentence-024",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "amused",
+    "de": "Ja, gute Idee.",
+    "en": "Yes, good idea.",
+    "ar": "نعم، فكرة جيدة."
+  },
+  {
+    "id": "sentence-025",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "amused",
+    "de": "Der Kuchen kostet drei Euro fünfzig.",
+    "en": "The cake costs three euros fifty.",
+    "ar": "ثمن الكعك ثلاثة يوروهات وخمسون سنتاً."
+  },
+  {
+    "id": "sentence-026",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Mein Tee kostet zwei Euro, und das Brötchen kostet drei Euro.",
+    "en": "My tea costs two euros, and the roll costs three euros.",
+    "ar": "ثمن الشاي يوروان، وثمن الخبزة ثلاثة يوروهات."
+  },
+  {
+    "id": "sentence-027",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "thinking",
+    "de": "Also, zusammen sind das zwölf Euro fünfzig.",
+    "en": "So that is twelve euros fifty altogether.",
+    "ar": "إذن المجموع اثنا عشر يورو وخمسون سنتاً."
+  },
+  {
+    "id": "sentence-028",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "warm",
+    "de": "Keine Sorge, ich bezahle heute.",
+    "en": "Don't worry, I'll pay today.",
+    "ar": "لا تقلق، سأدفع اليوم."
+  },
+  {
+    "id": "sentence-029",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "grateful",
+    "de": "Wirklich?",
+    "en": "Really?",
+    "ar": "حقاً؟"
+  },
+  {
+    "id": "sentence-030",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "grateful",
+    "de": "Vielen Dank!",
+    "en": "Thank you very much!",
+    "ar": "شكراً جزيلاً!"
+  },
+  {
+    "id": "sentence-031",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "grateful",
+    "de": "Nächstes Mal bezahle ich.",
+    "en": "Next time I'll pay.",
+    "ar": "في المرة القادمة سأدفع أنا."
+  },
+  {
+    "id": "sentence-032",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "curious",
+    "de": "Was machst du nach dem Frühstück?",
+    "en": "What are you doing after breakfast?",
+    "ar": "ماذا ستفعل بعد الفطور؟"
+  },
+  {
+    "id": "sentence-033",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Ich gehe zum Supermarkt.",
+    "en": "I'm going to the supermarket.",
+    "ar": "سأذهب إلى السوبرماركت."
+  },
+  {
+    "id": "sentence-034",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Ich brauche Milch, Brot und Äpfel.",
+    "en": "I need milk, bread and apples.",
+    "ar": "أحتاج إلى الحليب والخبز والتفاح."
+  },
+  {
+    "id": "sentence-035",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Ich brauche auch Milch.",
+    "en": "I need milk too.",
+    "ar": "أحتاج إلى الحليب أيضاً."
+  },
+  {
+    "id": "sentence-036",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "neutral",
+    "de": "Gehen wir zusammen?",
+    "en": "Shall we go together?",
+    "ar": "هل نذهب معاً؟"
+  },
+  {
+    "id": "sentence-037",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "friendly",
+    "de": "Gerne!",
+    "en": "Gladly!",
+    "ar": "بكل سرور!"
+  },
+  {
+    "id": "sentence-038",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "friendly",
+    "de": "Der Supermarkt ist gleich neben dem Café.",
+    "en": "The supermarket is right next to the café.",
+    "ar": "السوبرماركت بجوار المقهى مباشرة."
+  },
+  {
+    "id": "sentence-039",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "curious",
+    "de": "Kaufst du rote oder grüne Äpfel?",
+    "en": "Are you buying red or green apples?",
+    "ar": "هل ستشتري تفاحاً أحمر أم أخضر؟"
+  },
+  {
+    "id": "sentence-040",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Rote Äpfel.",
+    "en": "Red apples.",
+    "ar": "تفاحاً أحمر."
+  },
+  {
+    "id": "sentence-041",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Ich mag sie sehr.",
+    "en": "I like them very much.",
+    "ar": "أحبه كثيراً."
+  },
+  {
+    "id": "sentence-042",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "neutral",
+    "de": "Ein Kilo reicht.",
+    "en": "One kilo is enough.",
+    "ar": "كيلوغرام واحد يكفي."
+  },
+  {
+    "id": "sentence-043",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "pleased",
+    "de": "Schau mal, es regnet nicht mehr!",
+    "en": "Look, it is not raining anymore!",
+    "ar": "انظر، لم تعد تمطر!"
+  },
+  {
+    "id": "sentence-044",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "cheerful",
+    "de": "Super!",
+    "en": "Great!",
+    "ar": "رائع!"
+  },
+  {
+    "id": "sentence-045",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "cheerful",
+    "de": "Jetzt können wir zu Fuß gehen.",
+    "en": "Now we can walk.",
+    "ar": "يمكننا الآن الذهاب سيراً على الأقدام."
+  },
+  {
+    "id": "sentence-046",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "warm",
+    "de": "Aber zuerst trinken wir unseren Tee und Kaffee.",
+    "en": "But first we will drink our tea and coffee.",
+    "ar": "لكن أولاً سنشرب الشاي والقهوة."
+  },
+  {
+    "id": "sentence-047",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "cheerful",
+    "de": "Genau.",
+    "en": "Exactly.",
+    "ar": "بالضبط."
+  },
+  {
+    "id": "sentence-048",
+    "speaker": "Lukas",
+    "speakerId": "lukas",
+    "voice": "Puck",
+    "direction": "cheerful",
+    "de": "Guten Appetit, Anna!",
+    "en": "Enjoy your meal, Anna!",
+    "ar": "شهية طيبة يا آنا!"
+  },
+  {
+    "id": "sentence-049",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "cheerful",
+    "de": "Danke, Lukas.",
+    "en": "Thanks, Lukas.",
+    "ar": "شكراً يا لوكاس."
+  },
+  {
+    "id": "sentence-050",
+    "speaker": "Anna",
+    "speakerId": "anna",
+    "voice": "Kore",
+    "direction": "cheerful",
+    "de": "Dir auch!",
+    "en": "You too!",
+    "ar": "ولك أيضاً!"
+  }
+]

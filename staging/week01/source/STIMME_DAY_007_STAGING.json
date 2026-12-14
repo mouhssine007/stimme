@@ -1,0 +1,1226 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-007",
+  "day": 7,
+  "title": {
+    "de": "Wiederholung und Wochentest",
+    "en": "Review and weekly assessment",
+    "ar": "المراجعة والتقييم الأسبوعي"
+  },
+  "objectives": {
+    "en": "Use Woche 1: Wiederholung in short exchanges and understand the model text.",
+    "ar": "استخدم تراكيب الدرس في حوار قصير وافهم النص النموذجي."
+  },
+  "prerequisites": [
+    "a1-day-006"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "sounds": [
+      {
+        "id": "d007-sound0",
+        "target": "w",
+        "instructions": {
+          "en": "Touch the lower lip lightly with the upper teeth and voice the sound.",
+          "ar": "المس الشفة السفلى بالأسنان العليا برفق مع اهتزاز الأوتار الصوتية."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wir",
+            "en": "we",
+            "ar": "نحن"
+          }
+        ]
+      },
+      {
+        "id": "d007-sound1",
+        "target": "ei",
+        "instructions": {
+          "en": "Glide from an open vowel toward i in one syllable.",
+          "ar": "انتقل من صوت مفتوح نحو الياء في مقطع واحد."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "sein",
+            "en": "to be",
+            "ar": "يكون"
+          }
+        ]
+      },
+      {
+        "id": "d007-sound2",
+        "target": "z",
+        "instructions": {
+          "en": "Say t and s together without a pause.",
+          "ar": "انطق ت وس متصلتين دون توقف."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d007-w01"
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d007-w02"
+      },
+      {
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث",
+        "id": "d007-w03"
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d007-w04"
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d007-w05"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d007-w06"
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d007-w07"
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d007-w08"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Woche 1: Wiederholung",
+          "ar": "Woche 1: Wiederholung"
+        },
+        "body": {
+          "en": "Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        },
+        "examples": [
+          {
+            "de": "Guten Morgen! Ich heiße Nora.",
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا."
+          },
+          {
+            "de": "Ich bin zweiundzwanzig Jahre alt.",
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا."
+          },
+          {
+            "de": "Ich komme aus Spanien.",
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا."
+          },
+          {
+            "de": "Ich wohne jetzt in Bonn.",
+            "en": "I live in Bonn now.",
+            "ar": "أسكن الآن في بون."
+          },
+          {
+            "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "en": "I speak Spanish and a little German.",
+            "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+          },
+          {
+            "de": "Heute bin ich im Deutschkurs.",
+            "en": "Today I am in the German course.",
+            "ar": "أنا اليوم في دورة الألمانية."
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d007-track",
+        "title": {
+          "en": "Review and weekly assessment",
+          "ar": "المراجعة والتقييم الأسبوعي"
+        },
+        "instructions": {
+          "en": "Listen twice when audio is available. Until then, ask a partner to read the script aloud without showing it. Recall the details, then check the transcript.",
+          "ar": "استمع مرتين عند توفر التسجيل. إلى ذلك الحين اطلب من شريك قراءة النص دون عرضه. استرجع التفاصيل ثم تحقق من النص."
+        },
+        "transcript": {
+          "de": "Guten Morgen! Ich heiße Nora.\nIch bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien.\nIch wohne jetzt in Bonn.\nIch spreche Spanisch und ein bisschen Deutsch.\nHeute bin ich im Deutschkurs.",
+          "en": "Good morning! My name is Nora.\nI am twenty-two years old.\nI come from Spain.\nI live in Bonn now.\nI speak Spanish and a little German.\nToday I am in the German course.",
+          "ar": "صباح الخير! اسمي نورا.\nعمري اثنان وعشرون عامًا.\nأنا من إسبانيا.\nأسكن الآن في بون.\nأتحدث الإسبانية وقليلًا من الألمانية.\nأنا اليوم في دورة الألمانية."
+        },
+        "questions": [
+          {
+            "id": "d007-listen0",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Guten Morgen! Ich heiße Nora.",
+              "Guten Morgen! Ich heiße Nora. Nein."
+            ],
+            "accepted": [
+              [
+                "Guten Morgen! Ich heiße Nora."
+              ]
+            ],
+            "explanation": {
+              "en": "Good morning! My name is Nora.",
+              "ar": "صباح الخير! اسمي نورا."
+            }
+          },
+          {
+            "id": "d007-listen1",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ich bin zweiundzwanzig Jahre alt.",
+              "Ich bin zweiundzwanzig Jahre alt. Nein."
+            ],
+            "accepted": [
+              [
+                "Ich bin zweiundzwanzig Jahre alt."
+              ]
+            ],
+            "explanation": {
+              "en": "I am twenty-two years old.",
+              "ar": "عمري اثنان وعشرون عامًا."
+            }
+          },
+          {
+            "id": "d007-listen2",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ich komme aus Spanien.",
+              "Ich komme aus Spanien. Nein."
+            ],
+            "accepted": [
+              [
+                "Ich komme aus Spanien."
+              ]
+            ],
+            "explanation": {
+              "en": "I come from Spain.",
+              "ar": "أنا من إسبانيا."
+            }
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d007-read",
+        "title": {
+          "de": "Wiederholung und Wochentest",
+          "en": "Review and weekly assessment",
+          "ar": "المراجعة والتقييم الأسبوعي"
+        },
+        "paragraphs": [
+          {
+            "de": "Guten Morgen! Ich heiße Nora.",
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا."
+          },
+          {
+            "de": "Ich bin zweiundzwanzig Jahre alt.",
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا."
+          },
+          {
+            "de": "Ich komme aus Spanien.",
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا."
+          },
+          {
+            "de": "Ich wohne jetzt in Bonn.",
+            "en": "I live in Bonn now.",
+            "ar": "أسكن الآن في بون."
+          },
+          {
+            "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "en": "I speak Spanish and a little German.",
+            "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+          },
+          {
+            "de": "Heute bin ich im Deutschkurs.",
+            "en": "Today I am in the German course.",
+            "ar": "أنا اليوم في دورة الألمانية."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "d007-speak",
+      "instructions": {
+        "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+        "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+      },
+      "lines": [
+        {
+          "de": "Guten Morgen! Ich heiße Nora.",
+          "en": "Good morning! My name is Nora.",
+          "ar": "صباح الخير! اسمي نورا.",
+          "speaker": "Nora"
+        },
+        {
+          "de": "Ich bin zweiundzwanzig Jahre alt.",
+          "en": "I am twenty-two years old.",
+          "ar": "عمري اثنان وعشرون عامًا.",
+          "speaker": "Nora"
+        },
+        {
+          "de": "Ich komme aus Spanien.",
+          "en": "I come from Spain.",
+          "ar": "أنا من إسبانيا.",
+          "speaker": "Nora"
+        },
+        {
+          "de": "Ich wohne jetzt in Bonn.",
+          "en": "I live in Bonn now.",
+          "ar": "أسكن الآن في بون.",
+          "speaker": "Nora"
+        },
+        {
+          "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "en": "I speak Spanish and a little German.",
+          "ar": "أتحدث الإسبانية وقليلًا من الألمانية.",
+          "speaker": "Nora"
+        },
+        {
+          "de": "Heute bin ich im Deutschkurs.",
+          "en": "Today I am in the German course.",
+          "ar": "أنا اليوم في دورة الألمانية.",
+          "speaker": "Nora"
+        }
+      ],
+      "model": [
+        {
+          "de": "Guten Morgen! Ich heiße Nora.",
+          "en": "Good morning! My name is Nora.",
+          "ar": "صباح الخير! اسمي نورا."
+        },
+        {
+          "de": "Ich bin zweiundzwanzig Jahre alt.",
+          "en": "I am twenty-two years old.",
+          "ar": "عمري اثنان وعشرون عامًا."
+        },
+        {
+          "de": "Ich komme aus Spanien.",
+          "en": "I come from Spain.",
+          "ar": "أنا من إسبانيا."
+        },
+        {
+          "de": "Ich wohne jetzt in Bonn.",
+          "en": "I live in Bonn now.",
+          "ar": "أسكن الآن في بون."
+        },
+        {
+          "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "en": "I speak Spanish and a little German.",
+          "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+        },
+        {
+          "de": "Heute bin ich im Deutschkurs.",
+          "en": "Today I am in the German course.",
+          "ar": "أنا اليوم في دورة الألمانية."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use complete sentences and the correct verb forms.",
+          "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d007-write",
+      "instructions": {
+        "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+        "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+      },
+      "model": [
+        {
+          "de": "Guten Morgen! Ich heiße Nora.",
+          "en": "Good morning! My name is Nora.",
+          "ar": "صباح الخير! اسمي نورا."
+        },
+        {
+          "de": "Ich bin zweiundzwanzig Jahre alt.",
+          "en": "I am twenty-two years old.",
+          "ar": "عمري اثنان وعشرون عامًا."
+        },
+        {
+          "de": "Ich komme aus Spanien.",
+          "en": "I come from Spain.",
+          "ar": "أنا من إسبانيا."
+        },
+        {
+          "de": "Ich wohne jetzt in Bonn.",
+          "en": "I live in Bonn now.",
+          "ar": "أسكن الآن في بون."
+        },
+        {
+          "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "en": "I speak Spanish and a little German.",
+          "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+        },
+        {
+          "de": "Heute bin ich im Deutschkurs.",
+          "en": "Today I am in the German course.",
+          "ar": "أنا اليوم في دورة الألمانية."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check meaning, verb forms and punctuation; compare with the model.",
+          "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d007-q1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Ich ___ Nora.",
+        "options": [
+          "heißt",
+          "heißen",
+          "heiße"
+        ],
+        "accepted": [
+          [
+            "heiße"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: heiße. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: heiße. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-q2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "22",
+        "options": [
+          "zwölf",
+          "zweiundzwanzig",
+          "zwanzigzwei"
+        ],
+        "accepted": [
+          [
+            "zweiundzwanzig"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: zweiundzwanzig. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: zweiundzwanzig. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-q3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wir ___ bereit.",
+        "options": [
+          "sind",
+          "seid",
+          "ist"
+        ],
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: sind. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: sind. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-q4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Ich komme ___ Spanien.",
+        "options": [
+          "in",
+          "wo",
+          "aus"
+        ],
+        "accepted": [
+          [
+            "aus"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: aus. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: aus. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-q5",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "___ wohnst du?",
+        "options": [
+          "Was",
+          "Wo",
+          "Wer"
+        ],
+        "accepted": [
+          [
+            "Wo"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: Wo. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: Wo. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-q6",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Du ___ Deutsch.",
+        "options": [
+          "sprichst",
+          "sprechen",
+          "spreche"
+        ],
+        "accepted": [
+          [
+            "sprichst"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: sprichst. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "الصيغة الصحيحة: sprichst. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        }
+      },
+      {
+        "id": "d007-r0",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Good morning! My name is Nora.",
+          "ar": "اختر الجملة الألمانية التي تعني: صباح الخير! اسمي نورا."
+        },
+        "options": [
+          "Guten Morgen! Ich heiße Nora.",
+          "Ich komme aus Spanien.",
+          "Ich wohne jetzt in Bonn."
+        ],
+        "accepted": [
+          [
+            "Guten Morgen! Ich heiße Nora."
+          ]
+        ],
+        "explanation": {
+          "en": "Good morning! My name is Nora.",
+          "ar": "صباح الخير! اسمي نورا."
+        }
+      },
+      {
+        "id": "d007-r1",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: I am twenty-two years old.",
+          "ar": "اختر الجملة الألمانية التي تعني: عمري اثنان وعشرون عامًا."
+        },
+        "options": [
+          "Ich bin zweiundzwanzig Jahre alt.",
+          "Ich wohne jetzt in Bonn.",
+          "Ich spreche Spanisch und ein bisschen Deutsch."
+        ],
+        "accepted": [
+          [
+            "Ich bin zweiundzwanzig Jahre alt."
+          ]
+        ],
+        "explanation": {
+          "en": "I am twenty-two years old.",
+          "ar": "عمري اثنان وعشرون عامًا."
+        }
+      },
+      {
+        "id": "d007-r2",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: I come from Spain.",
+          "ar": "اختر الجملة الألمانية التي تعني: أنا من إسبانيا."
+        },
+        "options": [
+          "Ich komme aus Spanien.",
+          "Ich spreche Spanisch und ein bisschen Deutsch.",
+          "Heute bin ich im Deutschkurs."
+        ],
+        "accepted": [
+          [
+            "Ich komme aus Spanien."
+          ]
+        ],
+        "explanation": {
+          "en": "I come from Spain.",
+          "ar": "أنا من إسبانيا."
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d007-w01-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d007-w02-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث",
+        "id": "d007-w03-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d007-w04-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d007-w05-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d007-w06-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d007-w07-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d007-w08-review",
+        "kind": "vocabulary"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer without notes. Writing and speaking are self-reviewed separately.",
+        "ar": "أجب دون ملاحظات. قيّم الكتابة والتحدث ذاتيًا بشكل منفصل."
+      },
+      "questions": [
+        {
+          "id": "d007-q1-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Ich ___ Nora.",
+          "options": [
+            "heißt",
+            "heißen",
+            "heiße"
+          ],
+          "accepted": [
+            [
+              "heiße"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: heiße. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: heiße. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-q2-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "22",
+          "options": [
+            "zwölf",
+            "zweiundzwanzig",
+            "zwanzigzwei"
+          ],
+          "accepted": [
+            [
+              "zweiundzwanzig"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: zweiundzwanzig. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: zweiundzwanzig. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-q3-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wir ___ bereit.",
+          "options": [
+            "sind",
+            "seid",
+            "ist"
+          ],
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: sind. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: sind. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-q4-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Ich komme ___ Spanien.",
+          "options": [
+            "in",
+            "wo",
+            "aus"
+          ],
+          "accepted": [
+            [
+              "aus"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: aus. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: aus. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-q5-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "___ wohnst du?",
+          "options": [
+            "Was",
+            "Wo",
+            "Wer"
+          ],
+          "accepted": [
+            [
+              "Wo"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: Wo. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: Wo. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-q6-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Du ___ Deutsch.",
+          "options": [
+            "sprichst",
+            "sprechen",
+            "spreche"
+          ],
+          "accepted": [
+            [
+              "sprichst"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: sprichst. Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+            "ar": "الصيغة الصحيحة: sprichst. راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+          }
+        },
+        {
+          "id": "d007-r0-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Good morning! My name is Nora.",
+            "ar": "اختر الجملة الألمانية التي تعني: صباح الخير! اسمي نورا."
+          },
+          "options": [
+            "Guten Morgen! Ich heiße Nora.",
+            "Ich komme aus Spanien.",
+            "Ich wohne jetzt in Bonn."
+          ],
+          "accepted": [
+            [
+              "Guten Morgen! Ich heiße Nora."
+            ]
+          ],
+          "explanation": {
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا."
+          }
+        },
+        {
+          "id": "d007-r1-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: I am twenty-two years old.",
+            "ar": "اختر الجملة الألمانية التي تعني: عمري اثنان وعشرون عامًا."
+          },
+          "options": [
+            "Ich bin zweiundzwanzig Jahre alt.",
+            "Ich wohne jetzt in Bonn.",
+            "Ich spreche Spanisch und ein bisschen Deutsch."
+          ],
+          "accepted": [
+            [
+              "Ich bin zweiundzwanzig Jahre alt."
+            ]
+          ],
+          "explanation": {
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا."
+          }
+        },
+        {
+          "id": "d007-r2-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: I come from Spain.",
+            "ar": "اختر الجملة الألمانية التي تعني: أنا من إسبانيا."
+          },
+          "options": [
+            "Ich komme aus Spanien.",
+            "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "Heute bin ich im Deutschkurs."
+          ],
+          "accepted": [
+            [
+              "Ich komme aus Spanien."
+            ]
+          ],
+          "explanation": {
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا."
+          }
+        }
+      ],
+      "writing": {
+        "id": "d007-test-write",
+        "instructions": {
+          "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+          "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+        },
+        "model": [
+          {
+            "de": "Guten Morgen! Ich heiße Nora.",
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا."
+          },
+          {
+            "de": "Ich bin zweiundzwanzig Jahre alt.",
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا."
+          },
+          {
+            "de": "Ich komme aus Spanien.",
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا."
+          },
+          {
+            "de": "Ich wohne jetzt in Bonn.",
+            "en": "I live in Bonn now.",
+            "ar": "أسكن الآن في بون."
+          },
+          {
+            "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "en": "I speak Spanish and a little German.",
+            "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+          },
+          {
+            "de": "Heute bin ich im Deutschkurs.",
+            "en": "Today I am in the German course.",
+            "ar": "أنا اليوم في دورة الألمانية."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Check meaning, verb forms and punctuation; compare with the model.",
+            "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d007-test-speak",
+        "instructions": {
+          "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+          "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+        },
+        "lines": [
+          {
+            "de": "Guten Morgen! Ich heiße Nora.",
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا.",
+            "speaker": "Nora"
+          },
+          {
+            "de": "Ich bin zweiundzwanzig Jahre alt.",
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا.",
+            "speaker": "Nora"
+          },
+          {
+            "de": "Ich komme aus Spanien.",
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا.",
+            "speaker": "Nora"
+          },
+          {
+            "de": "Ich wohne jetzt in Bonn.",
+            "en": "I live in Bonn now.",
+            "ar": "أسكن الآن في بون.",
+            "speaker": "Nora"
+          },
+          {
+            "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "en": "I speak Spanish and a little German.",
+            "ar": "أتحدث الإسبانية وقليلًا من الألمانية.",
+            "speaker": "Nora"
+          },
+          {
+            "de": "Heute bin ich im Deutschkurs.",
+            "en": "Today I am in the German course.",
+            "ar": "أنا اليوم في دورة الألمانية.",
+            "speaker": "Nora"
+          }
+        ],
+        "model": [
+          {
+            "de": "Guten Morgen! Ich heiße Nora.",
+            "en": "Good morning! My name is Nora.",
+            "ar": "صباح الخير! اسمي نورا."
+          },
+          {
+            "de": "Ich bin zweiundzwanzig Jahre alt.",
+            "en": "I am twenty-two years old.",
+            "ar": "عمري اثنان وعشرون عامًا."
+          },
+          {
+            "de": "Ich komme aus Spanien.",
+            "en": "I come from Spain.",
+            "ar": "أنا من إسبانيا."
+          },
+          {
+            "de": "Ich wohne jetzt in Bonn.",
+            "en": "I live in Bonn now.",
+            "ar": "أسكن الآن في بون."
+          },
+          {
+            "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+            "en": "I speak Spanish and a little German.",
+            "ar": "أتحدث الإسبانية وقليلًا من الألمانية."
+          },
+          {
+            "de": "Heute bin ich im Deutschkurs.",
+            "en": "Today I am in the German course.",
+            "ar": "أنا اليوم في دورة الألمانية."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Use complete sentences and the correct verb forms.",
+            "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+          }
+        ]
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": true
+    }
+  },
+  "vocabulary": [
+    {
+      "de": "heißen",
+      "en": "to be called",
+      "ar": "يُدعى"
+    },
+    {
+      "de": "wohnen",
+      "en": "to live",
+      "ar": "يسكن"
+    },
+    {
+      "de": "sprechen",
+      "en": "to speak",
+      "ar": "يتحدث"
+    },
+    {
+      "de": "einundzwanzig",
+      "en": "twenty-one",
+      "ar": "واحد وعشرون"
+    },
+    {
+      "de": "bereit",
+      "en": "ready",
+      "ar": "مستعد"
+    },
+    {
+      "de": "woher",
+      "en": "where from",
+      "ar": "من أين"
+    },
+    {
+      "de": "wann",
+      "en": "when",
+      "ar": "متى"
+    },
+    {
+      "de": "noch einmal",
+      "en": "once again",
+      "ar": "مرة أخرى"
+    }
+  ],
+  "dialogue": [
+    {
+      "de": "Guten Morgen! Ich heiße Nora.",
+      "en": "Good morning! My name is Nora.",
+      "ar": "صباح الخير! اسمي نورا.",
+      "speaker": "Nora"
+    },
+    {
+      "de": "Ich bin zweiundzwanzig Jahre alt.",
+      "en": "I am twenty-two years old.",
+      "ar": "عمري اثنان وعشرون عامًا.",
+      "speaker": "Nora"
+    },
+    {
+      "de": "Ich komme aus Spanien.",
+      "en": "I come from Spain.",
+      "ar": "أنا من إسبانيا.",
+      "speaker": "Nora"
+    },
+    {
+      "de": "Ich wohne jetzt in Bonn.",
+      "en": "I live in Bonn now.",
+      "ar": "أسكن الآن في بون.",
+      "speaker": "Nora"
+    },
+    {
+      "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+      "en": "I speak Spanish and a little German.",
+      "ar": "أتحدث الإسبانية وقليلًا من الألمانية.",
+      "speaker": "Nora"
+    },
+    {
+      "de": "Heute bin ich im Deutschkurs.",
+      "en": "Today I am in the German course.",
+      "ar": "أنا اليوم في دورة الألمانية.",
+      "speaker": "Nora"
+    }
+  ],
+  "listening": [
+    {
+      "id": "d007-legacy-listen",
+      "transcript": {
+        "de": "Guten Morgen! Ich heiße Nora.\nIch bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien.\nIch wohne jetzt in Bonn.\nIch spreche Spanisch und ein bisschen Deutsch.\nHeute bin ich im Deutschkurs.",
+        "en": "Good morning! My name is Nora.\nI am twenty-two years old.\nI come from Spain.\nI live in Bonn now.\nI speak Spanish and a little German.\nToday I am in the German course.",
+        "ar": "صباح الخير! اسمي نورا.\nعمري اثنان وعشرون عامًا.\nأنا من إسبانيا.\nأسكن الآن في بون.\nأتحدث الإسبانية وقليلًا من الألمانية.\nأنا اليوم في دورة الألمانية."
+      },
+      "answers": [
+        "Guten Morgen! Ich heiße Nora.",
+        "Ich bin zweiundzwanzig Jahre alt.",
+        "Ich komme aus Spanien."
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "Recall line 1",
+            "ar": "استرجع الجملة 1"
+          },
+          "answer": "Guten Morgen! Ich heiße Nora."
+        },
+        {
+          "question": {
+            "en": "Recall line 2",
+            "ar": "استرجع الجملة 2"
+          },
+          "answer": "Ich bin zweiundzwanzig Jahre alt."
+        },
+        {
+          "question": {
+            "en": "Recall line 3",
+            "ar": "استرجع الجملة 3"
+          },
+          "answer": "Ich komme aus Spanien."
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Guten Morgen! Ich heiße Nora.\nIch bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien.\nIch wohne jetzt in Bonn.\nIch spreche Spanisch und ein bisschen Deutsch.\nHeute bin ich im Deutschkurs."
+      }
+    }
+  ]
+}

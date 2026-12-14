@@ -2,6 +2,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { LessonOverviewScreen } from '@/components/journey/LessonOverviewScreen';
 import { useRepositories } from '@/hooks/useRepositories';
 import { VoiceManager } from '@/features/fritz/VoiceManager';
+import { env } from '@/config/env';
 import { AnimatedFritz } from '@/components/companion';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { usePreferencesStore } from '@/stores/preferencesStore';
@@ -27,7 +28,7 @@ import BookOpen from 'lucide-react-native/icons/book-open';
 import { A1CourseOverview } from '@/components/journey/A1CourseOverview';
 import { AppText, Icon } from '@/components/ui';
 import { A1_TOTAL_DAYS, units, weekOfDay } from '@/features/curriculum/framework';
-import { buildJourney, type JourneyWeek } from '@/features/curriculum/journey';
+import { buildJourney, previewWeekOne, type JourneyWeek } from '@/features/curriculum/journey';
 import { useLearnerStats } from '@/hooks/useLearnerStats';
 import { useCurriculumStore } from '@/stores/curriculumStore';
 import { useLanguageStore } from '@/stores/languageStore';
@@ -53,7 +54,7 @@ export default function Learn() {
   const { lesson: lessonParam, fromWeek } = useLocalSearchParams<{lesson?: string; fromWeek?: string}>();
   const dayNumber = Number(lessonParam);
   const { content } = useRepositories();
-  const { lessons, loadWeek } = useCurriculumStore();
+  const { lessons, loadWeek, failures } = useCurriculumStore();
   useEffect(() => {
     if (dayNumber && manifest) void loadWeek(weekOfDay(dayNumber), content);
   }, [dayNumber, manifest, loadWeek, content]);
@@ -64,7 +65,8 @@ export default function Learn() {
   const completedIds = useMemo(() => new Set(stats?.completedLessonIds ?? []), [stats]);
   const inProgressIds = useMemo(() => new Set(stats?.inProgressLessonIds ?? []), [stats]);
   const weeks = useMemo(
-    () => buildJourney(manifest?.lessons ?? [], completedIds, inProgressIds),
+    () => buildJourney(manifest?.lessons ?? [], completedIds, inProgressIds,
+      previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl)),
     [manifest, completedIds, inProgressIds],
   );
   const openWeek = (id: number) => router.push({ pathname: '/journey/[week]', params: { week: String(id) } });
@@ -115,7 +117,7 @@ export default function Learn() {
     return I18nManager.isRTL ? width - x : x;
   };
   const firstIncomplete = weeks.findIndex(w => w.days.some(day => day.state !== 'completed'));
-  const guideIndex = firstIncomplete < 0 ? weeks.length - 1 : firstIncomplete;
+  const guideIndex = firstIncomplete < 0 ? Math.max(0, weeks.length - 1) : firstIncomplete;
   const soundEnabled = usePreferencesStore(s => s.prefs.companionEnabled && s.prefs.fritzVoiceEnabled);
   const playEffect = useCallback((id: 'week' | 'fritz' | 'advance') => {
     void VoiceManager.play({ kind: 'effect', id }, { enabled: soundEnabled }).catch(() => {
@@ -135,11 +137,12 @@ export default function Learn() {
     return `M ${x} ${y} C ${x} ${y + 98} ${next} ${y + 27} ${next} ${y + WEEK_HEIGHT}`;
   }).join(' ');
 
-  const day = weeks[weekOfDay(dayNumber) - 1]?.days.find(d => d.day === dayNumber);
+  const day = weeks.find(w => w.week === weekOfDay(dayNumber))?.days.find(d => d.day === dayNumber);
   const entry = manifest?.lessons.find(item => item.id === day?.lessonId);
   const lesson = entry && lessons[entry.id];
-  if (day && lesson && entry && stats && (day.current || day.state === 'completed')) {
-    return <LessonOverviewScreen key={lesson.id} lesson={lesson} language={language} version={entry.contentVersion}
+  const playable = day?.state === 'available' || day?.state === 'completed';
+  if (day && lesson && entry && stats && playable) {
+    return <LessonOverviewScreen key={lesson.id + entry.contentVersion} lesson={lesson} language={language} version={entry.contentVersion}
       started={day.inProgress} review={day.state === 'completed'} exam={day.kind === 'assessment'}
       sections={stats.sections?.[lesson.id] ?? []} onSaved={() => refresh(n => n + 1)}
       onClose={() => {
@@ -151,6 +154,14 @@ export default function Learn() {
       }} />;
   }
 
+  if(dayNumber && (!stats || (day?.lessonId && !lesson && playable))) {
+    const failed=day?.lessonId && failures[day.lessonId];
+    return <View style={{flex:1,justifyContent:'center',alignItems:'center',gap:20}}>
+      <AppText>{t(failed?'learn.unavailable':'learn.loading')}</AppText>
+      {failed&&<Pressable onPress={()=>void loadWeek(day!.week,content)}><AppText>{t('learn.retry')}</AppText></Pressable>}
+      <Pressable onPress={()=>fromWeek&&router.canGoBack()?router.back():router.setParams({lesson:''})}><AppText>{t('actions.close')}</AppText></Pressable>
+    </View>
+  }
   const renderWeek = (item: JourneyWeek, index: number) => {
     const unlocked = item.days.some(d => d.current || d.state === 'completed');
     return (

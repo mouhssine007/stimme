@@ -1,0 +1,596 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "minItems": 1,
+  "maxItems": 50,
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/episode"
+  },
+  "title": "STIMME podcast page",
+  "$comment": "See PODCAST_CONTRACT.md for Zod refinements and cross-file constraints.",
+  "$defs": {
+    "episode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "const": "published"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "ar"
+          ]
+        },
+        "cover": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(https:\\/\\/|media\\/)"
+        },
+        "audio": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(https:\\/\\/|media\\/)"
+        },
+        "durationSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "wordIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9][a-z0-9_-]*$"
+          }
+        },
+        "questions": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "audio": {
+                "type": "string",
+                "minLength": 1
+              },
+              "illustration": {
+                "type": "string",
+                "minLength": 1
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[\\w.-]+$"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "single",
+                  "multiple",
+                  "boolean",
+                  "blank",
+                  "blanks",
+                  "matching",
+                  "imageMatching",
+                  "article",
+                  "plural",
+                  "conjugation",
+                  "sentenceOrder",
+                  "wordOrder",
+                  "translation",
+                  "listening",
+                  "reading",
+                  "dictation",
+                  "shortAnswer",
+                  "form",
+                  "correction"
+                ]
+              },
+              "prompt": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar"
+                ]
+              },
+              "instructions": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar"
+                ]
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "prompts": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "images": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "accepted": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "caseSensitive": {
+                "default": true,
+                "type": "boolean"
+              },
+              "ignorePunctuation": {
+                "default": true,
+                "type": "boolean"
+              },
+              "explanation": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar"
+                ]
+              },
+              "skill": {
+                "default": "language",
+                "type": "string",
+                "enum": [
+                  "listening",
+                  "reading",
+                  "speaking",
+                  "writing",
+                  "language"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "prompt",
+              "accepted",
+              "explanation"
+            ]
+          }
+        },
+        "transcript": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "de": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "ar",
+            "de"
+          ]
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[\\w.-]+$"
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "speaker": {
+                "type": "string",
+                "minLength": 1
+              },
+              "speakerId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verified": {
+                "type": "boolean"
+              },
+              "words": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "start": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^[\\w.-]+$"
+                    },
+                    "de": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "start",
+                    "end",
+                    "de"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "de"
+            ]
+          }
+        },
+        "timingsVerified": {
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "const": "podcasts"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "podcast",
+            "dialogues",
+            "culture",
+            "everyday"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "level",
+        "status",
+        "publishedAt",
+        "title",
+        "description",
+        "cover",
+        "audio",
+        "durationSeconds",
+        "questions",
+        "transcript",
+        "kind",
+        "format"
+      ]
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "type": "number",
+          "const": 1
+        },
+        "stream": {
+          "type": "string",
+          "const": "podcasts"
+        },
+        "version": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9][a-z0-9_-]*$"
+              },
+              "title": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ar": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "en",
+                  "ar"
+                ]
+              },
+              "cover": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(https:\\/\\/|media\\/)"
+              }
+            },
+            "required": [
+              "id",
+              "title"
+            ]
+          }
+        },
+        "pages": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "schema",
+        "stream",
+        "version",
+        "categories",
+        "pages"
+      ]
+    },
+    "vocabulary": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "const": "published"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "audio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "illustration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "article": {
+          "type": "string",
+          "enum": [
+            "der",
+            "die",
+            "das"
+          ]
+        },
+        "plural": {
+          "type": "string",
+          "minLength": 1
+        },
+        "part": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "ar"
+          ]
+        },
+        "ipa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "ar",
+              "de"
+            ]
+          }
+        },
+        "kind": {
+          "type": "string",
+          "const": "vocabulary"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "masculine",
+            "feminine",
+            "neuter"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "level",
+        "status",
+        "publishedAt",
+        "en",
+        "ar",
+        "de",
+        "kind"
+      ]
+    }
+  }
+}

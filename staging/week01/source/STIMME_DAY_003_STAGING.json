@@ -1,0 +1,1268 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-003",
+  "day": 3,
+  "title": {
+    "de": "Zahlen und persönliche Daten",
+    "en": "Numbers and personal details",
+    "ar": "الأرقام والبيانات الشخصية"
+  },
+  "objectives": {
+    "en": "Use Alter und Zahlen in short exchanges and understand the model text.",
+    "ar": "استخدم تراكيب الدرس في حوار قصير وافهم النص النموذجي."
+  },
+  "prerequisites": [
+    "a1-day-002"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "sounds": [
+      {
+        "id": "d003-sound0",
+        "target": "w",
+        "instructions": {
+          "en": "Touch the lower lip lightly with the upper teeth and voice the sound.",
+          "ar": "المس الشفة السفلى بالأسنان العليا برفق مع اهتزاز الأوتار الصوتية."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wir",
+            "en": "we",
+            "ar": "نحن"
+          }
+        ]
+      },
+      {
+        "id": "d003-sound1",
+        "target": "ei",
+        "instructions": {
+          "en": "Glide from an open vowel toward i in one syllable.",
+          "ar": "انتقل من صوت مفتوح نحو الياء في مقطع واحد."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "sein",
+            "en": "to be",
+            "ar": "يكون"
+          }
+        ]
+      },
+      {
+        "id": "d003-sound2",
+        "target": "z",
+        "instructions": {
+          "en": "Say t and s together without a pause.",
+          "ar": "انطق ت وس متصلتين دون توقف."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "de": "null",
+        "en": "zero",
+        "ar": "صفر",
+        "id": "d003-w01"
+      },
+      {
+        "de": "eins",
+        "en": "one",
+        "ar": "واحد",
+        "id": "d003-w02"
+      },
+      {
+        "de": "zwei",
+        "en": "two",
+        "ar": "اثنان",
+        "id": "d003-w03"
+      },
+      {
+        "de": "drei",
+        "en": "three",
+        "ar": "ثلاثة",
+        "id": "d003-w04"
+      },
+      {
+        "de": "vier",
+        "en": "four",
+        "ar": "أربعة",
+        "id": "d003-w05"
+      },
+      {
+        "de": "fünf",
+        "en": "five",
+        "ar": "خمسة",
+        "id": "d003-w06"
+      },
+      {
+        "de": "sechs",
+        "en": "six",
+        "ar": "ستة",
+        "id": "d003-w07"
+      },
+      {
+        "de": "sieben",
+        "en": "seven",
+        "ar": "سبعة",
+        "id": "d003-w08"
+      },
+      {
+        "de": "acht",
+        "en": "eight",
+        "ar": "ثمانية",
+        "id": "d003-w09"
+      },
+      {
+        "de": "neun",
+        "en": "nine",
+        "ar": "تسعة",
+        "id": "d003-w10"
+      },
+      {
+        "de": "zehn",
+        "en": "ten",
+        "ar": "عشرة",
+        "id": "d003-w11"
+      },
+      {
+        "de": "elf",
+        "en": "eleven",
+        "ar": "أحد عشر",
+        "id": "d003-w12"
+      },
+      {
+        "de": "zwölf",
+        "en": "twelve",
+        "ar": "اثنا عشر",
+        "id": "d003-w13"
+      },
+      {
+        "de": "zwanzig",
+        "en": "twenty",
+        "ar": "عشرون",
+        "id": "d003-w14"
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d003-w15"
+      },
+      {
+        "de": "dreißig",
+        "en": "thirty",
+        "ar": "ثلاثون",
+        "id": "d003-w16"
+      },
+      {
+        "de": "vierzig",
+        "en": "forty",
+        "ar": "أربعون",
+        "id": "d003-w17"
+      },
+      {
+        "de": "alt",
+        "en": "old",
+        "ar": "العمر",
+        "id": "d003-w18"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Alter und Zahlen",
+          "ar": "Alter und Zahlen"
+        },
+        "body": {
+          "en": "Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+          "ar": "نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+        },
+        "examples": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you?",
+            "ar": "كم عمرك؟"
+          },
+          {
+            "de": "Ich bin einundzwanzig Jahre alt.",
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا."
+          },
+          {
+            "de": "Und wie alt bist du?",
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟"
+          },
+          {
+            "de": "Ich bin dreißig.",
+            "en": "I am thirty.",
+            "ar": "عمري ثلاثون عامًا."
+          },
+          {
+            "de": "Wie ist deine Telefonnummer?",
+            "en": "What is your phone number?",
+            "ar": "ما رقم هاتفك؟"
+          },
+          {
+            "de": "Die Nummer endet auf zwei, fünf, neun.",
+            "en": "The number ends in two, five, nine.",
+            "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d003-track",
+        "title": {
+          "en": "Numbers and personal details",
+          "ar": "الأرقام والبيانات الشخصية"
+        },
+        "instructions": {
+          "en": "Listen twice when audio is available. Until then, ask a partner to read the script aloud without showing it. Recall the details, then check the transcript.",
+          "ar": "استمع مرتين عند توفر التسجيل. إلى ذلك الحين اطلب من شريك قراءة النص دون عرضه. استرجع التفاصيل ثم تحقق من النص."
+        },
+        "transcript": {
+          "de": "Wie alt bist du?\nIch bin einundzwanzig Jahre alt.\nUnd wie alt bist du?\nIch bin dreißig.\nWie ist deine Telefonnummer?\nDie Nummer endet auf zwei, fünf, neun.",
+          "en": "How old are you?\nI am twenty-one years old.\nAnd how old are you?\nI am thirty.\nWhat is your phone number?\nThe number ends in two, five, nine.",
+          "ar": "كم عمرك؟\nعمري واحد وعشرون عامًا.\nوأنت كم عمرك؟\nعمري ثلاثون عامًا.\nما رقم هاتفك؟\nينتهي الرقم باثنين وخمسة وتسعة."
+        },
+        "questions": [
+          {
+            "id": "d003-listen0",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Wie alt bist du?",
+              "Wie alt bist du! Nein."
+            ],
+            "accepted": [
+              [
+                "Wie alt bist du?"
+              ]
+            ],
+            "explanation": {
+              "en": "How old are you?",
+              "ar": "كم عمرك؟"
+            }
+          },
+          {
+            "id": "d003-listen1",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ich bin einundzwanzig Jahre alt.",
+              "Ich bin einundzwanzig Jahre alt. Nein."
+            ],
+            "accepted": [
+              [
+                "Ich bin einundzwanzig Jahre alt."
+              ]
+            ],
+            "explanation": {
+              "en": "I am twenty-one years old.",
+              "ar": "عمري واحد وعشرون عامًا."
+            }
+          },
+          {
+            "id": "d003-listen2",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Und wie alt bist du?",
+              "Und wie alt bist du! Nein."
+            ],
+            "accepted": [
+              [
+                "Und wie alt bist du?"
+              ]
+            ],
+            "explanation": {
+              "en": "And how old are you?",
+              "ar": "وأنت كم عمرك؟"
+            }
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d003-read",
+        "title": {
+          "de": "Zahlen und persönliche Daten",
+          "en": "Numbers and personal details",
+          "ar": "الأرقام والبيانات الشخصية"
+        },
+        "paragraphs": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you?",
+            "ar": "كم عمرك؟"
+          },
+          {
+            "de": "Ich bin einundzwanzig Jahre alt.",
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا."
+          },
+          {
+            "de": "Und wie alt bist du?",
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟"
+          },
+          {
+            "de": "Ich bin dreißig.",
+            "en": "I am thirty.",
+            "ar": "عمري ثلاثون عامًا."
+          },
+          {
+            "de": "Wie ist deine Telefonnummer?",
+            "en": "What is your phone number?",
+            "ar": "ما رقم هاتفك؟"
+          },
+          {
+            "de": "Die Nummer endet auf zwei, fünf, neun.",
+            "en": "The number ends in two, five, nine.",
+            "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "d003-speak",
+      "instructions": {
+        "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+        "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+      },
+      "lines": [
+        {
+          "de": "Wie alt bist du?",
+          "en": "How old are you?",
+          "ar": "كم عمرك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich bin einundzwanzig Jahre alt.",
+          "en": "I am twenty-one years old.",
+          "ar": "عمري واحد وعشرون عامًا.",
+          "speaker": "B"
+        },
+        {
+          "de": "Und wie alt bist du?",
+          "en": "And how old are you?",
+          "ar": "وأنت كم عمرك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich bin dreißig.",
+          "en": "I am thirty.",
+          "ar": "عمري ثلاثون عامًا.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wie ist deine Telefonnummer?",
+          "en": "What is your phone number?",
+          "ar": "ما رقم هاتفك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Die Nummer endet auf zwei, fünf, neun.",
+          "en": "The number ends in two, five, nine.",
+          "ar": "ينتهي الرقم باثنين وخمسة وتسعة.",
+          "speaker": "B"
+        }
+      ],
+      "model": [
+        {
+          "de": "Wie alt bist du?",
+          "en": "How old are you?",
+          "ar": "كم عمرك؟"
+        },
+        {
+          "de": "Ich bin einundzwanzig Jahre alt.",
+          "en": "I am twenty-one years old.",
+          "ar": "عمري واحد وعشرون عامًا."
+        },
+        {
+          "de": "Und wie alt bist du?",
+          "en": "And how old are you?",
+          "ar": "وأنت كم عمرك؟"
+        },
+        {
+          "de": "Ich bin dreißig.",
+          "en": "I am thirty.",
+          "ar": "عمري ثلاثون عامًا."
+        },
+        {
+          "de": "Wie ist deine Telefonnummer?",
+          "en": "What is your phone number?",
+          "ar": "ما رقم هاتفك؟"
+        },
+        {
+          "de": "Die Nummer endet auf zwei, fünf, neun.",
+          "en": "The number ends in two, five, nine.",
+          "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use complete sentences and the correct verb forms.",
+          "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d003-write",
+      "instructions": {
+        "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+        "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+      },
+      "model": [
+        {
+          "de": "Wie alt bist du?",
+          "en": "How old are you?",
+          "ar": "كم عمرك؟"
+        },
+        {
+          "de": "Ich bin einundzwanzig Jahre alt.",
+          "en": "I am twenty-one years old.",
+          "ar": "عمري واحد وعشرون عامًا."
+        },
+        {
+          "de": "Und wie alt bist du?",
+          "en": "And how old are you?",
+          "ar": "وأنت كم عمرك؟"
+        },
+        {
+          "de": "Ich bin dreißig.",
+          "en": "I am thirty.",
+          "ar": "عمري ثلاثون عامًا."
+        },
+        {
+          "de": "Wie ist deine Telefonnummer?",
+          "en": "What is your phone number?",
+          "ar": "ما رقم هاتفك؟"
+        },
+        {
+          "de": "Die Nummer endet auf zwei, fünf, neun.",
+          "en": "The number ends in two, five, nine.",
+          "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check meaning, verb forms and punctuation; compare with the model.",
+          "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d003-q1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Ich ___ zwanzig Jahre alt.",
+        "options": [
+          "habe",
+          "bist",
+          "bin"
+        ],
+        "accepted": [
+          [
+            "bin"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: bin. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+          "ar": "الصيغة الصحيحة: bin. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+        }
+      },
+      {
+        "id": "d003-q2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "21",
+        "options": [
+          "zwölf",
+          "einundzwanzig",
+          "zwanzigeins"
+        ],
+        "accepted": [
+          [
+            "einundzwanzig"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: einundzwanzig. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+          "ar": "الصيغة الصحيحة: einundzwanzig. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+        }
+      },
+      {
+        "id": "d003-q3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "30",
+        "options": [
+          "dreißig",
+          "dreizehn",
+          "drei"
+        ],
+        "accepted": [
+          [
+            "dreißig"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: dreißig. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+          "ar": "الصيغة الصحيحة: dreißig. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+        }
+      },
+      {
+        "id": "d003-r0",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: How old are you?",
+          "ar": "اختر الجملة الألمانية التي تعني: كم عمرك؟"
+        },
+        "options": [
+          "Wie alt bist du?",
+          "Und wie alt bist du?",
+          "Ich bin dreißig."
+        ],
+        "accepted": [
+          [
+            "Wie alt bist du?"
+          ]
+        ],
+        "explanation": {
+          "en": "How old are you?",
+          "ar": "كم عمرك؟"
+        }
+      },
+      {
+        "id": "d003-r1",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: I am twenty-one years old.",
+          "ar": "اختر الجملة الألمانية التي تعني: عمري واحد وعشرون عامًا."
+        },
+        "options": [
+          "Ich bin einundzwanzig Jahre alt.",
+          "Ich bin dreißig.",
+          "Wie ist deine Telefonnummer?"
+        ],
+        "accepted": [
+          [
+            "Ich bin einundzwanzig Jahre alt."
+          ]
+        ],
+        "explanation": {
+          "en": "I am twenty-one years old.",
+          "ar": "عمري واحد وعشرون عامًا."
+        }
+      },
+      {
+        "id": "d003-r2",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: And how old are you?",
+          "ar": "اختر الجملة الألمانية التي تعني: وأنت كم عمرك؟"
+        },
+        "options": [
+          "Und wie alt bist du?",
+          "Wie ist deine Telefonnummer?",
+          "Die Nummer endet auf zwei, fünf, neun."
+        ],
+        "accepted": [
+          [
+            "Und wie alt bist du?"
+          ]
+        ],
+        "explanation": {
+          "en": "And how old are you?",
+          "ar": "وأنت كم عمرك؟"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "null",
+        "en": "zero",
+        "ar": "صفر",
+        "id": "d003-w01-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "eins",
+        "en": "one",
+        "ar": "واحد",
+        "id": "d003-w02-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zwei",
+        "en": "two",
+        "ar": "اثنان",
+        "id": "d003-w03-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "drei",
+        "en": "three",
+        "ar": "ثلاثة",
+        "id": "d003-w04-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "vier",
+        "en": "four",
+        "ar": "أربعة",
+        "id": "d003-w05-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "fünf",
+        "en": "five",
+        "ar": "خمسة",
+        "id": "d003-w06-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sechs",
+        "en": "six",
+        "ar": "ستة",
+        "id": "d003-w07-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sieben",
+        "en": "seven",
+        "ar": "سبعة",
+        "id": "d003-w08-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "acht",
+        "en": "eight",
+        "ar": "ثمانية",
+        "id": "d003-w09-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "neun",
+        "en": "nine",
+        "ar": "تسعة",
+        "id": "d003-w10-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zehn",
+        "en": "ten",
+        "ar": "عشرة",
+        "id": "d003-w11-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "elf",
+        "en": "eleven",
+        "ar": "أحد عشر",
+        "id": "d003-w12-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zwölf",
+        "en": "twelve",
+        "ar": "اثنا عشر",
+        "id": "d003-w13-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zwanzig",
+        "en": "twenty",
+        "ar": "عشرون",
+        "id": "d003-w14-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d003-w15-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "dreißig",
+        "en": "thirty",
+        "ar": "ثلاثون",
+        "id": "d003-w16-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "vierzig",
+        "en": "forty",
+        "ar": "أربعون",
+        "id": "d003-w17-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "alt",
+        "en": "old",
+        "ar": "العمر",
+        "id": "d003-w18-review",
+        "kind": "vocabulary"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer without notes. Writing and speaking are self-reviewed separately.",
+        "ar": "أجب دون ملاحظات. قيّم الكتابة والتحدث ذاتيًا بشكل منفصل."
+      },
+      "questions": [
+        {
+          "id": "d003-q1-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Ich ___ zwanzig Jahre alt.",
+          "options": [
+            "habe",
+            "bist",
+            "bin"
+          ],
+          "accepted": [
+            [
+              "bin"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: bin. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+            "ar": "الصيغة الصحيحة: bin. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+          }
+        },
+        {
+          "id": "d003-q2-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "21",
+          "options": [
+            "zwölf",
+            "einundzwanzig",
+            "zwanzigeins"
+          ],
+          "accepted": [
+            [
+              "einundzwanzig"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: einundzwanzig. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+            "ar": "الصيغة الصحيحة: einundzwanzig. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+          }
+        },
+        {
+          "id": "d003-q3-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "30",
+          "options": [
+            "dreißig",
+            "dreizehn",
+            "drei"
+          ],
+          "accepted": [
+            [
+              "dreißig"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: dreißig. Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+            "ar": "الصيغة الصحيحة: dreißig. نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+          }
+        },
+        {
+          "id": "d003-r0-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: How old are you?",
+            "ar": "اختر الجملة الألمانية التي تعني: كم عمرك؟"
+          },
+          "options": [
+            "Wie alt bist du?",
+            "Und wie alt bist du?",
+            "Ich bin dreißig."
+          ],
+          "accepted": [
+            [
+              "Wie alt bist du?"
+            ]
+          ],
+          "explanation": {
+            "en": "How old are you?",
+            "ar": "كم عمرك؟"
+          }
+        },
+        {
+          "id": "d003-r1-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: I am twenty-one years old.",
+            "ar": "اختر الجملة الألمانية التي تعني: عمري واحد وعشرون عامًا."
+          },
+          "options": [
+            "Ich bin einundzwanzig Jahre alt.",
+            "Ich bin dreißig.",
+            "Wie ist deine Telefonnummer?"
+          ],
+          "accepted": [
+            [
+              "Ich bin einundzwanzig Jahre alt."
+            ]
+          ],
+          "explanation": {
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا."
+          }
+        },
+        {
+          "id": "d003-r2-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: And how old are you?",
+            "ar": "اختر الجملة الألمانية التي تعني: وأنت كم عمرك؟"
+          },
+          "options": [
+            "Und wie alt bist du?",
+            "Wie ist deine Telefonnummer?",
+            "Die Nummer endet auf zwei, fünf, neun."
+          ],
+          "accepted": [
+            [
+              "Und wie alt bist du?"
+            ]
+          ],
+          "explanation": {
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟"
+          }
+        }
+      ],
+      "writing": {
+        "id": "d003-test-write",
+        "instructions": {
+          "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+          "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+        },
+        "model": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you?",
+            "ar": "كم عمرك؟"
+          },
+          {
+            "de": "Ich bin einundzwanzig Jahre alt.",
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا."
+          },
+          {
+            "de": "Und wie alt bist du?",
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟"
+          },
+          {
+            "de": "Ich bin dreißig.",
+            "en": "I am thirty.",
+            "ar": "عمري ثلاثون عامًا."
+          },
+          {
+            "de": "Wie ist deine Telefonnummer?",
+            "en": "What is your phone number?",
+            "ar": "ما رقم هاتفك؟"
+          },
+          {
+            "de": "Die Nummer endet auf zwei, fünf, neun.",
+            "en": "The number ends in two, five, nine.",
+            "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Check meaning, verb forms and punctuation; compare with the model.",
+            "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d003-test-speak",
+        "instructions": {
+          "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+          "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+        },
+        "lines": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you?",
+            "ar": "كم عمرك؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ich bin einundzwanzig Jahre alt.",
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا.",
+            "speaker": "B"
+          },
+          {
+            "de": "Und wie alt bist du?",
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ich bin dreißig.",
+            "en": "I am thirty.",
+            "ar": "عمري ثلاثون عامًا.",
+            "speaker": "B"
+          },
+          {
+            "de": "Wie ist deine Telefonnummer?",
+            "en": "What is your phone number?",
+            "ar": "ما رقم هاتفك؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Die Nummer endet auf zwei, fünf, neun.",
+            "en": "The number ends in two, five, nine.",
+            "ar": "ينتهي الرقم باثنين وخمسة وتسعة.",
+            "speaker": "B"
+          }
+        ],
+        "model": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you?",
+            "ar": "كم عمرك؟"
+          },
+          {
+            "de": "Ich bin einundzwanzig Jahre alt.",
+            "en": "I am twenty-one years old.",
+            "ar": "عمري واحد وعشرون عامًا."
+          },
+          {
+            "de": "Und wie alt bist du?",
+            "en": "And how old are you?",
+            "ar": "وأنت كم عمرك؟"
+          },
+          {
+            "de": "Ich bin dreißig.",
+            "en": "I am thirty.",
+            "ar": "عمري ثلاثون عامًا."
+          },
+          {
+            "de": "Wie ist deine Telefonnummer?",
+            "en": "What is your phone number?",
+            "ar": "ما رقم هاتفك؟"
+          },
+          {
+            "de": "Die Nummer endet auf zwei, fünf, neun.",
+            "en": "The number ends in two, five, nine.",
+            "ar": "ينتهي الرقم باثنين وخمسة وتسعة."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Use complete sentences and the correct verb forms.",
+            "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+          }
+        ]
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": true
+    }
+  },
+  "vocabulary": [
+    {
+      "de": "null",
+      "en": "zero",
+      "ar": "صفر"
+    },
+    {
+      "de": "eins",
+      "en": "one",
+      "ar": "واحد"
+    },
+    {
+      "de": "zwei",
+      "en": "two",
+      "ar": "اثنان"
+    },
+    {
+      "de": "drei",
+      "en": "three",
+      "ar": "ثلاثة"
+    },
+    {
+      "de": "vier",
+      "en": "four",
+      "ar": "أربعة"
+    },
+    {
+      "de": "fünf",
+      "en": "five",
+      "ar": "خمسة"
+    },
+    {
+      "de": "sechs",
+      "en": "six",
+      "ar": "ستة"
+    },
+    {
+      "de": "sieben",
+      "en": "seven",
+      "ar": "سبعة"
+    },
+    {
+      "de": "acht",
+      "en": "eight",
+      "ar": "ثمانية"
+    },
+    {
+      "de": "neun",
+      "en": "nine",
+      "ar": "تسعة"
+    },
+    {
+      "de": "zehn",
+      "en": "ten",
+      "ar": "عشرة"
+    },
+    {
+      "de": "elf",
+      "en": "eleven",
+      "ar": "أحد عشر"
+    },
+    {
+      "de": "zwölf",
+      "en": "twelve",
+      "ar": "اثنا عشر"
+    },
+    {
+      "de": "zwanzig",
+      "en": "twenty",
+      "ar": "عشرون"
+    },
+    {
+      "de": "einundzwanzig",
+      "en": "twenty-one",
+      "ar": "واحد وعشرون"
+    },
+    {
+      "de": "dreißig",
+      "en": "thirty",
+      "ar": "ثلاثون"
+    },
+    {
+      "de": "vierzig",
+      "en": "forty",
+      "ar": "أربعون"
+    },
+    {
+      "de": "alt",
+      "en": "old",
+      "ar": "العمر"
+    }
+  ],
+  "dialogue": [
+    {
+      "de": "Wie alt bist du?",
+      "en": "How old are you?",
+      "ar": "كم عمرك؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ich bin einundzwanzig Jahre alt.",
+      "en": "I am twenty-one years old.",
+      "ar": "عمري واحد وعشرون عامًا.",
+      "speaker": "B"
+    },
+    {
+      "de": "Und wie alt bist du?",
+      "en": "And how old are you?",
+      "ar": "وأنت كم عمرك؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ich bin dreißig.",
+      "en": "I am thirty.",
+      "ar": "عمري ثلاثون عامًا.",
+      "speaker": "B"
+    },
+    {
+      "de": "Wie ist deine Telefonnummer?",
+      "en": "What is your phone number?",
+      "ar": "ما رقم هاتفك؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Die Nummer endet auf zwei, fünf, neun.",
+      "en": "The number ends in two, five, nine.",
+      "ar": "ينتهي الرقم باثنين وخمسة وتسعة.",
+      "speaker": "B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "d003-legacy-listen",
+      "transcript": {
+        "de": "Wie alt bist du?\nIch bin einundzwanzig Jahre alt.\nUnd wie alt bist du?\nIch bin dreißig.\nWie ist deine Telefonnummer?\nDie Nummer endet auf zwei, fünf, neun.",
+        "en": "How old are you?\nI am twenty-one years old.\nAnd how old are you?\nI am thirty.\nWhat is your phone number?\nThe number ends in two, five, nine.",
+        "ar": "كم عمرك؟\nعمري واحد وعشرون عامًا.\nوأنت كم عمرك؟\nعمري ثلاثون عامًا.\nما رقم هاتفك؟\nينتهي الرقم باثنين وخمسة وتسعة."
+      },
+      "answers": [
+        "Wie alt bist du?",
+        "Ich bin einundzwanzig Jahre alt.",
+        "Und wie alt bist du?"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "Recall line 1",
+            "ar": "استرجع الجملة 1"
+          },
+          "answer": "Wie alt bist du?"
+        },
+        {
+          "question": {
+            "en": "Recall line 2",
+            "ar": "استرجع الجملة 2"
+          },
+          "answer": "Ich bin einundzwanzig Jahre alt."
+        },
+        {
+          "question": {
+            "en": "Recall line 3",
+            "ar": "استرجع الجملة 3"
+          },
+          "answer": "Und wie alt bist du?"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Wie alt bist du?\nIch bin einundzwanzig Jahre alt.\nUnd wie alt bist du?\nIch bin dreißig.\nWie ist deine Telefonnummer?\nDie Nummer endet auf zwei, fünf, neun."
+      }
+    }
+  ]
+}

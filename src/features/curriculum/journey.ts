@@ -24,11 +24,18 @@ export type JourneyDay = {
 
 export type JourneyWeek = { week: number; from: number; to: number; days: JourneyDay[] };
 
+/** Only a development client explicitly using the matching Week 1 snapshot may preview ahead. */
+export function previewWeekOne(version?: string, url?: string) {
+  return __DEV__ && !!version && /^week01-[a-f0-9]{12}$/.test(version) &&
+    !!url?.split(/[?#]/)[0]?.endsWith('/manifest/' + version + '.json');
+}
+
 /** Real states from the manifest and local progress only; nothing is invented. */
 export function buildJourney(
   lessons: readonly (Pick<ManifestLesson, 'id' | 'day' | 'kind'> & Partial<Pick<ManifestLesson, 'status' | 'prerequisites'>>)[],
   completedIds: ReadonlySet<string>,
   inProgressIds: ReadonlySet<string> = new Set(),
+  preview = false,
 ): JourneyWeek[] {
   // Drafts are never playable: they render exactly like an unpublished day.
   const byDay = new Map(lessons.filter((l) => (l.status ?? 'published') === 'published').map((l) => [l.day, l]));
@@ -44,7 +51,8 @@ export function buildJourney(
     else if (completedIds.has(entry.id)) state = 'completed';
     else {
       const prerequisitesMet = (entry.prerequisites ?? []).every((id) => completedIds.has(id));
-      state = allEarlierCompleted && prerequisitesMet ? 'available' : 'locked';
+      state = (allEarlierCompleted && prerequisitesMet) || (preview && day <= DAYS_PER_WEEK && entry.status === 'published')
+        ? 'available' : 'locked';
     }
 
     const current = state === 'available' && !currentFound;

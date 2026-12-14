@@ -24,6 +24,7 @@ export type ContentError =
   | { kind: 'network'; id: string; message: string };
 
 export interface CurriculumRepository {
+  getCatalog(manifest: CurriculumManifest, localOnly?: boolean): Promise<import('@/schemas/catalog').Catalog | null>;
   /** Bundled or cached manifest, immediately; never waits for the network. */
   getLocalManifest(): Promise<CurriculumManifest>;
   /** Fetch, validate and cache the remote manifest if configured. */

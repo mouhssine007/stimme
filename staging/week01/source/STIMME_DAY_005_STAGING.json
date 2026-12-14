@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-005",
+  "day": 5,
+  "title": {
+    "de": "Personalpronomen und sein",
+    "en": "Personal pronouns and sein",
+    "ar": "الضمائر وفعل الكينونة"
+  },
+  "objectives": {
+    "en": "Use sein in short exchanges and understand the model text.",
+    "ar": "استخدم تراكيب الدرس في حوار قصير وافهم النص النموذجي."
+  },
+  "prerequisites": [
+    "a1-day-004"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "sounds": [
+      {
+        "id": "d005-sound0",
+        "target": "w",
+        "instructions": {
+          "en": "Touch the lower lip lightly with the upper teeth and voice the sound.",
+          "ar": "المس الشفة السفلى بالأسنان العليا برفق مع اهتزاز الأوتار الصوتية."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wir",
+            "en": "we",
+            "ar": "نحن"
+          }
+        ]
+      },
+      {
+        "id": "d005-sound1",
+        "target": "ei",
+        "instructions": {
+          "en": "Glide from an open vowel toward i in one syllable.",
+          "ar": "انتقل من صوت مفتوح نحو الياء في مقطع واحد."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "sein",
+            "en": "to be",
+            "ar": "يكون"
+          }
+        ]
+      },
+      {
+        "id": "d005-sound2",
+        "target": "z",
+        "instructions": {
+          "en": "Say t and s together without a pause.",
+          "ar": "انطق ت وس متصلتين دون توقف."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "de": "er",
+        "en": "he",
+        "ar": "هو",
+        "id": "d005-w01"
+      },
+      {
+        "de": "sie",
+        "en": "she / they",
+        "ar": "هي / هم",
+        "id": "d005-w02"
+      },
+      {
+        "de": "es",
+        "en": "it",
+        "ar": "ضمير المحايد",
+        "id": "d005-w03"
+      },
+      {
+        "de": "wir",
+        "en": "we",
+        "ar": "نحن",
+        "id": "d005-w04"
+      },
+      {
+        "de": "ihr",
+        "en": "you (plural informal)",
+        "ar": "أنتم",
+        "id": "d005-w05"
+      },
+      {
+        "de": "sein",
+        "en": "to be",
+        "ar": "يكون",
+        "id": "d005-w06"
+      },
+      {
+        "de": "müde",
+        "en": "tired",
+        "ar": "متعب",
+        "id": "d005-w07"
+      },
+      {
+        "de": "krank",
+        "en": "ill",
+        "ar": "مريض",
+        "id": "d005-w08"
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d005-w09"
+      },
+      {
+        "de": "neu",
+        "en": "new",
+        "ar": "جديد",
+        "id": "d005-w10"
+      },
+      {
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "id": "d005-w11"
+      },
+      {
+        "de": "heute",
+        "en": "today",
+        "ar": "اليوم",
+        "id": "d005-w12"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "sein",
+          "ar": "sein"
+        },
+        "body": {
+          "en": "The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+          "ar": "يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+        },
+        "examples": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟"
+          },
+          {
+            "de": "Ja, wir sind neu.",
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد."
+          },
+          {
+            "de": "Ich bin Eva. Das ist Ben.",
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن."
+          },
+          {
+            "de": "Ist Ben auch im Deutschkurs?",
+            "en": "Is Ben also in the German course?",
+            "ar": "هل بن أيضًا في دورة الألمانية؟"
+          },
+          {
+            "de": "Ja, er ist im Kurs.",
+            "en": "Yes, he is in the course.",
+            "ar": "نعم، هو في الدورة."
+          },
+          {
+            "de": "Gut, dann sind wir zusammen im Kurs.",
+            "en": "Great, then we are in the course together.",
+            "ar": "جيد، إذن نحن معًا في الدورة."
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d005-track",
+        "title": {
+          "en": "Personal pronouns and sein",
+          "ar": "الضمائر وفعل الكينونة"
+        },
+        "instructions": {
+          "en": "Listen twice when audio is available. Until then, ask a partner to read the script aloud without showing it. Recall the details, then check the transcript.",
+          "ar": "استمع مرتين عند توفر التسجيل. إلى ذلك الحين اطلب من شريك قراءة النص دون عرضه. استرجع التفاصيل ثم تحقق من النص."
+        },
+        "transcript": {
+          "de": "Hallo, seid ihr neu hier?\nJa, wir sind neu.\nIch bin Eva. Das ist Ben.\nIst Ben auch im Deutschkurs?\nJa, er ist im Kurs.\nGut, dann sind wir zusammen im Kurs.",
+          "en": "Hello, are you new here?\nYes, we are new.\nI am Eva. This is Ben.\nIs Ben also in the German course?\nYes, he is in the course.\nGreat, then we are in the course together.",
+          "ar": "مرحبًا، هل أنتم جدد هنا؟\nنعم، نحن جدد.\nأنا إيفا. هذا بن.\nهل بن أيضًا في دورة الألمانية؟\nنعم، هو في الدورة.\nجيد، إذن نحن معًا في الدورة."
+        },
+        "questions": [
+          {
+            "id": "d005-listen0",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Hallo, seid ihr neu hier?",
+              "Hallo, seid ihr neu hier! Nein."
+            ],
+            "accepted": [
+              [
+                "Hallo, seid ihr neu hier?"
+              ]
+            ],
+            "explanation": {
+              "en": "Hello, are you new here?",
+              "ar": "مرحبًا، هل أنتم جدد هنا؟"
+            }
+          },
+          {
+            "id": "d005-listen1",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ja, wir sind neu.",
+              "Ja, wir sind neu. Nein."
+            ],
+            "accepted": [
+              [
+                "Ja, wir sind neu."
+              ]
+            ],
+            "explanation": {
+              "en": "Yes, we are new.",
+              "ar": "نعم، نحن جدد."
+            }
+          },
+          {
+            "id": "d005-listen2",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ich bin Eva. Das ist Ben.",
+              "Ich bin Eva. Das ist Ben. Nein."
+            ],
+            "accepted": [
+              [
+                "Ich bin Eva. Das ist Ben."
+              ]
+            ],
+            "explanation": {
+              "en": "I am Eva. This is Ben.",
+              "ar": "أنا إيفا. هذا بن."
+            }
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d005-read",
+        "title": {
+          "de": "Personalpronomen und sein",
+          "en": "Personal pronouns and sein",
+          "ar": "الضمائر وفعل الكينونة"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟"
+          },
+          {
+            "de": "Ja, wir sind neu.",
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد."
+          },
+          {
+            "de": "Ich bin Eva. Das ist Ben.",
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن."
+          },
+          {
+            "de": "Ist Ben auch im Deutschkurs?",
+            "en": "Is Ben also in the German course?",
+            "ar": "هل بن أيضًا في دورة الألمانية؟"
+          },
+          {
+            "de": "Ja, er ist im Kurs.",
+            "en": "Yes, he is in the course.",
+            "ar": "نعم، هو في الدورة."
+          },
+          {
+            "de": "Gut, dann sind wir zusammen im Kurs.",
+            "en": "Great, then we are in the course together.",
+            "ar": "جيد، إذن نحن معًا في الدورة."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "d005-speak",
+      "instructions": {
+        "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+        "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+      },
+      "lines": [
+        {
+          "de": "Hallo, seid ihr neu hier?",
+          "en": "Hello, are you new here?",
+          "ar": "مرحبًا، هل أنتم جدد هنا؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, wir sind neu.",
+          "en": "Yes, we are new.",
+          "ar": "نعم، نحن جدد.",
+          "speaker": "B"
+        },
+        {
+          "de": "Ich bin Eva. Das ist Ben.",
+          "en": "I am Eva. This is Ben.",
+          "ar": "أنا إيفا. هذا بن.",
+          "speaker": "A"
+        },
+        {
+          "de": "Ist Ben auch im Deutschkurs?",
+          "en": "Is Ben also in the German course?",
+          "ar": "هل بن أيضًا في دورة الألمانية؟",
+          "speaker": "B"
+        },
+        {
+          "de": "Ja, er ist im Kurs.",
+          "en": "Yes, he is in the course.",
+          "ar": "نعم، هو في الدورة.",
+          "speaker": "A"
+        },
+        {
+          "de": "Gut, dann sind wir zusammen im Kurs.",
+          "en": "Great, then we are in the course together.",
+          "ar": "جيد، إذن نحن معًا في الدورة.",
+          "speaker": "B"
+        }
+      ],
+      "model": [
+        {
+          "de": "Hallo, seid ihr neu hier?",
+          "en": "Hello, are you new here?",
+          "ar": "مرحبًا، هل أنتم جدد هنا؟"
+        },
+        {
+          "de": "Ja, wir sind neu.",
+          "en": "Yes, we are new.",
+          "ar": "نعم، نحن جدد."
+        },
+        {
+          "de": "Ich bin Eva. Das ist Ben.",
+          "en": "I am Eva. This is Ben.",
+          "ar": "أنا إيفا. هذا بن."
+        },
+        {
+          "de": "Ist Ben auch im Deutschkurs?",
+          "en": "Is Ben also in the German course?",
+          "ar": "هل بن أيضًا في دورة الألمانية؟"
+        },
+        {
+          "de": "Ja, er ist im Kurs.",
+          "en": "Yes, he is in the course.",
+          "ar": "نعم، هو في الدورة."
+        },
+        {
+          "de": "Gut, dann sind wir zusammen im Kurs.",
+          "en": "Great, then we are in the course together.",
+          "ar": "جيد، إذن نحن معًا في الدورة."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use complete sentences and the correct verb forms.",
+          "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d005-write",
+      "instructions": {
+        "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+        "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+      },
+      "model": [
+        {
+          "de": "Hallo, seid ihr neu hier?",
+          "en": "Hello, are you new here?",
+          "ar": "مرحبًا، هل أنتم جدد هنا؟"
+        },
+        {
+          "de": "Ja, wir sind neu.",
+          "en": "Yes, we are new.",
+          "ar": "نعم، نحن جدد."
+        },
+        {
+          "de": "Ich bin Eva. Das ist Ben.",
+          "en": "I am Eva. This is Ben.",
+          "ar": "أنا إيفا. هذا بن."
+        },
+        {
+          "de": "Ist Ben auch im Deutschkurs?",
+          "en": "Is Ben also in the German course?",
+          "ar": "هل بن أيضًا في دورة الألمانية؟"
+        },
+        {
+          "de": "Ja, er ist im Kurs.",
+          "en": "Yes, he is in the course.",
+          "ar": "نعم، هو في الدورة."
+        },
+        {
+          "de": "Gut, dann sind wir zusammen im Kurs.",
+          "en": "Great, then we are in the course together.",
+          "ar": "جيد، إذن نحن معًا في الدورة."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check meaning, verb forms and punctuation; compare with the model.",
+          "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d005-q1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wir ___ neu.",
+        "options": [
+          "seid",
+          "ist",
+          "sind"
+        ],
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: sind. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+          "ar": "الصيغة الصحيحة: sind. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+        }
+      },
+      {
+        "id": "d005-q2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Ihr ___ bereit.",
+        "options": [
+          "bist",
+          "seid",
+          "sind"
+        ],
+        "accepted": [
+          [
+            "seid"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: seid. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+          "ar": "الصيغة الصحيحة: seid. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+        }
+      },
+      {
+        "id": "d005-q3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Er ___ müde.",
+        "options": [
+          "ist",
+          "bin",
+          "sind"
+        ],
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: ist. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+          "ar": "الصيغة الصحيحة: ist. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+        }
+      },
+      {
+        "id": "d005-r0",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Hello, are you new here?",
+          "ar": "اختر الجملة الألمانية التي تعني: مرحبًا، هل أنتم جدد هنا؟"
+        },
+        "options": [
+          "Hallo, seid ihr neu hier?",
+          "Ich bin Eva. Das ist Ben.",
+          "Ist Ben auch im Deutschkurs?"
+        ],
+        "accepted": [
+          [
+            "Hallo, seid ihr neu hier?"
+          ]
+        ],
+        "explanation": {
+          "en": "Hello, are you new here?",
+          "ar": "مرحبًا، هل أنتم جدد هنا؟"
+        }
+      },
+      {
+        "id": "d005-r1",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Yes, we are new.",
+          "ar": "اختر الجملة الألمانية التي تعني: نعم، نحن جدد."
+        },
+        "options": [
+          "Ja, wir sind neu.",
+          "Ist Ben auch im Deutschkurs?",
+          "Ja, er ist im Kurs."
+        ],
+        "accepted": [
+          [
+            "Ja, wir sind neu."
+          ]
+        ],
+        "explanation": {
+          "en": "Yes, we are new.",
+          "ar": "نعم، نحن جدد."
+        }
+      },
+      {
+        "id": "d005-r2",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: I am Eva. This is Ben.",
+          "ar": "اختر الجملة الألمانية التي تعني: أنا إيفا. هذا بن."
+        },
+        "options": [
+          "Ich bin Eva. Das ist Ben.",
+          "Ja, er ist im Kurs.",
+          "Gut, dann sind wir zusammen im Kurs."
+        ],
+        "accepted": [
+          [
+            "Ich bin Eva. Das ist Ben."
+          ]
+        ],
+        "explanation": {
+          "en": "I am Eva. This is Ben.",
+          "ar": "أنا إيفا. هذا بن."
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "er",
+        "en": "he",
+        "ar": "هو",
+        "id": "d005-w01-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sie",
+        "en": "she / they",
+        "ar": "هي / هم",
+        "id": "d005-w02-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "es",
+        "en": "it",
+        "ar": "ضمير المحايد",
+        "id": "d005-w03-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wir",
+        "en": "we",
+        "ar": "نحن",
+        "id": "d005-w04-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "ihr",
+        "en": "you (plural informal)",
+        "ar": "أنتم",
+        "id": "d005-w05-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sein",
+        "en": "to be",
+        "ar": "يكون",
+        "id": "d005-w06-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "müde",
+        "en": "tired",
+        "ar": "متعب",
+        "id": "d005-w07-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "krank",
+        "en": "ill",
+        "ar": "مريض",
+        "id": "d005-w08-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d005-w09-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "neu",
+        "en": "new",
+        "ar": "جديد",
+        "id": "d005-w10-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "id": "d005-w11-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "heute",
+        "en": "today",
+        "ar": "اليوم",
+        "id": "d005-w12-review",
+        "kind": "vocabulary"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer without notes. Writing and speaking are self-reviewed separately.",
+        "ar": "أجب دون ملاحظات. قيّم الكتابة والتحدث ذاتيًا بشكل منفصل."
+      },
+      "questions": [
+        {
+          "id": "d005-q1-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wir ___ neu.",
+          "options": [
+            "seid",
+            "ist",
+            "sind"
+          ],
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: sind. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+            "ar": "الصيغة الصحيحة: sind. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+          }
+        },
+        {
+          "id": "d005-q2-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Ihr ___ bereit.",
+          "options": [
+            "bist",
+            "seid",
+            "sind"
+          ],
+          "accepted": [
+            [
+              "seid"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: seid. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+            "ar": "الصيغة الصحيحة: seid. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+          }
+        },
+        {
+          "id": "d005-q3-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Er ___ müde.",
+          "options": [
+            "ist",
+            "bin",
+            "sind"
+          ],
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: ist. The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+            "ar": "الصيغة الصحيحة: ist. يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+          }
+        },
+        {
+          "id": "d005-r0-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Hello, are you new here?",
+            "ar": "اختر الجملة الألمانية التي تعني: مرحبًا، هل أنتم جدد هنا؟"
+          },
+          "options": [
+            "Hallo, seid ihr neu hier?",
+            "Ich bin Eva. Das ist Ben.",
+            "Ist Ben auch im Deutschkurs?"
+          ],
+          "accepted": [
+            [
+              "Hallo, seid ihr neu hier?"
+            ]
+          ],
+          "explanation": {
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟"
+          }
+        },
+        {
+          "id": "d005-r1-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Yes, we are new.",
+            "ar": "اختر الجملة الألمانية التي تعني: نعم، نحن جدد."
+          },
+          "options": [
+            "Ja, wir sind neu.",
+            "Ist Ben auch im Deutschkurs?",
+            "Ja, er ist im Kurs."
+          ],
+          "accepted": [
+            [
+              "Ja, wir sind neu."
+            ]
+          ],
+          "explanation": {
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد."
+          }
+        },
+        {
+          "id": "d005-r2-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: I am Eva. This is Ben.",
+            "ar": "اختر الجملة الألمانية التي تعني: أنا إيفا. هذا بن."
+          },
+          "options": [
+            "Ich bin Eva. Das ist Ben.",
+            "Ja, er ist im Kurs.",
+            "Gut, dann sind wir zusammen im Kurs."
+          ],
+          "accepted": [
+            [
+              "Ich bin Eva. Das ist Ben."
+            ]
+          ],
+          "explanation": {
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن."
+          }
+        }
+      ],
+      "writing": {
+        "id": "d005-test-write",
+        "instructions": {
+          "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+          "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+        },
+        "model": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟"
+          },
+          {
+            "de": "Ja, wir sind neu.",
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد."
+          },
+          {
+            "de": "Ich bin Eva. Das ist Ben.",
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن."
+          },
+          {
+            "de": "Ist Ben auch im Deutschkurs?",
+            "en": "Is Ben also in the German course?",
+            "ar": "هل بن أيضًا في دورة الألمانية؟"
+          },
+          {
+            "de": "Ja, er ist im Kurs.",
+            "en": "Yes, he is in the course.",
+            "ar": "نعم، هو في الدورة."
+          },
+          {
+            "de": "Gut, dann sind wir zusammen im Kurs.",
+            "en": "Great, then we are in the course together.",
+            "ar": "جيد، إذن نحن معًا في الدورة."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Check meaning, verb forms and punctuation; compare with the model.",
+            "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d005-test-speak",
+        "instructions": {
+          "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+          "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+        },
+        "lines": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ja, wir sind neu.",
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد.",
+            "speaker": "B"
+          },
+          {
+            "de": "Ich bin Eva. Das ist Ben.",
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن.",
+            "speaker": "A"
+          },
+          {
+            "de": "Ist Ben auch im Deutschkurs?",
+            "en": "Is Ben also in the German course?",
+            "ar": "هل بن أيضًا في دورة الألمانية؟",
+            "speaker": "B"
+          },
+          {
+            "de": "Ja, er ist im Kurs.",
+            "en": "Yes, he is in the course.",
+            "ar": "نعم، هو في الدورة.",
+            "speaker": "A"
+          },
+          {
+            "de": "Gut, dann sind wir zusammen im Kurs.",
+            "en": "Great, then we are in the course together.",
+            "ar": "جيد، إذن نحن معًا في الدورة.",
+            "speaker": "B"
+          }
+        ],
+        "model": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hello, are you new here?",
+            "ar": "مرحبًا، هل أنتم جدد هنا؟"
+          },
+          {
+            "de": "Ja, wir sind neu.",
+            "en": "Yes, we are new.",
+            "ar": "نعم، نحن جدد."
+          },
+          {
+            "de": "Ich bin Eva. Das ist Ben.",
+            "en": "I am Eva. This is Ben.",
+            "ar": "أنا إيفا. هذا بن."
+          },
+          {
+            "de": "Ist Ben auch im Deutschkurs?",
+            "en": "Is Ben also in the German course?",
+            "ar": "هل بن أيضًا في دورة الألمانية؟"
+          },
+          {
+            "de": "Ja, er ist im Kurs.",
+            "en": "Yes, he is in the course.",
+            "ar": "نعم، هو في الدورة."
+          },
+          {
+            "de": "Gut, dann sind wir zusammen im Kurs.",
+            "en": "Great, then we are in the course together.",
+            "ar": "جيد، إذن نحن معًا في الدورة."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Use complete sentences and the correct verb forms.",
+            "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+          }
+        ]
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": true
+    }
+  },
+  "vocabulary": [
+    {
+      "de": "er",
+      "en": "he",
+      "ar": "هو"
+    },
+    {
+      "de": "sie",
+      "en": "she / they",
+      "ar": "هي / هم"
+    },
+    {
+      "de": "es",
+      "en": "it",
+      "ar": "ضمير المحايد"
+    },
+    {
+      "de": "wir",
+      "en": "we",
+      "ar": "نحن"
+    },
+    {
+      "de": "ihr",
+      "en": "you (plural informal)",
+      "ar": "أنتم"
+    },
+    {
+      "de": "sein",
+      "en": "to be",
+      "ar": "يكون"
+    },
+    {
+      "de": "müde",
+      "en": "tired",
+      "ar": "متعب"
+    },
+    {
+      "de": "krank",
+      "en": "ill",
+      "ar": "مريض"
+    },
+    {
+      "de": "bereit",
+      "en": "ready",
+      "ar": "مستعد"
+    },
+    {
+      "de": "neu",
+      "en": "new",
+      "ar": "جديد"
+    },
+    {
+      "de": "zusammen",
+      "en": "together",
+      "ar": "معًا"
+    },
+    {
+      "de": "heute",
+      "en": "today",
+      "ar": "اليوم"
+    }
+  ],
+  "dialogue": [
+    {
+      "de": "Hallo, seid ihr neu hier?",
+      "en": "Hello, are you new here?",
+      "ar": "مرحبًا، هل أنتم جدد هنا؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ja, wir sind neu.",
+      "en": "Yes, we are new.",
+      "ar": "نعم، نحن جدد.",
+      "speaker": "B"
+    },
+    {
+      "de": "Ich bin Eva. Das ist Ben.",
+      "en": "I am Eva. This is Ben.",
+      "ar": "أنا إيفا. هذا بن.",
+      "speaker": "A"
+    },
+    {
+      "de": "Ist Ben auch im Deutschkurs?",
+      "en": "Is Ben also in the German course?",
+      "ar": "هل بن أيضًا في دورة الألمانية؟",
+      "speaker": "B"
+    },
+    {
+      "de": "Ja, er ist im Kurs.",
+      "en": "Yes, he is in the course.",
+      "ar": "نعم، هو في الدورة.",
+      "speaker": "A"
+    },
+    {
+      "de": "Gut, dann sind wir zusammen im Kurs.",
+      "en": "Great, then we are in the course together.",
+      "ar": "جيد، إذن نحن معًا في الدورة.",
+      "speaker": "B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "d005-legacy-listen",
+      "transcript": {
+        "de": "Hallo, seid ihr neu hier?\nJa, wir sind neu.\nIch bin Eva. Das ist Ben.\nIst Ben auch im Deutschkurs?\nJa, er ist im Kurs.\nGut, dann sind wir zusammen im Kurs.",
+        "en": "Hello, are you new here?\nYes, we are new.\nI am Eva. This is Ben.\nIs Ben also in the German course?\nYes, he is in the course.\nGreat, then we are in the course together.",
+        "ar": "مرحبًا، هل أنتم جدد هنا؟\nنعم، نحن جدد.\nأنا إيفا. هذا بن.\nهل بن أيضًا في دورة الألمانية؟\nنعم، هو في الدورة.\nجيد، إذن نحن معًا في الدورة."
+      },
+      "answers": [
+        "Hallo, seid ihr neu hier?",
+        "Ja, wir sind neu.",
+        "Ich bin Eva. Das ist Ben."
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "Recall line 1",
+            "ar": "استرجع الجملة 1"
+          },
+          "answer": "Hallo, seid ihr neu hier?"
+        },
+        {
+          "question": {
+            "en": "Recall line 2",
+            "ar": "استرجع الجملة 2"
+          },
+          "answer": "Ja, wir sind neu."
+        },
+        {
+          "question": {
+            "en": "Recall line 3",
+            "ar": "استرجع الجملة 3"
+          },
+          "answer": "Ich bin Eva. Das ist Ben."
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Hallo, seid ihr neu hier?\nJa, wir sind neu.\nIch bin Eva. Das ist Ben.\nIst Ben auch im Deutschkurs?\nJa, er ist im Kurs.\nGut, dann sind wir zusammen im Kurs."
+      }
+    }
+  ]
+}

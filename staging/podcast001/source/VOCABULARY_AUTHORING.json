@@ -1,0 +1,335 @@
+[
+  {
+    "id": "a1-morgen",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Morgen",
+    "en": "morning",
+    "ar": "صباح",
+    "examples": [
+      {
+        "de": "Der Morgen ist kalt.",
+        "en": "The morning is cold.",
+        "ar": "الصباح بارد."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Morgen",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-regenschirm",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Regenschirm",
+    "en": "umbrella",
+    "ar": "مظلة",
+    "examples": [
+      {
+        "de": "Ich habe einen Regenschirm.",
+        "en": "I have an umbrella.",
+        "ar": "لدي مظلة."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Regenschirme",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-tasche",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Tasche",
+    "en": "bag",
+    "ar": "حقيبة",
+    "examples": [
+      {
+        "de": "Die Tasche ist klein.",
+        "en": "The bag is small.",
+        "ar": "الحقيبة صغيرة."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "die",
+    "plural": "Taschen",
+    "gender": "feminine"
+  },
+  {
+    "id": "a1-cafe",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Café",
+    "en": "café",
+    "ar": "مقهى",
+    "examples": [
+      {
+        "de": "Das Café ist offen.",
+        "en": "The café is open.",
+        "ar": "المقهى مفتوح."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "das",
+    "plural": "Cafés",
+    "gender": "neuter"
+  },
+  {
+    "id": "a1-fruehstueck",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Frühstück",
+    "en": "breakfast",
+    "ar": "فطور",
+    "examples": [
+      {
+        "de": "Das Frühstück ist fertig.",
+        "en": "Breakfast is ready.",
+        "ar": "الفطور جاهز."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "das",
+    "plural": "Frühstücke",
+    "gender": "neuter"
+  },
+  {
+    "id": "a1-broetchen",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Brötchen",
+    "en": "bread roll",
+    "ar": "خبزة صغيرة",
+    "examples": [
+      {
+        "de": "Ich esse ein Brötchen.",
+        "en": "I eat a bread roll.",
+        "ar": "آكل خبزة صغيرة."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "das",
+    "plural": "Brötchen",
+    "gender": "neuter"
+  },
+  {
+    "id": "a1-kaffee",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Kaffee",
+    "en": "coffee",
+    "ar": "قهوة",
+    "examples": [
+      {
+        "de": "Der Kaffee ist heiß.",
+        "en": "The coffee is hot.",
+        "ar": "القهوة ساخنة."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Kaffees",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-tee",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Tee",
+    "en": "tea",
+    "ar": "شاي",
+    "examples": [
+      {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea.",
+        "ar": "أشرب الشاي."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Tees",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-kuchen",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Kuchen",
+    "en": "cake",
+    "ar": "كعك",
+    "examples": [
+      {
+        "de": "Der Kuchen schmeckt gut.",
+        "en": "The cake tastes good.",
+        "ar": "الكعك لذيذ."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Kuchen",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-supermarkt",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Supermarkt",
+    "en": "supermarket",
+    "ar": "سوبرماركت",
+    "examples": [
+      {
+        "de": "Der Supermarkt ist neben dem Café.",
+        "en": "The supermarket is next to the café.",
+        "ar": "السوبرماركت بجوار المقهى."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Supermärkte",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-apfel",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "Apfel",
+    "en": "apple",
+    "ar": "تفاحة",
+    "examples": [
+      {
+        "de": "Ich kaufe einen Apfel.",
+        "en": "I buy an apple.",
+        "ar": "أشتري تفاحة."
+      }
+    ],
+    "part": {
+      "en": "Noun",
+      "ar": "اسم"
+    },
+    "article": "der",
+    "plural": "Äpfel",
+    "gender": "masculine"
+  },
+  {
+    "id": "a1-kalt",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "kalt",
+    "en": "cold",
+    "ar": "بارد",
+    "examples": [
+      {
+        "de": "Es ist kalt.",
+        "en": "It is cold.",
+        "ar": "الجو بارد."
+      }
+    ],
+    "part": {
+      "en": "Adjective",
+      "ar": "صفة"
+    }
+  },
+  {
+    "id": "a1-teuer",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "teuer",
+    "en": "expensive",
+    "ar": "غالٍ",
+    "examples": [
+      {
+        "de": "Das Brot ist teuer.",
+        "en": "The bread is expensive.",
+        "ar": "الخبز غالٍ."
+      }
+    ],
+    "part": {
+      "en": "Adjective",
+      "ar": "صفة"
+    }
+  },
+  {
+    "id": "a1-kosten",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "kosten",
+    "en": "to cost",
+    "ar": "يكلّف",
+    "examples": [
+      {
+        "de": "Was kostet das?",
+        "en": "How much does that cost?",
+        "ar": "كم ثمن ذلك؟"
+      }
+    ],
+    "part": {
+      "en": "Verb",
+      "ar": "فعل"
+    }
+  },
+  {
+    "id": "a1-bezahlen",
+    "kind": "vocabulary",
+    "category": "everyday-life",
+    "level": "A1",
+    "de": "bezahlen",
+    "en": "to pay",
+    "ar": "يدفع",
+    "examples": [
+      {
+        "de": "Ich bezahle heute.",
+        "en": "I will pay today.",
+        "ar": "سأدفع اليوم."
+      }
+    ],
+    "part": {
+      "en": "Verb",
+      "ar": "فعل"
+    }
+  }
+]

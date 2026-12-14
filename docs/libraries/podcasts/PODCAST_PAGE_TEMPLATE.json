@@ -1,0 +1,101 @@
+[
+  {
+    "id": "replace-episode-id",
+    "kind": "podcasts",
+    "category": "replace-category-id",
+    "level": "A1",
+    "format": "podcast",
+    "status": "published",
+    "publishedAt": "2000-01-01T00:00:00Z",
+    "featured": false,
+    "title": "REPLACE_GERMAN_TITLE",
+    "description": {
+      "en": "REPLACE_DESCRIPTION_EN",
+      "ar": "REPLACE_DESCRIPTION_AR"
+    },
+    "cover": "media/podcasts/replace-episode-id/v1/cover.webp",
+    "audio": "media/podcasts/replace-episode-id/v1/episode.mp3",
+    "durationSeconds": 2,
+    "transcript": {
+      "de": "REPLACE_DE_1 REPLACE_DE_2",
+      "en": "REPLACE_EN_1 REPLACE_EN_2",
+      "ar": "REPLACE_AR_1 REPLACE_AR_2"
+    },
+    "timingsVerified": false,
+    "cues": [
+      {
+        "id": "sentence-01",
+        "speakerId": "speaker-1",
+        "speaker": "REPLACE_NAME_1",
+        "start": 0,
+        "end": 1,
+        "de": "REPLACE_DE_1",
+        "en": "REPLACE_EN_1",
+        "ar": "REPLACE_AR_1",
+        "verified": false,
+        "words": [
+          {
+            "id": "word-01",
+            "start": 0,
+            "end": 1,
+            "de": "REPLACE_DE_1"
+          }
+        ]
+      },
+      {
+        "id": "sentence-02",
+        "speakerId": "speaker-2",
+        "speaker": "REPLACE_NAME_2",
+        "start": 1,
+        "end": 2,
+        "de": "REPLACE_DE_2",
+        "en": "REPLACE_EN_2",
+        "ar": "REPLACE_AR_2",
+        "verified": false,
+        "words": [
+          {
+            "id": "word-02",
+            "start": 1,
+            "end": 2,
+            "de": "REPLACE_DE_2"
+          }
+        ]
+      }
+    ],
+    "wordIds": [
+      "replace-vocabulary-id"
+    ],
+    "questions": [
+      {
+        "id": "question-01",
+        "type": "single",
+        "skill": "listening",
+        "instructions": {
+          "en": "REPLACE_INSTRUCTION_EN",
+          "ar": "REPLACE_INSTRUCTION_AR"
+        },
+        "prompt": {
+          "en": "REPLACE_PROMPT_EN",
+          "ar": "REPLACE_PROMPT_AR"
+        },
+        "de": "REPLACE_GERMAN_PROMPT",
+        "options": [
+          "REPLACE_OPTION_A",
+          "REPLACE_OPTION_B",
+          "REPLACE_OPTION_C"
+        ],
+        "accepted": [
+          [
+            "REPLACE_OPTION_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "REPLACE_EXPLANATION_EN",
+          "ar": "REPLACE_EXPLANATION_AR"
+        }
+      }
+    ]
+  }
+]

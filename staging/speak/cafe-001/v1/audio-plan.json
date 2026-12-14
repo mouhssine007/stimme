@@ -1,0 +1,164 @@
+{
+  "cover": "media/speak/cafe/cafe-001/v1/cover.png",
+  "coverSHA256": "570628f4fb1da7eea87280c927a9569afdc4a607588bc4e70c4292471643c782",
+  "audioPlan": [
+    {
+      "text": "Guten Tag!",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-01.mp3"
+    },
+    {
+      "text": "Guten Tag! Ist hier noch frei?",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-02.mp3"
+    },
+    {
+      "text": "Ja, natürlich.",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-03.mp3"
+    },
+    {
+      "text": "Was möchten Sie trinken?",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-04.mp3",
+      "sha256": "f7a967e4730359b1dd76cb508ab0c8130c539d2c3f50be2a703a1064f27540b1"
+    },
+    {
+      "text": "Ich möchte einen Kaffee, bitte.",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-05.mp3",
+      "sha256": "39d91b0cdd293ca84400a5d6c1bafc4f82a548de592fd352b08b327f38ba1468"
+    },
+    {
+      "text": "Mit Milch oder ohne Milch?",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-06.mp3"
+    },
+    {
+      "text": "Mit Milch, bitte.",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-07.mp3"
+    },
+    {
+      "text": "Möchten Sie auch etwas essen?",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-08.mp3"
+    },
+    {
+      "text": "Ja, ein Stück Kuchen, bitte.",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-09.mp3"
+    },
+    {
+      "text": "Gerne. Sonst noch etwas?",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-10.mp3"
+    },
+    {
+      "text": "Nein, danke. Das ist alles.",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-11.mp3"
+    },
+    {
+      "text": "Hier sind Ihr Kaffee und Ihr Kuchen.",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-12.mp3"
+    },
+    {
+      "text": "Vielen Dank!",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-13.mp3"
+    },
+    {
+      "text": "Die Rechnung, bitte.",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-14.mp3"
+    },
+    {
+      "text": "Das macht sieben Euro fünfzig.",
+      "speaker": "Anna",
+      "audio": "media/speak/cafe/cafe-001/v1/line-15.mp3"
+    },
+    {
+      "text": "Danke. Auf Wiedersehen!",
+      "speaker": "Lukas",
+      "audio": "media/speak/cafe/cafe-001/v1/line-16.mp3"
+    },
+    {
+      "text": "der Kaffee",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-01.mp3"
+    },
+    {
+      "text": "der Tee",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-02.mp3"
+    },
+    {
+      "text": "die Milch",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-03.mp3"
+    },
+    {
+      "text": "der Kuchen",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-04.mp3"
+    },
+    {
+      "text": "das Stück",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-05.mp3"
+    },
+    {
+      "text": "die Rechnung",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-06.mp3"
+    },
+    {
+      "text": "der Euro",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-07.mp3"
+    },
+    {
+      "text": "das Café",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-08.mp3"
+    },
+    {
+      "text": "trinken",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-09.mp3"
+    },
+    {
+      "text": "essen",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-10.mp3"
+    },
+    {
+      "text": "möchten",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-11.mp3"
+    },
+    {
+      "text": "frei",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-12.mp3"
+    },
+    {
+      "text": "natürlich",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-13.mp3"
+    },
+    {
+      "text": "bitte",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-14.mp3",
+      "reuseCandidate": "audio/a1/day006/2d0017a150511595/word-d006-w07.mp3"
+    },
+    {
+      "text": "danke",
+      "speaker": "narrator",
+      "audio": "media/speak/cafe/cafe-001/v1/word-15.mp3"
+    }
+  ]
+}

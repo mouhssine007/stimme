@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-001",
+  "level": "A1",
+  "week": 1,
+  "day": 1,
+  "category": "PLACEHOLDER_CATEGORY",
+  "illustration": "PLACEHOLDER_IMAGE",
+  "prerequisites": [],
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "PLACEHOLDER_DE",
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "objectives": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "sounds": [
+      {
+        "id": "PLACEHOLDER_SOUND",
+        "target": "PLACEHOLDER_DE",
+        "ipa": "PLACEHOLDER_IPA",
+        "syllables": [
+          "PLACEHOLDER_DE"
+        ],
+        "stress": 0,
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "contrast": "PLACEHOLDER_DE",
+        "contrastAudio": "PLACEHOLDER_AUDIO",
+        "words": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "ipa": "PLACEHOLDER_IPA",
+            "audio": "PLACEHOLDER_AUDIO"
+          }
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      }
+    ],
+    "words": [
+      {
+        "id": "PLACEHOLDER_WORD",
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR",
+        "article": "der",
+        "plural": "PLACEHOLDER_DE",
+        "part": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "ipa": "PLACEHOLDER_IPA",
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "incorrect": "PLACEHOLDER_DE"
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "rows": [
+          [
+            "PLACEHOLDER_DE",
+            "PLACEHOLDER_DE"
+          ]
+        ]
+      },
+      {
+        "type": "diagram",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "parts": [
+          "PLACEHOLDER_DE"
+        ]
+      },
+      {
+        "type": "exception",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      },
+      {
+        "type": "example",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "body": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "examples": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "PLACEHOLDER_TRACK",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE",
+        "speakers": [
+          "PLACEHOLDER_SPEAKER"
+        ],
+        "cues": [
+          {
+            "start": 0,
+            "end": 1,
+            "de": "PLACEHOLDER_DE",
+            "speaker": "PLACEHOLDER_SPEAKER"
+          }
+        ],
+        "transcript": {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "questions": [
+          {
+            "id": "PLACEHOLDER_COMPREHENSION",
+            "type": "single",
+            "prompt": {
+              "en": "PLACEHOLDER_EN",
+              "ar": "PLACEHOLDER_AR"
+            },
+            "instructions": {
+              "en": "PLACEHOLDER_EN",
+              "ar": "PLACEHOLDER_AR"
+            },
+            "de": "PLACEHOLDER_DE",
+            "accepted": [
+              [
+                "PLACEHOLDER_A"
+              ]
+            ],
+            "caseSensitive": true,
+            "ignorePunctuation": true,
+            "explanation": {
+              "en": "PLACEHOLDER_EN",
+              "ar": "PLACEHOLDER_AR"
+            },
+            "skill": "listening",
+            "options": [
+              "PLACEHOLDER_A",
+              "PLACEHOLDER_B"
+            ],
+            "audio": "PLACEHOLDER_AUDIO",
+            "illustration": "PLACEHOLDER_IMAGE"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "PLACEHOLDER_PASSAGE",
+        "category": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "title": {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "paragraphs": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      }
+    ],
+    "speaking": {
+      "id": "PLACEHOLDER_SPEAK",
+      "instructions": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "objectives": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "rubric": [
+        {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "model": [
+        {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "starters": [
+        "PLACEHOLDER_DE"
+      ],
+      "audio": "PLACEHOLDER_AUDIO",
+      "illustration": "PLACEHOLDER_IMAGE",
+      "lines": [
+        {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR",
+          "speaker": "PLACEHOLDER_SPEAKER",
+          "audio": "PLACEHOLDER_AUDIO"
+        }
+      ]
+    },
+    "writing": {
+      "id": "PLACEHOLDER_WRITE",
+      "instructions": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "objectives": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "rubric": [
+        {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "model": [
+        {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "starters": [
+        "PLACEHOLDER_DE"
+      ],
+      "fields": [
+        {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "hints": [
+        {
+          "de": "PLACEHOLDER_DE",
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      ],
+      "correction": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    },
+    "practice": [
+      {
+        "id": "PLACEHOLDER_single",
+        "type": "single",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      },
+      {
+        "id": "PLACEHOLDER_multiple",
+        "type": "multiple",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ],
+          [
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_boolean",
+        "type": "boolean",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_blank",
+        "type": "blank",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A",
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      },
+      {
+        "id": "PLACEHOLDER_blanks",
+        "type": "blanks",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ],
+          [
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "prompts": [
+          "PLACEHOLDER_LABEL_1",
+          "PLACEHOLDER_LABEL_2"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_matching",
+        "type": "matching",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ],
+          [
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ],
+        "prompts": [
+          "PLACEHOLDER_LABEL_1",
+          "PLACEHOLDER_LABEL_2"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_imageMatching",
+        "type": "imageMatching",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ],
+          [
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ],
+        "images": [
+          "PLACEHOLDER_IMAGE_1",
+          "PLACEHOLDER_IMAGE_2"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_article",
+        "type": "article",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "der"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_plural",
+        "type": "plural",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      },
+      {
+        "id": "PLACEHOLDER_conjugation",
+        "type": "conjugation",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      },
+      {
+        "id": "PLACEHOLDER_sentenceOrder",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_wordOrder",
+        "type": "wordOrder",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_translation",
+        "type": "translation",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      },
+      {
+        "id": "PLACEHOLDER_listening",
+        "type": "listening",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "listening",
+        "audio": "PLACEHOLDER_AUDIO"
+      },
+      {
+        "id": "PLACEHOLDER_reading",
+        "type": "reading",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "PLACEHOLDER_dictation",
+        "type": "dictation",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "listening",
+        "audio": "PLACEHOLDER_AUDIO"
+      },
+      {
+        "id": "PLACEHOLDER_shortAnswer",
+        "type": "shortAnswer",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      },
+      {
+        "id": "PLACEHOLDER_form",
+        "type": "form",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ],
+          [
+            "PLACEHOLDER_B"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language",
+        "prompts": [
+          "PLACEHOLDER_LABEL_1",
+          "PLACEHOLDER_LABEL_2"
+        ]
+      },
+      {
+        "id": "PLACEHOLDER_correction",
+        "type": "correction",
+        "prompt": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "de": "PLACEHOLDER_DE",
+        "accepted": [
+          [
+            "PLACEHOLDER_A"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "skill": "language"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "PLACEHOLDER_REVIEW_grammar",
+        "kind": "grammar",
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR",
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      },
+      {
+        "id": "PLACEHOLDER_REVIEW_vocabulary",
+        "kind": "vocabulary",
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR",
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "durationSeconds": 300,
+      "questions": [
+        {
+          "id": "PLACEHOLDER_TEST_READ",
+          "type": "reading",
+          "prompt": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "instructions": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "de": "PLACEHOLDER_DE",
+          "accepted": [
+            [
+              "PLACEHOLDER_A"
+            ]
+          ],
+          "caseSensitive": true,
+          "ignorePunctuation": true,
+          "explanation": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "PLACEHOLDER_TEST_LISTEN",
+          "type": "listening",
+          "prompt": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "instructions": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "de": "PLACEHOLDER_DE",
+          "accepted": [
+            [
+              "PLACEHOLDER_A"
+            ]
+          ],
+          "caseSensitive": true,
+          "ignorePunctuation": true,
+          "explanation": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "skill": "listening",
+          "audio": "PLACEHOLDER_AUDIO"
+        }
+      ],
+      "writing": {
+        "id": "PLACEHOLDER_TEST_WRITE",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "objectives": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "rubric": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "model": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "starters": [
+          "PLACEHOLDER_DE"
+        ],
+        "fields": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "hints": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "correction": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      },
+      "speaking": {
+        "id": "PLACEHOLDER_TEST_SPEAK",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "objectives": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "rubric": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "model": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ],
+        "starters": [
+          "PLACEHOLDER_DE"
+        ],
+        "audio": "PLACEHOLDER_AUDIO",
+        "illustration": "PLACEHOLDER_IMAGE",
+        "lines": [
+          {
+            "de": "PLACEHOLDER_DE",
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "speaker": "PLACEHOLDER_SPEAKER",
+            "audio": "PLACEHOLDER_AUDIO"
+          }
+        ]
+      },
+      "retry": true,
+      "minimumPercent": 1,
+      "requireHumanReview": false
+    }
+  },
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "orientation": {
+    "explanation": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "falseFriends": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ],
+    "cognates": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ]
+  },
+  "alphabet": [
+    "PLACEHOLDER_DE"
+  ],
+  "alphabetNames": {
+    "PLACEHOLDER_DE": "PLACEHOLDER_DE"
+  },
+  "alphabetExplanation": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "pronunciation": [
+    {
+      "pattern": "PLACEHOLDER_DE",
+      "explanation": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "example": "PLACEHOLDER_DE",
+      "examples": [
+        "PLACEHOLDER_DE"
+      ]
+    }
+  ],
+  "pronunciationNotes": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "vocabulary": [
+    {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    }
+  ],
+  "vocabularyExplanation": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "nouns": [
+    {
+      "article": "der",
+      "singular": "PLACEHOLDER_DE",
+      "plural": "PLACEHOLDER_DE",
+      "meaning": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    }
+  ],
+  "grammar": {
+    "explanation": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "sein": {
+      "PLACEHOLDER_DE": "PLACEHOLDER_DE"
+    },
+    "register": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "examples": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ],
+    "pronouns": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ],
+    "patternNote": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    }
+  },
+  "dialogue": [
+    {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR",
+      "speaker": "PLACEHOLDER_SPEAKER"
+    }
+  ],
+  "reading": {
+    "title": {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "instructions": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "answer": "PLACEHOLDER_DE"
+      }
+    ]
+  },
+  "listening": [
+    {
+      "id": "PLACEHOLDER_SCRIPT",
+      "transcript": {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "answers": [
+        "PLACEHOLDER_DE"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "answer": "PLACEHOLDER_DE"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "PLACEHOLDER_DE"
+      }
+    },
+    {
+      "id": "PLACEHOLDER_FILE",
+      "transcript": {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "answers": [
+        "PLACEHOLDER_DE"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          },
+          "answer": "PLACEHOLDER_DE"
+        }
+      ],
+      "audio": {
+        "type": "file",
+        "url": "PLACEHOLDER_AUDIO",
+        "durationSeconds": 1
+      }
+    }
+  ],
+  "listeningInstructions": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "speaking": [
+    {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    }
+  ],
+  "speakingInstructions": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "speakingPrompts": [
+    {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    }
+  ],
+  "exercises": {
+    "instructions": {
+      "sentenceOrder": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "translation": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "correction": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "multipleChoice": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    },
+    "sentenceOrder": [
+      {
+        "tokens": [
+          "PLACEHOLDER_DE",
+          "PLACEHOLDER_DE"
+        ],
+        "answer": "PLACEHOLDER_DE PLACEHOLDER_DE"
+      }
+    ],
+    "translation": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ],
+    "correction": [
+      {
+        "incorrect": "PLACEHOLDER_DE",
+        "answer": "PLACEHOLDER_DE",
+        "feedback": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      }
+    ],
+    "multipleChoice": [
+      {
+        "id": "PLACEHOLDER_MC",
+        "question": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "options": [
+          "PLACEHOLDER_A",
+          "PLACEHOLDER_B"
+        ],
+        "correctIndex": 0,
+        "feedback": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      }
+    ],
+    "writing": {
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    },
+    "writingModel": [
+      {
+        "de": "PLACEHOLDER_DE",
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "de": "PLACEHOLDER_DE",
+      "en": "PLACEHOLDER_EN",
+      "ar": "PLACEHOLDER_AR"
+    }
+  ],
+  "recallInstructions": {
+    "en": "PLACEHOLDER_EN",
+    "ar": "PLACEHOLDER_AR"
+  },
+  "assessment": {
+    "maximumScore": 1,
+    "components": {
+      "PLACEHOLDER_COMPONENT": 1
+    },
+    "thresholds": [
+      {
+        "min": 0,
+        "max": 1,
+        "label": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        }
+      }
+    ],
+    "officialGoetheScore": false
+  },
+  "audioStatus": "PLACEHOLDER_STATUS",
+  "integrationStatus": "PLACEHOLDER_STATUS",
+  "platforms": [
+    "PLACEHOLDER_PLATFORM"
+  ],
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de"
+  }
+}

@@ -1,0 +1,1313 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-002",
+  "day": 2,
+  "title": {
+    "de": "Sich vorstellen",
+    "en": "Introducing yourself",
+    "ar": "التعريف بالنفس"
+  },
+  "objectives": {
+    "en": "Introduce yourself, distinguish home from origin and switch between du and Sie.",
+    "ar": "عرّف بنفسك وميّز بين السكن والمنشأ وخاطب زميلًا وشخصًا رسميًا بالصيغة المناسبة."
+  },
+  "prerequisites": [
+    "a1-day-001"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "ich",
+        "en": "I",
+        "ar": "أنا",
+        "id": "d002-w01",
+        "examples": [
+          {
+            "de": "Ich heiße Lina.",
+            "en": "My name’s Lina.",
+            "ar": "اسمي لينا."
+          }
+        ]
+      },
+      {
+        "de": "du",
+        "en": "you (informal)",
+        "ar": "أنتَ أو أنتِ (للمفرد في خطاب غير رسمي)",
+        "id": "d002-w02",
+        "examples": [
+          {
+            "de": "Hallo, ich bin Lina. Bist du auch neu hier?",
+            "en": "Hi, I’m Lina. Are you new here too?",
+            "ar": "مرحبًا، أنا لينا. هل أنت جديد هنا أيضًا؟"
+          }
+        ]
+      },
+      {
+        "de": "Sie",
+        "en": "you (formal)",
+        "ar": "حضرتك أو حضراتكم (خطاب رسمي)",
+        "id": "d002-w03",
+        "examples": [
+          {
+            "de": "Wie heißen Sie?",
+            "en": "What’s your name? (formal)",
+            "ar": "ما اسم حضرتك؟"
+          }
+        ]
+      },
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d002-w04",
+        "examples": [
+          {
+            "de": "Guten Tag! Ich heiße Sara Ali. Und wie heißen Sie?",
+            "en": "Hello! My name is Sara Ali. And what’s your name?",
+            "ar": "مرحبًا! اسمي سارة علي. ما اسم حضرتك؟"
+          }
+        ]
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d002-w05",
+        "examples": [
+          {
+            "de": "Freut mich auch. Wo wohnen Sie, Herr Berg?",
+            "en": "Likewise. Where do you live, Mr Berg?",
+            "ar": "وأنا أيضًا. أين تسكن يا سيد بيرغ؟"
+          }
+        ]
+      },
+      {
+        "de": "kommen",
+        "en": "to come",
+        "ar": "يأتي",
+        "id": "d002-w06",
+        "examples": [
+          {
+            "de": "Wir kommen aus Bonn.",
+            "en": "We’re from Bonn.",
+            "ar": "نحن من بون."
+          }
+        ]
+      },
+      {
+        "de": "lernen",
+        "en": "to learn",
+        "ar": "يتعلم",
+        "id": "d002-w07",
+        "examples": [
+          {
+            "de": "Das ist mein Freund Tim. Er wohnt in Köln und arbeitet in Bonn. Wir lernen zusammen.",
+            "en": "This is my friend Tim. He lives in Cologne and works in Bonn. We study together.",
+            "ar": "هذا صديقي تيم. يسكن في كولونيا ويعمل في بون. ندرس معًا."
+          }
+        ]
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d002-w08",
+        "examples": [
+          {
+            "de": "Nein, ich komme aus Berlin. Wo ist unser Kurs?",
+            "en": "No, I’m from Berlin. Where’s our class?",
+            "ar": "لا، أنا من برلين. أين تُعقد حصتنا؟"
+          }
+        ]
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d002-w09",
+        "examples": [
+          {
+            "de": "Guten Tag! Ich heiße Sara Ali. Und wie heißen Sie?",
+            "en": "Hello! My name is Sara Ali. And what’s your name?",
+            "ar": "مرحبًا! اسمي سارة علي. ما اسم حضرتك؟"
+          }
+        ]
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d002-w10",
+        "examples": [
+          {
+            "de": "Woher kommst du?",
+            "en": "Where are you from?",
+            "ar": "من أين أنت؟"
+          }
+        ]
+      },
+      {
+        "de": "auch",
+        "en": "also",
+        "ar": "أيضًا",
+        "id": "d002-w11",
+        "examples": [
+          {
+            "de": "Hallo, ich bin Lina. Bist du auch neu hier?",
+            "en": "Hi, I’m Lina. Are you new here too?",
+            "ar": "مرحبًا، أنا لينا. هل أنت جديد هنا أيضًا؟"
+          }
+        ]
+      },
+      {
+        "de": "hier",
+        "en": "here",
+        "ar": "هنا",
+        "id": "d002-w12",
+        "examples": [
+          {
+            "de": "Hallo, ich bin Lina. Bist du auch neu hier?",
+            "en": "Hi, I’m Lina. Are you new here too?",
+            "ar": "مرحبًا، أنا لينا. هل أنت جديد هنا أيضًا؟"
+          }
+        ]
+      },
+      {
+        "id": "d002-w13",
+        "de": "Lehrer",
+        "en": "teacher (male)",
+        "ar": "معلّم",
+        "article": "der",
+        "plural": "die Lehrer",
+        "examples": [
+          {
+            "de": "Mein Lehrer heißt Jan.",
+            "en": "My teacher’s name is Jan.",
+            "ar": "اسم معلّمي يان."
+          }
+        ]
+      },
+      {
+        "id": "d002-w14",
+        "de": "Bruder",
+        "en": "brother",
+        "ar": "أخ",
+        "article": "der",
+        "plural": "die Brüder",
+        "examples": [
+          {
+            "de": "Das ist mein Bruder.",
+            "en": "This is my brother.",
+            "ar": "هذا أخي."
+          }
+        ]
+      },
+      {
+        "id": "d002-w15",
+        "de": "Familienname",
+        "en": "surname",
+        "ar": "اسم العائلة",
+        "article": "der",
+        "plural": "die Familiennamen",
+        "examples": [
+          {
+            "de": "Hallo zusammen! Ich bin Mia und ich bin neu im Deutschkurs. Mein Familienname ist Lang.",
+            "en": "Hello everyone! I’m Mia and I’m new to the German class. My surname is Lang.",
+            "ar": "مرحبًا بالجميع! أنا ميا، طالبة جديدة في دورة الألمانية. اسم عائلتي لانغ."
+          }
+        ]
+      },
+      {
+        "id": "d002-w16",
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل",
+        "examples": [
+          {
+            "de": "Wir arbeiten zusammen.",
+            "en": "We work together.",
+            "ar": "نعمل معًا."
+          }
+        ]
+      },
+      {
+        "id": "d002-w17",
+        "de": "Raum",
+        "en": "room",
+        "ar": "قاعة",
+        "article": "der",
+        "plural": "die Räume",
+        "examples": [
+          {
+            "de": "In Raum drei. Komm, wir gehen zusammen!",
+            "en": "In room three. Come on, let’s go together!",
+            "ar": "في القاعة الثالثة. هيا نذهب معًا!"
+          }
+        ]
+      },
+      {
+        "id": "d002-w18",
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "examples": [
+          {
+            "de": "In Raum drei. Komm, wir gehen zusammen!",
+            "en": "In room three. Come on, let’s go together!",
+            "ar": "في القاعة الثالثة. هيا نذهب معًا!"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Introduce yourself, distinguish home from origin and switch between du and Sie.",
+          "ar": "عرّف بنفسك وميّز بين السكن والمنشأ وخاطب زميلًا وشخصًا رسميًا بالصيغة المناسبة."
+        },
+        "body": {
+          "en": "In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+          "ar": "في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+        },
+        "examples": [
+          {
+            "de": "Guten Tag! Ich heiße Sara Ali. Und wie heißen Sie?",
+            "en": "Hello! My name is Sara Ali. And what’s your name?",
+            "ar": "مرحبًا! اسمي سارة علي. ما اسم حضرتك؟"
+          },
+          {
+            "de": "Mein Name ist Paul Berg. Freut mich!",
+            "en": "My name is Paul Berg. Nice to meet you!",
+            "ar": "اسمي باول بيرغ. تشرفت بمعرفتك!"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "ich",
+            "heiße",
+            "wohne",
+            "komme",
+            "lerne"
+          ],
+          [
+            "du",
+            "heißt",
+            "wohnst",
+            "kommst",
+            "lernst"
+          ],
+          [
+            "Sie",
+            "heißen",
+            "wohnen",
+            "kommen",
+            "lernen"
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "After ß the du form of heißen takes only t. Compare heißt with wohnst. When you change from du to Sie, change the verb too. Cover one column and say all three forms.",
+          "ar": "بعد ß نضيف t فقط مع du في heißen. قارن heißt وwohnst. عند الانتقال من du إلى Sie غيّر الفعل أيضًا. غطِّ عمودًا وانطق الصيغ الثلاث."
+        },
+        "examples": [
+          {
+            "de": "Freut mich auch. Wo wohnen Sie, Herr Berg?",
+            "en": "Likewise. Where do you live, Mr Berg?",
+            "ar": "وأنا أيضًا. أين تسكن يا سيد بيرغ؟"
+          },
+          {
+            "de": "In Mainz. Wohnen Sie auch hier?",
+            "en": "In Mainz. Do you live here too?",
+            "ar": "في ماينتس. هل تسكنين هنا أيضًا؟"
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Wo wohnst Sie?",
+        "body": {
+          "en": "Separate aus and in. Match the question ending to du or Sie.",
+          "ar": "ميّز بين aus وin وراجع نهاية الفعل مع du أو Sie."
+        },
+        "examples": [
+          {
+            "de": "Wo wohnen Sie?",
+            "en": "Where do you live? (formal)",
+            "ar": "أين تسكن حضرتك؟"
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Draw two name badges. Add a home town and a birthplace to each. Ask four questions for each badge, first with du and then with Sie. Swap the towns and answer again from memory.",
+          "ar": "ارسم بطاقتي اسم وأضف مدينة السكن ومدينة الميلاد لكل منهما. اطرح أربعة أسئلة عن كل بطاقة بصيغة du ثم بصيغة Sie. بدّل المدينتين وأجب من الذاكرة."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "ß",
+        "ipa": "s",
+        "id": "d002-sound0",
+        "instructions": {
+          "en": "Let air hiss without voicing. Keep ei in heißen as one glide.\nSay both examples slowly, then at conversational speed.",
+          "ar": "أخرج الهواء بصفير دون اهتزاز الحنجرة وانطق ei في heißen مقطعًا واحدًا.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "heißt",
+            "en": "are called (du)",
+            "ar": "تُدعى"
+          }
+        ]
+      },
+      {
+        "target": "oh",
+        "ipa": "oː",
+        "id": "d002-sound1",
+        "instructions": {
+          "en": "Round your lips and hold o. The h lengthens the vowel and stays silent. Review voiced w.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "دوّر شفتيك وأطل صوت o دون نطق h. راجع صوت w المجهور.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wohne",
+            "en": "live",
+            "ar": "أسكن"
+          }
+        ]
+      },
+      {
+        "target": "er",
+        "ipa": "ɐ",
+        "id": "d002-sound2",
+        "instructions": {
+          "en": "Relax the final unstressed er into a short central vowel. Do not stress the ending.\nUse each word in a short phrase. Repeat without reading.",
+          "ar": "أرخِ اللسان في نهاية er غير المنبورة وانطق حركة مركزية قصيرة بلا نبر.\nاستعمل كل كلمة في عبارة قصيرة ثم كررها من الذاكرة."
+        },
+        "words": [
+          {
+            "de": "Lehrer",
+            "en": "teacher (male)",
+            "ar": "معلّم"
+          },
+          {
+            "de": "Bruder",
+            "en": "brother",
+            "ar": "أخ"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d002-track",
+        "title": {
+          "en": "Meeting at reception",
+          "ar": "التعارف في مكتب الاستقبال"
+        },
+        "speakers": [
+          "Lina",
+          "Omar"
+        ],
+        "transcript": {
+          "de": "Hallo, ich bin Lina. Bist du auch neu hier?\nJa, heute ist mein erster Tag. Ich heiße Omar.\nFreut mich, Omar! Wohnst du hier in Bonn?\nNein, ich wohne in Köln. Und du?\nIch wohne hier. Kommst du auch aus Köln?\nNein, ich komme aus Berlin. Wo ist unser Kurs?\nIn Raum drei. Komm, wir gehen zusammen!\nSuper, danke!",
+          "en": "Hi, I’m Lina. Are you new here too?\nYes, today is my first day. My name’s Omar.\nNice to meet you, Omar! Do you live here in Bonn?\nNo, I live in Cologne. What about you?\nI live here. Are you from Cologne too?\nNo, I’m from Berlin. Where’s our class?\nIn room three. Come on, let’s go together!\nGreat, thanks!",
+          "ar": "مرحبًا، أنا لينا. هل أنت جديد هنا أيضًا؟\nنعم، اليوم أول يوم لي. اسمي عمر.\nتشرفت بمعرفتك يا عمر! هل تسكن هنا في بون؟\nلا، أسكن في كولونيا. وأنتِ؟\nأسكن هنا. هل أنت من كولونيا أيضًا؟\nلا، أنا من برلين. أين تُعقد حصتنا؟\nفي القاعة الثالثة. هيا نذهب معًا!\nرائع، شكرًا!"
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for names, cities and the room. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على الأسماء والمدن والقاعة. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d002-listening0",
+            "skill": "listening",
+            "de": "Woher kommt Omar?",
+            "options": [
+              "Bonn",
+              "Berlin",
+              "Köln"
+            ],
+            "accepted": [
+              [
+                "Berlin"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: No, I’m from Berlin. Where’s our class?",
+              "ar": "الدليل: لا، أنا من برلين. أين تُعقد حصتنا؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d002-listening1",
+            "skill": "listening",
+            "de": "Wo wohnt Omar jetzt?",
+            "options": [
+              "Bonn",
+              "Berlin",
+              "Köln"
+            ],
+            "accepted": [
+              [
+                "Köln"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: No, I live in Cologne. What about you?",
+              "ar": "الدليل: لا، أسكن في كولونيا. وأنتِ؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d002-listening2",
+            "skill": "listening",
+            "de": "Wer wohnt in Bonn?",
+            "options": [
+              "Lina",
+              "Omar",
+              "Paul"
+            ],
+            "accepted": [
+              [
+                "Lina"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: I live here. Are you from Cologne too?",
+              "ar": "الدليل: أسكن هنا. هل أنت من كولونيا أيضًا؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d002-listening3",
+            "skill": "listening",
+            "de": "In welchem Raum ist der Kurs?",
+            "options": [
+              "zwei",
+              "drei",
+              "zehn"
+            ],
+            "accepted": [
+              [
+                "drei"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: In room three. Come on, let’s go together!",
+              "ar": "الدليل: في القاعة الثالثة. هيا نذهب معًا!"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d002-read",
+        "title": {
+          "de": "Eine Nachricht von Mia",
+          "en": "A message from Mia",
+          "ar": "رسالة من ميا"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo zusammen! Ich bin Mia und ich bin neu im Deutschkurs. Mein Familienname ist Lang.",
+            "en": "Hello everyone! I’m Mia and I’m new to the German class. My surname is Lang.",
+            "ar": "مرحبًا بالجميع! أنا ميا، طالبة جديدة في دورة الألمانية. اسم عائلتي لانغ."
+          },
+          {
+            "de": "Ich komme aus Hamburg. Jetzt wohne ich in Bonn. Hier lerne ich Deutsch.",
+            "en": "I’m from Hamburg. Now I live in Bonn. I’m learning German here.",
+            "ar": "أنا من هامبورغ. أسكن الآن في بون، وهنا أتعلم الألمانية."
+          },
+          {
+            "de": "Das ist mein Freund Tim. Er wohnt in Köln und arbeitet in Bonn. Wir lernen zusammen.",
+            "en": "This is my friend Tim. He lives in Cologne and works in Bonn. We study together.",
+            "ar": "هذا صديقي تيم. يسكن في كولونيا ويعمل في بون. ندرس معًا."
+          },
+          {
+            "de": "Und ihr? Wie heißt ihr? Wo wohnt ihr jetzt? Schreibt mir bitte!",
+            "en": "How about you? What are your names? Where do you live now? Please write to me!",
+            "ar": "وأنتم؟ ما أسماؤكم؟ أين تسكنون الآن؟ اكتبوا لي من فضلكم!"
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for name, current town, place of origin. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الاسم ومدينة السكن والمنشأ. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d002-speak",
+      "instructions": {
+        "en": "At reception, greet a visitor and ask for their name and city using Sie. Swap roles. Repeat as classmates using du and change both cities.",
+        "ar": "استقبل زائرًا واسأله عن اسمه ومدينته بصيغة Sie. تبادلا الأدوار ثم أعيدا الحوار كزميلين بصيغة du مع تغيير المدينتين."
+      },
+      "lines": [
+        {
+          "de": "Guten Tag! Ich heiße Sara Ali. Und wie heißen Sie?",
+          "en": "Hello! My name is Sara Ali. And what’s your name?",
+          "ar": "مرحبًا! اسمي سارة علي. ما اسم حضرتك؟",
+          "speaker": "Sara"
+        },
+        {
+          "de": "Mein Name ist Paul Berg. Freut mich!",
+          "en": "My name is Paul Berg. Nice to meet you!",
+          "ar": "اسمي باول بيرغ. تشرفت بمعرفتك!",
+          "speaker": "Herr Berg"
+        },
+        {
+          "de": "Freut mich auch. Wo wohnen Sie, Herr Berg?",
+          "en": "Likewise. Where do you live, Mr Berg?",
+          "ar": "وأنا أيضًا. أين تسكن يا سيد بيرغ؟",
+          "speaker": "Sara"
+        },
+        {
+          "de": "In Mainz. Wohnen Sie auch hier?",
+          "en": "In Mainz. Do you live here too?",
+          "ar": "في ماينتس. هل تسكنين هنا أيضًا؟",
+          "speaker": "Herr Berg"
+        },
+        {
+          "de": "Nein, ich wohne in Bonn. Ich arbeite hier.",
+          "en": "No, I live in Bonn. I work here.",
+          "ar": "لا، أسكن في بون وأعمل هنا.",
+          "speaker": "Sara"
+        },
+        {
+          "de": "Ach so! Willkommen in Mainz!",
+          "en": "I see! Welcome to Mainz!",
+          "ar": "فهمت الآن! أهلًا بك في ماينتس!",
+          "speaker": "Herr Berg"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Switch both the pronoun and verb ending.",
+          "ar": "غيّر الضمير ونهاية الفعل معًا."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d002-write",
+      "instructions": {
+        "en": "Reply to Mia in four lines. Give your name, origin and current town. Ask where she studies. Underline each verb, then rewrite the question formally.",
+        "ar": "أجب عن رسالة ميا في أربعة أسطر. اذكر اسمك ومنشأك ومدينة سكنك واسأل أين تدرس. ضع خطًا تحت كل فعل ثم أعد كتابة السؤال بصيغة رسمية."
+      },
+      "starters": [
+        "Ich heiße",
+        "Ich komme aus",
+        "Ich wohne in",
+        "Wo"
+      ],
+      "model": [
+        {
+          "de": "Hallo Mia! Ich heiße Alex. Ich komme aus Köln und wohne in Bonn. Wo lernst du Deutsch?",
+          "en": "Hi Mia! I’m Alex. I’m from Cologne and live in Bonn. Where are you learning German?",
+          "ar": "مرحبًا ميا! اسمي أليكس. أنا من كولونيا وأسكن في بون. أين تتعلمين الألمانية؟"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Separate aus and in. Match the question ending to du or Sie.",
+          "ar": "ميّز بين aus وin وراجع نهاية الفعل مع du أو Sie."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d002-q1",
+        "type": "conjugation",
+        "de": "Ich ___ in Mainz. (wohnen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "wohne"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: ich → wohnen → wohne",
+          "ar": "الفاعل والصيغة: ich → wohnen → wohne"
+        }
+      },
+      {
+        "id": "d002-q2",
+        "type": "conjugation",
+        "de": "Wie ___ du? (heißen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "heißt"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: du → heißen → heißt",
+          "ar": "الفاعل والصيغة: du → heißen → heißt"
+        }
+      },
+      {
+        "id": "d002-q3",
+        "type": "conjugation",
+        "de": "Wo ___ Sie? (wohnen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "wohnen"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: Sie → wohnen → wohnen",
+          "ar": "الفاعل والصيغة: Sie → wohnen → wohnen"
+        }
+      },
+      {
+        "id": "d002-q4",
+        "type": "correction",
+        "de": "Du kommt aus Bonn.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Du kommst aus Bonn."
+          ]
+        ],
+        "explanation": {
+          "en": "du → kommen → Du kommst aus Bonn.",
+          "ar": "du → kommen → Du kommst aus Bonn."
+        }
+      },
+      {
+        "id": "d002-q5",
+        "type": "correction",
+        "de": "Ich lernen hier Deutsch.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ich lerne hier Deutsch."
+          ]
+        ],
+        "explanation": {
+          "en": "ich → lernen → Ich lerne hier Deutsch.",
+          "ar": "ich → lernen → Ich lerne hier Deutsch."
+        }
+      },
+      {
+        "id": "d002-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Woher.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Woher."
+        },
+        "accepted": [
+          [
+            "Woher kommst du"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Woher + Verb + du",
+          "ar": "الترتيب: Woher + Verb + du"
+        },
+        "options": [
+          "du",
+          "kommst",
+          "Woher"
+        ]
+      },
+      {
+        "id": "d002-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Sie.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Sie."
+        },
+        "accepted": [
+          [
+            "Sie wohnen in Köln"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Sie + wohnen",
+          "ar": "الترتيب: Sie + wohnen"
+        },
+        "options": [
+          "Köln",
+          "in",
+          "wohnen",
+          "Sie"
+        ]
+      },
+      {
+        "id": "d002-q8",
+        "skill": "language",
+        "de": "Woher kommen Sie?",
+        "options": [
+          "In Bonn.",
+          "Aus Bonn.",
+          "Hier."
+        ],
+        "accepted": [
+          [
+            "Aus Bonn."
+          ]
+        ],
+        "explanation": {
+          "en": "Give an origin with aus. The question asks for the appropriate reply, not a fact about the dialogue.",
+          "ar": "أجب عن سؤال المنشأ باستخدام aus. المطلوب رد مناسب من حيث الصيغة لا معلومة من الحوار."
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d002-q9",
+        "skill": "language",
+        "de": "Wie heißen Sie?",
+        "options": [
+          "In Mainz.",
+          "Aus Köln.",
+          "Ich heiße Kim."
+        ],
+        "accepted": [
+          [
+            "Ich heiße Kim."
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Wie heißen Sie → Name",
+          "ar": "مفتاح الحل: Wie heißen Sie → Name"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d002-q10",
+        "skill": "language",
+        "de": "18 Uhr. Du begrüßt einen Freund.",
+        "options": [
+          "Guten Abend!",
+          "Gute Nacht!",
+          "Bis später!"
+        ],
+        "accepted": [
+          [
+            "Guten Abend!"
+          ]
+        ],
+        "explanation": {
+          "en": "Use Guten Abend when meeting in the evening.",
+          "ar": "قل Guten Abend عند اللقاء مساءً."
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d002-reading0",
+        "skill": "reading",
+        "de": "Wie ist Mias Familienname?",
+        "options": [
+          "Berg",
+          "Lang",
+          "Ali"
+        ],
+        "accepted": [
+          [
+            "Lang"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Hello everyone! I’m Mia and I’m new to the German class. My surname is Lang.",
+          "ar": "الدليل: مرحبًا بالجميع! أنا ميا، طالبة جديدة في دورة الألمانية. اسم عائلتي لانغ."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for name, current town, place of origin. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الاسم ومدينة السكن والمنشأ. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d002-reading1",
+        "skill": "reading",
+        "de": "Woher kommt Mia?",
+        "options": [
+          "Bonn",
+          "Köln",
+          "Hamburg"
+        ],
+        "accepted": [
+          [
+            "Hamburg"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: I’m from Hamburg. Now I live in Bonn. I’m learning German here.",
+          "ar": "الدليل: أنا من هامبورغ. أسكن الآن في بون، وهنا أتعلم الألمانية."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d002-reading2",
+        "skill": "reading",
+        "de": "Wo wohnt Tim?",
+        "options": [
+          "Köln",
+          "Hamburg",
+          "Bonn"
+        ],
+        "accepted": [
+          [
+            "Köln"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: This is my friend Tim. He lives in Cologne and works in Bonn. We study together.",
+          "ar": "الدليل: هذا صديقي تيم. يسكن في كولونيا ويعمل في بون. ندرس معًا."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d002-reading3",
+        "skill": "reading",
+        "de": "Was möchte Mia?",
+        "options": [
+          "ein Buch",
+          "eine Nachricht",
+          "einen Tee"
+        ],
+        "accepted": [
+          [
+            "eine Nachricht"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: How about you? What are your names? Where do you live now? Please write to me!",
+          "ar": "الدليل: وأنتم؟ ما أسماؤكم؟ أين تسكنون الآن؟ اكتبوا لي من فضلكم!"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d002-article",
+        "de": "Raum",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "der"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "der Raum → die Räume",
+          "ar": "der Raum → die Räume"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d002-plural",
+        "de": "der Raum",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Räume"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Räume",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Räume"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "der Lehrer",
+        "en": "teacher (male)",
+        "ar": "معلّم",
+        "id": "d002-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother",
+        "ar": "أخ",
+        "id": "d002-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Familienname",
+        "en": "surname",
+        "ar": "اسم العائلة",
+        "id": "d002-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل",
+        "id": "d002-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Raum",
+        "en": "room",
+        "ar": "قاعة",
+        "id": "d002-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "id": "d002-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Hallo",
+        "en": "hello",
+        "ar": "مرحبًا",
+        "id": "d002-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Danke",
+        "en": "thank you",
+        "ar": "شكرًا",
+        "id": "d002-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Wie geht’s?",
+        "en": "How are you?",
+        "ar": "كيف حالك؟",
+        "id": "d002-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Guten Morgen",
+        "en": "good morning",
+        "ar": "صباح الخير",
+        "id": "d002-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Bis später",
+        "en": "see you later",
+        "ar": "أراك لاحقًا",
+        "id": "d002-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d002-repair",
+        "kind": "grammar",
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live? (formal)",
+        "ar": "أين تسكن حضرتك؟"
+      },
+      {
+        "id": "d002-plural-review",
+        "kind": "vocabulary",
+        "de": "der Raum / die Räume",
+        "en": "room",
+        "ar": "قاعة"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Work without notes. Only the selected answers count towards the score.",
+        "ar": "أجب دون ملاحظات. تُحتسب النقاط على الإجابات المحددة فقط."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d002-exam1",
+          "skill": "language",
+          "de": "Mila und Tom sind per du. „Wie ___ du?“",
+          "options": [
+            "heißen",
+            "heiße",
+            "heißt"
+          ],
+          "accepted": [
+            [
+              "heißt"
+            ]
+          ],
+          "explanation": {
+            "en": "The du ending after ß is t.",
+            "ar": "بعد ß نضيف t مع du."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d002-exam2",
+          "skill": "language",
+          "de": "Frau Wolf, wo ___ Sie jetzt?",
+          "options": [
+            "wohnen",
+            "wohnt",
+            "wohnst"
+          ],
+          "accepted": [
+            [
+              "wohnen"
+            ]
+          ],
+          "explanation": {
+            "en": "The polite form takes wohnen.",
+            "ar": "نستخدم wohnen مع ضمير المخاطب الرسمي."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d002-exam3",
+          "skill": "reading",
+          "de": "„Ich komme aus Kiel und wohne in Ulm.“ Wo wohne ich?",
+          "options": [
+            "Kiel",
+            "Ulm",
+            "Bonn"
+          ],
+          "accepted": [
+            [
+              "Ulm"
+            ]
+          ],
+          "explanation": {
+            "en": "The town after wohne in is the current home.",
+            "ar": "المدينة بعد wohne in هي مقر السكن الحالي."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d002-exam4",
+          "skill": "language",
+          "de": "___? – Ich komme aus Trier.",
+          "options": [
+            "Wo wohnen Sie",
+            "Wie heißen Sie",
+            "Woher kommen Sie"
+          ],
+          "accepted": [
+            [
+              "Woher kommen Sie"
+            ]
+          ],
+          "explanation": {
+            "en": "The reply gives an origin.",
+            "ar": "يحدد الجواب المنشأ."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d002-exam5",
+          "skill": "language",
+          "de": "Mein Name ___ Robin.",
+          "options": [
+            "ist",
+            "bin",
+            "bist"
+          ],
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Name is singular, like er.",
+            "ar": "الفاعل Name مفرد ويأخذ تصريف er."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ]
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}

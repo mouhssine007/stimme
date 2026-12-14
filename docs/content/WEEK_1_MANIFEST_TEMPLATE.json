@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.1.0",
+  "manifestVersion": "PLACEHOLDER_RELEASE",
+  "level": "A1",
+  "generatedAt": "2000-01-01T00:00:00Z",
+  "totalDays": 70,
+  "catalog": {
+    "path": "catalog/a1/PLACEHOLDER_VERSION/catalog.json",
+    "contentVersion": "PLACEHOLDER_VERSION"
+  },
+  "lessons": [
+    {
+      "id": "a1-day-001",
+      "day": 1,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-001/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-002",
+      "day": 2,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-002/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-003",
+      "day": 3,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-003/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-004",
+      "day": 4,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-004/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-005",
+      "day": 5,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-005/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-006",
+      "day": 6,
+      "week": 1,
+      "kind": "lesson",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-006/PLACEHOLDER_VERSION/lesson.json"
+    },
+    {
+      "id": "a1-day-007",
+      "day": 7,
+      "week": 1,
+      "kind": "assessment",
+      "bundled": false,
+      "status": "draft",
+      "contentVersion": "PLACEHOLDER_VERSION",
+      "path": "curriculum/v1/a1/week-01/day-007/PLACEHOLDER_VERSION/lesson.json"
+    }
+  ]
+}

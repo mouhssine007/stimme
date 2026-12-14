@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "stream": "vocabulary",
+  "version": 1,
+  "categories": [
+    {
+      "id": "cafe",
+      "title": {
+        "en": "At the Café",
+        "ar": "في المقهى"
+      },
+      "cover": "media/speak/cafe/cafe-001/v1/cover.png"
+    }
+  ],
+  "pages": 1
+}

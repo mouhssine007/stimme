@@ -100,7 +100,7 @@ const k = StyleSheet.create({
   wineText: { fontSize: 16, textAlign: 'center' },
   round: { alignItems: 'center', justifyContent: 'center', borderWidth: 3, borderColor: '#FFF9EB',
     shadowColor: '#000', shadowOpacity: 0.18, shadowRadius: 4, shadowOffset: { width: 0, height: 2 }, elevation: 3 },
-  arrows: { position: 'absolute', start: -20, end: -20, top: '42%', flexDirection: 'row', justifyContent: 'space-between' },
+  arrows: { position: 'absolute', start: 2, end: 2, top: '42%', flexDirection: 'row', justifyContent: 'space-between' },
   tip: { backgroundColor: '#FBF1DC', borderRadius: 18, borderWidth: 1, borderColor: '#E2C995', padding: 14, gap: 8 },
   tipHead: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
   badge: { width: 26, height: 26, borderRadius: 13, backgroundColor: C.gold, alignItems: 'center', justifyContent: 'center' },

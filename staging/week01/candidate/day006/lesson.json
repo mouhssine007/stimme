@@ -1,0 +1,1342 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-006",
+  "day": 6,
+  "title": {
+    "de": "Fragen und erste Gespräche",
+    "en": "Questions and first conversations",
+    "ar": "الأسئلة والمحادثات الأولى"
+  },
+  "objectives": {
+    "en": "Ask for a time and place, check a number and request slower speech politely.",
+    "ar": "اسأل عن الزمان والمكان وتحقق من رقم واطلب التمهّل بأدب."
+  },
+  "prerequisites": [
+    "a1-day-005"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "was",
+        "en": "what",
+        "ar": "ماذا",
+        "id": "d006-w01",
+        "examples": [
+          {
+            "de": "Ja. Was machen wir?",
+            "en": "Yes. What shall we do?",
+            "ar": "نعم. ماذا سنفعل؟"
+          }
+        ]
+      },
+      {
+        "de": "wer",
+        "en": "who",
+        "ar": "من",
+        "id": "d006-w02",
+        "examples": [
+          {
+            "de": "Hallo, hier ist Lea. Wer ist da?",
+            "en": "Hi, this is Lea. Who’s speaking?",
+            "ar": "مرحبًا، معك ليا. من معي؟"
+          }
+        ]
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d006-w03",
+        "examples": [
+          {
+            "de": "Um fünf? Ja, gern. Wo treffen wir uns?",
+            "en": "At five? Sure. Where shall we meet?",
+            "ar": "في الخامسة؟ بكل سرور. أين نلتقي؟"
+          }
+        ]
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d006-w04",
+        "examples": [
+          {
+            "de": "Woher kommt ihr?",
+            "en": "Where are you all from?",
+            "ar": "من أين أنتم؟"
+          }
+        ]
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d006-w05",
+        "examples": [
+          {
+            "de": "Ja, das bin ich. Wie kann ich Ihnen helfen?",
+            "en": "Yes, I am. How can I help you?",
+            "ar": "نعم، أنا هو. كيف يمكنني مساعدتك؟"
+          }
+        ]
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d006-w06",
+        "examples": [
+          {
+            "de": "Wann beginnt morgen der Deutschkurs?",
+            "en": "When does the German class start tomorrow?",
+            "ar": "متى تبدأ حصة الألمانية غدًا؟"
+          }
+        ]
+      },
+      {
+        "de": "bitte",
+        "en": "please",
+        "ar": "من فضلك",
+        "id": "d006-w07",
+        "examples": [
+          {
+            "de": "Entschuldigung, das verstehe ich nicht. Bitte etwas langsamer.",
+            "en": "Sorry, I don’t understand. A little more slowly, please.",
+            "ar": "عذرًا، لم أفهم. تمهّل قليلًا من فضلك."
+          }
+        ]
+      },
+      {
+        "de": "langsam",
+        "en": "slowly",
+        "ar": "ببطء",
+        "id": "d006-w08",
+        "examples": [
+          {
+            "de": "Bitte sprechen Sie langsam.",
+            "en": "Please speak slowly.",
+            "ar": "تحدث ببطء من فضلك."
+          }
+        ]
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d006-w09",
+        "examples": [
+          {
+            "de": "Noch einmal, bitte!",
+            "en": "Once more, please!",
+            "ar": "مرة أخرى من فضلك!"
+          }
+        ]
+      },
+      {
+        "de": "verstehen",
+        "en": "to understand",
+        "ar": "يفهم",
+        "id": "d006-w10",
+        "examples": [
+          {
+            "de": "Wir verstehen die Frage.",
+            "en": "We understand the question.",
+            "ar": "نفهم السؤال."
+          }
+        ]
+      },
+      {
+        "de": "fragen",
+        "en": "to ask",
+        "ar": "يسأل",
+        "id": "d006-w11",
+        "examples": [
+          {
+            "de": "Wir fragen die Lehrerin.",
+            "en": "We ask the teacher.",
+            "ar": "نسأل المعلّمة."
+          }
+        ]
+      },
+      {
+        "de": "antworten",
+        "en": "to answer",
+        "ar": "يجيب",
+        "id": "d006-w12",
+        "examples": [
+          {
+            "de": "Die Kinder antworten.",
+            "en": "The children answer.",
+            "ar": "يجيب الأطفال."
+          }
+        ]
+      },
+      {
+        "id": "d006-w13",
+        "de": "beginnen",
+        "en": "to start",
+        "ar": "يبدأ",
+        "examples": [
+          {
+            "de": "Wir beginnen um zehn.",
+            "en": "We start at ten.",
+            "ar": "نبدأ في العاشرة."
+          }
+        ]
+      },
+      {
+        "id": "d006-w14",
+        "de": "morgen",
+        "en": "tomorrow",
+        "ar": "غدًا",
+        "examples": [
+          {
+            "de": "Morgen ist der Kurs.",
+            "en": "Class is tomorrow.",
+            "ar": "الحصة غدًا."
+          }
+        ]
+      },
+      {
+        "id": "d006-w15",
+        "de": "um neun Uhr",
+        "en": "at nine",
+        "ar": "في التاسعة",
+        "examples": [
+          {
+            "de": "Wir kommen um neun Uhr.",
+            "en": "We’ll come at nine.",
+            "ar": "سنأتي في التاسعة."
+          }
+        ]
+      },
+      {
+        "id": "d006-w16",
+        "de": "Zeit",
+        "en": "time (available time)",
+        "ar": "وقت متاح",
+        "article": "die",
+        "examples": [
+          {
+            "de": "Hallo Lea, ich bin’s, Tom. Hast du heute Zeit?",
+            "en": "Hi Lea, it’s me, Tom. Do you have time today?",
+            "ar": "مرحبًا ليا، أنا توم. هل لديك وقت اليوم؟"
+          }
+        ]
+      },
+      {
+        "id": "d006-w17",
+        "de": "brauchen",
+        "en": "to need",
+        "ar": "يحتاج",
+        "examples": [
+          {
+            "de": "Wir brauchen ein Buch.",
+            "en": "We need a book.",
+            "ar": "نحتاج إلى كتاب."
+          }
+        ]
+      },
+      {
+        "id": "d006-w18",
+        "de": "Stift",
+        "en": "pen",
+        "ar": "قلم",
+        "article": "der",
+        "plural": "die Stifte",
+        "examples": [
+          {
+            "de": "Was braucht ihr? Ein Buch und einen Stift. Wer hat noch kein Buch?",
+            "en": "What do you need? A book and a pen. Who doesn’t have a book yet?",
+            "ar": "ماذا تحتاجون؟ كتابًا وقلمًا. من لم يحصل على كتاب بعد؟"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Ask for a time and place, check a number and request slower speech politely.",
+          "ar": "اسأل عن الزمان والمكان وتحقق من رقم واطلب التمهّل بأدب."
+        },
+        "body": {
+          "en": "In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+          "ar": "في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+        },
+        "examples": [
+          {
+            "de": "Hallo, hier ist Lea. Wer ist da?",
+            "en": "Hi, this is Lea. Who’s speaking?",
+            "ar": "مرحبًا، معك ليا. من معي؟"
+          },
+          {
+            "de": "Hallo Lea, ich bin’s, Tom. Hast du heute Zeit?",
+            "en": "Hi Lea, it’s me, Tom. Do you have time today?",
+            "ar": "مرحبًا ليا، أنا توم. هل لديك وقت اليوم؟"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "Heute",
+            "beginnt",
+            "der Kurs",
+            "um neun."
+          ],
+          [
+            "Wann",
+            "beginnt",
+            "der Kurs",
+            "?"
+          ],
+          [
+            "Beginnt",
+            "der Kurs",
+            "um neun",
+            "?"
+          ],
+          [
+            "Wer",
+            "kommt",
+            "heute",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "When wer is itself the subject, do not add another subject. Compare Wer kommt? and Wann kommt Ali? A time expression can occupy the first position in a statement. Move heute to the front and keep the verb second.",
+          "ar": "حين تكون wer هي الفاعل فلا تضف فاعلًا آخر. قارن Wer kommt? وWann kommt Ali? يمكن لظرف الزمان أن يشغل الموقع الأول في الجملة الخبرية. انقل heute إلى البداية وأبقِ الفعل ثانيًا."
+        },
+        "examples": [
+          {
+            "de": "Ja. Was machen wir?",
+            "en": "Yes. What shall we do?",
+            "ar": "نعم. ماذا سنفعل؟"
+          },
+          {
+            "de": "Wir lernen zusammen. Passt es um fünf?",
+            "en": "Let’s study together. Does five work for you?",
+            "ar": "لندرس معًا. هل تناسبك الساعة الخامسة؟"
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Wann der Kurs beginnt?",
+        "body": {
+          "en": "Put the verb first in the yes/no question and after the question word in the open question.",
+          "ar": "ابدأ سؤال نعم أو لا بالفعل وضعه بعد أداة الاستفهام في السؤال المفتوح."
+        },
+        "examples": [
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does class start?",
+            "ar": "متى تبدأ الحصة؟"
+          }
+        ]
+      },
+      {
+        "type": "rule",
+        "title": {
+          "en": "Asking about free time",
+          "ar": "السؤال عن وقت الفراغ"
+        },
+        "body": {
+          "en": "Zeit haben means to have time. Use ich habe, du hast, Sie haben. A yes/no question starts with the verb.",
+          "ar": "تعني Zeit haben أن لديك وقتًا. نقول ich habe وdu hast وSie haben. نبدأ سؤال نعم أو لا بالفعل."
+        },
+        "examples": [
+          {
+            "de": "Haben Sie heute Zeit?",
+            "en": "Do you have time today?",
+            "ar": "هل لديكم وقت اليوم؟"
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Make a timetable for three meetings. For each, ask about the person, place and time. Turn three answers into yes/no questions. Change a number and practise asking for clarification.",
+          "ar": "أعد جدولًا لثلاثة لقاءات. اسأل في كل لقاء عن الشخص والمكان والوقت. حوّل ثلاثة أجوبة إلى أسئلة نعم أو لا. غيّر رقمًا وتدرّب على طلب التوضيح."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "ch",
+        "ipa": "x",
+        "id": "d006-sound0",
+        "instructions": {
+          "en": "After a or o, bring the back of the tongue near the soft palate. Compare the softer sound in ich.\nSay both examples slowly, then at conversational speed.",
+          "ar": "بعد a أو o قرّب مؤخر اللسان من الحنك اللين وقارن الصوت بصوت ch في ich.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "noch",
+            "en": "still",
+            "ar": "ما زال"
+          },
+          {
+            "de": "acht",
+            "en": "eight",
+            "ar": "ثمانية"
+          }
+        ]
+      },
+      {
+        "target": "ng",
+        "ipa": "ŋ",
+        "id": "d006-sound1",
+        "instructions": {
+          "en": "Let air escape through the nose. Keep the back of your tongue raised without an extra g.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "مرّر الهواء عبر الأنف وارفع مؤخر اللسان دون إضافة صوت g مستقل.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "langsam",
+            "en": "slowly",
+            "ar": "ببطء"
+          },
+          {
+            "de": "Entschuldigung",
+            "en": "excuse me",
+            "ar": "المعذرة"
+          }
+        ]
+      },
+      {
+        "target": "v",
+        "ipa": "f",
+        "id": "d006-sound2",
+        "instructions": {
+          "en": "Touch the lower lip with the upper teeth and let air out without voice. Contrast voiced w in wann.\nUse each word in a short phrase. Repeat without reading.",
+          "ar": "المس الشفة السفلى بالأسنان العليا ومرّر الهواء بلا جهر. قارن ذلك بصوت w المجهور في wann.\nاستعمل كل كلمة في عبارة قصيرة ثم كررها من الذاكرة."
+        },
+        "words": [
+          {
+            "de": "vier",
+            "en": "four",
+            "ar": "أربعة"
+          },
+          {
+            "de": "vierzehn",
+            "en": "fourteen",
+            "ar": "أربعة عشر"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d006-track",
+        "title": {
+          "en": "Checking tomorrow’s class",
+          "ar": "تأكيد موعد حصة الغد"
+        },
+        "speakers": [
+          "Mara",
+          "Herr Weber"
+        ],
+        "transcript": {
+          "de": "Guten Tag! Sind Sie Herr Weber?\nJa, das bin ich. Wie kann ich Ihnen helfen?\nWann beginnt morgen der Deutschkurs?\nUm neun Uhr, in Raum vierzehn.\nEntschuldigung, das verstehe ich nicht. Bitte etwas langsamer.\nUm neun Uhr. Raum vierzehn.\nVierzehn oder vierzig?\nVierzehn. Eins, vier.\nAch so, danke! Bis morgen!",
+          "en": "Hello! Are you Mr Weber?\nYes, I am. How can I help you?\nWhen does the German class start tomorrow?\nAt nine, in room fourteen.\nSorry, I don’t understand. A little more slowly, please.\nAt nine. Room fourteen.\nFourteen or forty?\nFourteen. One, four.\nOh, I see, thanks! See you tomorrow!",
+          "ar": "مرحبًا! هل أنت السيد فيبر؟\nنعم، أنا هو. كيف يمكنني مساعدتك؟\nمتى تبدأ حصة الألمانية غدًا؟\nفي التاسعة، في القاعة الرابعة عشرة.\nعذرًا، لم أفهم. تمهّل قليلًا من فضلك.\nفي التاسعة. القاعة الرابعة عشرة.\nأربع عشرة أم أربعون؟\nأربع عشرة. واحد، أربعة.\nفهمت الآن، شكرًا! إلى الغد!"
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for the corrected room and the time. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على رقم القاعة الصحيح والوقت. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d006-listening0",
+            "skill": "listening",
+            "de": "Wer hilft der Frau?",
+            "options": [
+              "Herr Berg",
+              "Herr Klein",
+              "Herr Weber"
+            ],
+            "accepted": [
+              [
+                "Herr Weber"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Hello! Are you Mr Weber?",
+              "ar": "الدليل: مرحبًا! هل أنت السيد فيبر؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d006-listening1",
+            "skill": "listening",
+            "de": "Für welchen Tag fragt die Frau nach dem Kurs?",
+            "options": [
+              "morgen",
+              "heute",
+              "heute Abend"
+            ],
+            "accepted": [
+              [
+                "morgen"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: When does the German class start tomorrow?",
+              "ar": "الدليل: متى تبدأ حصة الألمانية غدًا؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d006-listening2",
+            "skill": "listening",
+            "de": "Um wie viel Uhr beginnt er?",
+            "options": [
+              "um acht",
+              "um neun",
+              "um zehn"
+            ],
+            "accepted": [
+              [
+                "um neun"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: At nine, in room fourteen.",
+              "ar": "الدليل: في التاسعة، في القاعة الرابعة عشرة."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d006-listening3",
+            "skill": "listening",
+            "de": "Welche Raumnummer stimmt?",
+            "options": [
+              "40",
+              "41",
+              "14"
+            ],
+            "accepted": [
+              [
+                "14"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Fourteen. One, four.",
+              "ar": "الدليل: أربع عشرة. واحد، أربعة."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d006-read",
+        "title": {
+          "de": "Eine Änderung im Kurs",
+          "en": "A change to the class schedule",
+          "ar": "تغيير في جدول الدورة"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo zusammen! Heute fällt der Kurs aus. Frau Klein ist krank. Morgen ist der Kurs wieder um zehn Uhr.",
+            "en": "Hello everyone! Class is cancelled today. Ms Klein is ill. Tomorrow class is back on at ten.",
+            "ar": "مرحبًا بالجميع! أُلغيت حصة اليوم لأن السيدة كلاين مريضة. تعود الحصة غدًا في العاشرة."
+          },
+          {
+            "de": "Wo treffen wir uns? Bitte kommt direkt in Raum sieben. Raum zwei ist heute und morgen geschlossen.",
+            "en": "Where are we meeting? Please come straight to room seven. Room two is closed today and tomorrow.",
+            "ar": "أين نلتقي؟ تعالوا مباشرة إلى القاعة السابعة. القاعة الثانية مغلقة اليوم وغدًا."
+          },
+          {
+            "de": "Was braucht ihr? Ein Buch und einen Stift. Wer hat noch kein Buch?",
+            "en": "What do you need? A book and a pen. Who doesn’t have a book yet?",
+            "ar": "ماذا تحتاجون؟ كتابًا وقلمًا. من لم يحصل على كتاب بعد؟"
+          },
+          {
+            "de": "Schreibt mir bitte heute. Ich bringe morgen zwei Bücher mit. Bis dann! Euer Max",
+            "en": "Please write to me today. I’ll bring two books tomorrow. See you then! Max",
+            "ar": "راسلوني اليوم من فضلكم. سأحضر كتابين غدًا. إلى اللقاء! ماكس"
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for day, time, room, materials. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل اليوم والوقت والقاعة والأدوات. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d006-speak",
+      "instructions": {
+        "en": "Phone a classmate to arrange a study session. Ask when and where. Mishear one detail on purpose, request repetition and confirm the plan. Repeat the call politely with a teacher.",
+        "ar": "اتصل بزميل لترتيب جلسة دراسة. اسأل عن الموعد والمكان. تظاهر بأنك لم تسمع تفصيلًا واطلب إعادته ثم أكّد الاتفاق. كرر الاتصال بصيغة رسمية مع مدرّس."
+      },
+      "lines": [
+        {
+          "de": "Hallo, hier ist Lea. Wer ist da?",
+          "en": "Hi, this is Lea. Who’s speaking?",
+          "ar": "مرحبًا، معك ليا. من معي؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Hallo Lea, ich bin’s, Tom. Hast du heute Zeit?",
+          "en": "Hi Lea, it’s me, Tom. Do you have time today?",
+          "ar": "مرحبًا ليا، أنا توم. هل لديك وقت اليوم؟",
+          "speaker": "Tom"
+        },
+        {
+          "de": "Ja. Was machen wir?",
+          "en": "Yes. What shall we do?",
+          "ar": "نعم. ماذا سنفعل؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Wir lernen zusammen. Passt es um fünf?",
+          "en": "Let’s study together. Does five work for you?",
+          "ar": "لندرس معًا. هل تناسبك الساعة الخامسة؟",
+          "speaker": "Tom"
+        },
+        {
+          "de": "Um fünf? Ja, gern. Wo treffen wir uns?",
+          "en": "At five? Sure. Where shall we meet?",
+          "ar": "في الخامسة؟ بكل سرور. أين نلتقي؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Vor dem Café. Bis später!",
+          "en": "In front of the café. See you later!",
+          "ar": "أمام المقهى. أراك لاحقًا!",
+          "speaker": "Tom"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Repeat the agreed place and time at the end of the call.",
+          "ar": "كرّر المكان والموعد المتفق عليهما في نهاية الاتصال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d006-write",
+      "instructions": {
+        "en": "Write Max a message about tomorrow. Say you need a book. Ask one open question and one yes/no question. Add a polite request and sign off.",
+        "ar": "اكتب رسالة إلى ماكس عن الغد. اذكر أنك تحتاج إلى كتاب واطرح سؤالًا مفتوحًا وآخر جوابه نعم أو لا. أضف طلبًا مهذبًا واختم الرسالة."
+      },
+      "starters": [
+        "Wann",
+        "Bist"
+      ],
+      "model": [
+        {
+          "de": "Hallo Max! Ich brauche ein Buch. Wann kommst du? Bist du um neun da? Bring bitte ein Buch für mich mit. Danke! Lea",
+          "en": "Hi Max! I need a book. When are you coming? Will you be there at nine? Please bring a book for me. Thanks! Lea",
+          "ar": "مرحبًا ماكس! أحتاج إلى كتاب. متى ستأتي؟ هل ستكون هناك في التاسعة؟ أحضر لي كتابًا من فضلك. شكرًا! ليا"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Put the verb first in the yes/no question and after the question word in the open question.",
+          "ar": "ابدأ سؤال نعم أو لا بالفعل وضعه بعد أداة الاستفهام في السؤال المفتوح."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d006-q1",
+        "type": "conjugation",
+        "de": "Wann ___ der Kurs? (beginnen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "beginnt"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: der Kurs → beginnt → beginnt",
+          "ar": "الفاعل والصيغة: der Kurs → beginnt → beginnt"
+        }
+      },
+      {
+        "id": "d006-q2",
+        "type": "conjugation",
+        "de": "___ du heute Zeit? (haben)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "Hast"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: du → hast → Hast",
+          "ar": "الفاعل والصيغة: du → hast → Hast"
+        }
+      },
+      {
+        "id": "d006-q3",
+        "type": "conjugation",
+        "de": "Wer ___ aus Bonn? (kommen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "kommt"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: wer → kommt → kommt",
+          "ar": "الفاعل والصيغة: wer → kommt → kommt"
+        }
+      },
+      {
+        "id": "d006-q4",
+        "type": "correction",
+        "de": "Wo der Kurs ist?",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Wo ist der Kurs?"
+          ]
+        ],
+        "explanation": {
+          "en": "Wo + ist → Wo ist der Kurs?",
+          "ar": "Wo + ist → Wo ist der Kurs?"
+        }
+      },
+      {
+        "id": "d006-q5",
+        "type": "correction",
+        "de": "Heute ich lerne Deutsch.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Heute lerne ich Deutsch."
+          ]
+        ],
+        "explanation": {
+          "en": "Heute + lerne → Heute lerne ich Deutsch.",
+          "ar": "Heute + lerne → Heute lerne ich Deutsch."
+        }
+      },
+      {
+        "id": "d006-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Beginnst.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Beginnst."
+        },
+        "accepted": [
+          [
+            "Beginnst du um acht"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Beginnst + du",
+          "ar": "الترتيب: Beginnst + du"
+        },
+        "options": [
+          "acht",
+          "um",
+          "du",
+          "Beginnst"
+        ]
+      },
+      {
+        "id": "d006-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Wann.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Wann."
+        },
+        "accepted": [
+          [
+            "Wann kommt Frau Klein"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Wann + kommt",
+          "ar": "الترتيب: Wann + kommt"
+        },
+        "options": [
+          "Klein",
+          "Frau",
+          "kommt",
+          "Wann"
+        ]
+      },
+      {
+        "id": "d006-q8",
+        "skill": "language",
+        "de": "___? – Um elf Uhr.",
+        "options": [
+          "Wer ist da",
+          "Wo ist der Kurs",
+          "Wann beginnt der Kurs"
+        ],
+        "accepted": [
+          [
+            "Wann beginnt der Kurs"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Wann → um elf",
+          "ar": "مفتاح الحل: Wann → um elf"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d006-q9",
+        "skill": "language",
+        "de": "___? – Im Café.",
+        "options": [
+          "Wo bist du",
+          "Wann kommst du",
+          "Wer ist da"
+        ],
+        "accepted": [
+          [
+            "Wo bist du"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Wo → im Café",
+          "ar": "مفتاح الحل: Wo → im Café"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d006-q10",
+        "skill": "language",
+        "de": "___? – Ich bin Tom.",
+        "options": [
+          "Wo bist du",
+          "Wer bist du",
+          "Wie spät ist es"
+        ],
+        "accepted": [
+          [
+            "Wer bist du"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Wer → Tom",
+          "ar": "مفتاح الحل: Wer → Tom"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d006-reading0",
+        "skill": "reading",
+        "de": "Warum fällt der Kurs aus?",
+        "options": [
+          "Max ist krank.",
+          "Es ist Freitag.",
+          "Frau Klein ist krank."
+        ],
+        "accepted": [
+          [
+            "Frau Klein ist krank."
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Hello everyone! Class is cancelled today. Ms Klein is ill. Tomorrow class is back on at ten.",
+          "ar": "الدليل: مرحبًا بالجميع! أُلغيت حصة اليوم لأن السيدة كلاين مريضة. تعود الحصة غدًا في العاشرة."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for day, time, room, materials. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل اليوم والوقت والقاعة والأدوات. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d006-reading1",
+        "skill": "reading",
+        "de": "Wann beginnt der Kurs morgen?",
+        "options": [
+          "um zehn",
+          "um neun",
+          "um sieben"
+        ],
+        "accepted": [
+          [
+            "um zehn"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Hello everyone! Class is cancelled today. Ms Klein is ill. Tomorrow class is back on at ten.",
+          "ar": "الدليل: مرحبًا بالجميع! أُلغيت حصة اليوم لأن السيدة كلاين مريضة. تعود الحصة غدًا في العاشرة."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d006-reading2",
+        "skill": "reading",
+        "de": "In welchen Raum soll die Gruppe kommen?",
+        "options": [
+          "zwei",
+          "sieben",
+          "zehn"
+        ],
+        "accepted": [
+          [
+            "sieben"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Where are we meeting? Please come straight to room seven. Room two is closed today and tomorrow.",
+          "ar": "الدليل: أين نلتقي؟ تعالوا مباشرة إلى القاعة السابعة. القاعة الثانية مغلقة اليوم وغدًا."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d006-reading3",
+        "skill": "reading",
+        "de": "Wie viele Bücher bringt Max mit?",
+        "options": [
+          "sieben",
+          "zehn",
+          "zwei"
+        ],
+        "accepted": [
+          [
+            "zwei"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Please write to me today. I’ll bring two books tomorrow. See you then! Max",
+          "ar": "الدليل: راسلوني اليوم من فضلكم. سأحضر كتابين غدًا. إلى اللقاء! ماكس"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d006-article",
+        "de": "Stift",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "der"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "der Stift → die Stifte",
+          "ar": "der Stift → die Stifte"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d006-plural",
+        "de": "der Stift",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Stifte"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Stifte",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Stifte"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "beginnen",
+        "en": "to start",
+        "ar": "يبدأ",
+        "id": "d006-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "morgen",
+        "en": "tomorrow",
+        "ar": "غدًا",
+        "id": "d006-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "um neun Uhr",
+        "en": "at nine",
+        "ar": "في التاسعة",
+        "id": "d006-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Zeit",
+        "en": "time",
+        "ar": "وقت",
+        "id": "d006-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "brauchen",
+        "en": "to need",
+        "ar": "يحتاج",
+        "id": "d006-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Stift",
+        "en": "pen",
+        "ar": "قلم",
+        "id": "d006-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "er",
+        "en": "he",
+        "ar": "هو",
+        "id": "d006-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sie",
+        "en": "she / they",
+        "ar": "هي أو هم أو هنّ",
+        "id": "d006-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "es",
+        "en": "it",
+        "ar": "ضمير للمفرد المحايد",
+        "id": "d006-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wir",
+        "en": "we",
+        "ar": "نحن",
+        "id": "d006-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zweiundzwanzig",
+        "en": "twenty-two",
+        "ar": "اثنان وعشرون",
+        "id": "d006-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Nummer",
+        "en": "number",
+        "ar": "رقم",
+        "id": "d006-card11",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "das Jahr",
+        "en": "year",
+        "ar": "سنة",
+        "id": "d006-card12",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d006-repair",
+        "kind": "grammar",
+        "de": "Wann beginnt der Kurs?",
+        "en": "When does class start?",
+        "ar": "متى تبدأ الحصة؟"
+      },
+      {
+        "id": "d006-plural-review",
+        "kind": "vocabulary",
+        "de": "der Stift / die Stifte",
+        "en": "pen",
+        "ar": "قلم"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Work without notes. Only the selected answers count towards the score.",
+        "ar": "أجب دون ملاحظات. تُحتسب النقاط على الإجابات المحددة فقط."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d006-exam1",
+          "skill": "language",
+          "de": "___? – In Raum acht.",
+          "options": [
+            "Wo findet der Kurs statt",
+            "Wann beginnt der Kurs",
+            "Wer kommt"
+          ],
+          "accepted": [
+            [
+              "Wo findet der Kurs statt"
+            ]
+          ],
+          "explanation": {
+            "en": "A room answers a location question.",
+            "ar": "القاعة تدل على المكان."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d006-exam2",
+          "skill": "language",
+          "de": "___? – Am Freitag.",
+          "options": [
+            "Wo treffen wir uns",
+            "Wann treffen wir uns",
+            "Wer ist da"
+          ],
+          "accepted": [
+            [
+              "Wann treffen wir uns"
+            ]
+          ],
+          "explanation": {
+            "en": "A weekday answers wann.",
+            "ar": "يدل يوم الأسبوع على الزمن."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d006-exam3",
+          "skill": "language",
+          "de": "___ Frau Klein heute da?",
+          "options": [
+            "Wo ist",
+            "Wann ist",
+            "Ist"
+          ],
+          "accepted": [
+            [
+              "Ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Ja oder nein? Start with the verb alone.",
+            "ar": "لسؤال جوابه نعم أو لا نبدأ بالفعل وحده."
+          },
+          "prompt": {
+            "en": "Form a yes/no question.",
+            "ar": "كوّن سؤالًا جوابه نعم أو لا."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d006-exam4",
+          "skill": "reading",
+          "de": "„Bitte etwas langsamer.“ Was ist das Problem?",
+          "options": [
+            "zu schnell",
+            "zu leise",
+            "zu spät"
+          ],
+          "accepted": [
+            [
+              "zu schnell"
+            ]
+          ],
+          "explanation": {
+            "en": "Langsamer asks for a change in speed.",
+            "ar": "الطلب يتعلق بسرعة الكلام."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d006-exam5",
+          "skill": "reading",
+          "de": "„Wann kommt Ali?“ – „Um sieben.“ Wer kommt?",
+          "options": [
+            "sieben",
+            "Ali",
+            "niemand"
+          ],
+          "accepted": [
+            [
+              "Ali"
+            ]
+          ],
+          "explanation": {
+            "en": "Wer asks for the person, not the hour.",
+            "ar": "السؤال عن الشخص لا عن الساعة."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ]
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}

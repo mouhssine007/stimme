@@ -1,0 +1,182 @@
+[
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-01.mp3",
+    "type": "audio/mpeg",
+    "sha": "94ad9bc3240e0995f2a0e5597511f36f94392f02f33261dcdae4c2972cf00335"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-02.mp3",
+    "type": "audio/mpeg",
+    "sha": "4287eb31e4fd38b67d3a2a4f46774a85d67baa4e70fe8513ed2084e69861d8ce"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-03.mp3",
+    "type": "audio/mpeg",
+    "sha": "f2060c87bbc67fe2915d7fbc936c7befacf9629ddc7b074cece8bb823bd9ebc2"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-04.mp3",
+    "type": "audio/mpeg",
+    "sha": "f7a967e4730359b1dd76cb508ab0c8130c539d2c3f50be2a703a1064f27540b1"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-05.mp3",
+    "type": "audio/mpeg",
+    "sha": "39d91b0cdd293ca84400a5d6c1bafc4f82a548de592fd352b08b327f38ba1468"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-06.mp3",
+    "type": "audio/mpeg",
+    "sha": "07eec1d715f0c559fed24a5953c9cdf16c588336492a0132f54bc49241e3e46f"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-07.mp3",
+    "type": "audio/mpeg",
+    "sha": "d889fafef7ccea9c874086fae9ec837bee16e841acacb17140e1886b5b81a73b"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-08.mp3",
+    "type": "audio/mpeg",
+    "sha": "cfc93ab8f333c82ef655c463b202d07d8e8abf2d1e3caa8996b30ea196195402"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-09.mp3",
+    "type": "audio/mpeg",
+    "sha": "f4d6d7b2cae3137c50c0ab28a6f9c422ba3f11d0e5e8a670a94ebd9bdd0c6585"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-10.mp3",
+    "type": "audio/mpeg",
+    "sha": "f6d68434e96e829944f02bbbc095fdcbd0b4034e84ece23b519eac63d5a7e21d"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-11.mp3",
+    "type": "audio/mpeg",
+    "sha": "767fbb20d3be7d8f520c0e61c2f3640c8968b170fafa8e9522574982deadd52a"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-12.mp3",
+    "type": "audio/mpeg",
+    "sha": "98e1a8982b2d3f17ec0b8196517c14b99f244d6f30debff778afececb68e1d14"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-13.mp3",
+    "type": "audio/mpeg",
+    "sha": "80e5b2d750a1297065e62e9b43cc9c659024042588925da41b8adb2a30bc85b5"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-14.mp3",
+    "type": "audio/mpeg",
+    "sha": "b53dfeeca2e764e0acfe492d725bdb57481bfbbd8f5ba97dffe2636dc125b5fa"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-15.mp3",
+    "type": "audio/mpeg",
+    "sha": "1773fc36f836fa64fb28dec92f63ddf0c1169d18e41c3a8bf86019097aca14d8"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/line-16.mp3",
+    "type": "audio/mpeg",
+    "sha": "6539598dd8ff6d98079512eed091a1750dcc7e64104232259776cc88f03e89bd"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-01.mp3",
+    "type": "audio/mpeg",
+    "sha": "81167471048b7cf880b1f2cb870bc74a61a43c4be3e4acfaed673ef45101aa74"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-02.mp3",
+    "type": "audio/mpeg",
+    "sha": "9106f2a67910a858d6c43a82fefb05401b8efd81478efa893d89645c3e7cfb8e"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-03.mp3",
+    "type": "audio/mpeg",
+    "sha": "690899586e4310f8e0af8c0da8506b9d6effcfc5b059b763e5ca770df50778a3"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-04.mp3",
+    "type": "audio/mpeg",
+    "sha": "ad6935d6429f503fc52899985dc1646c5fb731ea28e7fa62cad79e6a0cb4db8d"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-05.mp3",
+    "type": "audio/mpeg",
+    "sha": "0218149c2c0f03f5add8eb2750b0128975cf9a034923893802cc315701497bdb"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-06.mp3",
+    "type": "audio/mpeg",
+    "sha": "7deef9fe3025752469ceec1c387e5e8a862830effbcbca0f952c8dd96a904cb3"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-07.mp3",
+    "type": "audio/mpeg",
+    "sha": "975327dc92e6fac14a31c896e37dd15c6fa5e8a6f9a07b998d02ab5f7b2a8f62"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-08.mp3",
+    "type": "audio/mpeg",
+    "sha": "918a733a0d5444e8b3283a2430608bf15c2f7de21cd0a8db66523232731a7fa5"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-09.mp3",
+    "type": "audio/mpeg",
+    "sha": "1623056bbfe59409ccece20dc8a25033dec49aa9d52738f8fb18ad2ec772373f"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-10.mp3",
+    "type": "audio/mpeg",
+    "sha": "9a1eb5ca53a1bea80e451c51c15f9f863fc69372520f55d87421f0e37c57ee94"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-11.mp3",
+    "type": "audio/mpeg",
+    "sha": "e2fbbe184f29e3c11e006f152a830931567501d04b3cce41788bf37973479cb2"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-12.mp3",
+    "type": "audio/mpeg",
+    "sha": "c06037df6f4ee55920034eb544bafd2fa9f7e4c2a010c9808b44c9b738dff87e"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-13.mp3",
+    "type": "audio/mpeg",
+    "sha": "0b5ca3ae09d6f7a74ddc1f5ed7ddceeb0b39851ba0b8d89c46c872e9e007fa4d"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/word-15.mp3",
+    "type": "audio/mpeg",
+    "sha": "21ccfe5f09285d15ef4cc156586866ae27414de9ec48eb8ce761bd1e02a09e7f"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/dialogue.mp3",
+    "type": "audio/mpeg",
+    "sha": "dda03d26128d366b17baa1922b334db86ca9a8d05955bd12feb5c10733e1c474"
+  },
+  {
+    "p": "media/speak/cafe/cafe-001/v1/cover.png",
+    "type": "image/png",
+    "sha": "570628f4fb1da7eea87280c927a9569afdc4a607588bc4e70c4292471643c782"
+  },
+  {
+    "p": "test/speak/cafe-001/v1/libraries/vocabulary/v1/1.json",
+    "type": "application/json",
+    "sha": "5f952e66567a40f11609af7412e63dbed64f1f4d99fc40b441a8b483aa4cec4a"
+  },
+  {
+    "p": "test/speak/cafe-001/v1/libraries/conversations/v1/1.json",
+    "type": "application/json",
+    "sha": "91ce96e86616d51a37c27ec059341e44602aea10129e9060c8971fb833a49280"
+  },
+  {
+    "p": "test/speak/cafe-001/v1/libraries/vocabulary/latest.json",
+    "type": "application/json",
+    "sha": "011501d6fa83699fd97bbcac24a013c9efa64a45c456e0374e37afadef066003"
+  },
+  {
+    "p": "test/speak/cafe-001/v1/libraries/conversations/latest.json",
+    "type": "application/json",
+    "sha": "d59f90c3b33658d9c47b15ebed15b2fa62962dcf4567649e3e8d650d30e8efc1"
+  }
+]

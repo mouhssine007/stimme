@@ -3,8 +3,8 @@ import { results, reviewSchedule, type Responses } from '@/features/curriculum/p
 import type { Lesson, Trilingual } from '@/schemas/lesson';
 import { flashcardId, vocabularyId } from '@/utils/ids';
 
-export async function rateCard(db: SQLiteDatabase, card: Trilingual, offsets: number[], remembered: boolean, rating: 'again'|'hard'|'good'|'easy' = remembered ? 'good' : 'again') {
-  const id = flashcardId(card.de, card.en);
+export async function rateCard(db: SQLiteDatabase, card: Trilingual, offsets: number[], remembered: boolean, rating: 'again'|'hard'|'good'|'easy' = remembered ? 'good' : 'again', stableId?:string) {
+  const id = stableId ?? flashcardId(card.de, card.en);
   const now = Date.now();
   let nextDate = 0;
   const result = remembered ? 'remembered' : 'need_review';
@@ -22,7 +22,7 @@ export async function rateCard(db: SQLiteDatabase, card: Trilingual, offsets: nu
       VALUES (?,?,?,?,1,?,?,?) ON CONFLICT(flashcard_id) DO UPDATE SET
       review_state=excluded.review_state,step_index=excluded.step_index,review_count=review_count+1,
       next_review_at=excluded.next_review_at,last_reviewed_at=excluded.last_reviewed_at,updated_at=excluded.updated_at`,
-      id, vocabularyId(card.de), result, step, due, now, now);
+      id, stableId ?? vocabularyId(card.de), result, step, due, now, now);
     await db.runAsync('INSERT INTO flashcard_review_log(id,flashcard_id,result,reviewed_at) VALUES (?,?,?,?)',
       `${id}:${now}`, id, result, now);
   });
@@ -30,7 +30,7 @@ export async function rateCard(db: SQLiteDatabase, card: Trilingual, offsets: nu
 }
 
 export async function saveSection(db: SQLiteDatabase, lesson: Lesson, version: string,
-  ids: string[], next: number, answers: Responses, started: number) {
+  ids: string[], next: number, answers: Responses, started: number, resume = lesson.schedule[next]?.section ?? null) {
   const now = Date.now();
   const complete = next < 0;
   const score = results(lesson, answers);
@@ -45,7 +45,7 @@ export async function saveSection(db: SQLiteDatabase, lesson: Lesson, version: s
         completed_at=excluded.completed_at,updated_at=excluded.updated_at
         WHERE lesson_progress.status <> 'completed'`,
       lesson.id, version, complete ? 'completed' : 'in_progress', JSON.stringify(ids),
-      lesson.schedule[next]?.section ?? null, complete ? now : null, now);
+      resume, complete ? now : null, now);
     if (!change.changes) return;
     const scored = complete && score.ready && score.total > 0;
     await db.runAsync(`INSERT INTO assessment_attempts

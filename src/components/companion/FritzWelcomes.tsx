@@ -83,7 +83,7 @@ export function FritzWelcomes() {
       primaryLabel={t('actions.letsGo')}
       onPrimary={() => {
         dismiss();
-        router.navigate(rec.kind === 'review_cards' ? '/(tabs)/library' : '/(tabs)/learn');
+        router.navigate(rec.kind === 'review_cards' ? '/(tabs)/home?tool=flashcards' : '/(tabs)/learn');
       }}
       secondaryLabel={t('actions.notNow')}
       onSecondary={dismiss}

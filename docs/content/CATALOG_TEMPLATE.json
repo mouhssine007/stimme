@@ -1,0 +1,153 @@
+{
+  "contentVersion": "PLACEHOLDER_VERSION",
+  "categories": [
+    {
+      "id": "PLACEHOLDER_CATEGORY",
+      "title": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "PLACEHOLDER_SPEAK",
+      "kind": "speak",
+      "category": "PLACEHOLDER_CATEGORY",
+      "level": "A1",
+      "status": "draft",
+      "title": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "task": {
+        "id": "PLACEHOLDER_TASK",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "audio": "PLACEHOLDER_AUDIO",
+        "lines": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "de": "PLACEHOLDER_DE",
+            "speaker": "PLACEHOLDER_SPEAKER_1",
+            "audio": "PLACEHOLDER_AUDIO"
+          },
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "de": "PLACEHOLDER_DE",
+            "speaker": "PLACEHOLDER_SPEAKER_2",
+            "audio": "PLACEHOLDER_AUDIO"
+          }
+        ],
+        "model": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "de": "PLACEHOLDER_DE"
+          }
+        ],
+        "rubric": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLACEHOLDER_LISTEN",
+      "kind": "listen",
+      "category": "PLACEHOLDER_CATEGORY",
+      "level": "A1",
+      "status": "draft",
+      "title": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "track": {
+        "id": "PLACEHOLDER_TRACK",
+        "audio": "PLACEHOLDER_AUDIO",
+        "instructions": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR"
+        },
+        "transcript": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR",
+          "de": "PLACEHOLDER_DE"
+        },
+        "questions": [
+          {
+            "id": "PLACEHOLDER_Q",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "PLACEHOLDER_EN",
+              "ar": "PLACEHOLDER_AR"
+            },
+            "options": [
+              "PLACEHOLDER_A",
+              "PLACEHOLDER_B"
+            ],
+            "accepted": [
+              [
+                "PLACEHOLDER_A"
+              ]
+            ],
+            "explanation": {
+              "en": "PLACEHOLDER_EN",
+              "ar": "PLACEHOLDER_AR"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLACEHOLDER_LIBRARY",
+      "kind": "library",
+      "category": "PLACEHOLDER_CATEGORY",
+      "level": "A1",
+      "status": "draft",
+      "title": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "passage": {
+        "id": "PLACEHOLDER_PASSAGE",
+        "title": {
+          "en": "PLACEHOLDER_EN",
+          "ar": "PLACEHOLDER_AR",
+          "de": "PLACEHOLDER_DE"
+        },
+        "paragraphs": [
+          {
+            "en": "PLACEHOLDER_EN",
+            "ar": "PLACEHOLDER_AR",
+            "de": "PLACEHOLDER_DE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLACEHOLDER_REFERENCE",
+      "kind": "reference",
+      "category": "PLACEHOLDER_CATEGORY",
+      "level": "A1",
+      "status": "draft",
+      "title": {
+        "en": "PLACEHOLDER_EN",
+        "ar": "PLACEHOLDER_AR"
+      },
+      "lessonId": "a1-day-001",
+      "section": "grammar"
+    }
+  ]
+}

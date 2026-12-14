@@ -36,5 +36,10 @@ export function extractVocabulary(lesson: Lesson): VocabularyEntry[] {
       partOfSpeech: 'noun',
     });
   }
+  for (const w of lesson.learning?.words ?? []) {
+    const id = vocabularyId([w.article, w.de].filter(Boolean).join(' '));
+    byId.set(id, { id, lessonId: lesson.id, de: w.de, article: w.article, plural: w.plural,
+      meaning: { en: w.en, ar: w.ar }, partOfSpeech: w.article ? 'noun' : 'phrase' });
+  }
   return [...byId.values()];
 }

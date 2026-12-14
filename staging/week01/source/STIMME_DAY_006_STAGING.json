@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-006",
+  "day": 6,
+  "title": {
+    "de": "Fragen und erste Gespräche",
+    "en": "Questions and first conversations",
+    "ar": "الأسئلة والمحادثات الأولى"
+  },
+  "objectives": {
+    "en": "Use W-Fragen und Ja/Nein-Fragen in short exchanges and understand the model text.",
+    "ar": "استخدم تراكيب الدرس في حوار قصير وافهم النص النموذجي."
+  },
+  "prerequisites": [
+    "a1-day-005"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "sounds": [
+      {
+        "id": "d006-sound0",
+        "target": "w",
+        "instructions": {
+          "en": "Touch the lower lip lightly with the upper teeth and voice the sound.",
+          "ar": "المس الشفة السفلى بالأسنان العليا برفق مع اهتزاز الأوتار الصوتية."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wir",
+            "en": "we",
+            "ar": "نحن"
+          }
+        ]
+      },
+      {
+        "id": "d006-sound1",
+        "target": "ei",
+        "instructions": {
+          "en": "Glide from an open vowel toward i in one syllable.",
+          "ar": "انتقل من صوت مفتوح نحو الياء في مقطع واحد."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "sein",
+            "en": "to be",
+            "ar": "يكون"
+          }
+        ]
+      },
+      {
+        "id": "d006-sound2",
+        "target": "z",
+        "instructions": {
+          "en": "Say t and s together without a pause.",
+          "ar": "انطق ت وس متصلتين دون توقف."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "de": "was",
+        "en": "what",
+        "ar": "ماذا",
+        "id": "d006-w01"
+      },
+      {
+        "de": "wer",
+        "en": "who",
+        "ar": "من",
+        "id": "d006-w02"
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d006-w03"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d006-w04"
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d006-w05"
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d006-w06"
+      },
+      {
+        "de": "bitte",
+        "en": "please",
+        "ar": "من فضلك",
+        "id": "d006-w07"
+      },
+      {
+        "de": "langsam",
+        "en": "slowly",
+        "ar": "ببطء",
+        "id": "d006-w08"
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d006-w09"
+      },
+      {
+        "de": "verstehen",
+        "en": "to understand",
+        "ar": "يفهم",
+        "id": "d006-w10"
+      },
+      {
+        "de": "fragen",
+        "en": "to ask",
+        "ar": "يسأل",
+        "id": "d006-w11"
+      },
+      {
+        "de": "antworten",
+        "en": "to answer",
+        "ar": "يجيب",
+        "id": "d006-w12"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "W-Fragen und Ja/Nein-Fragen",
+          "ar": "W-Fragen und Ja/Nein-Fragen"
+        },
+        "body": {
+          "en": "In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+          "ar": "في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+        },
+        "examples": [
+          {
+            "de": "Guten Tag! Sind Sie Frau Klein?",
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+          },
+          {
+            "de": "Ja, das bin ich.",
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي."
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟"
+          },
+          {
+            "de": "Um neun Uhr.",
+            "en": "At nine o’clock.",
+            "ar": "في الساعة التاسعة."
+          },
+          {
+            "de": "Noch einmal, bitte. Um neun?",
+            "en": "Once again, please. At nine?",
+            "ar": "مرة أخرى من فضلك. في التاسعة؟"
+          },
+          {
+            "de": "Ja, genau. Bis morgen!",
+            "en": "Yes, exactly. See you tomorrow!",
+            "ar": "نعم، بالضبط. إلى الغد!"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d006-track",
+        "title": {
+          "en": "Questions and first conversations",
+          "ar": "الأسئلة والمحادثات الأولى"
+        },
+        "instructions": {
+          "en": "Listen twice when audio is available. Until then, ask a partner to read the script aloud without showing it. Recall the details, then check the transcript.",
+          "ar": "استمع مرتين عند توفر التسجيل. إلى ذلك الحين اطلب من شريك قراءة النص دون عرضه. استرجع التفاصيل ثم تحقق من النص."
+        },
+        "transcript": {
+          "de": "Guten Tag! Sind Sie Frau Klein?\nJa, das bin ich.\nWann beginnt der Kurs?\nUm neun Uhr.\nNoch einmal, bitte. Um neun?\nJa, genau. Bis morgen!",
+          "en": "Good day! Are you Ms Klein?\nYes, that is me.\nWhen does the course start?\nAt nine o’clock.\nOnce again, please. At nine?\nYes, exactly. See you tomorrow!",
+          "ar": "مرحبًا! هل أنت السيدة كلاين؟\nنعم، أنا هي.\nمتى تبدأ الدورة؟\nفي الساعة التاسعة.\nمرة أخرى من فضلك. في التاسعة؟\nنعم، بالضبط. إلى الغد!"
+        },
+        "questions": [
+          {
+            "id": "d006-listen0",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Guten Tag! Sind Sie Frau Klein?",
+              "Guten Tag! Sind Sie Frau Klein! Nein."
+            ],
+            "accepted": [
+              [
+                "Guten Tag! Sind Sie Frau Klein?"
+              ]
+            ],
+            "explanation": {
+              "en": "Good day! Are you Ms Klein?",
+              "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+            }
+          },
+          {
+            "id": "d006-listen1",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ja, das bin ich.",
+              "Ja, das bin ich. Nein."
+            ],
+            "accepted": [
+              [
+                "Ja, das bin ich."
+              ]
+            ],
+            "explanation": {
+              "en": "Yes, that is me.",
+              "ar": "نعم، أنا هي."
+            }
+          },
+          {
+            "id": "d006-listen2",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Wann beginnt der Kurs?",
+              "Wann beginnt der Kurs! Nein."
+            ],
+            "accepted": [
+              [
+                "Wann beginnt der Kurs?"
+              ]
+            ],
+            "explanation": {
+              "en": "When does the course start?",
+              "ar": "متى تبدأ الدورة؟"
+            }
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d006-read",
+        "title": {
+          "de": "Fragen und erste Gespräche",
+          "en": "Questions and first conversations",
+          "ar": "الأسئلة والمحادثات الأولى"
+        },
+        "paragraphs": [
+          {
+            "de": "Guten Tag! Sind Sie Frau Klein?",
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+          },
+          {
+            "de": "Ja, das bin ich.",
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي."
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟"
+          },
+          {
+            "de": "Um neun Uhr.",
+            "en": "At nine o’clock.",
+            "ar": "في الساعة التاسعة."
+          },
+          {
+            "de": "Noch einmal, bitte. Um neun?",
+            "en": "Once again, please. At nine?",
+            "ar": "مرة أخرى من فضلك. في التاسعة؟"
+          },
+          {
+            "de": "Ja, genau. Bis morgen!",
+            "en": "Yes, exactly. See you tomorrow!",
+            "ar": "نعم، بالضبط. إلى الغد!"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "d006-speak",
+      "instructions": {
+        "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+        "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+      },
+      "lines": [
+        {
+          "de": "Guten Tag! Sind Sie Frau Klein?",
+          "en": "Good day! Are you Ms Klein?",
+          "ar": "مرحبًا! هل أنت السيدة كلاين؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, das bin ich.",
+          "en": "Yes, that is me.",
+          "ar": "نعم، أنا هي.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wann beginnt der Kurs?",
+          "en": "When does the course start?",
+          "ar": "متى تبدأ الدورة؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Um neun Uhr.",
+          "en": "At nine o’clock.",
+          "ar": "في الساعة التاسعة.",
+          "speaker": "B"
+        },
+        {
+          "de": "Noch einmal, bitte. Um neun?",
+          "en": "Once again, please. At nine?",
+          "ar": "مرة أخرى من فضلك. في التاسعة؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, genau. Bis morgen!",
+          "en": "Yes, exactly. See you tomorrow!",
+          "ar": "نعم، بالضبط. إلى الغد!",
+          "speaker": "B"
+        }
+      ],
+      "model": [
+        {
+          "de": "Guten Tag! Sind Sie Frau Klein?",
+          "en": "Good day! Are you Ms Klein?",
+          "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+        },
+        {
+          "de": "Ja, das bin ich.",
+          "en": "Yes, that is me.",
+          "ar": "نعم، أنا هي."
+        },
+        {
+          "de": "Wann beginnt der Kurs?",
+          "en": "When does the course start?",
+          "ar": "متى تبدأ الدورة؟"
+        },
+        {
+          "de": "Um neun Uhr.",
+          "en": "At nine o’clock.",
+          "ar": "في الساعة التاسعة."
+        },
+        {
+          "de": "Noch einmal, bitte. Um neun?",
+          "en": "Once again, please. At nine?",
+          "ar": "مرة أخرى من فضلك. في التاسعة؟"
+        },
+        {
+          "de": "Ja, genau. Bis morgen!",
+          "en": "Yes, exactly. See you tomorrow!",
+          "ar": "نعم، بالضبط. إلى الغد!"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use complete sentences and the correct verb forms.",
+          "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d006-write",
+      "instructions": {
+        "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+        "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+      },
+      "model": [
+        {
+          "de": "Guten Tag! Sind Sie Frau Klein?",
+          "en": "Good day! Are you Ms Klein?",
+          "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+        },
+        {
+          "de": "Ja, das bin ich.",
+          "en": "Yes, that is me.",
+          "ar": "نعم، أنا هي."
+        },
+        {
+          "de": "Wann beginnt der Kurs?",
+          "en": "When does the course start?",
+          "ar": "متى تبدأ الدورة؟"
+        },
+        {
+          "de": "Um neun Uhr.",
+          "en": "At nine o’clock.",
+          "ar": "في الساعة التاسعة."
+        },
+        {
+          "de": "Noch einmal, bitte. Um neun?",
+          "en": "Once again, please. At nine?",
+          "ar": "مرة أخرى من فضلك. في التاسعة؟"
+        },
+        {
+          "de": "Ja, genau. Bis morgen!",
+          "en": "Yes, exactly. See you tomorrow!",
+          "ar": "نعم، بالضبط. إلى الغد!"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check meaning, verb forms and punctuation; compare with the model.",
+          "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d006-q1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "___ wohnst du?",
+        "options": [
+          "Wer",
+          "Wann",
+          "Wo"
+        ],
+        "accepted": [
+          [
+            "Wo"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: Wo. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+          "ar": "الصيغة الصحيحة: Wo. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+        }
+      },
+      {
+        "id": "d006-q2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "___ du Deutsch?",
+        "options": [
+          "Sprechen",
+          "Sprichst",
+          "Du sprichst"
+        ],
+        "accepted": [
+          [
+            "Sprichst"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: Sprichst. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+          "ar": "الصيغة الصحيحة: Sprichst. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+        }
+      },
+      {
+        "id": "d006-q3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wann ___ der Kurs?",
+        "options": [
+          "beginnt",
+          "beginnen",
+          "beginnst"
+        ],
+        "accepted": [
+          [
+            "beginnt"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: beginnt. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+          "ar": "الصيغة الصحيحة: beginnt. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+        }
+      },
+      {
+        "id": "d006-r0",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Good day! Are you Ms Klein?",
+          "ar": "اختر الجملة الألمانية التي تعني: مرحبًا! هل أنت السيدة كلاين؟"
+        },
+        "options": [
+          "Guten Tag! Sind Sie Frau Klein?",
+          "Wann beginnt der Kurs?",
+          "Um neun Uhr."
+        ],
+        "accepted": [
+          [
+            "Guten Tag! Sind Sie Frau Klein?"
+          ]
+        ],
+        "explanation": {
+          "en": "Good day! Are you Ms Klein?",
+          "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+        }
+      },
+      {
+        "id": "d006-r1",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Yes, that is me.",
+          "ar": "اختر الجملة الألمانية التي تعني: نعم، أنا هي."
+        },
+        "options": [
+          "Ja, das bin ich.",
+          "Um neun Uhr.",
+          "Noch einmal, bitte. Um neun?"
+        ],
+        "accepted": [
+          [
+            "Ja, das bin ich."
+          ]
+        ],
+        "explanation": {
+          "en": "Yes, that is me.",
+          "ar": "نعم، أنا هي."
+        }
+      },
+      {
+        "id": "d006-r2",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: When does the course start?",
+          "ar": "اختر الجملة الألمانية التي تعني: متى تبدأ الدورة؟"
+        },
+        "options": [
+          "Wann beginnt der Kurs?",
+          "Noch einmal, bitte. Um neun?",
+          "Ja, genau. Bis morgen!"
+        ],
+        "accepted": [
+          [
+            "Wann beginnt der Kurs?"
+          ]
+        ],
+        "explanation": {
+          "en": "When does the course start?",
+          "ar": "متى تبدأ الدورة؟"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "was",
+        "en": "what",
+        "ar": "ماذا",
+        "id": "d006-w01-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wer",
+        "en": "who",
+        "ar": "من",
+        "id": "d006-w02-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d006-w03-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d006-w04-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d006-w05-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d006-w06-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "bitte",
+        "en": "please",
+        "ar": "من فضلك",
+        "id": "d006-w07-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "langsam",
+        "en": "slowly",
+        "ar": "ببطء",
+        "id": "d006-w08-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d006-w09-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "verstehen",
+        "en": "to understand",
+        "ar": "يفهم",
+        "id": "d006-w10-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "fragen",
+        "en": "to ask",
+        "ar": "يسأل",
+        "id": "d006-w11-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "antworten",
+        "en": "to answer",
+        "ar": "يجيب",
+        "id": "d006-w12-review",
+        "kind": "vocabulary"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer without notes. Writing and speaking are self-reviewed separately.",
+        "ar": "أجب دون ملاحظات. قيّم الكتابة والتحدث ذاتيًا بشكل منفصل."
+      },
+      "questions": [
+        {
+          "id": "d006-q1-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "___ wohnst du?",
+          "options": [
+            "Wer",
+            "Wann",
+            "Wo"
+          ],
+          "accepted": [
+            [
+              "Wo"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: Wo. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+            "ar": "الصيغة الصحيحة: Wo. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+          }
+        },
+        {
+          "id": "d006-q2-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "___ du Deutsch?",
+          "options": [
+            "Sprechen",
+            "Sprichst",
+            "Du sprichst"
+          ],
+          "accepted": [
+            [
+              "Sprichst"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: Sprichst. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+            "ar": "الصيغة الصحيحة: Sprichst. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+          }
+        },
+        {
+          "id": "d006-q3-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wann ___ der Kurs?",
+          "options": [
+            "beginnt",
+            "beginnen",
+            "beginnst"
+          ],
+          "accepted": [
+            [
+              "beginnt"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: beginnt. In a W-question, the question word comes first, then the finite verb, then the subject: Wo wohnst du? In a yes/no question, the finite verb comes first: Wohnst du hier? In a statement it comes second: Ich wohne hier.",
+            "ar": "الصيغة الصحيحة: beginnt. في سؤال الاستفهام تأتي أداة السؤال أولًا ثم الفعل المصرف ثم الفاعل: Wo wohnst du? وفي سؤال نعم أو لا يبدأ السؤال بالفعل: Wohnst du hier? وفي الجملة الخبرية يأتي الفعل في الموقع الثاني."
+          }
+        },
+        {
+          "id": "d006-r0-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Good day! Are you Ms Klein?",
+            "ar": "اختر الجملة الألمانية التي تعني: مرحبًا! هل أنت السيدة كلاين؟"
+          },
+          "options": [
+            "Guten Tag! Sind Sie Frau Klein?",
+            "Wann beginnt der Kurs?",
+            "Um neun Uhr."
+          ],
+          "accepted": [
+            [
+              "Guten Tag! Sind Sie Frau Klein?"
+            ]
+          ],
+          "explanation": {
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+          }
+        },
+        {
+          "id": "d006-r1-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Yes, that is me.",
+            "ar": "اختر الجملة الألمانية التي تعني: نعم، أنا هي."
+          },
+          "options": [
+            "Ja, das bin ich.",
+            "Um neun Uhr.",
+            "Noch einmal, bitte. Um neun?"
+          ],
+          "accepted": [
+            [
+              "Ja, das bin ich."
+            ]
+          ],
+          "explanation": {
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي."
+          }
+        },
+        {
+          "id": "d006-r2-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: When does the course start?",
+            "ar": "اختر الجملة الألمانية التي تعني: متى تبدأ الدورة؟"
+          },
+          "options": [
+            "Wann beginnt der Kurs?",
+            "Noch einmal, bitte. Um neun?",
+            "Ja, genau. Bis morgen!"
+          ],
+          "accepted": [
+            [
+              "Wann beginnt der Kurs?"
+            ]
+          ],
+          "explanation": {
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟"
+          }
+        }
+      ],
+      "writing": {
+        "id": "d006-test-write",
+        "instructions": {
+          "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+          "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+        },
+        "model": [
+          {
+            "de": "Guten Tag! Sind Sie Frau Klein?",
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+          },
+          {
+            "de": "Ja, das bin ich.",
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي."
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟"
+          },
+          {
+            "de": "Um neun Uhr.",
+            "en": "At nine o’clock.",
+            "ar": "في الساعة التاسعة."
+          },
+          {
+            "de": "Noch einmal, bitte. Um neun?",
+            "en": "Once again, please. At nine?",
+            "ar": "مرة أخرى من فضلك. في التاسعة؟"
+          },
+          {
+            "de": "Ja, genau. Bis morgen!",
+            "en": "Yes, exactly. See you tomorrow!",
+            "ar": "نعم، بالضبط. إلى الغد!"
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Check meaning, verb forms and punctuation; compare with the model.",
+            "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d006-test-speak",
+        "instructions": {
+          "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+          "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+        },
+        "lines": [
+          {
+            "de": "Guten Tag! Sind Sie Frau Klein?",
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ja, das bin ich.",
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي.",
+            "speaker": "B"
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Um neun Uhr.",
+            "en": "At nine o’clock.",
+            "ar": "في الساعة التاسعة.",
+            "speaker": "B"
+          },
+          {
+            "de": "Noch einmal, bitte. Um neun?",
+            "en": "Once again, please. At nine?",
+            "ar": "مرة أخرى من فضلك. في التاسعة؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ja, genau. Bis morgen!",
+            "en": "Yes, exactly. See you tomorrow!",
+            "ar": "نعم، بالضبط. إلى الغد!",
+            "speaker": "B"
+          }
+        ],
+        "model": [
+          {
+            "de": "Guten Tag! Sind Sie Frau Klein?",
+            "en": "Good day! Are you Ms Klein?",
+            "ar": "مرحبًا! هل أنت السيدة كلاين؟"
+          },
+          {
+            "de": "Ja, das bin ich.",
+            "en": "Yes, that is me.",
+            "ar": "نعم، أنا هي."
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ar": "متى تبدأ الدورة؟"
+          },
+          {
+            "de": "Um neun Uhr.",
+            "en": "At nine o’clock.",
+            "ar": "في الساعة التاسعة."
+          },
+          {
+            "de": "Noch einmal, bitte. Um neun?",
+            "en": "Once again, please. At nine?",
+            "ar": "مرة أخرى من فضلك. في التاسعة؟"
+          },
+          {
+            "de": "Ja, genau. Bis morgen!",
+            "en": "Yes, exactly. See you tomorrow!",
+            "ar": "نعم، بالضبط. إلى الغد!"
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Use complete sentences and the correct verb forms.",
+            "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+          }
+        ]
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": true
+    }
+  },
+  "vocabulary": [
+    {
+      "de": "was",
+      "en": "what",
+      "ar": "ماذا"
+    },
+    {
+      "de": "wer",
+      "en": "who",
+      "ar": "من"
+    },
+    {
+      "de": "wo",
+      "en": "where",
+      "ar": "أين"
+    },
+    {
+      "de": "woher",
+      "en": "where from",
+      "ar": "من أين"
+    },
+    {
+      "de": "wie",
+      "en": "how",
+      "ar": "كيف"
+    },
+    {
+      "de": "wann",
+      "en": "when",
+      "ar": "متى"
+    },
+    {
+      "de": "bitte",
+      "en": "please",
+      "ar": "من فضلك"
+    },
+    {
+      "de": "langsam",
+      "en": "slowly",
+      "ar": "ببطء"
+    },
+    {
+      "de": "noch einmal",
+      "en": "once again",
+      "ar": "مرة أخرى"
+    },
+    {
+      "de": "verstehen",
+      "en": "to understand",
+      "ar": "يفهم"
+    },
+    {
+      "de": "fragen",
+      "en": "to ask",
+      "ar": "يسأل"
+    },
+    {
+      "de": "antworten",
+      "en": "to answer",
+      "ar": "يجيب"
+    }
+  ],
+  "dialogue": [
+    {
+      "de": "Guten Tag! Sind Sie Frau Klein?",
+      "en": "Good day! Are you Ms Klein?",
+      "ar": "مرحبًا! هل أنت السيدة كلاين؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ja, das bin ich.",
+      "en": "Yes, that is me.",
+      "ar": "نعم، أنا هي.",
+      "speaker": "B"
+    },
+    {
+      "de": "Wann beginnt der Kurs?",
+      "en": "When does the course start?",
+      "ar": "متى تبدأ الدورة؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Um neun Uhr.",
+      "en": "At nine o’clock.",
+      "ar": "في الساعة التاسعة.",
+      "speaker": "B"
+    },
+    {
+      "de": "Noch einmal, bitte. Um neun?",
+      "en": "Once again, please. At nine?",
+      "ar": "مرة أخرى من فضلك. في التاسعة؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ja, genau. Bis morgen!",
+      "en": "Yes, exactly. See you tomorrow!",
+      "ar": "نعم، بالضبط. إلى الغد!",
+      "speaker": "B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "d006-legacy-listen",
+      "transcript": {
+        "de": "Guten Tag! Sind Sie Frau Klein?\nJa, das bin ich.\nWann beginnt der Kurs?\nUm neun Uhr.\nNoch einmal, bitte. Um neun?\nJa, genau. Bis morgen!",
+        "en": "Good day! Are you Ms Klein?\nYes, that is me.\nWhen does the course start?\nAt nine o’clock.\nOnce again, please. At nine?\nYes, exactly. See you tomorrow!",
+        "ar": "مرحبًا! هل أنت السيدة كلاين؟\nنعم، أنا هي.\nمتى تبدأ الدورة؟\nفي الساعة التاسعة.\nمرة أخرى من فضلك. في التاسعة؟\nنعم، بالضبط. إلى الغد!"
+      },
+      "answers": [
+        "Guten Tag! Sind Sie Frau Klein?",
+        "Ja, das bin ich.",
+        "Wann beginnt der Kurs?"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "Recall line 1",
+            "ar": "استرجع الجملة 1"
+          },
+          "answer": "Guten Tag! Sind Sie Frau Klein?"
+        },
+        {
+          "question": {
+            "en": "Recall line 2",
+            "ar": "استرجع الجملة 2"
+          },
+          "answer": "Ja, das bin ich."
+        },
+        {
+          "question": {
+            "en": "Recall line 3",
+            "ar": "استرجع الجملة 3"
+          },
+          "answer": "Wann beginnt der Kurs?"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Guten Tag! Sind Sie Frau Klein?\nJa, das bin ich.\nWann beginnt der Kurs?\nUm neun Uhr.\nNoch einmal, bitte. Um neun?\nJa, genau. Bis morgen!"
+      }
+    }
+  ]
+}

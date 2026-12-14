@@ -1,3 +1,4 @@
+import { progress } from '@/features/curriculum/engine';
 import ArrowLeft from 'lucide-react-native/icons/arrow-left';
 import CalendarDays from 'lucide-react-native/icons/calendar-days';
 import Check from 'lucide-react-native/icons/check';
@@ -7,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { Pressable, StatusBar, StyleSheet, View } from 'react-native';
 import Svg, { Image as Art } from 'react-native-svg';
 import { AppText, GermanText, Icon } from '@/components/ui';
-import { dayPlan, units } from '@/features/curriculum/framework';
+import { units } from '@/features/curriculum/framework';
 import type { JourneyDay, JourneyWeek } from '@/features/curriculum/journey';
 import { Artwork } from './Artwork';
 import type { Lesson } from '@/schemas/lesson';
@@ -70,7 +71,7 @@ export function WeekJourneyScreen({ week, width, lessons, sections, failures, on
 
       <View style={styles.path}>
         <View style={[styles.line, { start: rail / 2 - 1 }]} />
-        {week.days.map((day, index) => {
+        {week.days.map(day => {
           const exam = day.kind === 'assessment';
           const done = day.state === 'completed';
           const status = day.inProgress ? t('learn.inProgress') : t(`learn.state.${day.state}`);
@@ -78,27 +79,24 @@ export function WeekJourneyScreen({ week, width, lessons, sections, failures, on
           const lesson = day.lessonId ? lessons[day.lessonId] : undefined;
           const missing = day.lessonId && !lesson;
           const failed = day.lessonId && failures[day.lessonId];
-          const planned = dayPlan[day.day - 1]!;
-          const title = lesson?.title[language] ?? planned[language];
+          const title = lesson?.title[language] ?? t('learn.state.unpublished');
           const detail = missing ? (failed ? t('learn.unavailable') : t('learn.loading')) : title;
           const action = missing ? (failed ? t('learn.retry') : '') : done ? t('learn.review') :
-            day.current ? t(day.inProgress ? 'learn.continue' : exam ? 'learn.startExam' : 'learn.start') :
+            day.state === 'available' ? t(day.inProgress ? 'learn.continue' : exam ? 'learn.startExam' : 'learn.start') :
             day.state === 'locked' ? t('learn.state.locked') : '';
-          const completed = lesson ? lesson.schedule.filter(part => sections[lesson.id]?.includes(part.section)).length : 0;
-          const percent = lesson ? Math.round(100 * completed / lesson.schedule.length) : 0;
+          const percent = done ? 100 : lesson ? Math.round(100 * progress(lesson, sections[lesson.id] ?? [])) : 0;
           return (
-            <Pressable key={day.day} accessibilityRole="button" disabled={!!missing && !failed} onPress={() => missing ? onRetry() : onDayPress(day)}
+            <Pressable key={day.day} accessibilityRole="button" onPress={() => day.current || done ? onDayPress(day) : missing ? onRetry() : onDayPress(day)}
               accessibilityLabel={[name, detail, status, action].filter(Boolean).join(', ')}
               style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
               <View style={{ width: rail, alignItems: 'center' }}><DayNode day={day} /></View>
               <View style={[styles.card, exam && styles.exam, day.current && styles.current]}>
                 <View style={[styles.thumb, { width: Math.min(65, width * 0.16) }]}>
-                  <Artwork week={week.week} lesson={lesson} category={planned.category} exam={exam} />
+                  <Artwork week={week.week} lesson={lesson} category={lesson?.category} exam={exam} />
                 </View>
                 <View style={styles.labels}>
                   <AppText variant="headline" style={[bold, styles.day, exam && styles.examTitle]}>{name}</AppText>
                   <AppText variant="small" style={[regular, styles.description]}>{detail}</AppText>
-                  {!day.lessonId && <AppText variant="caption" style={{ color: '#863D40' }}>{status}</AppText>}
                   {lesson && <AppText variant="caption">{t('learn.minutes', { count: lesson.durationMinutes })} · {action}</AppText>}
                   {missing && failed ? <AppText variant="label">{action}</AppText> : null}
                   {day.current && lesson && (
@@ -108,7 +106,7 @@ export function WeekJourneyScreen({ week, width, lessons, sections, failures, on
                     </View>
                   )}
                 </View>
-                {day.current && lesson ? (
+                {day.state === 'available' && lesson ? (
                   <View style={styles.play}><Play size={14} fill="white" color="white" /></View>
                 ) : <Icon icon={done ? Check : Lock} size="sm" color={colors.primary} />}
               </View>

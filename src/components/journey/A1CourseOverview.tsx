@@ -1,9 +1,11 @@
+import { useCurriculumStore } from '@/stores/curriculumStore';
+import { useRepositories } from '@/hooks/useRepositories';
 import Lock from 'lucide-react-native/icons/lock';
 import Check from 'lucide-react-native/icons/check';
 import Map from 'lucide-react-native/icons/map';
 import ChevronRight from 'lucide-react-native/icons/chevron-right';
 import { useTranslation } from 'react-i18next';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
 import { AppText, GermanText, Icon } from '@/components/ui';
 import { units, A1_TOTAL_DAYS } from '@/features/curriculum/framework';
 import type { JourneyWeek } from '@/features/curriculum/journey';
@@ -63,17 +65,20 @@ function WeekCard({ week, language, onWeek }: Pick<Props, 'language' | 'onWeek'>
 
 export function A1CourseOverview({ weeks, language, onWeek, onMap }: Props) {
   const { t } = useTranslation();
+  const { content } = useRepositories();
+  const { refresh, refreshing, offline } = useCurriculumStore();
   const count = weeks.flatMap(w => w.days).filter(d => d.state === 'completed').length;
   return (
-    <ScrollView style={s.page} showsVerticalScrollIndicator={false}>
+    <ScrollView refreshControl={<RefreshControl refreshing={refreshing} onRefresh={() => void refresh(content)} />} style={s.page} showsVerticalScrollIndicator={false}>
       <View style={s.hero}>
         <View style={s.castle}><Artwork scene="castle" /></View>
         <View style={s.heroText}>
         <GermanText editorial style={s.brand}>STIMME</GermanText>
         <AppText variant="small">{t('learn.course')}</AppText>
-        <AppText variant="caption" style={s.ribbon}>{t('learn.beginner')}</AppText>
+        <AppText variant="caption" style={s.ribbon}>{t('browse.availableDays', { count: weeks.flatMap(w => w.days).filter(d => d.lessonId).length })}</AppText>
         </View>
       </View>
+      {offline && <AppText center>{t('browse.offline')}</AppText>}
       <Pressable accessibilityRole="button" onPress={onMap} style={s.map}>
         <Icon icon={Map} size="sm" color={green} />
         <AppText variant="label">{t('learn.map')}</AppText>
@@ -81,6 +86,7 @@ export function A1CourseOverview({ weeks, language, onWeek, onMap }: Props) {
       </Pressable>
       <View>
         <View style={s.line} />
+        {!weeks.length && <AppText center>{t('browse.empty')}</AppText>}
         {weeks.map(week => <WeekCard key={week.week} week={week} language={language} onWeek={onWeek} />)}
       </View>
       <View style={s.milestone}>

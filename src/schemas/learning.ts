@@ -29,7 +29,7 @@ export const questionSchema = media.extend({
   if (['listening','dictation'].includes(q.type) && !q.audio) fail('Audio required');
   if (q.options && !q.type.endsWith('Order') && q.accepted.some(group => group.some(a => !q.options!.includes(a)))) fail('Answer outside options');
 });
-const grammarBlock = z.object({
+export const grammarBlock = z.object({
   type: z.enum(['rule','tip','mistake','table','diagram','exception','guidance','example']),
   title: local, body: local.optional(), rows: z.array(z.array(text).min(1)).optional(),
   parts: z.array(text).optional(), examples: z.array(translated).optional(), incorrect: text.optional(),
@@ -42,13 +42,22 @@ export const soundSchema = media.extend({
   id, target: text, ipa: text.optional(), syllables: z.array(text).optional(),
   stress: z.number().int().nonnegative().optional(), instructions: local,
   contrast: text.optional(), contrastAudio: text.optional(),
+  /** Practice words for this sound: German word, IPA, meaning, optional audio. */
+  words: z.array(translated.extend({ ipa: text.optional(), audio: text.optional() })).optional(),
 });
 export const passageSchema = media.extend({
   id, category: local.optional(), title: translated, paragraphs: z.array(translated).min(1),
 });
+const interval = z.object({ start: z.number().nonnegative(), end: z.number().positive() });
+export const sentenceSchema = interval.extend({
+  id: id.optional(), de: text, en: text.optional(), ar: text.optional(),
+  speaker: text.optional(), speakerId: text.optional(), verified: z.boolean().optional(),
+  words: z.array(interval.extend({ id: id.optional(), de: text })).optional(),
+});
+export type SentenceCue = z.infer<typeof sentenceSchema>;
 export const trackSchema = media.extend({
   id, title: local, instructions: local, speakers: z.array(text).optional(),
-  cues: z.array(z.object({ start: z.number().nonnegative(), end: z.number().positive(), de: text, speaker: text.optional() })).optional(),
+  cues: z.array(sentenceSchema).optional(),
   transcript: translated.optional(), questions: z.array(questionSchema).optional(),
 });
 export const taskSchema = media.extend({
@@ -69,7 +78,7 @@ export const learningSchema = z.object({
   blocks: z.array(grammarBlock).optional(), tracks: z.array(trackSchema).optional(),
   passages: z.array(passageSchema).optional(), speaking: taskSchema.optional(), writing: taskSchema.optional(),
   practice: z.array(questionSchema).optional(), mastery: assessmentSchema.optional(),
-  reviews: z.array(translated.extend({ id, kind: z.enum(['grammar','vocabulary']), audio: text.optional() })).optional(),
+  reviews: z.array(translated.extend({ id, kind: z.enum(['grammar','vocabulary']), audio: text.optional(), illustration: text.optional() })).optional(),
 });
 export type Question = z.infer<typeof questionSchema>;
 export type ModuleType = typeof moduleTypes[number];

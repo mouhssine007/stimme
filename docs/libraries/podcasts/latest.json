@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "stream": "podcasts",
+  "version": 1,
+  "categories": [
+    {
+      "id": "<topic>",
+      "title": {
+        "en": "<EN>",
+        "ar": "<AR>"
+      },
+      "cover": "<media/path>"
+    }
+  ],
+  "pages": 1
+}

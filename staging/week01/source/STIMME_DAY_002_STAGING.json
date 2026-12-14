@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-002",
+  "day": 2,
+  "title": {
+    "de": "Sich vorstellen",
+    "en": "Introducing yourself",
+    "ar": "التعريف بالنفس"
+  },
+  "objectives": {
+    "en": "Use heißen / wohnen in short exchanges and understand the model text.",
+    "ar": "استخدم تراكيب الدرس في حوار قصير وافهم النص النموذجي."
+  },
+  "prerequisites": [
+    "a1-day-001"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "sounds": [
+      {
+        "id": "d002-sound0",
+        "target": "w",
+        "instructions": {
+          "en": "Touch the lower lip lightly with the upper teeth and voice the sound.",
+          "ar": "المس الشفة السفلى بالأسنان العليا برفق مع اهتزاز الأوتار الصوتية."
+        },
+        "words": [
+          {
+            "de": "wohnen",
+            "en": "to live",
+            "ar": "يسكن"
+          },
+          {
+            "de": "wir",
+            "en": "we",
+            "ar": "نحن"
+          }
+        ]
+      },
+      {
+        "id": "d002-sound1",
+        "target": "ei",
+        "instructions": {
+          "en": "Glide from an open vowel toward i in one syllable.",
+          "ar": "انتقل من صوت مفتوح نحو الياء في مقطع واحد."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "sein",
+            "en": "to be",
+            "ar": "يكون"
+          }
+        ]
+      },
+      {
+        "id": "d002-sound2",
+        "target": "z",
+        "instructions": {
+          "en": "Say t and s together without a pause.",
+          "ar": "انطق ت وس متصلتين دون توقف."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "de": "ich",
+        "en": "I",
+        "ar": "أنا",
+        "id": "d002-w01"
+      },
+      {
+        "de": "du",
+        "en": "you (informal)",
+        "ar": "أنت",
+        "id": "d002-w02"
+      },
+      {
+        "de": "Sie",
+        "en": "you (formal)",
+        "ar": "حضرتك",
+        "id": "d002-w03"
+      },
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d002-w04"
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d002-w05"
+      },
+      {
+        "de": "kommen",
+        "en": "to come",
+        "ar": "يأتي",
+        "id": "d002-w06"
+      },
+      {
+        "de": "lernen",
+        "en": "to learn",
+        "ar": "يتعلم",
+        "id": "d002-w07"
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d002-w08"
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d002-w09"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d002-w10"
+      },
+      {
+        "de": "auch",
+        "en": "also",
+        "ar": "أيضًا",
+        "id": "d002-w11"
+      },
+      {
+        "de": "hier",
+        "en": "here",
+        "ar": "هنا",
+        "id": "d002-w12"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "heißen / wohnen",
+          "ar": "heißen / wohnen"
+        },
+        "body": {
+          "en": "In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+          "ar": "في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+        },
+        "examples": [
+          {
+            "de": "Hallo, ich heiße Lina.",
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا."
+          },
+          {
+            "de": "Ich wohne in Bonn.",
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون."
+          },
+          {
+            "de": "Und du? Wie heißt du?",
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟"
+          },
+          {
+            "de": "Ich heiße Omar.",
+            "en": "My name is Omar.",
+            "ar": "اسمي عمر."
+          },
+          {
+            "de": "Wohnst du auch in Bonn?",
+            "en": "Do you also live in Bonn?",
+            "ar": "هل تسكن في بون أيضًا؟"
+          },
+          {
+            "de": "Ja, ich wohne hier.",
+            "en": "Yes, I live here.",
+            "ar": "نعم، أسكن هنا."
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d002-track",
+        "title": {
+          "en": "Introducing yourself",
+          "ar": "التعريف بالنفس"
+        },
+        "instructions": {
+          "en": "Listen twice when audio is available. Until then, ask a partner to read the script aloud without showing it. Recall the details, then check the transcript.",
+          "ar": "استمع مرتين عند توفر التسجيل. إلى ذلك الحين اطلب من شريك قراءة النص دون عرضه. استرجع التفاصيل ثم تحقق من النص."
+        },
+        "transcript": {
+          "de": "Hallo, ich heiße Lina.\nIch wohne in Bonn.\nUnd du? Wie heißt du?\nIch heiße Omar.\nWohnst du auch in Bonn?\nJa, ich wohne hier.",
+          "en": "Hello, my name is Lina.\nI live in Bonn.\nAnd you? What is your name?\nMy name is Omar.\nDo you also live in Bonn?\nYes, I live here.",
+          "ar": "مرحبًا، اسمي لينا.\nأسكن في بون.\nوأنت؟ ما اسمك؟\nاسمي عمر.\nهل تسكن في بون أيضًا؟\nنعم، أسكن هنا."
+        },
+        "questions": [
+          {
+            "id": "d002-listen0",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Hallo, ich heiße Lina.",
+              "Hallo, ich heiße Lina. Nein."
+            ],
+            "accepted": [
+              [
+                "Hallo, ich heiße Lina."
+              ]
+            ],
+            "explanation": {
+              "en": "Hello, my name is Lina.",
+              "ar": "مرحبًا، اسمي لينا."
+            }
+          },
+          {
+            "id": "d002-listen1",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Ich wohne in Bonn.",
+              "Ich wohne in Bonn. Nein."
+            ],
+            "accepted": [
+              [
+                "Ich wohne in Bonn."
+              ]
+            ],
+            "explanation": {
+              "en": "I live in Bonn.",
+              "ar": "أسكن في بون."
+            }
+          },
+          {
+            "id": "d002-listen2",
+            "type": "single",
+            "skill": "listening",
+            "prompt": {
+              "en": "Which sentence did you hear?",
+              "ar": "أي جملة سمعت؟"
+            },
+            "options": [
+              "Und du? Wie heißt du?",
+              "Und du! Wie heißt du! Nein."
+            ],
+            "accepted": [
+              [
+                "Und du? Wie heißt du?"
+              ]
+            ],
+            "explanation": {
+              "en": "And you? What is your name?",
+              "ar": "وأنت؟ ما اسمك؟"
+            }
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d002-read",
+        "title": {
+          "de": "Sich vorstellen",
+          "en": "Introducing yourself",
+          "ar": "التعريف بالنفس"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo, ich heiße Lina.",
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا."
+          },
+          {
+            "de": "Ich wohne in Bonn.",
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون."
+          },
+          {
+            "de": "Und du? Wie heißt du?",
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟"
+          },
+          {
+            "de": "Ich heiße Omar.",
+            "en": "My name is Omar.",
+            "ar": "اسمي عمر."
+          },
+          {
+            "de": "Wohnst du auch in Bonn?",
+            "en": "Do you also live in Bonn?",
+            "ar": "هل تسكن في بون أيضًا؟"
+          },
+          {
+            "de": "Ja, ich wohne hier.",
+            "en": "Yes, I live here.",
+            "ar": "نعم، أسكن هنا."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "d002-speak",
+      "instructions": {
+        "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+        "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+      },
+      "lines": [
+        {
+          "de": "Hallo, ich heiße Lina.",
+          "en": "Hello, my name is Lina.",
+          "ar": "مرحبًا، اسمي لينا.",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich wohne in Bonn.",
+          "en": "I live in Bonn.",
+          "ar": "أسكن في بون.",
+          "speaker": "B"
+        },
+        {
+          "de": "Und du? Wie heißt du?",
+          "en": "And you? What is your name?",
+          "ar": "وأنت؟ ما اسمك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich heiße Omar.",
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wohnst du auch in Bonn?",
+          "en": "Do you also live in Bonn?",
+          "ar": "هل تسكن في بون أيضًا؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, ich wohne hier.",
+          "en": "Yes, I live here.",
+          "ar": "نعم، أسكن هنا.",
+          "speaker": "B"
+        }
+      ],
+      "model": [
+        {
+          "de": "Hallo, ich heiße Lina.",
+          "en": "Hello, my name is Lina.",
+          "ar": "مرحبًا، اسمي لينا."
+        },
+        {
+          "de": "Ich wohne in Bonn.",
+          "en": "I live in Bonn.",
+          "ar": "أسكن في بون."
+        },
+        {
+          "de": "Und du? Wie heißt du?",
+          "en": "And you? What is your name?",
+          "ar": "وأنت؟ ما اسمك؟"
+        },
+        {
+          "de": "Ich heiße Omar.",
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر."
+        },
+        {
+          "de": "Wohnst du auch in Bonn?",
+          "en": "Do you also live in Bonn?",
+          "ar": "هل تسكن في بون أيضًا؟"
+        },
+        {
+          "de": "Ja, ich wohne hier.",
+          "en": "Yes, I live here.",
+          "ar": "نعم، أسكن هنا."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use complete sentences and the correct verb forms.",
+          "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d002-write",
+      "instructions": {
+        "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+        "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+      },
+      "model": [
+        {
+          "de": "Hallo, ich heiße Lina.",
+          "en": "Hello, my name is Lina.",
+          "ar": "مرحبًا، اسمي لينا."
+        },
+        {
+          "de": "Ich wohne in Bonn.",
+          "en": "I live in Bonn.",
+          "ar": "أسكن في بون."
+        },
+        {
+          "de": "Und du? Wie heißt du?",
+          "en": "And you? What is your name?",
+          "ar": "وأنت؟ ما اسمك؟"
+        },
+        {
+          "de": "Ich heiße Omar.",
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر."
+        },
+        {
+          "de": "Wohnst du auch in Bonn?",
+          "en": "Do you also live in Bonn?",
+          "ar": "هل تسكن في بون أيضًا؟"
+        },
+        {
+          "de": "Ja, ich wohne hier.",
+          "en": "Yes, I live here.",
+          "ar": "نعم، أسكن هنا."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check meaning, verb forms and punctuation; compare with the model.",
+          "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d002-q1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Ich ___ in Bonn.",
+        "options": [
+          "wohnst",
+          "wohnen",
+          "wohne"
+        ],
+        "accepted": [
+          [
+            "wohne"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: wohne. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+          "ar": "الصيغة الصحيحة: wohne. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+        }
+      },
+      {
+        "id": "d002-q2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie ___ du?",
+        "options": [
+          "heißen",
+          "heißt",
+          "heiße"
+        ],
+        "accepted": [
+          [
+            "heißt"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: heißt. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+          "ar": "الصيغة الصحيحة: heißt. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+        }
+      },
+      {
+        "id": "d002-q3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo ___ Sie?",
+        "options": [
+          "wohnen",
+          "wohnst",
+          "wohne"
+        ],
+        "accepted": [
+          [
+            "wohnen"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct form: wohnen. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+          "ar": "الصيغة الصحيحة: wohnen. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+        }
+      },
+      {
+        "id": "d002-r0",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: Hello, my name is Lina.",
+          "ar": "اختر الجملة الألمانية التي تعني: مرحبًا، اسمي لينا."
+        },
+        "options": [
+          "Hallo, ich heiße Lina.",
+          "Und du? Wie heißt du?",
+          "Ich heiße Omar."
+        ],
+        "accepted": [
+          [
+            "Hallo, ich heiße Lina."
+          ]
+        ],
+        "explanation": {
+          "en": "Hello, my name is Lina.",
+          "ar": "مرحبًا، اسمي لينا."
+        }
+      },
+      {
+        "id": "d002-r1",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: I live in Bonn.",
+          "ar": "اختر الجملة الألمانية التي تعني: أسكن في بون."
+        },
+        "options": [
+          "Ich wohne in Bonn.",
+          "Ich heiße Omar.",
+          "Wohnst du auch in Bonn?"
+        ],
+        "accepted": [
+          [
+            "Ich wohne in Bonn."
+          ]
+        ],
+        "explanation": {
+          "en": "I live in Bonn.",
+          "ar": "أسكن في بون."
+        }
+      },
+      {
+        "id": "d002-r2",
+        "type": "single",
+        "skill": "reading",
+        "prompt": {
+          "en": "Find the German line meaning: And you? What is your name?",
+          "ar": "اختر الجملة الألمانية التي تعني: وأنت؟ ما اسمك؟"
+        },
+        "options": [
+          "Und du? Wie heißt du?",
+          "Wohnst du auch in Bonn?",
+          "Ja, ich wohne hier."
+        ],
+        "accepted": [
+          [
+            "Und du? Wie heißt du?"
+          ]
+        ],
+        "explanation": {
+          "en": "And you? What is your name?",
+          "ar": "وأنت؟ ما اسمك؟"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "ich",
+        "en": "I",
+        "ar": "أنا",
+        "id": "d002-w01-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "du",
+        "en": "you (informal)",
+        "ar": "أنت",
+        "id": "d002-w02-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Sie",
+        "en": "you (formal)",
+        "ar": "حضرتك",
+        "id": "d002-w03-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d002-w04-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d002-w05-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "kommen",
+        "en": "to come",
+        "ar": "يأتي",
+        "id": "d002-w06-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "lernen",
+        "en": "to learn",
+        "ar": "يتعلم",
+        "id": "d002-w07-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d002-w08-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wie",
+        "en": "how",
+        "ar": "كيف",
+        "id": "d002-w09-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d002-w10-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "auch",
+        "en": "also",
+        "ar": "أيضًا",
+        "id": "d002-w11-review",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "hier",
+        "en": "here",
+        "ar": "هنا",
+        "id": "d002-w12-review",
+        "kind": "vocabulary"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer without notes. Writing and speaking are self-reviewed separately.",
+        "ar": "أجب دون ملاحظات. قيّم الكتابة والتحدث ذاتيًا بشكل منفصل."
+      },
+      "questions": [
+        {
+          "id": "d002-q1-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Ich ___ in Bonn.",
+          "options": [
+            "wohnst",
+            "wohnen",
+            "wohne"
+          ],
+          "accepted": [
+            [
+              "wohne"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: wohne. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+            "ar": "الصيغة الصحيحة: wohne. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+          }
+        },
+        {
+          "id": "d002-q2-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wie ___ du?",
+          "options": [
+            "heißen",
+            "heißt",
+            "heiße"
+          ],
+          "accepted": [
+            [
+              "heißt"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: heißt. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+            "ar": "الصيغة الصحيحة: heißt. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+          }
+        },
+        {
+          "id": "d002-q3-test",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wo ___ Sie?",
+          "options": [
+            "wohnen",
+            "wohnst",
+            "wohne"
+          ],
+          "accepted": [
+            [
+              "wohnen"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct form: wohnen. In simple statements the finite verb is second. With ich, wohnen becomes wohne; with du, wohnst; with Sie, wohnen. heißen has the forms ich heiße, du heißt, Sie heißen.",
+            "ar": "الصيغة الصحيحة: wohnen. في الجملة الخبرية البسيطة يأتي الفعل المصرف في الموقع الثاني. نقول ich wohne وdu wohnst وSie wohnen. أما heißen فتصريفه ich heiße وdu heißt وSie heißen."
+          }
+        },
+        {
+          "id": "d002-r0-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: Hello, my name is Lina.",
+            "ar": "اختر الجملة الألمانية التي تعني: مرحبًا، اسمي لينا."
+          },
+          "options": [
+            "Hallo, ich heiße Lina.",
+            "Und du? Wie heißt du?",
+            "Ich heiße Omar."
+          ],
+          "accepted": [
+            [
+              "Hallo, ich heiße Lina."
+            ]
+          ],
+          "explanation": {
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا."
+          }
+        },
+        {
+          "id": "d002-r1-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: I live in Bonn.",
+            "ar": "اختر الجملة الألمانية التي تعني: أسكن في بون."
+          },
+          "options": [
+            "Ich wohne in Bonn.",
+            "Ich heiße Omar.",
+            "Wohnst du auch in Bonn?"
+          ],
+          "accepted": [
+            [
+              "Ich wohne in Bonn."
+            ]
+          ],
+          "explanation": {
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون."
+          }
+        },
+        {
+          "id": "d002-r2-test",
+          "type": "single",
+          "skill": "reading",
+          "prompt": {
+            "en": "Find the German line meaning: And you? What is your name?",
+            "ar": "اختر الجملة الألمانية التي تعني: وأنت؟ ما اسمك؟"
+          },
+          "options": [
+            "Und du? Wie heißt du?",
+            "Wohnst du auch in Bonn?",
+            "Ja, ich wohne hier."
+          ],
+          "accepted": [
+            [
+              "Und du? Wie heißt du?"
+            ]
+          ],
+          "explanation": {
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟"
+          }
+        }
+      ],
+      "writing": {
+        "id": "d002-test-write",
+        "instructions": {
+          "en": "Write six short sentences or questions using today’s patterns. Change the details from the model. Check verb position, spelling and capitals.",
+          "ar": "اكتب ست جمل قصيرة أو أسئلة باستخدام تراكيب اليوم مع تغيير بيانات النموذج. تحقق من موقع الفعل والإملاء والحروف الكبيرة."
+        },
+        "model": [
+          {
+            "de": "Hallo, ich heiße Lina.",
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا."
+          },
+          {
+            "de": "Ich wohne in Bonn.",
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون."
+          },
+          {
+            "de": "Und du? Wie heißt du?",
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟"
+          },
+          {
+            "de": "Ich heiße Omar.",
+            "en": "My name is Omar.",
+            "ar": "اسمي عمر."
+          },
+          {
+            "de": "Wohnst du auch in Bonn?",
+            "en": "Do you also live in Bonn?",
+            "ar": "هل تسكن في بون أيضًا؟"
+          },
+          {
+            "de": "Ja, ich wohne hier.",
+            "en": "Yes, I live here.",
+            "ar": "نعم، أسكن هنا."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Check meaning, verb forms and punctuation; compare with the model.",
+            "ar": "تحقق من المعنى وتصريف الأفعال وعلامات الترقيم وقارن بالنموذج."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d002-test-speak",
+        "instructions": {
+          "en": "Read both roles, then cover the text and act out the exchange three times. Change the personal details. Record the final attempt and compare with the model when audio is available.",
+          "ar": "اقرأ الدورين ثم أخف النص ومثّل الحوار ثلاث مرات مع تغيير البيانات الشخصية. سجل المحاولة الأخيرة وقارنها بالنموذج عند توفر الصوت."
+        },
+        "lines": [
+          {
+            "de": "Hallo, ich heiße Lina.",
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا.",
+            "speaker": "A"
+          },
+          {
+            "de": "Ich wohne in Bonn.",
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون.",
+            "speaker": "B"
+          },
+          {
+            "de": "Und du? Wie heißt du?",
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ich heiße Omar.",
+            "en": "My name is Omar.",
+            "ar": "اسمي عمر.",
+            "speaker": "B"
+          },
+          {
+            "de": "Wohnst du auch in Bonn?",
+            "en": "Do you also live in Bonn?",
+            "ar": "هل تسكن في بون أيضًا؟",
+            "speaker": "A"
+          },
+          {
+            "de": "Ja, ich wohne hier.",
+            "en": "Yes, I live here.",
+            "ar": "نعم، أسكن هنا.",
+            "speaker": "B"
+          }
+        ],
+        "model": [
+          {
+            "de": "Hallo, ich heiße Lina.",
+            "en": "Hello, my name is Lina.",
+            "ar": "مرحبًا، اسمي لينا."
+          },
+          {
+            "de": "Ich wohne in Bonn.",
+            "en": "I live in Bonn.",
+            "ar": "أسكن في بون."
+          },
+          {
+            "de": "Und du? Wie heißt du?",
+            "en": "And you? What is your name?",
+            "ar": "وأنت؟ ما اسمك؟"
+          },
+          {
+            "de": "Ich heiße Omar.",
+            "en": "My name is Omar.",
+            "ar": "اسمي عمر."
+          },
+          {
+            "de": "Wohnst du auch in Bonn?",
+            "en": "Do you also live in Bonn?",
+            "ar": "هل تسكن في بون أيضًا؟"
+          },
+          {
+            "de": "Ja, ich wohne hier.",
+            "en": "Yes, I live here.",
+            "ar": "نعم، أسكن هنا."
+          }
+        ],
+        "rubric": [
+          {
+            "en": "Use complete sentences and the correct verb forms.",
+            "ar": "استخدم جملًا كاملة وتصريفًا صحيحًا للأفعال."
+          }
+        ]
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": true
+    }
+  },
+  "vocabulary": [
+    {
+      "de": "ich",
+      "en": "I",
+      "ar": "أنا"
+    },
+    {
+      "de": "du",
+      "en": "you (informal)",
+      "ar": "أنت"
+    },
+    {
+      "de": "Sie",
+      "en": "you (formal)",
+      "ar": "حضرتك"
+    },
+    {
+      "de": "heißen",
+      "en": "to be called",
+      "ar": "يُدعى"
+    },
+    {
+      "de": "wohnen",
+      "en": "to live",
+      "ar": "يسكن"
+    },
+    {
+      "de": "kommen",
+      "en": "to come",
+      "ar": "يأتي"
+    },
+    {
+      "de": "lernen",
+      "en": "to learn",
+      "ar": "يتعلم"
+    },
+    {
+      "de": "wo",
+      "en": "where",
+      "ar": "أين"
+    },
+    {
+      "de": "wie",
+      "en": "how",
+      "ar": "كيف"
+    },
+    {
+      "de": "woher",
+      "en": "where from",
+      "ar": "من أين"
+    },
+    {
+      "de": "auch",
+      "en": "also",
+      "ar": "أيضًا"
+    },
+    {
+      "de": "hier",
+      "en": "here",
+      "ar": "هنا"
+    }
+  ],
+  "dialogue": [
+    {
+      "de": "Hallo, ich heiße Lina.",
+      "en": "Hello, my name is Lina.",
+      "ar": "مرحبًا، اسمي لينا.",
+      "speaker": "A"
+    },
+    {
+      "de": "Ich wohne in Bonn.",
+      "en": "I live in Bonn.",
+      "ar": "أسكن في بون.",
+      "speaker": "B"
+    },
+    {
+      "de": "Und du? Wie heißt du?",
+      "en": "And you? What is your name?",
+      "ar": "وأنت؟ ما اسمك؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ich heiße Omar.",
+      "en": "My name is Omar.",
+      "ar": "اسمي عمر.",
+      "speaker": "B"
+    },
+    {
+      "de": "Wohnst du auch in Bonn?",
+      "en": "Do you also live in Bonn?",
+      "ar": "هل تسكن في بون أيضًا؟",
+      "speaker": "A"
+    },
+    {
+      "de": "Ja, ich wohne hier.",
+      "en": "Yes, I live here.",
+      "ar": "نعم، أسكن هنا.",
+      "speaker": "B"
+    }
+  ],
+  "listening": [
+    {
+      "id": "d002-legacy-listen",
+      "transcript": {
+        "de": "Hallo, ich heiße Lina.\nIch wohne in Bonn.\nUnd du? Wie heißt du?\nIch heiße Omar.\nWohnst du auch in Bonn?\nJa, ich wohne hier.",
+        "en": "Hello, my name is Lina.\nI live in Bonn.\nAnd you? What is your name?\nMy name is Omar.\nDo you also live in Bonn?\nYes, I live here.",
+        "ar": "مرحبًا، اسمي لينا.\nأسكن في بون.\nوأنت؟ ما اسمك؟\nاسمي عمر.\nهل تسكن في بون أيضًا؟\nنعم، أسكن هنا."
+      },
+      "answers": [
+        "Hallo, ich heiße Lina.",
+        "Ich wohne in Bonn.",
+        "Und du? Wie heißt du?"
+      ],
+      "questions": [
+        {
+          "question": {
+            "en": "Recall line 1",
+            "ar": "استرجع الجملة 1"
+          },
+          "answer": "Hallo, ich heiße Lina."
+        },
+        {
+          "question": {
+            "en": "Recall line 2",
+            "ar": "استرجع الجملة 2"
+          },
+          "answer": "Ich wohne in Bonn."
+        },
+        {
+          "question": {
+            "en": "Recall line 3",
+            "ar": "استرجع الجملة 3"
+          },
+          "answer": "Und du? Wie heißt du?"
+        }
+      ],
+      "audio": {
+        "type": "tts",
+        "locale": "de-DE",
+        "text": "Hallo, ich heiße Lina.\nIch wohne in Bonn.\nUnd du? Wie heißt du?\nIch heiße Omar.\nWohnst du auch in Bonn?\nJa, ich wohne hier."
+      }
+    }
+  ]
+}

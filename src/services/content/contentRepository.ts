@@ -1,3 +1,4 @@
+import { catalogSchema } from '@/schemas/catalog';
 import type { SQLiteDatabase } from 'expo-sqlite';
 import { LessonSchema, type Lesson } from '@/schemas/lesson';
 import { CurriculumManifestSchema, type CurriculumManifest } from '@/schemas/manifest';
@@ -13,6 +14,10 @@ type Config = {
   fetchImpl?: typeof fetch;
   timeoutMs?: number;
 };
+
+function cachedJson(json: string): unknown {
+  try { return JSON.parse(json); } catch { return null; }
+}
 
 const issuesOf = (e: { issues: { path: PropertyKey[]; message: string }[] }) =>
   e.issues.slice(0, 10).map((i) => `${i.path.map(String).join('.')}: ${i.message}`);
@@ -49,10 +54,30 @@ export function createContentRepository(
       "SELECT json FROM content_manifests WHERE level = 'A1'",
     );
     if (row) {
-      const cached = CurriculumManifestSchema.safeParse(JSON.parse(row.json));
+      const cached = CurriculumManifestSchema.safeParse(cachedJson(row.json));
       if (cached.success) return cached.data;
     }
     return parsedBundledManifest;
+  }
+
+  // The catalog is an immutable JSON payload. Its reserved cache key cannot
+  // collide with a lesson ID and never creates a progress or vocabulary row.
+  async function getCatalog(manifest: CurriculumManifest, localOnly = false) {
+    const ref = manifest.catalog;
+    if (!ref) return null;
+    const row = await db.getFirstAsync<{ json: string }>(
+      'SELECT json FROM cached_lessons WHERE lesson_id = ? AND content_version = ?', 'catalog:A1', ref.contentVersion);
+    const schema = catalogSchema.refine(c => c.contentVersion === ref.contentVersion && c.items.every(item =>
+      item.kind !== 'reference' || item.status === 'draft' ||
+      manifest.lessons.some(entry => entry.status === 'published' && entry.id === item.lessonId)));
+    const cached = row && schema.safeParse(cachedJson(row.json));
+    if (cached?.success) return cached.data;
+    if (localOnly) return null;
+    if (!config.contentBaseUrl) throw new Error('Missing content origin');
+    const catalog = schema.parse(await fetchJson(config.contentBaseUrl.replace(/\/+$/, '') + '/' + ref.path, fetchImpl, timeoutMs));
+    await db.runAsync('INSERT OR REPLACE INTO cached_lessons (lesson_id, content_version, json, source, cached_at) VALUES (?, ?, ?, ?, ?)',
+      'catalog:A1', ref.contentVersion, JSON.stringify(catalog), 'remote', Date.now());
+    return catalog;
   }
 
   async function refreshManifest(): Promise<LoadResult<CurriculumManifest>> {
@@ -62,6 +87,14 @@ export function createContentRepository(
       const parsed = CurriculumManifestSchema.safeParse(raw);
       if (!parsed.success) {
         return { ok: false, error: { kind: 'invalid_content', id: 'manifest', issues: issuesOf(parsed.error) } };
+      }
+      const local = await getLocalManifest();
+      if (JSON.stringify(parsed.data) === JSON.stringify(local) && (!local.catalog || await getCatalog(local,true))) return { ok: true, value: local, source: 'remote' };
+      // Validate and cache the small pilot before switching the active manifest.
+      await getCatalog(parsed.data);
+      for (const entry of parsed.data.lessons.filter(l => l.week === 1 && l.status === 'published')) {
+        const staged = await resolveLesson(entry.id, parsed.data);
+        if (!staged.ok) return staged;
       }
       await db.runAsync(
         `INSERT INTO content_manifests (level, manifest_version, json, source, fetched_at)
@@ -78,22 +111,24 @@ export function createContentRepository(
     }
   }
 
-  async function cacheLesson(lesson: Lesson, contentVersion: string, source: 'bundled' | 'remote') {
+  async function cacheLesson(lesson: Lesson, contentVersion: string, source: 'bundled' | 'remote', sourceJson: unknown) {
     await db.runAsync(
       `INSERT OR REPLACE INTO cached_lessons (lesson_id, content_version, json, source, cached_at)
        VALUES (?, ?, ?, ?, ?)`,
       lesson.id,
       contentVersion,
-      JSON.stringify(lesson),
+      JSON.stringify(sourceJson),
       source,
       Date.now(),
     );
     // Keep the de-duplicated vocabulary index in step with cached content.
     for (const v of extractVocabulary(lesson)) {
       await db.runAsync(
-        `INSERT OR IGNORE INTO vocabulary_index
+        `INSERT INTO vocabulary_index
            (vocabulary_id, first_lesson_id, german, article, plural, part_of_speech, meaning_en, meaning_ar)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(vocabulary_id) DO UPDATE SET
+          meaning_en=excluded.meaning_en, meaning_ar=excluded.meaning_ar, plural=excluded.plural, article=excluded.article
+          WHERE vocabulary_index.first_lesson_id=excluded.first_lesson_id`,
         v.id,
         v.lessonId,
         v.de,
@@ -106,10 +141,9 @@ export function createContentRepository(
     }
   }
 
-  async function getLesson(lessonId: string): Promise<LoadResult<Lesson>> {
-    const manifest = await getLocalManifest();
+  async function resolveLesson(lessonId: string, manifest: CurriculumManifest): Promise<LoadResult<Lesson>> {
     const entry = manifest.lessons.find((l) => l.id === lessonId);
-    if (!entry) return { ok: false, error: { kind: 'not_available', id: lessonId } };
+    if (!entry || entry.status === 'draft') return { ok: false, error: { kind: 'not_available', id: lessonId } };
 
     const schema = LessonSchema.refine(l => l.id === entry.id && l.day === entry.day && l.week === entry.week,
       'Lesson must match its manifest slot');
@@ -119,7 +153,7 @@ export function createContentRepository(
       entry.contentVersion,
     );
     if (cached) {
-      const parsed = schema.safeParse(JSON.parse(cached.json));
+      const parsed = schema.safeParse(cachedJson(cached.json));
       if (parsed.success) return { ok: true, value: parsed.data, source: 'cache' };
     }
 
@@ -129,23 +163,25 @@ export function createContentRepository(
       if (!parsed.success) {
         return { ok: false, error: { kind: 'invalid_content', id: lessonId, issues: issuesOf(parsed.error) } };
       }
-      await cacheLesson(parsed.data, entry.contentVersion, 'bundled');
+      await cacheLesson(parsed.data, entry.contentVersion, 'bundled', bundled);
       return { ok: true, value: parsed.data, source: 'bundled' };
     }
 
     if (!config.contentBaseUrl) return { ok: false, error: { kind: 'not_available', id: lessonId } };
     try {
       const url = `${config.contentBaseUrl.replace(/\/+$/, '')}/${entry.path.replace(/^\/+/, '')}`;
-      const parsed = schema.safeParse(await fetchJson(url, fetchImpl, timeoutMs));
+      const raw = await fetchJson(url, fetchImpl, timeoutMs);
+      const parsed = schema.safeParse(raw);
       if (!parsed.success) {
         return { ok: false, error: { kind: 'invalid_content', id: lessonId, issues: issuesOf(parsed.error) } };
       }
-      await cacheLesson(parsed.data, entry.contentVersion, 'remote');
+      await cacheLesson(parsed.data, entry.contentVersion, 'remote', raw);
       return { ok: true, value: parsed.data, source: 'remote' };
     } catch (e) {
       return { ok: false, error: { kind: 'network', id: lessonId, message: (e as Error).message } };
     }
   }
 
-  return { getLocalManifest, refreshManifest, getLesson };
+  return { getLocalManifest, refreshManifest, getCatalog,
+    getLesson: async id => resolveLesson(id, await getLocalManifest()) };
 }

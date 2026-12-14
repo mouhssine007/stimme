@@ -4,7 +4,8 @@ import { ActivityIndicator, ScrollView, useWindowDimensions } from 'react-native
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DaySheet } from '@/components/journey/DaySheet';
 import { WeekJourneyScreen } from '@/components/journey/MapSegment';
-import { buildJourney } from '@/features/curriculum/journey';
+import { buildJourney, previewWeekOne } from '@/features/curriculum/journey';
+import { env } from '@/config/env';
 import { units } from '@/features/curriculum/framework';
 import { useLearnerStats } from '@/hooks/useLearnerStats';
 import { useRepositories } from '@/hooks/useRepositories';
@@ -26,7 +27,7 @@ export default function JourneyRoute() {
   if (!units[number - 1]) return <Redirect href="/(tabs)/learn" />;
   if (!stats) return <ActivityIndicator style={{ flex: 1 }} />;
   const week = buildJourney(manifest?.lessons ?? [], new Set(stats.completedLessonIds),
-    new Set(stats.inProgressLessonIds))[number - 1]!;
+    new Set(stats.inProgressLessonIds), previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))[number - 1]!;
   const selected = week.days.find(d => d.day === Number(params.day));
   const lesson = selected?.lessonId ? lessons[selected.lessonId] : undefined;
   return (
@@ -35,8 +36,8 @@ export default function JourneyRoute() {
         <WeekJourneyScreen week={week} width={width} lessons={lessons} language={language}
           sections={stats.sections ?? {}} failures={failures} onRetry={() => void loadWeek(number, content)}
           onClose={() => router.canGoBack() ? router.back() : router.replace('/(tabs)/learn')}
-          onDayPress={day => day.current || day.state === 'completed'
-            ? router.push({ pathname: '/(tabs)/learn', params: { lesson: String(day.day), fromWeek: '1' } })
+          onDayPress={day => day.state === 'available' || day.state === 'completed'
+            ? router.dismissTo({ pathname: '/(tabs)/learn', params: { lesson: String(day.day), fromWeek: '' } })
             : router.setParams({ day: String(day.day) })} />
       </ScrollView>
       <DaySheet day={selected && (!selected.lessonId || lesson) ? selected : null} lesson={lesson}

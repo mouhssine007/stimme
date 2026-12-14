@@ -1,4 +1,3 @@
-import { dayPlan } from '@/features/curriculum/framework';
 import { LessonReader } from './LessonReader';
 import X from 'lucide-react-native/icons/x';
 import { useTranslation } from 'react-i18next';
@@ -62,7 +61,6 @@ export function DaySheet({ day, lesson, language, onClose, sections, version, on
         </View>
 
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent}>
-          {!lesson && <AppText variant="title">{dayPlan[day.day - 1]![language]}</AppText>}
           {lesson ? (
             <>
               <GermanText variant="title">{lesson.title.de}</GermanText>

@@ -32,6 +32,7 @@ export const CurriculumManifestSchema = z.object({
   schemaVersion: z.string().regex(/^1\.\d+\.\d+$/),
   generatedAt: z.iso.datetime(),
   level: z.literal('A1'),
+  catalog: z.object({ path: z.string().regex(/^[\w.-]+(?:\/[\w.-]+)*\.json$/).refine(p => !p.split('/').includes('..')), contentVersion: z.string().trim().min(1) }).optional(),
   totalDays: z.literal(70),
   lessons: z.array(ManifestLessonEntry).refine(entries =>
     new Set(entries.map(e => e.day)).size === entries.length &&

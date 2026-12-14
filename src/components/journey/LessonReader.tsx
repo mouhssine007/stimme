@@ -1,3 +1,4 @@
+import { Pronunciation } from './Study';
 import { engineLabels } from './engineLabels';
 import { ModuleBody } from './ModuleBody';
 import { CompletionCard } from './Completion';
@@ -41,10 +42,7 @@ function Content({ lesson: l, language: lang, section, answers, choose }: Pick<P
       return <><AppText>{l.objectives[lang]}</AppText><AppText>{l.orientation.explanation[lang]}</AppText>
         {pairs([...l.orientation.falseFriends, ...l.orientation.cognates])}</>;
     case 'pronunciation':
-      return <><AppText>{l.alphabetExplanation[lang]}</AppText>
-        <GermanText>{l.alphabet.map(a => [a, l.alphabetNames[a]].filter(Boolean).join(' · ')).join('   ')}</GermanText>
-        {l.pronunciation.map((p, i) => <View key={i}><GermanText>{p.pattern} · {p.examples.join(', ')}</GermanText>
-          <AppText>{p.explanation[lang]}</AppText></View>)}<AppText>{l.pronunciationNotes[lang]}</AppText></>;
+      return <Pronunciation lesson={l} language={lang} />;
     case 'vocabulary':
       return <><AppText>{l.vocabularyExplanation[lang]}</AppText>{pairs(l.vocabulary)}
         {l.nouns.map((n, i) => <View key={i}><GermanText>{n.article} {n.singular} · {n.plural}</GermanText>

@@ -1,0 +1,229 @@
+{
+  "id": "podcast-a1-001",
+  "kind": "podcasts",
+  "category": "everyday-life",
+  "level": "A1",
+  "format": "podcast",
+  "featured": true,
+  "title": "Ein Morgen in Deutschland",
+  "description": {
+    "en": "Join Anna and Lukas for a rainy morning, breakfast at a café and plans to go shopping. Practise weather, prices and everyday German.",
+    "ar": "رافق آنا ولوكاس في صباح ممطر وفطور في المقهى وخطط للتسوق. تدرّب على مفردات الطقس والأسعار والألمانية اليومية."
+  },
+  "transcript": {
+    "de": "Anna: Guten Morgen, Lukas!\nLukas: Guten Morgen, Anna! Wie geht es dir heute?\nAnna: Danke, gut. Aber ich bin noch ein bisschen müde.\nLukas: Oh nein, es regnet schon wieder!\nAnna: Ja, und es ist kalt. Heute sind es nur acht Grad.\nLukas: Hast du einen Regenschirm?\nAnna: Ja, hier in meiner Tasche. Komm, wir gehen ins Café.\nLukas: Gute Idee! Ich habe Hunger und brauche einen Kaffee.\nAnna: Das Café hier ist klein, aber sehr schön. Da ist ein Tisch frei.\nLukas: Was möchtest du zum Frühstück?\nAnna: Ein Brötchen mit Käse und einen Tee, bitte. Und du?\nLukas: Ich nehme einen Kaffee und ein Stück Kuchen.\nAnna: Moment, wie viel kostet der Kaffee hier?\nLukas: Vier Euro! Das ist aber teuer!\nAnna: Dann trink deinen Kaffee ganz langsam!\nLukas: Ja, gute Idee. Der Kuchen kostet drei Euro fünfzig.\nAnna: Mein Tee kostet zwei Euro, und das Brötchen kostet drei Euro.\nLukas: Also, zusammen sind das zwölf Euro fünfzig.\nAnna: Keine Sorge, ich bezahle heute.\nLukas: Wirklich? Vielen Dank! Nächstes Mal bezahle ich.\nAnna: Was machst du nach dem Frühstück?\nLukas: Ich gehe zum Supermarkt. Ich brauche Milch, Brot und Äpfel.\nAnna: Ich brauche auch Milch. Gehen wir zusammen?\nLukas: Gerne! Der Supermarkt ist gleich neben dem Café.\nAnna: Kaufst du rote oder grüne Äpfel?\nLukas: Rote Äpfel. Ich mag sie sehr. Ein Kilo reicht.\nAnna: Schau mal, es regnet nicht mehr!\nLukas: Super! Jetzt können wir zu Fuß gehen.\nAnna: Aber zuerst trinken wir unseren Tee und Kaffee.\nLukas: Genau. Guten Appetit, Anna!\nAnna: Danke, Lukas. Dir auch!",
+    "en": "Anna: Good morning, Lukas!\nLukas: Good morning, Anna! How are you today?\nAnna: Fine, thanks. But I am still a little tired.\nLukas: Oh no, it is raining again!\nAnna: Yes, and it is cold. Today it is only eight degrees.\nLukas: Do you have an umbrella?\nAnna: Yes, here in my bag. Come on, let's go to the café.\nLukas: Good idea! I am hungry and need a coffee.\nAnna: This café is small but very nice. There is a free table over there.\nLukas: What would you like for breakfast?\nAnna: A bread roll with cheese and a tea, please. And you?\nLukas: I'll have a coffee and a piece of cake.\nAnna: Wait, how much does the coffee cost here?\nLukas: Four euros! That really is expensive!\nAnna: Then drink your coffee very slowly!\nLukas: Yes, good idea. The cake costs three euros fifty.\nAnna: My tea costs two euros, and the roll costs three euros.\nLukas: So that is twelve euros fifty altogether.\nAnna: Don't worry, I'll pay today.\nLukas: Really? Thank you very much! Next time I'll pay.\nAnna: What are you doing after breakfast?\nLukas: I'm going to the supermarket. I need milk, bread and apples.\nAnna: I need milk too. Shall we go together?\nLukas: Gladly! The supermarket is right next to the café.\nAnna: Are you buying red or green apples?\nLukas: Red apples. I like them very much. One kilo is enough.\nAnna: Look, it is not raining anymore!\nLukas: Great! Now we can walk.\nAnna: But first we will drink our tea and coffee.\nLukas: Exactly. Enjoy your meal, Anna!\nAnna: Thanks, Lukas. You too!",
+    "ar": "Anna: صباح الخير يا لوكاس!\nLukas: صباح الخير يا آنا! كيف حالك اليوم؟\nAnna: بخير، شكراً. لكنني ما زلت متعبة قليلاً.\nLukas: يا للأسف، إنها تمطر مجدداً!\nAnna: نعم، والجو بارد. درجة الحرارة اليوم ثماني درجات فقط.\nLukas: هل لديك مظلة؟\nAnna: نعم، هنا في حقيبتي. هيا بنا إلى المقهى.\nLukas: فكرة جيدة! أنا جائع وأحتاج إلى قهوة.\nAnna: هذا المقهى صغير لكنه جميل جداً. هناك طاولة شاغرة.\nLukas: ماذا تريدين على الفطور؟\nAnna: خبزة صغيرة مع الجبن وكوب شاي، من فضلك. وأنت؟\nLukas: سآخذ قهوة وقطعة كعك.\nAnna: لحظة، كم ثمن القهوة هنا؟\nLukas: أربعة يوروهات! هذا غالٍ حقاً!\nAnna: إذن اشرب قهوتك ببطء شديد!\nLukas: نعم، فكرة جيدة. ثمن الكعك ثلاثة يوروهات وخمسون سنتاً.\nAnna: ثمن الشاي يوروان، وثمن الخبزة ثلاثة يوروهات.\nLukas: إذن المجموع اثنا عشر يورو وخمسون سنتاً.\nAnna: لا تقلق، سأدفع اليوم.\nLukas: حقاً؟ شكراً جزيلاً! في المرة القادمة سأدفع أنا.\nAnna: ماذا ستفعل بعد الفطور؟\nLukas: سأذهب إلى السوبرماركت. أحتاج إلى الحليب والخبز والتفاح.\nAnna: أحتاج إلى الحليب أيضاً. هل نذهب معاً؟\nLukas: بكل سرور! السوبرماركت بجوار المقهى مباشرة.\nAnna: هل ستشتري تفاحاً أحمر أم أخضر؟\nLukas: تفاحاً أحمر. أحبه كثيراً. كيلوغرام واحد يكفي.\nAnna: انظر، لم تعد تمطر!\nLukas: رائع! يمكننا الآن الذهاب سيراً على الأقدام.\nAnna: لكن أولاً سنشرب الشاي والقهوة.\nLukas: بالضبط. شهية طيبة يا آنا!\nAnna: شكراً يا لوكاس. ولك أيضاً!"
+  },
+  "wordIds": [
+    "a1-morgen",
+    "a1-regenschirm",
+    "a1-tasche",
+    "a1-cafe",
+    "a1-fruehstueck",
+    "a1-broetchen",
+    "a1-kaffee",
+    "a1-tee",
+    "a1-kuchen",
+    "a1-supermarkt",
+    "a1-apfel",
+    "a1-kalt",
+    "a1-teuer",
+    "a1-kosten",
+    "a1-bezahlen"
+  ],
+  "questions": [
+    {
+      "id": "question-01",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "What is the weather like at the beginning?",
+        "ar": "كيف يكون الطقس في البداية؟"
+      },
+      "de": "Wie ist das Wetter am Anfang?",
+      "options": [
+        "Es regnet.",
+        "Es schneit.",
+        "Die Sonne scheint."
+      ],
+      "accepted": [
+        [
+          "Es regnet."
+        ]
+      ],
+      "explanation": {
+        "en": "Lukas says it is raining again.",
+        "ar": "يقول لوكاس إن المطر يهطل مجدداً."
+      }
+    },
+    {
+      "id": "question-02",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "What is the temperature?",
+        "ar": "كم تبلغ درجة الحرارة؟"
+      },
+      "de": "Wie viel Grad sind es?",
+      "options": [
+        "18 Grad",
+        "8 Grad",
+        "10 Grad"
+      ],
+      "accepted": [
+        [
+          "8 Grad"
+        ]
+      ],
+      "explanation": {
+        "en": "Anna says it is eight degrees.",
+        "ar": "تقول آنا إن درجة الحرارة ثماني درجات."
+      }
+    },
+    {
+      "id": "question-03",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "What does Anna drink?",
+        "ar": "ماذا تشرب آنا؟"
+      },
+      "de": "Was trinkt Anna?",
+      "options": [
+        "Kaffee",
+        "Milch",
+        "Tee"
+      ],
+      "accepted": [
+        [
+          "Tee"
+        ]
+      ],
+      "explanation": {
+        "en": "Anna orders tea.",
+        "ar": "تطلب آنا الشاي."
+      }
+    },
+    {
+      "id": "question-04",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "How much does the coffee cost?",
+        "ar": "كم ثمن القهوة؟"
+      },
+      "de": "Wie viel kostet der Kaffee?",
+      "options": [
+        "4 Euro",
+        "2 Euro",
+        "3 Euro"
+      ],
+      "accepted": [
+        [
+          "4 Euro"
+        ]
+      ],
+      "explanation": {
+        "en": "The coffee costs four euros.",
+        "ar": "ثمن القهوة أربعة يوروهات."
+      }
+    },
+    {
+      "id": "question-05",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "How much is everything altogether?",
+        "ar": "كم يبلغ ثمن الطلب كله؟"
+      },
+      "de": "Wie viel kostet alles zusammen?",
+      "options": [
+        "10,50 Euro",
+        "12,50 Euro",
+        "14,50 Euro"
+      ],
+      "accepted": [
+        [
+          "12,50 Euro"
+        ]
+      ],
+      "explanation": {
+        "en": "Four plus three fifty plus two plus three equals twelve fifty.",
+        "ar": "مجموع أربعة وثلاثة ونصف واثنين وثلاثة هو اثنا عشر ونصف."
+      }
+    },
+    {
+      "id": "question-06",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "Who pays today?",
+        "ar": "من يدفع اليوم؟"
+      },
+      "de": "Wer bezahlt heute?",
+      "options": [
+        "Lukas",
+        "Anna",
+        "Beide"
+      ],
+      "accepted": [
+        [
+          "Anna"
+        ]
+      ],
+      "explanation": {
+        "en": "Anna offers to pay today.",
+        "ar": "تعرض آنا أن تدفع اليوم."
+      }
+    },
+    {
+      "id": "question-07",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "What does Lukas need?",
+        "ar": "ماذا يحتاج لوكاس؟"
+      },
+      "de": "Was braucht Lukas?",
+      "options": [
+        "Tee, Käse und Reis",
+        "Kaffee, Kuchen und Eier",
+        "Milch, Brot und Äpfel"
+      ],
+      "accepted": [
+        [
+          "Milch, Brot und Äpfel"
+        ]
+      ],
+      "explanation": {
+        "en": "He names milk, bread and apples.",
+        "ar": "يذكر الحليب والخبز والتفاح."
+      }
+    },
+    {
+      "id": "question-08",
+      "type": "single",
+      "skill": "listening",
+      "prompt": {
+        "en": "How will they go to the supermarket?",
+        "ar": "كيف سيذهبان إلى السوبرماركت؟"
+      },
+      "de": "Wie gehen sie zum Supermarkt?",
+      "options": [
+        "Zu Fuß",
+        "Mit dem Bus",
+        "Mit dem Zug"
+      ],
+      "accepted": [
+        [
+          "Zu Fuß"
+        ]
+      ],
+      "explanation": {
+        "en": "The rain stops and Lukas suggests walking.",
+        "ar": "يتوقف المطر ويقترح لوكاس الذهاب سيراً على الأقدام."
+      }
+    }
+  ]
+}

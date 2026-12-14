@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "vocabulary",
+    "id": "<id>",
+    "category": "<topic>",
+    "level": "A1",
+    "publishedAt": "<UTC timestamp>",
+    "status": "draft",
+    "featured": false,
+    "en": "<EN>",
+    "ar": "<AR>",
+    "de": "<DE>",
+    "part": {
+      "en": "<EN>",
+      "ar": "<AR>"
+    },
+    "ipa": "<IPA>",
+    "article": "<article>",
+    "gender": "<gender>",
+    "plural": "<plural>",
+    "examples": [
+      {
+        "en": "<EN>",
+        "ar": "<AR>",
+        "de": "<DE>"
+      }
+    ],
+    "audio": "<media/path>"
+  }
+]

@@ -1,0 +1,1337 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-004",
+  "day": 4,
+  "title": {
+    "de": "Länder und Sprachen",
+    "en": "Countries and languages",
+    "ar": "البلدان واللغات"
+  },
+  "objectives": {
+    "en": "Describe origin, residence and language skills without assuming what someone speaks.",
+    "ar": "صف المنشأ والسكن والقدرة اللغوية دون افتراض لغة الشخص."
+  },
+  "prerequisites": [
+    "a1-day-003"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "Deutschland",
+        "en": "Germany",
+        "ar": "ألمانيا",
+        "id": "d004-w01",
+        "examples": [
+          {
+            "de": "Ich wohne in Deutschland.",
+            "en": "I live in Germany.",
+            "ar": "أسكن في ألمانيا."
+          }
+        ]
+      },
+      {
+        "de": "Marokko",
+        "en": "Morocco",
+        "ar": "المغرب",
+        "id": "d004-w02",
+        "examples": [
+          {
+            "de": "Aus Marokko, aus Rabat. Ich heiße Yassin.",
+            "en": "From Morocco, from Rabat. I’m Yassin.",
+            "ar": "من المغرب، من الرباط. اسمي ياسين."
+          }
+        ]
+      },
+      {
+        "de": "Spanien",
+        "en": "Spain",
+        "ar": "إسبانيا",
+        "id": "d004-w03",
+        "examples": [
+          {
+            "de": "Nein, aus Spanien. Aber ich wohne in Rom.",
+            "en": "No, from Spain. But I live in Rome.",
+            "ar": "لا، من إسبانيا، لكنني أسكن في روما."
+          }
+        ]
+      },
+      {
+        "de": "Frankreich",
+        "en": "France",
+        "ar": "فرنسا",
+        "id": "d004-w04",
+        "examples": [
+          {
+            "de": "Ich heiße Inès. Ich komme aus Frankreich und wohne jetzt in Hamburg. Zu Hause spreche ich Französisch.",
+            "en": "My name is Inès. I come from France and now live in Hamburg. I speak French at home.",
+            "ar": "اسمي إيناس. أنا من فرنسا وأسكن الآن في هامبورغ. أتحدث الفرنسية في البيت."
+          }
+        ]
+      },
+      {
+        "de": "Italien",
+        "en": "Italy",
+        "ar": "إيطاليا",
+        "id": "d004-w05",
+        "examples": [
+          {
+            "de": "Guten Morgen! Kommen Sie aus Italien?",
+            "en": "Good morning! Are you from Italy?",
+            "ar": "صباح الخير! هل أنت من إيطاليا؟"
+          }
+        ]
+      },
+      {
+        "de": "Deutsch",
+        "en": "German",
+        "ar": "الألمانية",
+        "id": "d004-w06",
+        "examples": [
+          {
+            "de": "Arabisch und Französisch. Und ein bisschen Deutsch.",
+            "en": "Arabic and French. And a little German.",
+            "ar": "العربية والفرنسية، وقليلًا من الألمانية."
+          }
+        ]
+      },
+      {
+        "de": "Arabisch",
+        "en": "Arabic",
+        "ar": "العربية",
+        "id": "d004-w07",
+        "examples": [
+          {
+            "de": "Arabisch und Französisch. Und ein bisschen Deutsch.",
+            "en": "Arabic and French. And a little German.",
+            "ar": "العربية والفرنسية، وقليلًا من الألمانية."
+          }
+        ]
+      },
+      {
+        "de": "Englisch",
+        "en": "English",
+        "ar": "الإنجليزية",
+        "id": "d004-w08",
+        "examples": [
+          {
+            "de": "Mein Nachbar heißt Luis. Er kommt aus Spanien und spricht Spanisch und Englisch.",
+            "en": "My neighbour’s name is Luis. He’s from Spain and speaks Spanish and English.",
+            "ar": "اسم جاري لويس. هو من إسبانيا ويتحدث الإسبانية والإنجليزية."
+          }
+        ]
+      },
+      {
+        "de": "Französisch",
+        "en": "French",
+        "ar": "الفرنسية",
+        "id": "d004-w09",
+        "examples": [
+          {
+            "de": "Arabisch und Französisch. Und ein bisschen Deutsch.",
+            "en": "Arabic and French. And a little German.",
+            "ar": "العربية والفرنسية، وقليلًا من الألمانية."
+          }
+        ]
+      },
+      {
+        "de": "Spanisch",
+        "en": "Spanish",
+        "ar": "الإسبانية",
+        "id": "d004-w10",
+        "examples": [
+          {
+            "de": "Ich spreche Spanisch und Deutsch.",
+            "en": "I speak Spanish and German.",
+            "ar": "أتحدث الإسبانية والألمانية."
+          }
+        ]
+      },
+      {
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث",
+        "id": "d004-w11",
+        "examples": [
+          {
+            "de": "Sprechen Sie Italienisch?",
+            "en": "Do you speak Italian?",
+            "ar": "هل تتحدث الإيطالية؟"
+          }
+        ]
+      },
+      {
+        "de": "ein bisschen",
+        "en": "a little",
+        "ar": "قليلًا",
+        "id": "d004-w12",
+        "examples": [
+          {
+            "de": "Ich spreche ein bisschen Englisch.",
+            "en": "I speak a little English.",
+            "ar": "أتحدث الإنجليزية قليلًا."
+          }
+        ]
+      },
+      {
+        "id": "d004-w13",
+        "de": "Italienisch",
+        "en": "Italian",
+        "ar": "الإيطالية",
+        "examples": [
+          {
+            "de": "Sprechen Sie Italienisch?",
+            "en": "Do you speak Italian?",
+            "ar": "هل تتحدث الإيطالية؟"
+          }
+        ]
+      },
+      {
+        "id": "d004-w14",
+        "de": "jetzt",
+        "en": "now",
+        "ar": "الآن",
+        "examples": [
+          {
+            "de": "Wohnst du jetzt in Köln?",
+            "en": "Do you live in Cologne now?",
+            "ar": "هل تسكن الآن في كولونيا؟"
+          }
+        ]
+      },
+      {
+        "id": "d004-w15",
+        "de": "üben",
+        "en": "to practise",
+        "ar": "يتدرّب",
+        "examples": [
+          {
+            "de": "Ich lerne Arabisch. Üben wir zusammen?",
+            "en": "I’m learning Arabic. Shall we practise together?",
+            "ar": "أتعلم العربية. هل نتدرب معًا؟"
+          }
+        ]
+      },
+      {
+        "id": "d004-w16",
+        "de": "zu Hause",
+        "en": "at home",
+        "ar": "في البيت",
+        "examples": [
+          {
+            "de": "Zu Hause sprechen wir Arabisch.",
+            "en": "We speak Arabic at home.",
+            "ar": "نتحدث العربية في البيت."
+          }
+        ]
+      },
+      {
+        "id": "d004-w17",
+        "de": "zuerst",
+        "en": "first",
+        "ar": "أولًا",
+        "examples": [
+          {
+            "de": "Zuerst üben wir Deutsch.",
+            "en": "First we practise German.",
+            "ar": "نتدرب على الألمانية أولًا."
+          }
+        ]
+      },
+      {
+        "id": "d004-w18",
+        "de": "dann",
+        "en": "then",
+        "ar": "ثم",
+        "examples": [
+          {
+            "de": "Gern! Erst Deutsch, dann Arabisch.",
+            "en": "Gladly! German first, then Arabic.",
+            "ar": "بكل سرور! الألمانية أولًا، ثم العربية."
+          }
+        ]
+      },
+      {
+        "id": "d004-w19",
+        "article": "die",
+        "de": "Sprache",
+        "plural": "die Sprachen",
+        "en": "language",
+        "ar": "لغة",
+        "examples": [
+          {
+            "de": "Welche Sprache lernst du?",
+            "en": "What language are you learning?",
+            "ar": "أي لغة تتعلم؟"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Describe origin, residence and language skills without assuming what someone speaks.",
+          "ar": "صف المنشأ والسكن والقدرة اللغوية دون افتراض لغة الشخص."
+        },
+        "body": {
+          "en": "Use aus with origin and in with location: Ich komme aus Marokko. Ich wohne in Berlin. Most country names have no article in these patterns. sprechen changes its stem vowel with du and er/sie: du sprichst, sie spricht.",
+          "ar": "نستخدم aus للمنشأ وin لمكان السكن. معظم أسماء البلدان لا تحتاج إلى أداة تعريف في هذه التراكيب. يتغير حرف العلة في sprechen مع du وer/sie: du sprichst وsie spricht."
+        },
+        "examples": [
+          {
+            "de": "Guten Morgen! Kommen Sie aus Italien?",
+            "en": "Good morning! Are you from Italy?",
+            "ar": "صباح الخير! هل أنت من إيطاليا؟"
+          },
+          {
+            "de": "Nein, aus Spanien. Aber ich wohne in Rom.",
+            "en": "No, from Spain. But I live in Rome.",
+            "ar": "لا، من إسبانيا، لكنني أسكن في روما."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "ich",
+            "komme aus",
+            "wohne in",
+            "spreche"
+          ],
+          [
+            "du",
+            "kommst aus",
+            "wohnst in",
+            "sprichst"
+          ],
+          [
+            "er",
+            "kommt aus",
+            "wohnt in",
+            "spricht"
+          ],
+          [
+            "Sie",
+            "kommen aus",
+            "wohnen in",
+            "sprechen"
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "Learn countries with their usual form. Compare aus Deutschland with aus der Schweiz and in Deutschland with in der Schweiz. Pair each town with a language, then ask your partner instead of guessing.",
+          "ar": "احفظ اسم البلد مع صيغته المعتادة. قارن aus Deutschland مع aus der Schweiz وin Deutschland مع in der Schweiz. اربط كل مدينة بلغة ثم اسأل زميلك بدل التخمين."
+        },
+        "examples": [
+          {
+            "de": "Sprechen Sie Italienisch?",
+            "en": "Do you speak Italian?",
+            "ar": "هل تتحدث الإيطالية؟"
+          },
+          {
+            "de": "Ja, ein bisschen. Und Sie?",
+            "en": "Yes, a little. And you?",
+            "ar": "نعم، قليلًا. وأنتِ؟"
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Du sprechst Englisch.",
+        "body": {
+          "en": "Check origin versus residence and the vowel in sprichst. Capitalize language names.",
+          "ar": "راجع الفرق بين المنشأ والسكن وحرف العلة في sprichst. ابدأ أسماء اللغات بحرف كبير."
+        },
+        "examples": [
+          {
+            "de": "Du sprichst Englisch.",
+            "en": "You speak English.",
+            "ar": "أنت تتحدث الإنجليزية."
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Build three profiles with a country, a city and two languages each. Ask four questions per profile. Change the city but keep the origin. Describe one profile with er and one with sie.",
+          "ar": "أنشئ ثلاث بطاقات لكل منها بلد ومدينة ولغتان. اطرح أربعة أسئلة لكل بطاقة. غيّر السكن مع تثبيت المنشأ. صف بطاقة بضمير er وأخرى بضمير sie."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "sch",
+        "ipa": "ʃ",
+        "id": "d004-sound0",
+        "instructions": {
+          "en": "Round the lips slightly. Let the air flow without adding a t.\nSay both examples slowly, then at conversational speed.",
+          "ar": "دوّر الشفتين قليلًا ومرّر الهواء دون إضافة تاء.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "Spanisch",
+            "en": "Spanish",
+            "ar": "الإسبانية"
+          },
+          {
+            "de": "Englisch",
+            "en": "English",
+            "ar": "الإنجليزية"
+          }
+        ]
+      },
+      {
+        "target": "sp",
+        "ipa": "ʃp",
+        "id": "d004-sound1",
+        "instructions": {
+          "en": "At the start of these words say sch and then close the lips for p.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "في أول هاتين الكلمتين انطق sch ثم أطبق شفتيك لنطق p.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "sprechen",
+            "en": "to speak",
+            "ar": "يتحدث"
+          },
+          {
+            "de": "Spanien",
+            "en": "Spain",
+            "ar": "إسبانيا"
+          }
+        ]
+      },
+      {
+        "target": "tsch",
+        "ipa": "tʃ",
+        "id": "d004-sound2",
+        "instructions": {
+          "en": "Put a short t before sch. Compare the ending of Deutsch with the ending of Spanisch.\nUse each word in a short phrase. Repeat without reading.",
+          "ar": "أضف تاء قصيرة قبل sch وقارن نهاية Deutsch بنهاية Spanisch.\nاستعمل كل كلمة في عبارة قصيرة ثم كررها من الذاكرة."
+        },
+        "words": [
+          {
+            "de": "Deutsch",
+            "en": "German",
+            "ar": "الألمانية"
+          },
+          {
+            "de": "Tschüss",
+            "en": "bye",
+            "ar": "إلى اللقاء"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d004-track",
+        "title": {
+          "en": "A language exchange",
+          "ar": "تبادل لغوي"
+        },
+        "speakers": [
+          "Nina",
+          "Yassin"
+        ],
+        "transcript": {
+          "de": "Hallo, ich bin Nina. Woher kommst du?\nAus Marokko, aus Rabat. Ich heiße Yassin.\nWohnst du jetzt in Köln?\nNein, in Bonn. Und du?\nIch wohne in Köln. Welche Sprachen sprichst du?\nArabisch und Französisch. Und ein bisschen Deutsch.\nIch lerne Arabisch. Üben wir zusammen?\nGern! Erst Deutsch, dann Arabisch.",
+          "en": "Hi, I’m Nina. Where are you from?\nFrom Morocco, from Rabat. I’m Yassin.\nDo you live in Cologne now?\nNo, in Bonn. What about you?\nI live in Cologne. What languages do you speak?\nArabic and French. And a little German.\nI’m learning Arabic. Shall we practise together?\nGladly! German first, then Arabic.",
+          "ar": "مرحبًا، أنا نينا. من أين أنت؟\nمن المغرب، من الرباط. اسمي ياسين.\nهل تسكن الآن في كولونيا؟\nلا، في بون. وأنتِ؟\nأسكن في كولونيا. ما اللغات التي تتحدثها؟\nالعربية والفرنسية، وقليلًا من الألمانية.\nأتعلم العربية. هل نتدرب معًا؟\nبكل سرور! الألمانية أولًا، ثم العربية."
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for home towns and languages. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على المدن واللغات. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d004-listening0",
+            "skill": "listening",
+            "de": "Aus welcher Stadt kommt Yassin?",
+            "options": [
+              "Rabat",
+              "Bonn",
+              "Köln"
+            ],
+            "accepted": [
+              [
+                "Rabat"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: From Morocco, from Rabat. I’m Yassin.",
+              "ar": "الدليل: من المغرب، من الرباط. اسمي ياسين."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d004-listening1",
+            "skill": "listening",
+            "de": "Wo wohnt Yassin?",
+            "options": [
+              "Köln",
+              "Bonn",
+              "Rabat"
+            ],
+            "accepted": [
+              [
+                "Bonn"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: No, in Bonn. What about you?",
+              "ar": "الدليل: لا، في بون. وأنتِ؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d004-listening2",
+            "skill": "listening",
+            "de": "Was lernt Nina?",
+            "options": [
+              "Englisch",
+              "Französisch",
+              "Arabisch"
+            ],
+            "accepted": [
+              [
+                "Arabisch"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: I’m learning Arabic. Shall we practise together?",
+              "ar": "الدليل: أتعلم العربية. هل نتدرب معًا؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d004-listening3",
+            "skill": "listening",
+            "de": "Welche Sprache üben sie zuerst?",
+            "options": [
+              "Deutsch",
+              "Arabisch",
+              "Spanisch"
+            ],
+            "accepted": [
+              [
+                "Deutsch"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Gladly! German first, then Arabic.",
+              "ar": "الدليل: بكل سرور! الألمانية أولًا، ثم العربية."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d004-read",
+        "title": {
+          "de": "Partner gesucht",
+          "en": "Looking for a partner",
+          "ar": "بحث عن شريك للتدرب"
+        },
+        "paragraphs": [
+          {
+            "de": "Ich heiße Inès. Ich komme aus Frankreich und wohne jetzt in Hamburg. Zu Hause spreche ich Französisch.",
+            "en": "My name is Inès. I come from France and now live in Hamburg. I speak French at home.",
+            "ar": "اسمي إيناس. أنا من فرنسا وأسكن الآن في هامبورغ. أتحدث الفرنسية في البيت."
+          },
+          {
+            "de": "Mein Nachbar heißt Luis. Er kommt aus Spanien und spricht Spanisch und Englisch.",
+            "en": "My neighbour’s name is Luis. He’s from Spain and speaks Spanish and English.",
+            "ar": "اسم جاري لويس. هو من إسبانيا ويتحدث الإسبانية والإنجليزية."
+          },
+          {
+            "de": "Wir lernen beide Deutsch. Am Montag sprechen wir im Café nur Deutsch. Das ist nicht immer leicht!",
+            "en": "We’re both learning German. On Monday we speak only German at the café. That’s not always easy!",
+            "ar": "كلانا يتعلم الألمانية. يوم الاثنين نتحدث في المقهى بالألمانية فقط. الأمر ليس سهلًا دائمًا!"
+          },
+          {
+            "de": "Ich suche auch jemanden für Italienisch. Sprichst du Italienisch? Dann schreib mir bitte.",
+            "en": "I’m also looking for someone to practise Italian with. Do you speak Italian? Please write to me if you do.",
+            "ar": "أبحث أيضًا عن شخص أتدرب معه على الإيطالية. هل تتحدث الإيطالية؟ إن كان الجواب نعم، فاكتب لي من فضلك."
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for person, country, language. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والبلد واللغة. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d004-speak",
+      "instructions": {
+        "en": "Find a language partner. Ask about origin, current home and two languages. Offer a language you know and agree which language to practise first. Switch partners and use Sie.",
+        "ar": "ابحث عن شريك لغوي. اسأل عن المنشأ والسكن ولغتين. اعرض لغة تتقنها واتفقا على لغة البداية. غيّر الشريك واستخدم Sie."
+      },
+      "lines": [
+        {
+          "de": "Guten Morgen! Kommen Sie aus Italien?",
+          "en": "Good morning! Are you from Italy?",
+          "ar": "صباح الخير! هل أنت من إيطاليا؟",
+          "speaker": "Eva"
+        },
+        {
+          "de": "Nein, aus Spanien. Aber ich wohne in Rom.",
+          "en": "No, from Spain. But I live in Rome.",
+          "ar": "لا، من إسبانيا، لكنني أسكن في روما.",
+          "speaker": "Leo"
+        },
+        {
+          "de": "Sprechen Sie Italienisch?",
+          "en": "Do you speak Italian?",
+          "ar": "هل تتحدث الإيطالية؟",
+          "speaker": "Eva"
+        },
+        {
+          "de": "Ja, ein bisschen. Und Sie?",
+          "en": "Yes, a little. And you?",
+          "ar": "نعم، قليلًا. وأنتِ؟",
+          "speaker": "Leo"
+        },
+        {
+          "de": "Ich spreche Spanisch und Deutsch.",
+          "en": "I speak Spanish and German.",
+          "ar": "أتحدث الإسبانية والألمانية.",
+          "speaker": "Eva"
+        },
+        {
+          "de": "Dann sprechen wir heute Spanisch!",
+          "en": "Then let’s speak Spanish today!",
+          "ar": "إذن لنتحدث بالإسبانية اليوم!",
+          "speaker": "Leo"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Distinguish the language you speak from the one you are learning.",
+          "ar": "ميّز اللغة التي تتحدثها عن التي تتعلّمها."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d004-write",
+      "instructions": {
+        "en": "Write five sentences for a language exchange. Include a country, a different place of residence, two languages and a question for your partner. Revise the prepositions.",
+        "ar": "اكتب خمس جمل لتبادل لغوي. اذكر بلدًا ومقر سكن مختلفًا ولغتين وسؤالًا لشريكك. راجع حروف الجر."
+      },
+      "starters": [
+        "Ich komme",
+        "Jetzt",
+        "Ich spreche"
+      ],
+      "model": [
+        {
+          "de": "Ich komme aus Italien. Jetzt wohne ich in Berlin. Ich spreche Italienisch. Ich lerne Deutsch. Sprichst du Italienisch?",
+          "en": "I’m from Italy. I live in Berlin now. I speak Italian. I’m learning German. Do you speak Italian?",
+          "ar": "أنا من إيطاليا. أسكن الآن في برلين. أتحدث الإيطالية. أتعلم الألمانية. هل تتحدث الإيطالية؟"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check origin versus residence and the vowel in sprichst. Capitalize language names.",
+          "ar": "راجع الفرق بين المنشأ والسكن وحرف العلة في sprichst. ابدأ أسماء اللغات بحرف كبير."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d004-q1",
+        "type": "conjugation",
+        "de": "Ich ___ Arabisch. (sprechen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "spreche"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: ich → sprechen → spreche",
+          "ar": "الفاعل والصيغة: ich → sprechen → spreche"
+        }
+      },
+      {
+        "id": "d004-q2",
+        "type": "conjugation",
+        "de": "Er ___ Englisch. (sprechen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "spricht"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: er → sprechen → spricht",
+          "ar": "الفاعل والصيغة: er → sprechen → spricht"
+        }
+      },
+      {
+        "id": "d004-q3",
+        "type": "conjugation",
+        "de": "Welche Sprachen ___ du? (sprechen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "sprichst"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: du → sprechen → sprichst",
+          "ar": "الفاعل والصيغة: du → sprechen → sprichst"
+        }
+      },
+      {
+        "id": "d004-q4",
+        "type": "correction",
+        "de": "Ich komme aus Schweiz.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ich komme aus der Schweiz."
+          ]
+        ],
+        "explanation": {
+          "en": "aus + der Schweiz → Ich komme aus der Schweiz.",
+          "ar": "aus + der Schweiz → Ich komme aus der Schweiz."
+        }
+      },
+      {
+        "id": "d004-q5",
+        "type": "correction",
+        "de": "Ich lerne französisch.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ich lerne Französisch."
+          ]
+        ],
+        "explanation": {
+          "en": "Französisch → Ich lerne Französisch.",
+          "ar": "Französisch → Ich lerne Französisch."
+        }
+      },
+      {
+        "id": "d004-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Build a question starting with Wo and ending with jetzt.",
+          "ar": "كوّن سؤالًا يبدأ بـ Wo وينتهي بـ jetzt."
+        },
+        "accepted": [
+          [
+            "Wo wohnst du jetzt"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Wo + wohnst + du",
+          "ar": "الترتيب: Wo + wohnst + du"
+        },
+        "options": [
+          "jetzt",
+          "du",
+          "wohnst",
+          "Wo"
+        ]
+      },
+      {
+        "id": "d004-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Sie.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Sie."
+        },
+        "accepted": [
+          [
+            "Sie kommt aus Spanien"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: sie + kommt",
+          "ar": "الترتيب: sie + kommt"
+        },
+        "options": [
+          "Spanien",
+          "aus",
+          "kommt",
+          "Sie"
+        ]
+      },
+      {
+        "id": "d004-q8",
+        "skill": "language",
+        "de": "Woher kommt Luis?",
+        "options": [
+          "Aus Madrid.",
+          "In Madrid.",
+          "Spanisch."
+        ],
+        "accepted": [
+          [
+            "Aus Madrid."
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Woher → aus",
+          "ar": "مفتاح الحل: Woher → aus"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d004-q9",
+        "skill": "language",
+        "de": "Sprache · Italien",
+        "options": [
+          "Italien",
+          "Italienisch",
+          "Italiener"
+        ],
+        "accepted": [
+          [
+            "Italienisch"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Italien → Italienisch",
+          "ar": "مفتاح الحل: Italien → Italienisch"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d004-q10",
+        "skill": "language",
+        "de": "Wo lebt Nina?",
+        "options": [
+          "Aus Köln.",
+          "Deutsch.",
+          "In Köln."
+        ],
+        "accepted": [
+          [
+            "In Köln."
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Wo → in",
+          "ar": "مفتاح الحل: Wo → in"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d004-reading0",
+        "skill": "reading",
+        "de": "Wo wohnt Inès jetzt?",
+        "options": [
+          "Hamburg",
+          "Leipzig",
+          "Rabat"
+        ],
+        "accepted": [
+          [
+            "Hamburg"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: My name is Inès. I come from France and now live in Hamburg. I speak French at home.",
+          "ar": "الدليل: اسمي إيناس. أنا من فرنسا وأسكن الآن في هامبورغ. أتحدث الفرنسية في البيت."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for person, country, language. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والبلد واللغة. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d004-reading1",
+        "skill": "reading",
+        "de": "Welche Sprache spricht Inès zu Hause?",
+        "options": [
+          "Spanisch",
+          "Französisch",
+          "Italienisch"
+        ],
+        "accepted": [
+          [
+            "Französisch"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: My name is Inès. I come from France and now live in Hamburg. I speak French at home.",
+          "ar": "الدليل: اسمي إيناس. أنا من فرنسا وأسكن الآن في هامبورغ. أتحدث الفرنسية في البيت."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d004-reading2",
+        "skill": "reading",
+        "de": "Was sprechen beide am Montag im Café?",
+        "options": [
+          "Englisch",
+          "Französisch",
+          "Deutsch"
+        ],
+        "accepted": [
+          [
+            "Deutsch"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: We’re both learning German. On Monday we speak only German at the café. That’s not always easy!",
+          "ar": "الدليل: كلانا يتعلم الألمانية. يوم الاثنين نتحدث في المقهى بالألمانية فقط. الأمر ليس سهلًا دائمًا!"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d004-reading3",
+        "skill": "reading",
+        "de": "Für welche Sprache sucht Inès jemanden?",
+        "options": [
+          "Italienisch",
+          "Spanisch",
+          "Arabisch"
+        ],
+        "accepted": [
+          [
+            "Italienisch"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: I’m also looking for someone to practise Italian with. Do you speak Italian? Please write to me if you do.",
+          "ar": "الدليل: أبحث أيضًا عن شخص أتدرب معه على الإيطالية. هل تتحدث الإيطالية؟ إن كان الجواب نعم، فاكتب لي من فضلك."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d004-article",
+        "de": "Sprache",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "die"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "die Sprache → die Sprachen",
+          "ar": "die Sprache → die Sprachen"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d004-plural",
+        "de": "die Sprache",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Sprachen"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Sprachen",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Sprachen"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "Italienisch",
+        "en": "Italian",
+        "ar": "الإيطالية",
+        "id": "d004-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "jetzt",
+        "en": "now",
+        "ar": "الآن",
+        "id": "d004-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "üben",
+        "en": "to practise",
+        "ar": "يتدرّب",
+        "id": "d004-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zu Hause",
+        "en": "at home",
+        "ar": "في البيت",
+        "id": "d004-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zuerst",
+        "en": "first",
+        "ar": "أولًا",
+        "id": "d004-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "dann",
+        "en": "then",
+        "ar": "ثم",
+        "id": "d004-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "null",
+        "en": "zero",
+        "ar": "صفر",
+        "id": "d004-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "eins",
+        "en": "one",
+        "ar": "واحد",
+        "id": "d004-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zwei",
+        "en": "two",
+        "ar": "اثنان",
+        "id": "d004-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "drei",
+        "en": "three",
+        "ar": "ثلاثة",
+        "id": "d004-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Wie geht’s?",
+        "en": "How are you?",
+        "ar": "كيف حالك؟",
+        "id": "d004-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Guten Morgen",
+        "en": "good morning",
+        "ar": "صباح الخير",
+        "id": "d004-card11",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Bis später",
+        "en": "see you later",
+        "ar": "أراك لاحقًا",
+        "id": "d004-card12",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d004-repair",
+        "kind": "grammar",
+        "de": "Du sprichst Englisch.",
+        "en": "You speak English.",
+        "ar": "أنت تتحدث الإنجليزية."
+      },
+      {
+        "id": "d004-plural-review",
+        "kind": "vocabulary",
+        "de": "die Sprache / die Sprachen",
+        "en": "language",
+        "ar": "لغة"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Work without notes. Only the selected answers count towards the score.",
+        "ar": "أجب دون ملاحظات. تُحتسب النقاط على الإجابات المحددة فقط."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d004-exam1",
+          "skill": "language",
+          "de": "Frau Roth, ___ Sie Französisch?",
+          "options": [
+            "sprichst",
+            "sprechen",
+            "spricht"
+          ],
+          "accepted": [
+            [
+              "sprechen"
+            ]
+          ],
+          "explanation": {
+            "en": "The polite form keeps the vowel e.",
+            "ar": "تبقى e في صيغة المخاطب الرسمي."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d004-exam2",
+          "skill": "reading",
+          "de": "„Ich bin aus Lyon. Jetzt lebe ich in Ulm.“ Woher komme ich?",
+          "options": [
+            "in Ulm",
+            "aus Ulm",
+            "aus Lyon"
+          ],
+          "accepted": [
+            [
+              "aus Lyon"
+            ]
+          ],
+          "explanation": {
+            "en": "The first sentence identifies the origin.",
+            "ar": "تحدد الجملة الأولى المنشأ."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d004-exam3",
+          "skill": "language",
+          "de": "Luis und ich ___ Spanisch.",
+          "options": [
+            "sprechen",
+            "spricht",
+            "sprecht"
+          ],
+          "accepted": [
+            [
+              "sprechen"
+            ]
+          ],
+          "explanation": {
+            "en": "Luis and I can be replaced by wir.",
+            "ar": "يمكن تعويض Luis und ich بالضمير wir."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d004-exam4",
+          "skill": "reading",
+          "de": "„Ich lerne Deutsch und spreche Arabisch.“ Was lerne ich?",
+          "options": [
+            "Arabisch",
+            "Deutsch",
+            "Englisch"
+          ],
+          "accepted": [
+            [
+              "Deutsch"
+            ]
+          ],
+          "explanation": {
+            "en": "The object of lerne is Deutsch.",
+            "ar": "الكلمة التابعة للفعل lerne هي Deutsch."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d004-exam5",
+          "skill": "language",
+          "de": "Meine Schwester ___ nur Italienisch.",
+          "options": [
+            "sprecht",
+            "sprechen",
+            "spricht"
+          ],
+          "accepted": [
+            [
+              "spricht"
+            ]
+          ],
+          "explanation": {
+            "en": "Schwester takes the singular stem change e to i.",
+            "ar": "مع Schwester المفردة يتغير حرف العلة من e إلى i."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ]
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}

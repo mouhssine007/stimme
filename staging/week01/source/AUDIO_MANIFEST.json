@@ -1,0 +1,734 @@
+[
+  {
+    "day": 2,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-002/track.mp3",
+    "script": "Hallo, ich heiße Lina.\nIch wohne in Bonn.\nUnd du? Wie heißt du?\nIch heiße Omar.\nWohnst du auch in Bonn?\nJa, ich wohne hier."
+  },
+  {
+    "day": 2,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-002/passage.mp3",
+    "script": "Hallo, ich heiße Lina.\nIch wohne in Bonn.\nUnd du? Wie heißt du?\nIch heiße Omar.\nWohnst du auch in Bonn?\nJa, ich wohne hier."
+  },
+  {
+    "day": 2,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-002/word-d002-w01.mp3",
+    "script": "ich"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-002/word-d002-w02.mp3",
+    "script": "du"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-002/word-d002-w03.mp3",
+    "script": "Sie"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-002/word-d002-w04.mp3",
+    "script": "heißen"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-002/word-d002-w05.mp3",
+    "script": "wohnen"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-002/word-d002-w06.mp3",
+    "script": "kommen"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-002/word-d002-w07.mp3",
+    "script": "lernen"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-002/word-d002-w08.mp3",
+    "script": "wo"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.8.audio",
+    "key": "audio/a1/day-002/word-d002-w09.mp3",
+    "script": "wie"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.9.audio",
+    "key": "audio/a1/day-002/word-d002-w10.mp3",
+    "script": "woher"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.10.audio",
+    "key": "audio/a1/day-002/word-d002-w11.mp3",
+    "script": "auch"
+  },
+  {
+    "day": 2,
+    "field": "learning.words.11.audio",
+    "key": "audio/a1/day-002/word-d002-w12.mp3",
+    "script": "hier"
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-002/line-01.mp3",
+    "script": "Hallo, ich heiße Lina."
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-002/line-02.mp3",
+    "script": "Ich wohne in Bonn."
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-002/line-03.mp3",
+    "script": "Und du? Wie heißt du?"
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-002/line-04.mp3",
+    "script": "Ich heiße Omar."
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-002/line-05.mp3",
+    "script": "Wohnst du auch in Bonn?"
+  },
+  {
+    "day": 2,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-002/line-06.mp3",
+    "script": "Ja, ich wohne hier."
+  },
+  {
+    "day": 3,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-003/track.mp3",
+    "script": "Wie alt bist du?\nIch bin einundzwanzig Jahre alt.\nUnd wie alt bist du?\nIch bin dreißig.\nWie ist deine Telefonnummer?\nDie Nummer endet auf zwei, fünf, neun."
+  },
+  {
+    "day": 3,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-003/passage.mp3",
+    "script": "Wie alt bist du?\nIch bin einundzwanzig Jahre alt.\nUnd wie alt bist du?\nIch bin dreißig.\nWie ist deine Telefonnummer?\nDie Nummer endet auf zwei, fünf, neun."
+  },
+  {
+    "day": 3,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-003/word-d003-w01.mp3",
+    "script": "null"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-003/word-d003-w02.mp3",
+    "script": "eins"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-003/word-d003-w03.mp3",
+    "script": "zwei"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-003/word-d003-w04.mp3",
+    "script": "drei"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-003/word-d003-w05.mp3",
+    "script": "vier"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-003/word-d003-w06.mp3",
+    "script": "fünf"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-003/word-d003-w07.mp3",
+    "script": "sechs"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-003/word-d003-w08.mp3",
+    "script": "sieben"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.8.audio",
+    "key": "audio/a1/day-003/word-d003-w09.mp3",
+    "script": "acht"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.9.audio",
+    "key": "audio/a1/day-003/word-d003-w10.mp3",
+    "script": "neun"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.10.audio",
+    "key": "audio/a1/day-003/word-d003-w11.mp3",
+    "script": "zehn"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.11.audio",
+    "key": "audio/a1/day-003/word-d003-w12.mp3",
+    "script": "elf"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.12.audio",
+    "key": "audio/a1/day-003/word-d003-w13.mp3",
+    "script": "zwölf"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.13.audio",
+    "key": "audio/a1/day-003/word-d003-w14.mp3",
+    "script": "zwanzig"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.14.audio",
+    "key": "audio/a1/day-003/word-d003-w15.mp3",
+    "script": "einundzwanzig"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.15.audio",
+    "key": "audio/a1/day-003/word-d003-w16.mp3",
+    "script": "dreißig"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.16.audio",
+    "key": "audio/a1/day-003/word-d003-w17.mp3",
+    "script": "vierzig"
+  },
+  {
+    "day": 3,
+    "field": "learning.words.17.audio",
+    "key": "audio/a1/day-003/word-d003-w18.mp3",
+    "script": "alt"
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-003/line-01.mp3",
+    "script": "Wie alt bist du?"
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-003/line-02.mp3",
+    "script": "Ich bin einundzwanzig Jahre alt."
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-003/line-03.mp3",
+    "script": "Und wie alt bist du?"
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-003/line-04.mp3",
+    "script": "Ich bin dreißig."
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-003/line-05.mp3",
+    "script": "Wie ist deine Telefonnummer?"
+  },
+  {
+    "day": 3,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-003/line-06.mp3",
+    "script": "Die Nummer endet auf zwei, fünf, neun."
+  },
+  {
+    "day": 4,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-004/track.mp3",
+    "script": "Woher kommst du?\nIch komme aus Marokko.\nWo wohnst du jetzt?\nIch wohne in Köln.\nSprichst du Deutsch?\nJa, ein bisschen. Ich spreche auch Arabisch."
+  },
+  {
+    "day": 4,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-004/passage.mp3",
+    "script": "Woher kommst du?\nIch komme aus Marokko.\nWo wohnst du jetzt?\nIch wohne in Köln.\nSprichst du Deutsch?\nJa, ein bisschen. Ich spreche auch Arabisch."
+  },
+  {
+    "day": 4,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-004/word-d004-w01.mp3",
+    "script": "Deutschland"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-004/word-d004-w02.mp3",
+    "script": "Marokko"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-004/word-d004-w03.mp3",
+    "script": "Spanien"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-004/word-d004-w04.mp3",
+    "script": "Frankreich"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-004/word-d004-w05.mp3",
+    "script": "Italien"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-004/word-d004-w06.mp3",
+    "script": "Deutsch"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-004/word-d004-w07.mp3",
+    "script": "Arabisch"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-004/word-d004-w08.mp3",
+    "script": "Englisch"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.8.audio",
+    "key": "audio/a1/day-004/word-d004-w09.mp3",
+    "script": "Französisch"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.9.audio",
+    "key": "audio/a1/day-004/word-d004-w10.mp3",
+    "script": "Spanisch"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.10.audio",
+    "key": "audio/a1/day-004/word-d004-w11.mp3",
+    "script": "sprechen"
+  },
+  {
+    "day": 4,
+    "field": "learning.words.11.audio",
+    "key": "audio/a1/day-004/word-d004-w12.mp3",
+    "script": "ein bisschen"
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-004/line-01.mp3",
+    "script": "Woher kommst du?"
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-004/line-02.mp3",
+    "script": "Ich komme aus Marokko."
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-004/line-03.mp3",
+    "script": "Wo wohnst du jetzt?"
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-004/line-04.mp3",
+    "script": "Ich wohne in Köln."
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-004/line-05.mp3",
+    "script": "Sprichst du Deutsch?"
+  },
+  {
+    "day": 4,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-004/line-06.mp3",
+    "script": "Ja, ein bisschen. Ich spreche auch Arabisch."
+  },
+  {
+    "day": 5,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-005/track.mp3",
+    "script": "Hallo, seid ihr neu hier?\nJa, wir sind neu.\nIch bin Eva. Das ist Ben.\nIst Ben auch im Deutschkurs?\nJa, er ist im Kurs.\nGut, dann sind wir zusammen im Kurs."
+  },
+  {
+    "day": 5,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-005/passage.mp3",
+    "script": "Hallo, seid ihr neu hier?\nJa, wir sind neu.\nIch bin Eva. Das ist Ben.\nIst Ben auch im Deutschkurs?\nJa, er ist im Kurs.\nGut, dann sind wir zusammen im Kurs."
+  },
+  {
+    "day": 5,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-005/word-d005-w01.mp3",
+    "script": "er"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-005/word-d005-w02.mp3",
+    "script": "sie"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-005/word-d005-w03.mp3",
+    "script": "es"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-005/word-d005-w04.mp3",
+    "script": "wir"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-005/word-d005-w05.mp3",
+    "script": "ihr"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-005/word-d005-w06.mp3",
+    "script": "sein"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-005/word-d005-w07.mp3",
+    "script": "müde"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-005/word-d005-w08.mp3",
+    "script": "krank"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.8.audio",
+    "key": "audio/a1/day-005/word-d005-w09.mp3",
+    "script": "bereit"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.9.audio",
+    "key": "audio/a1/day-005/word-d005-w10.mp3",
+    "script": "neu"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.10.audio",
+    "key": "audio/a1/day-005/word-d005-w11.mp3",
+    "script": "zusammen"
+  },
+  {
+    "day": 5,
+    "field": "learning.words.11.audio",
+    "key": "audio/a1/day-005/word-d005-w12.mp3",
+    "script": "heute"
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-005/line-01.mp3",
+    "script": "Hallo, seid ihr neu hier?"
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-005/line-02.mp3",
+    "script": "Ja, wir sind neu."
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-005/line-03.mp3",
+    "script": "Ich bin Eva. Das ist Ben."
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-005/line-04.mp3",
+    "script": "Ist Ben auch im Deutschkurs?"
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-005/line-05.mp3",
+    "script": "Ja, er ist im Kurs."
+  },
+  {
+    "day": 5,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-005/line-06.mp3",
+    "script": "Gut, dann sind wir zusammen im Kurs."
+  },
+  {
+    "day": 6,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-006/track.mp3",
+    "script": "Guten Tag! Sind Sie Frau Klein?\nJa, das bin ich.\nWann beginnt der Kurs?\nUm neun Uhr.\nNoch einmal, bitte. Um neun?\nJa, genau. Bis morgen!"
+  },
+  {
+    "day": 6,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-006/passage.mp3",
+    "script": "Guten Tag! Sind Sie Frau Klein?\nJa, das bin ich.\nWann beginnt der Kurs?\nUm neun Uhr.\nNoch einmal, bitte. Um neun?\nJa, genau. Bis morgen!"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-006/word-d006-w01.mp3",
+    "script": "was"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-006/word-d006-w02.mp3",
+    "script": "wer"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-006/word-d006-w03.mp3",
+    "script": "wo"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-006/word-d006-w04.mp3",
+    "script": "woher"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-006/word-d006-w05.mp3",
+    "script": "wie"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-006/word-d006-w06.mp3",
+    "script": "wann"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-006/word-d006-w07.mp3",
+    "script": "bitte"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-006/word-d006-w08.mp3",
+    "script": "langsam"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.8.audio",
+    "key": "audio/a1/day-006/word-d006-w09.mp3",
+    "script": "noch einmal"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.9.audio",
+    "key": "audio/a1/day-006/word-d006-w10.mp3",
+    "script": "verstehen"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.10.audio",
+    "key": "audio/a1/day-006/word-d006-w11.mp3",
+    "script": "fragen"
+  },
+  {
+    "day": 6,
+    "field": "learning.words.11.audio",
+    "key": "audio/a1/day-006/word-d006-w12.mp3",
+    "script": "antworten"
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-006/line-01.mp3",
+    "script": "Guten Tag! Sind Sie Frau Klein?"
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-006/line-02.mp3",
+    "script": "Ja, das bin ich."
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-006/line-03.mp3",
+    "script": "Wann beginnt der Kurs?"
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-006/line-04.mp3",
+    "script": "Um neun Uhr."
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-006/line-05.mp3",
+    "script": "Noch einmal, bitte. Um neun?"
+  },
+  {
+    "day": 6,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-006/line-06.mp3",
+    "script": "Ja, genau. Bis morgen!"
+  },
+  {
+    "day": 7,
+    "field": "learning.tracks.0.audio",
+    "key": "audio/a1/day-007/track.mp3",
+    "script": "Guten Morgen! Ich heiße Nora.\nIch bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien.\nIch wohne jetzt in Bonn.\nIch spreche Spanisch und ein bisschen Deutsch.\nHeute bin ich im Deutschkurs."
+  },
+  {
+    "day": 7,
+    "field": "learning.passages.0.audio",
+    "key": "audio/a1/day-007/passage.mp3",
+    "script": "Guten Morgen! Ich heiße Nora.\nIch bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien.\nIch wohne jetzt in Bonn.\nIch spreche Spanisch und ein bisschen Deutsch.\nHeute bin ich im Deutschkurs."
+  },
+  {
+    "day": 7,
+    "field": "learning.words.0.audio",
+    "key": "audio/a1/day-007/word-d007-w01.mp3",
+    "script": "heißen"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.1.audio",
+    "key": "audio/a1/day-007/word-d007-w02.mp3",
+    "script": "wohnen"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.2.audio",
+    "key": "audio/a1/day-007/word-d007-w03.mp3",
+    "script": "sprechen"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.3.audio",
+    "key": "audio/a1/day-007/word-d007-w04.mp3",
+    "script": "einundzwanzig"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.4.audio",
+    "key": "audio/a1/day-007/word-d007-w05.mp3",
+    "script": "bereit"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.5.audio",
+    "key": "audio/a1/day-007/word-d007-w06.mp3",
+    "script": "woher"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.6.audio",
+    "key": "audio/a1/day-007/word-d007-w07.mp3",
+    "script": "wann"
+  },
+  {
+    "day": 7,
+    "field": "learning.words.7.audio",
+    "key": "audio/a1/day-007/word-d007-w08.mp3",
+    "script": "noch einmal"
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.0.audio",
+    "key": "audio/a1/day-007/line-01.mp3",
+    "script": "Guten Morgen! Ich heiße Nora."
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.1.audio",
+    "key": "audio/a1/day-007/line-02.mp3",
+    "script": "Ich bin zweiundzwanzig Jahre alt."
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.2.audio",
+    "key": "audio/a1/day-007/line-03.mp3",
+    "script": "Ich komme aus Spanien."
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.3.audio",
+    "key": "audio/a1/day-007/line-04.mp3",
+    "script": "Ich wohne jetzt in Bonn."
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.4.audio",
+    "key": "audio/a1/day-007/line-05.mp3",
+    "script": "Ich spreche Spanisch und ein bisschen Deutsch."
+  },
+  {
+    "day": 7,
+    "field": "learning.speaking.lines.5.audio",
+    "key": "audio/a1/day-007/line-06.mp3",
+    "script": "Heute bin ich im Deutschkurs."
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "stories",
+    "id": "<id>",
+    "category": "<topic>",
+    "level": "A1",
+    "publishedAt": "<UTC timestamp>",
+    "status": "draft",
+    "featured": false,
+    "title": "<DE>",
+    "description": {
+      "en": "<EN>",
+      "ar": "<AR>"
+    },
+    "cover": "<media/path>",
+    "readingMinutes": "<minutes>",
+    "access": "free",
+    "chapters": [
+      {
+        "id": "<id>",
+        "title": "<DE>",
+        "paragraphs": [
+          {
+            "en": "<EN>",
+            "ar": "<AR>",
+            "de": "<DE>"
+          }
+        ],
+        "wordIds": [
+          "<word-id>"
+        ],
+        "recording": {
+          "audio": "<media/path>",
+          "durationSeconds": "<seconds>"
+        }
+      }
+    ]
+  }
+]

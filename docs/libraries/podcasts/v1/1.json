@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "podcasts",
+    "id": "<id>",
+    "category": "<topic>",
+    "level": "A1",
+    "publishedAt": "<UTC timestamp>",
+    "status": "draft",
+    "featured": false,
+    "title": "<DE>",
+    "description": {
+      "en": "<EN>",
+      "ar": "<AR>"
+    },
+    "cover": "<media/path>",
+    "audio": "<media/path>",
+    "durationSeconds": "<seconds>",
+    "wordIds": [
+      "<word-id>"
+    ],
+    "questions": [
+      {
+        "id": "<id>",
+        "type": "single",
+        "prompt": {
+          "en": "<EN>",
+          "ar": "<AR>"
+        },
+        "options": [
+          "<a>",
+          "<b>"
+        ],
+        "accepted": [
+          [
+            "<a>"
+          ]
+        ],
+        "explanation": {
+          "en": "<EN>",
+          "ar": "<AR>"
+        }
+      }
+    ],
+    "transcript": {
+      "en": "<EN>",
+      "ar": "<AR>",
+      "de": "<DE>"
+    },
+    "cues": [
+      {
+        "start": "<seconds>",
+        "end": "<seconds>",
+        "de": "<DE>"
+      }
+    ],
+    "format": "podcast"
+  }
+]

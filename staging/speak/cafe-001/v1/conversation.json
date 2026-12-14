@@ -1,0 +1,128 @@
+{
+  "kind": "conversations",
+  "id": "cafe-001",
+  "status": "draft",
+  "category": "cafe",
+  "level": "A1",
+  "title": "Im Café bestellen",
+  "description": {
+    "en": "Ordering at the Café",
+    "ar": "الطلب في المقهى"
+  },
+  "cover": "media/speak/cafe/cafe-001/v1/cover.png",
+  "lines": [
+    {
+      "speaker": "Anna",
+      "de": "Guten Tag!",
+      "en": "Good day!",
+      "ar": "طاب يومك!"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Guten Tag! Ist hier noch frei?",
+      "en": "Good day! Is this seat free?",
+      "ar": "طاب يومك! هل هذا المكان شاغر؟"
+    },
+    {
+      "speaker": "Anna",
+      "de": "Ja, natürlich.",
+      "en": "Yes, of course.",
+      "ar": "نعم، بالطبع."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Was möchten Sie trinken?",
+      "en": "What would you like to drink?",
+      "ar": "ماذا ترغب في أن تشرب؟"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Ich möchte einen Kaffee, bitte.",
+      "en": "I'd like a coffee, please.",
+      "ar": "أود قهوة، من فضلك."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Mit Milch oder ohne Milch?",
+      "en": "With or without milk?",
+      "ar": "مع الحليب أم بدونه؟"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Mit Milch, bitte.",
+      "en": "With milk, please.",
+      "ar": "مع الحليب، من فضلك."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Möchten Sie auch etwas essen?",
+      "en": "Would you also like something to eat?",
+      "ar": "هل ترغب أيضًا في تناول شيء ما؟"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Ja, ein Stück Kuchen, bitte.",
+      "en": "Yes, a piece of cake, please.",
+      "ar": "نعم، قطعة كعك، من فضلك."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Gerne. Sonst noch etwas?",
+      "en": "Certainly. Anything else?",
+      "ar": "بكل سرور. هل تريد شيئًا آخر؟"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Nein, danke. Das ist alles.",
+      "en": "No, thank you. That's all.",
+      "ar": "لا، شكرًا. هذا كل شيء."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Hier sind Ihr Kaffee und Ihr Kuchen.",
+      "en": "Here are your coffee and cake.",
+      "ar": "تفضل، قهوتك وكعكتك."
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Vielen Dank!",
+      "en": "Thank you very much!",
+      "ar": "شكرًا جزيلًا!"
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Die Rechnung, bitte.",
+      "en": "The bill, please.",
+      "ar": "الحساب، من فضلك."
+    },
+    {
+      "speaker": "Anna",
+      "de": "Das macht sieben Euro fünfzig.",
+      "en": "That's seven euros fifty.",
+      "ar": "المجموع سبعة يورو وخمسون سنتًا."
+    },
+    {
+      "speaker": "Lukas",
+      "de": "Danke. Auf Wiedersehen!",
+      "en": "Thanks. Goodbye!",
+      "ar": "شكرًا. إلى اللقاء!"
+    }
+  ],
+  "wordIds": [
+    "cafe-001-w01",
+    "cafe-001-w02",
+    "cafe-001-w03",
+    "cafe-001-w04",
+    "cafe-001-w05",
+    "cafe-001-w06",
+    "cafe-001-w07",
+    "cafe-001-w08",
+    "cafe-001-w09",
+    "cafe-001-w10",
+    "cafe-001-w11",
+    "cafe-001-w12",
+    "cafe-001-w13",
+    "cafe-001-w14",
+    "cafe-001-w15"
+  ]
+}

@@ -2,8 +2,16 @@ import { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useSQLiteContext, type SQLiteDatabase } from 'expo-sqlite';
 import { useTranslation } from 'react-i18next';
-import { AppText, GermanText, PremiumCard, PrimaryButton, ProgressBar, SecondaryButton } from '@/components/ui';
-import { answeredCount, assessmentOutcome, grade, legacyMastery, SKILLS, type Skill } from '@/features/curriculum/engine';
+import type { LucideIcon } from 'lucide-react-native';
+import BookOpen from 'lucide-react-native/icons/book-open';
+import Headphones from 'lucide-react-native/icons/headphones';
+import ListChecks from 'lucide-react-native/icons/list-checks';
+import Mic from 'lucide-react-native/icons/mic';
+import PenLine from 'lucide-react-native/icons/pen-line';
+import Play from 'lucide-react-native/icons/play';
+import { AppText, GermanText, ProgressBar } from '@/components/ui';
+import { C, Sheet, WineButton } from './ModuleKit';
+import { answeredCount, assessmentOutcome, grade, legacyMastery, modules, SKILLS, type Skill } from '@/features/curriculum/engine';
 import { FritzController } from '@/features/fritz/FritzController';
 import { isAssessmentDay } from '@/features/curriculum/framework';
 import type { Question } from '@/schemas/learning';
@@ -80,7 +88,7 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
         responses, writing, speech, outcome, weekly,
       });
       const selected = Object.fromEntries(questions.map(q => [q.id, q.options?.indexOf(responses[q.id]?.[0] ?? '') ?? -1]));
-      onResult?.(outcome.status === 'passed', selected);
+      onResult?.(outcome.status === 'passed' || outcome.status === 'recorded', selected);
       finish(true);
       fail(false);
       FritzController.emit('assessmentComplete');
@@ -94,27 +102,33 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
 
   if (!count) return <AppText>{ui.emptyModule}</AppText>;
 
+  const icons: Record<Skill, LucideIcon> = { listening: Headphones, reading: BookOpen, writing: PenLine, speaking: Mic, language: ListChecks };
+  const minutes = limit ? Math.round(limit / 60) : modules(lesson).find(m => m.section === 'mastery')?.minutes;
   if (index === -1) return <>
-    <PremiumCard style={s.card}>
-      <AppText variant="headline" style={s.heading}>{weekly ? ui.assessment : ui.mastery}</AppText>
-      <AppText variant="caption" tone="secondary">{ui.notOfficial}</AppText>
-      <AppText variant="label">{ui.instructionsTitle}</AppText>
-      <AppText>{spec?.instructions[language] ?? lesson.exercises.instructions.multipleChoice[language]}</AppText>
-      {weekly && <AppText tone="secondary">{ui.weeklyIntro}</AppText>}
-      {outcome.skills.filter(sk => sk.tasks || (weekly && sk.skill !== 'language')).map(sk =>
-        <View key={sk.skill} style={s.row}>
+    <Sheet>
+      <AppText variant="display" center style={s.dayTitle}>
+        {weekly ? ui.assessment : ui.dayAssessment.replace('{{day}}', String(lesson.day))}</AppText>
+      <AppText center tone="secondary">{spec?.instructions[language] ?? lesson.exercises.instructions.multipleChoice[language]}</AppText>
+      {weekly && <AppText center variant="small" tone="secondary">{ui.weeklyIntro}</AppText>}
+      {outcome.skills.filter(sk => sk.tasks || (weekly && sk.skill !== 'language')).map(sk => {
+        const Glyph = icons[sk.skill];
+        return <View key={sk.skill} style={s.skill}>
+          <Glyph size={34} color={C.ink} strokeWidth={1.5} />
           <View style={s.flex}>
-            <GermanText variant="label" style={s.german}>{GERMAN[sk.skill]}</GermanText>
-            <AppText variant="caption">{ui[sk.skill]}</AppText>
+            <AppText variant="label" style={s.skillName}>{ui[sk.skill]}</AppText>
+            {weekly && <GermanText variant="caption" style={{ color: C.gold }}>{GERMAN[sk.skill]}</GermanText>}
+            <AppText variant="small" tone="secondary">
+              {sk.total ? ui.questionsN.replace('{{count}}', String(sk.total))
+                : sk.tasks ? ui.tasksN.replace('{{count}}', String(sk.tasks)) + ' · ' + ui.unassessed : ui.comingSoon}
+            </AppText>
           </View>
-          <AppText variant="small">
-            {sk.total ? `${ui.questionsCount} · ${sk.total}` : sk.tasks ? `${ui.tasksCount} · ${sk.tasks} · ${ui.unassessed}` : ui.comingSoon}
-          </AppText>
-        </View>)}
-      {!!limit && <AppText>{ui.timer} · {clock(limit)}</AppText>}
-      {spec?.minimumPercent !== undefined && <AppText>{ui.minimum} · {spec.minimumPercent}%</AppText>}
-    </PremiumCard>
-    <PrimaryButton label={ui.startExam} onPress={start} />
+        </View>;
+      })}
+      {!!minutes && <AppText variant="label" center>{ui.durationApprox.replace('{{count}}', String(minutes))}</AppText>}
+      {spec?.minimumPercent !== undefined && <AppText center variant="small">{ui.minimum} · {spec.minimumPercent}%</AppText>}
+      <AppText variant="caption" center tone="secondary">{ui.notOfficial}</AppText>
+    </Sheet>
+    <WineButton icon={Play} label={ui.startExam} onPress={start} />
   </>;
 
   if (submitted) {
@@ -139,7 +153,7 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
       {missed.map(q => <QuestionCard key={q.id} q={q} language={language} exam submitted value={responses[q.id]} />)}
       {spec?.writing && <Notebook task={spec.writing} lesson={lesson} language={language} exam submitted />}
       {spec?.speaking && <Speaking task={spec.speaking} lesson={lesson} language={language} exam submitted />}
-      {spec?.retry !== false && <SecondaryButton label={ui.retry} onPress={() => {
+      {spec?.retry !== false && <WineButton tone="cream" label={ui.retry} onPress={() => {
         finish(false); answer({}); jump(-1); setUntil(0); setWriting(''); setSpeech('');
       }} />}
     </>;
@@ -165,18 +179,20 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
           <Notebook lesson={lesson} language={language} task={spec.writing} exam onResponse={setWriting} /> :
           <Speaking lesson={lesson} language={language} task={spec?.speaking} exam onResponse={setSpeech} />}
       <View style={s.row}>
-        <View style={s.flex}><SecondaryButton label={ui.previous} disabled={index === 0} onPress={() => jump(index - 1)} /></View>
-        <View style={s.flex}><SecondaryButton label={ui.next} disabled={index >= count - 1} onPress={() => jump(index + 1)} /></View>
+        <WineButton tone="cream" label={ui.previous} disabled={index === 0} onPress={() => jump(index - 1)} />
+        <WineButton tone="cream" label={ui.next} disabled={index >= count - 1} onPress={() => jump(index + 1)} />
       </View>
     </>}
     {error && <AppText>{t('learn.saveError')}</AppText>}
     <AppText variant="caption" center>{ui.answered} · {answered} / {count}</AppText>
-    <PrimaryButton label={ui.submit} loading={busy} disabled={!expired && answered !== count} onPress={() => void submit()} />
+    <WineButton label={ui.submit} loading={busy} disabled={!expired && answered !== count} onPress={() => void submit()} />
   </>;
 }
 
 const s = StyleSheet.create({
-  card: { gap: 10, backgroundColor: '#FFF9EB', borderColor: '#D9C096', borderRadius: 20 },
+  dayTitle: { color: C.wine, fontSize: 28, lineHeight: 36 },
+  skill: { flexDirection: 'row', alignItems: 'center', gap: 16, padding: 14, borderRadius: 18, borderWidth: 1, borderColor: C.line, backgroundColor: '#FFFDF6' },
+  skillName: { fontSize: 17, color: C.ink },
   heading: { color: '#244638' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6 },
   flex: { flex: 1 },

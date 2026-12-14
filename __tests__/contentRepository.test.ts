@@ -1,5 +1,13 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 import { createContentRepository } from '@/services/content/contentRepository';
+import { useCurriculumStore } from '@/stores/curriculumStore';
+import { bundledManifest, bundledLessons } from '@/services/content/bundled';
+import { LessonSchema } from '@/schemas/lesson';
+import { catalogSchema } from '@/schemas/catalog';
+import catalogTemplate from '../docs/content/CATALOG_TEMPLATE.json';
+import weekTemplate from '../docs/content/WEEK_1_MANIFEST_TEMPLATE.json';
+import examTemplate from '../docs/content/DAY_007_TEMPLATE.json';
+import { CurriculumManifestSchema } from '@/schemas/manifest';
 
 /** Minimal in-memory stand-in for the two content tables. */
 function fakeDb() {
@@ -24,6 +32,89 @@ function fakeDb() {
 }
 
 describe('content repository (offline-first)', () => {
+  it('validates the authoring templates and rejects unresolved categories and missing recordings', () => {
+    expect(CurriculumManifestSchema.parse(weekTemplate).lessons).toHaveLength(7);
+    expect(LessonSchema.parse(examTemplate).learning?.mastery?.questions.length).toBeGreaterThan(0);
+    expect(catalogSchema.parse(catalogTemplate).items).toHaveLength(4);
+    expect(catalogSchema.safeParse({ ...catalogTemplate, categories: [] }).success).toBe(false);
+    const broken = structuredClone(catalogTemplate);
+    broken.items[0]!.task!.lines[0]!.audio = '';
+    expect(catalogSchema.safeParse(broken).success).toBe(false);
+  });
+
+  it('activates a new lesson and catalog together, survives offline restart and retains the last valid version', async () => {
+    const { db, lessons } = fakeDb();
+    const store = useCurriculumStore;
+    const day = 'a1-day-001';
+    let v = 'v1';
+    const origin = 'https://example.invalid';
+    const manifest = () => ({
+      ...weekTemplate, manifestVersion:v, catalog:{ contentVersion:v, path:v + '/catalog.json' },
+      lessons:[{ ...weekTemplate.lessons[0], status:'published', contentVersion:v, path:v + '/lesson.json' }],
+    });
+    const fetchImpl = jest.fn(async (url: string) => {
+      const lesson = LessonSchema.parse(bundledLessons[day]);
+      if (v === 'offline') throw Error('offline');
+      const data = url.endsWith('latest.json') ? manifest() : url.endsWith('catalog.json')
+        ? { ...catalogTemplate, contentVersion:v, items:catalogTemplate.items.map(x => ({...x,status:'published'})) }
+        : v === 'bad' ? {} : { ...bundledLessons[day] as object, title: { ...lesson.title, en:v } };
+      return { ok:true, json:async () => data };
+    });
+    const repo = createContentRepository(db, { contentBaseUrl:origin, manifestUrl:origin + '/latest.json',
+      fetchImpl: fetchImpl as unknown as typeof fetch });
+    try {
+      await store.getState().refresh(repo);
+      expect(store.getState().lessons[day]?.title.en).toBe('v1');
+      v = 'v2';
+      await store.getState().refresh(repo);
+      expect(store.getState().catalog?.contentVersion).toBe('v2');
+      expect(store.getState().lessons[day]?.title.en).toBe('v2');
+      expect(lessons.has(day + '@v1')).toBe(true);
+      v = 'bad';
+      await store.getState().refresh(repo);
+      expect((await repo.getLocalManifest()).manifestVersion).toBe('v2');
+      v = 'offline';
+      store.setState(store.getInitialState(), true);
+      await store.getState().load(repo);
+      expect(store.getState().lessons[day]?.title.en).toBe('v2');
+      expect(store.getState().catalog?.items).toHaveLength(4);
+    } finally {
+      store.setState(store.getInitialState(), true);
+    }
+  });
+
+  it('recovers a damaged local manifest and lesson from the bundled copy', async () => {
+    const { db, manifests, lessons } = fakeDb();
+    manifests.set('A1', '{');
+    const repo = createContentRepository(db);
+    const entry = (await repo.getLocalManifest()).lessons[0]!;
+    lessons.set(entry.id + '@' + entry.contentVersion, '{');
+    expect(await repo.getLesson(entry.id)).toMatchObject({ ok: true, source: 'bundled' });
+  });
+
+  it('restores a remote Day 1 offline and shares overlapping week requests', async () => {
+    const { db, manifests, lessons } = fakeDb();
+    const manifest = CurriculumManifestSchema.parse(bundledManifest);
+    const entry = manifest.lessons[0]!;
+    entry.bundled = false;
+    manifests.set('A1', JSON.stringify(manifest));
+    lessons.set(entry.id + '@' + entry.contentVersion, JSON.stringify(bundledLessons[entry.id]));
+    const repo = createContentRepository(db, {
+      manifestUrl: 'https://example.invalid/manifest',
+      fetchImpl: async () => { throw Error('offline'); },
+    });
+    const fetchLesson = jest.spyOn(repo, 'getLesson');
+    const store = useCurriculumStore;
+    try {
+      await store.getState().load(repo);
+      await Promise.all([store.getState().loadWeek(1, repo), store.getState().loadWeek(1, repo)]);
+      expect(fetchLesson).toHaveBeenCalledTimes(1);
+      expect(store.getState().lessons[entry.id]?.id).toBe(entry.id);
+    } finally {
+      store.setState(store.getInitialState(), true);
+    }
+  });
+
   it('serves Day 1 from bundled content, then from the SQLite cache', async () => {
     const { db, lessons } = fakeDb();
     const repo = createContentRepository(db);

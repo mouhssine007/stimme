@@ -1,0 +1,662 @@
+[
+  {
+    "id": "cafe-001",
+    "category": "cafe",
+    "level": "A1",
+    "status": "published",
+    "publishedAt": "2026-12-14T21:16:44.296Z",
+    "title": "Im Café bestellen",
+    "description": {
+      "en": "Ordering at the Café",
+      "ar": "الطلب في المقهى"
+    },
+    "cover": "media/speak/cafe/cafe-001/v1/cover.png",
+    "audio": "media/speak/cafe/cafe-001/v1/dialogue.mp3",
+    "durationSeconds": 33.184417,
+    "wordIds": [
+      "cafe-001-w01",
+      "cafe-001-w02",
+      "cafe-001-w03",
+      "cafe-001-w04",
+      "cafe-001-w05",
+      "cafe-001-w06",
+      "cafe-001-w07",
+      "cafe-001-w08",
+      "cafe-001-w09",
+      "cafe-001-w10",
+      "cafe-001-w11",
+      "cafe-001-w12",
+      "cafe-001-w13",
+      "cafe-001-w14",
+      "cafe-001-w15"
+    ],
+    "questions": [
+      {
+        "id": "cafe-001-q01",
+        "type": "single",
+        "prompt": {
+          "en": "Who asks if the seat is free?",
+          "ar": "من يسأل إن كان المكان شاغرًا؟"
+        },
+        "options": [
+          "Anna",
+          "Lukas"
+        ],
+        "accepted": [
+          [
+            "Lukas"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Lukas asks “Ist hier noch frei?” before ordering.",
+          "ar": "يسأل لوكاس «Ist hier noch frei?» قبل أن يطلب."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "cafe-001-q02",
+        "type": "single",
+        "prompt": {
+          "en": "What does Lukas order to drink?",
+          "ar": "ماذا يطلب لوكاس ليشرب؟"
+        },
+        "options": [
+          "Tee",
+          "Milch",
+          "Kaffee"
+        ],
+        "accepted": [
+          [
+            "Kaffee"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "He asks for a coffee. The milk goes in it.",
+          "ar": "يطلب قهوة ويضيف إليها الحليب."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "cafe-001-q03",
+        "type": "single",
+        "prompt": {
+          "en": "How does Lukas want his coffee?",
+          "ar": "كيف يريد لوكاس قهوته؟"
+        },
+        "options": [
+          "mit Milch",
+          "ohne Milch",
+          "mit Zucker"
+        ],
+        "accepted": [
+          [
+            "mit Milch"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "He chooses the first option Anna offers, with milk.",
+          "ar": "يختار الخيار الأول الذي تعرضه آنا، وهو القهوة بالحليب."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "cafe-001-q04",
+        "type": "single",
+        "prompt": {
+          "en": "How much cake does Lukas order?",
+          "ar": "ما كمية الكعك التي يطلبها لوكاس؟"
+        },
+        "options": [
+          "zwei Stücke",
+          "ein Stück",
+          "ein ganzer Kuchen"
+        ],
+        "accepted": [
+          [
+            "ein Stück"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "“Ein Stück Kuchen” means one piece of cake.",
+          "ar": "تعني «ein Stück Kuchen» قطعة واحدة من الكعك."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "cafe-001-q05",
+        "type": "single",
+        "prompt": {
+          "en": "What does Lukas ask for after thanking Anna for serving him?",
+          "ar": "ماذا يطلب لوكاس بعد أن يشكر آنا على تقديم الطلب؟"
+        },
+        "options": [
+          "die Rechnung",
+          "noch einen Kaffee",
+          "die Milch"
+        ],
+        "accepted": [
+          [
+            "die Rechnung"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "“Die Rechnung, bitte” is a polite way to ask for the bill.",
+          "ar": "يطلب الحساب بأدب بقوله «Die Rechnung, bitte»."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "cafe-001-q06",
+        "type": "single",
+        "prompt": {
+          "en": "Which word means tea?",
+          "ar": "أي كلمة تعني الشاي؟"
+        },
+        "options": [
+          "der Kaffee",
+          "der Tee",
+          "der Kuchen"
+        ],
+        "accepted": [
+          [
+            "der Tee"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Tee is masculine. Say “der Tee”.",
+          "ar": "كلمة Tee مذكّرة وأداتها der."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q07",
+        "type": "single",
+        "prompt": {
+          "en": "Which noun means a piece or portion?",
+          "ar": "أي اسم يعني قطعة؟"
+        },
+        "options": [
+          "das Stück",
+          "das Café",
+          "der Euro"
+        ],
+        "accepted": [
+          [
+            "das Stück"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "A piece of cake is “ein Stück Kuchen”.",
+          "ar": "نقول «ein Stück Kuchen» للتعبير عن قطعة من الكعك."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q08",
+        "type": "single",
+        "prompt": {
+          "en": "Which word describes an available seat?",
+          "ar": "أي كلمة تصف مقعدًا شاغرًا؟"
+        },
+        "options": [
+          "frei",
+          "natürlich",
+          "bitte"
+        ],
+        "accepted": [
+          [
+            "frei"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Here frei means unoccupied. It says nothing about the price.",
+          "ar": "تعني هنا أن المكان شاغر، ولا تدلّ على السعر."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q09",
+        "type": "single",
+        "prompt": {
+          "en": "Which verb means to eat?",
+          "ar": "أي فعل يعني تناول الطعام؟"
+        },
+        "options": [
+          "trinken",
+          "möchten",
+          "essen"
+        ],
+        "accepted": [
+          [
+            "essen"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Anna uses essen when she offers food after the drink.",
+          "ar": "تستخدم آنا essen حين تعرض الطعام بعد الشراب."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q10",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the plural of die Rechnung.",
+          "ar": "اختر صيغة الجمع لكلمة die Rechnung."
+        },
+        "options": [
+          "die Rechnung",
+          "die Rechnunge",
+          "die Rechnungen"
+        ],
+        "accepted": [
+          [
+            "die Rechnungen"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Add -en to Rechnung to form the plural.",
+          "ar": "نضيف ‎-en إلى Rechnung لتكوين الجمع."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q11",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the polite request for coffee.",
+          "ar": "أكمل طلب القهوة المهذّب."
+        },
+        "de": "Ich möchte ___ Kaffee, bitte.",
+        "options": [
+          "ein",
+          "einen",
+          "eine"
+        ],
+        "accepted": [
+          [
+            "einen"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Kaffee is masculine. As the direct object here it takes einen.",
+          "ar": "كلمة Kaffee مذكّرة، وتأخذ هنا einen لأنها مفعول به في حالة النصب."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q12",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the formal question addressed to the customer.",
+          "ar": "أكمل السؤال بصيغة المخاطبة الرسمية."
+        },
+        "de": "Was möchten ___ trinken?",
+        "options": [
+          "du",
+          "Sie",
+          "ich"
+        ],
+        "accepted": [
+          [
+            "Sie"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "The polite form Sie goes with möchten and is capitalized.",
+          "ar": "نستخدم Sie بحرف كبير للمخاطبة الرسمية مع möchten."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q13",
+        "type": "blank",
+        "prompt": {
+          "en": "Offer the alternative without milk.",
+          "ar": "أكمل السؤال لتعرض خيار القهوة من دون حليب."
+        },
+        "de": "Mit Milch oder ___ Milch?",
+        "options": [
+          "noch",
+          "mit",
+          "ohne"
+        ],
+        "accepted": [
+          [
+            "ohne"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Ohne means without and contrasts with mit.",
+          "ar": "تعني ohne «من دون»، وهي عكس mit."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q14",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete Lukas’s phrase to end the order.",
+          "ar": "أكمل عبارة لوكاس لإنهاء الطلب."
+        },
+        "de": "Nein, danke. Das ist ___.",
+        "options": [
+          "alles",
+          "frei",
+          "Milch"
+        ],
+        "accepted": [
+          [
+            "alles"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "“Das ist alles” tells Anna he needs nothing else.",
+          "ar": "تعني «Das ist alles» أنه لا يريد أي شيء آخر."
+        },
+        "skill": "language"
+      },
+      {
+        "audio": "media/speak/cafe/cafe-001/v1/line-04.mp3",
+        "id": "cafe-001-q15",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen. What is Anna asking about?",
+          "ar": "استمع. عمّ تسأل آنا؟"
+        },
+        "options": [
+          "Essen",
+          "Getränke",
+          "die Rechnung"
+        ],
+        "accepted": [
+          [
+            "Getränke"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "The verb trinken tells you she is asking about drinks.",
+          "ar": "يدلّ الفعل trinken على أنها تسأل عن المشروبات."
+        },
+        "skill": "listening"
+      },
+      {
+        "audio": "media/speak/cafe/cafe-001/v1/line-12.mp3",
+        "id": "cafe-001-q16",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen. What does Anna bring to the table?",
+          "ar": "استمع. ماذا تحضر آنا إلى الطاولة؟"
+        },
+        "options": [
+          "Kaffee und Kuchen",
+          "Tee und Kuchen",
+          "Kaffee und Milch"
+        ],
+        "accepted": [
+          [
+            "Kaffee und Kuchen"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "After “Hier sind” she names both the coffee and the cake.",
+          "ar": "بعد «Hier sind» تذكر القهوة والكعك معًا."
+        },
+        "skill": "listening"
+      },
+      {
+        "audio": "media/speak/cafe/cafe-001/v1/line-15.mp3",
+        "id": "cafe-001-q17",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen. How much is the bill?",
+          "ar": "استمع. كم يبلغ الحساب؟"
+        },
+        "options": [
+          "5,70 €",
+          "7,15 €",
+          "7,50 €"
+        ],
+        "accepted": [
+          [
+            "7,50 €"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Sieben Euro fünfzig means seven euros and fifty cents.",
+          "ar": "تعني sieben Euro fünfzig سبعة يورو وخمسين سنتًا."
+        },
+        "skill": "listening"
+      },
+      {
+        "id": "cafe-001-q18",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Arrange Lukas’s question about the seat.",
+          "ar": "رتّب سؤال لوكاس عن المكان الشاغر."
+        },
+        "options": [
+          "frei?",
+          "noch",
+          "Ist",
+          "hier"
+        ],
+        "accepted": [
+          [
+            "Ist hier noch frei?"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "A yes-or-no question begins with the verb Ist.",
+          "ar": "يبدأ سؤال نعم أو لا بالفعل Ist."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q19",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Rebuild Anna’s offer of food.",
+          "ar": "أعد ترتيب سؤال آنا الذي تعرض فيه الطعام."
+        },
+        "options": [
+          "essen?",
+          "Sie",
+          "etwas",
+          "Möchten",
+          "auch"
+        ],
+        "accepted": [
+          [
+            "Möchten Sie auch etwas essen?"
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Möchten comes first and the infinitive essen goes last.",
+          "ar": "نضع Möchten في البداية والمصدر essen في النهاية."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "cafe-001-q20",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the price announcement in order.",
+          "ar": "رتّب كلمات العبارة التي تعلن فيها آنا المبلغ."
+        },
+        "options": [
+          "Euro",
+          "macht",
+          "fünfzig.",
+          "Das",
+          "sieben"
+        ],
+        "accepted": [
+          [
+            "Das macht sieben Euro fünfzig."
+          ]
+        ],
+        "caseSensitive": true,
+        "ignorePunctuation": true,
+        "explanation": {
+          "en": "Start with Das macht, then give the euros before the cents.",
+          "ar": "ابدأ بعبارة Das macht ثم اذكر اليورو قبل السنتات."
+        },
+        "skill": "language"
+      }
+    ],
+    "lines": [
+      {
+        "en": "Good day!",
+        "ar": "طاب يومك!",
+        "de": "Guten Tag!",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-01.mp3"
+      },
+      {
+        "en": "Good day! Is this seat free?",
+        "ar": "طاب يومك! هل هذا المكان شاغر؟",
+        "de": "Guten Tag! Ist hier noch frei?",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-02.mp3"
+      },
+      {
+        "en": "Yes, of course.",
+        "ar": "نعم، بالطبع.",
+        "de": "Ja, natürlich.",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-03.mp3"
+      },
+      {
+        "en": "What would you like to drink?",
+        "ar": "ماذا ترغب في أن تشرب؟",
+        "de": "Was möchten Sie trinken?",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-04.mp3"
+      },
+      {
+        "en": "I'd like a coffee, please.",
+        "ar": "أود قهوة، من فضلك.",
+        "de": "Ich möchte einen Kaffee, bitte.",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-05.mp3"
+      },
+      {
+        "en": "With or without milk?",
+        "ar": "مع الحليب أم بدونه؟",
+        "de": "Mit Milch oder ohne Milch?",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-06.mp3"
+      },
+      {
+        "en": "With milk, please.",
+        "ar": "مع الحليب، من فضلك.",
+        "de": "Mit Milch, bitte.",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-07.mp3"
+      },
+      {
+        "en": "Would you also like something to eat?",
+        "ar": "هل ترغب أيضًا في تناول شيء ما؟",
+        "de": "Möchten Sie auch etwas essen?",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-08.mp3"
+      },
+      {
+        "en": "Yes, a piece of cake, please.",
+        "ar": "نعم، قطعة كعك، من فضلك.",
+        "de": "Ja, ein Stück Kuchen, bitte.",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-09.mp3"
+      },
+      {
+        "en": "Certainly. Anything else?",
+        "ar": "بكل سرور. هل تريد شيئًا آخر؟",
+        "de": "Gerne. Sonst noch etwas?",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-10.mp3"
+      },
+      {
+        "en": "No, thank you. That's all.",
+        "ar": "لا، شكرًا. هذا كل شيء.",
+        "de": "Nein, danke. Das ist alles.",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-11.mp3"
+      },
+      {
+        "en": "Here are your coffee and cake.",
+        "ar": "تفضل، قهوتك وكعكتك.",
+        "de": "Hier sind Ihr Kaffee und Ihr Kuchen.",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-12.mp3"
+      },
+      {
+        "en": "Thank you very much!",
+        "ar": "شكرًا جزيلًا!",
+        "de": "Vielen Dank!",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-13.mp3"
+      },
+      {
+        "en": "The bill, please.",
+        "ar": "الحساب، من فضلك.",
+        "de": "Die Rechnung, bitte.",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-14.mp3"
+      },
+      {
+        "en": "That's seven euros fifty.",
+        "ar": "المجموع سبعة يورو وخمسون سنتًا.",
+        "de": "Das macht sieben Euro fünfzig.",
+        "speaker": "Anna",
+        "audio": "media/speak/cafe/cafe-001/v1/line-15.mp3"
+      },
+      {
+        "en": "Thanks. Goodbye!",
+        "ar": "شكرًا. إلى اللقاء!",
+        "de": "Danke. Auf Wiedersehen!",
+        "speaker": "Lukas",
+        "audio": "media/speak/cafe/cafe-001/v1/line-16.mp3"
+      }
+    ],
+    "kind": "conversations"
+  }
+]

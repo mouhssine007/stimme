@@ -1,0 +1,1325 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-005",
+  "day": 5,
+  "title": {
+    "de": "Personalpronomen und sein",
+    "en": "Personal pronouns and sein",
+    "ar": "الضمائر وفعل الكينونة"
+  },
+  "objectives": {
+    "en": "Introduce classmates, identify who is absent and describe how a group feels.",
+    "ar": "قدّم زملاءك وحدد الغائب وصف حال المجموعة."
+  },
+  "prerequisites": [
+    "a1-day-004"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "er",
+        "en": "he",
+        "ar": "هو",
+        "id": "d005-w01",
+        "examples": [
+          {
+            "de": "Er ist krank. Er ist heute zu Hause.",
+            "en": "He’s ill. He’s at home today.",
+            "ar": "هو مريض. إنه في البيت اليوم."
+          }
+        ]
+      },
+      {
+        "de": "sie",
+        "en": "she / they",
+        "ar": "هي أو هم أو هنّ",
+        "id": "d005-w02",
+        "examples": [
+          {
+            "de": "Wo ist Eva? Sie ist hier.",
+            "en": "Where’s Eva? She’s here.",
+            "ar": "أين إيفا؟ إنها هنا."
+          }
+        ]
+      },
+      {
+        "de": "es",
+        "en": "it",
+        "ar": "ضمير للمفرد المحايد",
+        "id": "d005-w03",
+        "examples": [
+          {
+            "de": "Ja, es ist ganz neu.",
+            "en": "Yes, it’s brand new.",
+            "ar": "نعم، إنه جديد تمامًا."
+          }
+        ]
+      },
+      {
+        "de": "wir",
+        "en": "we",
+        "ar": "نحن",
+        "id": "d005-w04",
+        "examples": [
+          {
+            "de": "Ja, wir sind neu. Ich bin Ben und das ist Eva.",
+            "en": "Yes, we’re new. I’m Ben and this is Eva.",
+            "ar": "نعم، نحن جدد. أنا بن وهذه إيفا."
+          }
+        ]
+      },
+      {
+        "de": "ihr",
+        "en": "you (plural informal)",
+        "ar": "أنتم أو أنتنّ (خطاب غير رسمي)",
+        "id": "d005-w05",
+        "examples": [
+          {
+            "de": "Seid ihr bereit?",
+            "en": "Are you all ready?",
+            "ar": "هل أنتم مستعدون؟"
+          }
+        ]
+      },
+      {
+        "de": "sein",
+        "en": "to be",
+        "ar": "يكون",
+        "id": "d005-w06",
+        "examples": [
+          {
+            "de": "Ich möchte Lehrer sein.",
+            "en": "I’d like to be a teacher.",
+            "ar": "أودّ أن أكون معلّمًا."
+          }
+        ]
+      },
+      {
+        "de": "müde",
+        "en": "tired",
+        "ar": "متعب",
+        "id": "d005-w07",
+        "examples": [
+          {
+            "de": "Ich bin noch müde, aber Eva ist schon bereit.",
+            "en": "I’m still tired, but Eva is ready already.",
+            "ar": "ما زلت متعبًا، لكن إيفا مستعدة بالفعل."
+          }
+        ]
+      },
+      {
+        "de": "krank",
+        "en": "ill",
+        "ar": "مريض",
+        "id": "d005-w08",
+        "examples": [
+          {
+            "de": "Er ist krank. Er ist heute zu Hause.",
+            "en": "He’s ill. He’s at home today.",
+            "ar": "هو مريض. إنه في البيت اليوم."
+          }
+        ]
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d005-w09",
+        "examples": [
+          {
+            "de": "Oh, gute Besserung! Und ihr? Seid ihr bereit?",
+            "en": "Oh, I hope he gets well soon! And you two? Are you ready?",
+            "ar": "أتمنى له الشفاء العاجل! وأنتما، هل أنتما مستعدان؟"
+          }
+        ]
+      },
+      {
+        "de": "neu",
+        "en": "new",
+        "ar": "جديد",
+        "id": "d005-w10",
+        "examples": [
+          {
+            "de": "Hallo, seid ihr neu hier?",
+            "en": "Hi, are you two new here?",
+            "ar": "مرحبًا، هل أنتما جديدان هنا؟"
+          }
+        ]
+      },
+      {
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "id": "d005-w11",
+        "examples": [
+          {
+            "de": "Sie heißt Jana und ist heute frei. Wir sind zusammen in der Küche. Der Tee ist heiß.",
+            "en": "Her name is Jana and she has the day off. We’re together in the kitchen. The tea is hot.",
+            "ar": "اسمها يانا وهي في عطلة اليوم. نحن معًا في المطبخ. الشاي ساخن."
+          }
+        ]
+      },
+      {
+        "de": "heute",
+        "en": "today",
+        "ar": "اليوم",
+        "id": "d005-w12",
+        "examples": [
+          {
+            "de": "Ja. Ist der Kurs heute in Raum fünf?",
+            "en": "Yes. Is the class in room five today?",
+            "ar": "نعم. هل الحصة اليوم في القاعة الخامسة؟"
+          }
+        ]
+      },
+      {
+        "id": "d005-w13",
+        "de": "allein",
+        "en": "alone",
+        "ar": "وحيد",
+        "examples": [
+          {
+            "de": "Bist du heute allein, Tom?",
+            "en": "Are you on your own today, Tom?",
+            "ar": "هل أنت وحدك اليوم يا توم؟"
+          }
+        ]
+      },
+      {
+        "id": "d005-w14",
+        "de": "Kurs",
+        "en": "class",
+        "ar": "دورة",
+        "article": "der",
+        "plural": "die Kurse",
+        "examples": [
+          {
+            "de": "Ja. Ist der Kurs heute in Raum fünf?",
+            "en": "Yes. Is the class in room five today?",
+            "ar": "نعم. هل الحصة اليوم في القاعة الخامسة؟"
+          }
+        ]
+      },
+      {
+        "id": "d005-w15",
+        "de": "Schwester",
+        "en": "sister",
+        "ar": "أخت",
+        "article": "die",
+        "plural": "die Schwestern",
+        "examples": [
+          {
+            "de": "Liebe Eva, heute bin ich zu Hause. Ich bin krank, aber ich bin nicht allein. Meine Schwester ist hier.",
+            "en": "Dear Eva, I’m at home today. I’m ill, but I’m not alone. My sister is here.",
+            "ar": "عزيزتي إيفا، أنا في البيت اليوم. أنا مريض، لكنني لست وحدي. أختي هنا."
+          }
+        ]
+      },
+      {
+        "id": "d005-w16",
+        "de": "schon",
+        "en": "already",
+        "ar": "بالفعل",
+        "examples": [
+          {
+            "de": "Ich bin noch müde, aber Eva ist schon bereit.",
+            "en": "I’m still tired, but Eva is ready already.",
+            "ar": "ما زلت متعبًا، لكن إيفا مستعدة بالفعل."
+          }
+        ]
+      },
+      {
+        "id": "d005-w17",
+        "de": "noch",
+        "en": "still",
+        "ar": "ما زال",
+        "examples": [
+          {
+            "de": "Ich bin noch müde, aber Eva ist schon bereit.",
+            "en": "I’m still tired, but Eva is ready already.",
+            "ar": "ما زلت متعبًا، لكن إيفا مستعدة بالفعل."
+          }
+        ]
+      },
+      {
+        "id": "d005-w18",
+        "de": "draußen",
+        "en": "outside",
+        "ar": "في الخارج",
+        "examples": [
+          {
+            "de": "Nein, Sara ist auch da. Sie ist draußen.",
+            "en": "No, Sara’s here too. She’s outside.",
+            "ar": "لا، سارة هنا أيضًا. إنها في الخارج."
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Introduce classmates, identify who is absent and describe how a group feels.",
+          "ar": "قدّم زملاءك وحدد الغائب وصف حال المجموعة."
+        },
+        "body": {
+          "en": "The present forms of sein must be learned with their subjects: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. A predicate adjective does not take an ending here: Wir sind müde.",
+          "ar": "يجب حفظ تصريف sein في المضارع مع الضمائر: ich bin وdu bist وer/sie/es ist وwir sind وihr seid وsie/Sie sind. لا تأخذ الصفة الخبرية هنا نهاية تصريفية: Wir sind müde."
+        },
+        "examples": [
+          {
+            "de": "Bist du heute allein, Tom?",
+            "en": "Are you on your own today, Tom?",
+            "ar": "هل أنت وحدك اليوم يا توم؟"
+          },
+          {
+            "de": "Nein, Sara ist auch da. Sie ist draußen.",
+            "en": "No, Sara’s here too. She’s outside.",
+            "ar": "لا، سارة هنا أيضًا. إنها في الخارج."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "ich",
+            "bin"
+          ],
+          [
+            "du",
+            "bist"
+          ],
+          [
+            "er · sie · es",
+            "ist"
+          ],
+          [
+            "wir",
+            "sind"
+          ],
+          [
+            "ihr",
+            "seid"
+          ],
+          [
+            "sie · Sie",
+            "sind"
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "Replace Ben with er and Eva with sie. For both together use sie sind. At the start of a sentence Sie ist means she is. Sie sind can mean they are or formal you are. Use the situation to decide.",
+          "ar": "عوّض عن بن بالضمير er وعن إيفا بالضمير sie وعن الاثنين معًا بعبارة sie sind. في بداية الجملة تعني Sie ist «هي». أما Sie sind فقد تشير إلى الجمع أو المخاطب الرسمي. استعن بالسياق."
+        },
+        "examples": [
+          {
+            "de": "Und wo sind Leo und Ali?",
+            "en": "And where are Leo and Ali?",
+            "ar": "وأين ليو وعلي؟"
+          },
+          {
+            "de": "Sie sind noch im Café. Wir sind heute zu viert.",
+            "en": "They’re still at the café. There are four of us today.",
+            "ar": "ما زالا في المقهى. عددنا اليوم أربعة."
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Ihr sind neu.",
+        "body": {
+          "en": "Check each subject against sein. Do not add an ending to müde after sein.",
+          "ar": "طابق كل فاعل مع تصريف sein ولا تضف نهاية إلى müde بعده."
+        },
+        "examples": [
+          {
+            "de": "Ihr seid neu.",
+            "en": "You are new (plural).",
+            "ar": "أنتم جدد."
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Draw six seats. Give each person a name and a condition. Describe four individuals and two pairs. Now sit in one chair yourself. Change the pronouns and verbs to include yourself.",
+          "ar": "ارسم ستة مقاعد وخصّص لكل شخص اسمًا وحالة. صف أربعة أفراد وثنائيين. تخيّل أنك تجلس على أحد المقاعد وغيّر الضمائر والأفعال لتشمل نفسك."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "ü",
+        "ipa": "yː",
+        "id": "d005-sound0",
+        "instructions": {
+          "en": "Round your lips as for a whistle while holding a long i. Contrast short ü in fünf.\nSay both examples slowly, then at conversational speed.",
+          "ar": "دوّر شفتيك كأنك تصفّر وأطل صوت i. قارنه بصوت ü القصير في fünf.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "müde",
+            "en": "tired",
+            "ar": "متعب"
+          },
+          {
+            "de": "früh",
+            "en": "early",
+            "ar": "مبكرًا"
+          }
+        ]
+      },
+      {
+        "target": "eu",
+        "ipa": "ɔʏ̯",
+        "id": "d005-sound1",
+        "instructions": {
+          "en": "Start with an open rounded vowel and glide forward. Keep eu in one syllable.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "ابدأ بحركة مفتوحة مستديرة وانتقل إلى الأمام دون تقسيم eu إلى مقطعين.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "neu",
+            "en": "new",
+            "ar": "جديد"
+          },
+          {
+            "de": "heute",
+            "en": "today",
+            "ar": "اليوم"
+          }
+        ]
+      },
+      {
+        "target": "d → t",
+        "ipa": "t",
+        "id": "d005-sound2",
+        "instructions": {
+          "en": "Pronounce final d as an unvoiced t. Compare the endings of seid and sind.\nSay each form with its pronoun.",
+          "ar": "انطق d النهائية تاءً مهموسة وقارن نهايتي seid وsind.\nانطق كل صيغة مع ضميرها."
+        },
+        "words": [
+          {
+            "de": "seid",
+            "en": "are (ihr)",
+            "ar": "تكونون"
+          },
+          {
+            "de": "sind",
+            "en": "are (wir)",
+            "ar": "نكون"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d005-track",
+        "title": {
+          "en": "New classmates",
+          "ar": "زملاء جدد"
+        },
+        "speakers": [
+          "Mia",
+          "Ben"
+        ],
+        "transcript": {
+          "de": "Hallo, seid ihr neu hier?\nJa, wir sind neu. Ich bin Ben und das ist Eva.\nWillkommen! Ich bin Mia. Seid ihr im Deutschkurs?\nJa. Ist der Kurs heute in Raum fünf?\nNein, heute sind wir in Raum sechs. Wo ist Paul?\nEr ist krank. Er ist heute zu Hause.\nOh, gute Besserung! Und ihr? Seid ihr bereit?\nIch bin noch müde, aber Eva ist schon bereit.",
+          "en": "Hi, are you two new here?\nYes, we’re new. I’m Ben and this is Eva.\nWelcome! I’m Mia. Are you in the German class?\nYes. Is the class in room five today?\nNo, we’re in room six today. Where’s Paul?\nHe’s ill. He’s at home today.\nOh, I hope he gets well soon! And you two? Are you ready?\nI’m still tired, but Eva is ready already.",
+          "ar": "مرحبًا، هل أنتما جديدان هنا؟\nنعم، نحن جدد. أنا بن وهذه إيفا.\nأهلًا بكما! أنا ميا. هل أنتما في دورة الألمانية؟\nنعم. هل الحصة اليوم في القاعة الخامسة؟\nلا، نحن اليوم في القاعة السادسة. أين باول؟\nهو مريض. إنه في البيت اليوم.\nأتمنى له الشفاء العاجل! وأنتما، هل أنتما مستعدان؟\nما زلت متعبًا، لكن إيفا مستعدة بالفعل."
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for who is here and who is absent. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على الحاضرين والغائبين. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d005-listening0",
+            "skill": "listening",
+            "de": "Wer ist neu?",
+            "options": [
+              "Mia und Paul",
+              "Ben und Eva",
+              "Paul und Eva"
+            ],
+            "accepted": [
+              [
+                "Ben und Eva"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Yes, we’re new. I’m Ben and this is Eva.",
+              "ar": "الدليل: نعم، نحن جدد. أنا بن وهذه إيفا."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d005-listening1",
+            "skill": "listening",
+            "de": "Wo ist der Kurs heute?",
+            "options": [
+              "Raum fünf",
+              "Raum drei",
+              "Raum sechs"
+            ],
+            "accepted": [
+              [
+                "Raum sechs"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: No, we’re in room six today. Where’s Paul?",
+              "ar": "الدليل: لا، نحن اليوم في القاعة السادسة. أين باول؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d005-listening2",
+            "skill": "listening",
+            "de": "Warum ist Paul zu Hause?",
+            "options": [
+              "Er ist krank.",
+              "Er ist neu.",
+              "Er ist müde."
+            ],
+            "accepted": [
+              [
+                "Er ist krank."
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: He’s ill. He’s at home today.",
+              "ar": "الدليل: هو مريض. إنه في البيت اليوم."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d005-listening3",
+            "skill": "listening",
+            "de": "Wer ist schon bereit?",
+            "options": [
+              "Ben",
+              "Eva",
+              "Paul"
+            ],
+            "accepted": [
+              [
+                "Eva"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: I’m still tired, but Eva is ready already.",
+              "ar": "الدليل: ما زلت متعبًا، لكن إيفا مستعدة بالفعل."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d005-read",
+        "title": {
+          "de": "Eine Bitte von Paul",
+          "en": "A request from Paul",
+          "ar": "طلب من باول"
+        },
+        "paragraphs": [
+          {
+            "de": "Liebe Eva, heute bin ich zu Hause. Ich bin krank, aber ich bin nicht allein. Meine Schwester ist hier.",
+            "en": "Dear Eva, I’m at home today. I’m ill, but I’m not alone. My sister is here.",
+            "ar": "عزيزتي إيفا، أنا في البيت اليوم. أنا مريض، لكنني لست وحدي. أختي هنا."
+          },
+          {
+            "de": "Sie heißt Jana und ist heute frei. Wir sind zusammen in der Küche. Der Tee ist heiß.",
+            "en": "Her name is Jana and she has the day off. We’re together in the kitchen. The tea is hot.",
+            "ar": "اسمها يانا وهي في عطلة اليوم. نحن معًا في المطبخ. الشاي ساخن."
+          },
+          {
+            "de": "Mein Buch ist noch im Kursraum. Es ist blau. Ist es auf dem Tisch?",
+            "en": "My book is still in the classroom. It’s blue. Is it on the table?",
+            "ar": "ما زال كتابي في قاعة الدرس. لونه أزرق. هل هو على الطاولة؟"
+          },
+          {
+            "de": "Seid ihr morgen wieder in Raum drei? Bitte schreibt mir. Viele Grüße, Paul",
+            "en": "Will you all be in room three again tomorrow? Please write to me. Best wishes, Paul",
+            "ar": "هل ستكونون غدًا في القاعة الثالثة مجددًا؟ اكتبوا لي من فضلكم. تحياتي، باول"
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for person, place, condition. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والمكان والحالة. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d005-speak",
+      "instructions": {
+        "en": "Take attendance. Ask two newcomers if they are ready. Explain who is ill. Repeat from the newcomers’ perspective and change ihr to wir.",
+        "ar": "تحقق من الحضور. اسأل زميلين جديدين هل هما مستعدان واشرح من هو المريض. كرر الحوار بلسانهما وغيّر ihr إلى wir."
+      },
+      "lines": [
+        {
+          "de": "Bist du heute allein, Tom?",
+          "en": "Are you on your own today, Tom?",
+          "ar": "هل أنت وحدك اليوم يا توم؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Nein, Sara ist auch da. Sie ist draußen.",
+          "en": "No, Sara’s here too. She’s outside.",
+          "ar": "لا، سارة هنا أيضًا. إنها في الخارج.",
+          "speaker": "Tom"
+        },
+        {
+          "de": "Und wo sind Leo und Ali?",
+          "en": "And where are Leo and Ali?",
+          "ar": "وأين ليو وعلي؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Sie sind noch im Café. Wir sind heute zu viert.",
+          "en": "They’re still at the café. There are four of us today.",
+          "ar": "ما زالا في المقهى. عددنا اليوم أربعة.",
+          "speaker": "Tom"
+        },
+        {
+          "de": "Prima! Ist das euer Buch?",
+          "en": "Great! Is that your book?",
+          "ar": "رائع! هل هذا كتابكم؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Ja, es ist ganz neu.",
+          "en": "Yes, it’s brand new.",
+          "ar": "نعم، إنه جديد تمامًا.",
+          "speaker": "Tom"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Use seid in the question and sind in the group’s reply.",
+          "ar": "استعمل seid في السؤال وsind في جواب المجموعة."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d005-write",
+      "instructions": {
+        "en": "Send Paul a short reply. Name two people in class, describe how they feel, locate his book and confirm tomorrow’s room. Replace repeated names with pronouns.",
+        "ar": "اكتب ردًا قصيرًا إلى باول. اذكر شخصين في الصف وصف حالهما وحدد مكان كتابه وأكّد قاعة الغد. عوّض الأسماء المتكررة بضمائر."
+      },
+      "starters": [
+        "Ben und Eva",
+        "Dein Buch"
+      ],
+      "model": [
+        {
+          "de": "Hallo Paul! Ben und Eva sind hier. Sie sind müde. Dein Buch ist auf dem Tisch. Morgen sind wir in Raum drei. Gute Besserung!",
+          "en": "Hi Paul! Ben and Eva are here. They’re tired. Your book is on the table. Tomorrow we’re in room three. Get well soon!",
+          "ar": "مرحبًا باول! بن وإيفا هنا. إنهما متعبان. كتابك على الطاولة. غدًا سنكون في القاعة الثالثة. أتمنى لك الشفاء العاجل!"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check each subject against sein. Do not add an ending to müde after sein.",
+          "ar": "طابق كل فاعل مع تصريف sein ولا تضف نهاية إلى müde بعده."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d005-q1",
+        "type": "conjugation",
+        "de": "Wir ___ zusammen. (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: wir → sein → sind",
+          "ar": "الفاعل والصيغة: wir → sein → sind"
+        }
+      },
+      {
+        "id": "d005-q2",
+        "type": "conjugation",
+        "de": "Ihr ___ zu Hause. (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "seid"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: ihr → sein → seid",
+          "ar": "الفاعل والصيغة: ihr → sein → seid"
+        }
+      },
+      {
+        "id": "d005-q3",
+        "type": "conjugation",
+        "de": "Das Buch ___ neu. (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: es → sein → ist",
+          "ar": "الفاعل والصيغة: es → sein → ist"
+        }
+      },
+      {
+        "id": "d005-q4",
+        "type": "correction",
+        "de": "Ben und ich seid müde.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ben und ich sind müde."
+          ]
+        ],
+        "explanation": {
+          "en": "Ben und ich → wir → Ben und ich sind müde.",
+          "ar": "Ben und ich → wir → Ben und ich sind müde."
+        }
+      },
+      {
+        "id": "d005-q5",
+        "type": "correction",
+        "de": "Eva ist kranke.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Eva ist krank."
+          ]
+        ],
+        "explanation": {
+          "en": "sein + krank → Eva ist krank.",
+          "ar": "sein + krank → Eva ist krank."
+        }
+      },
+      {
+        "id": "d005-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Start with Seid and place the subject immediately after it.",
+          "ar": "ابدأ بـ Seid وضع الفاعل بعده مباشرة."
+        },
+        "accepted": [
+          [
+            "Seid ihr heute bereit"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Seid + ihr",
+          "ar": "الترتيب: Seid + ihr"
+        },
+        "options": [
+          "bereit",
+          "heute",
+          "ihr",
+          "Seid"
+        ]
+      },
+      {
+        "id": "d005-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Heute.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Heute."
+        },
+        "accepted": [
+          [
+            "Heute bin ich müde"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Heute + bin + ich",
+          "ar": "الترتيب: Heute + bin + ich"
+        },
+        "options": [
+          "müde",
+          "ich",
+          "bin",
+          "Heute"
+        ]
+      },
+      {
+        "id": "d005-q8",
+        "skill": "language",
+        "de": "Leo und Eva → ___ sind hier.",
+        "options": [
+          "Er",
+          "Sie",
+          "Es"
+        ],
+        "accepted": [
+          [
+            "Sie"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Leo + Eva → sie",
+          "ar": "مفتاح الحل: Leo + Eva → sie"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d005-q9",
+        "skill": "language",
+        "de": "Das Kind → ___ ist müde.",
+        "options": [
+          "Er",
+          "Wir",
+          "Es"
+        ],
+        "accepted": [
+          [
+            "Es"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: das Kind → es",
+          "ar": "مفتاح الحل: das Kind → es"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d005-q10",
+        "skill": "language",
+        "de": "Frau Lang, ___ Sie bereit?",
+        "options": [
+          "sind",
+          "seid",
+          "bist"
+        ],
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Sie → sind",
+          "ar": "مفتاح الحل: Sie → sind"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d005-reading0",
+        "skill": "reading",
+        "de": "Wer schreibt die Nachricht?",
+        "options": [
+          "Jana",
+          "Paul",
+          "Eva"
+        ],
+        "accepted": [
+          [
+            "Paul"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Will you all be in room three again tomorrow? Please write to me. Best wishes, Paul",
+          "ar": "الدليل: هل ستكونون غدًا في القاعة الثالثة مجددًا؟ اكتبوا لي من فضلكم. تحياتي، باول"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for person, place, condition. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والمكان والحالة. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d005-reading1",
+        "skill": "reading",
+        "de": "Wo sind Paul und Jana?",
+        "options": [
+          "im Kursraum",
+          "im Café",
+          "in der Küche"
+        ],
+        "accepted": [
+          [
+            "in der Küche"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Her name is Jana and she has the day off. We’re together in the kitchen. The tea is hot.",
+          "ar": "الدليل: اسمها يانا وهي في عطلة اليوم. نحن معًا في المطبخ. الشاي ساخن."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d005-reading2",
+        "skill": "reading",
+        "de": "Welche Farbe hat das Buch?",
+        "options": [
+          "blau",
+          "rot",
+          "grün"
+        ],
+        "accepted": [
+          [
+            "blau"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: My book is still in the classroom. It’s blue. Is it on the table?",
+          "ar": "الدليل: ما زال كتابي في قاعة الدرس. لونه أزرق. هل هو على الطاولة؟"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d005-reading3",
+        "skill": "reading",
+        "de": "Nach welchem Raum fragt Paul?",
+        "options": [
+          "Raum fünf",
+          "Raum drei",
+          "Raum sechs"
+        ],
+        "accepted": [
+          [
+            "Raum drei"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Will you all be in room three again tomorrow? Please write to me. Best wishes, Paul",
+          "ar": "الدليل: هل ستكونون غدًا في القاعة الثالثة مجددًا؟ اكتبوا لي من فضلكم. تحياتي، باول"
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d005-article",
+        "de": "Kurs",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "der"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "der Kurs → die Kurse",
+          "ar": "der Kurs → die Kurse"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d005-plural",
+        "de": "der Kurs",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Kurse"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Kurse",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Kurse"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "allein",
+        "en": "alone",
+        "ar": "وحيد",
+        "id": "d005-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Kurs",
+        "en": "class",
+        "ar": "دورة",
+        "id": "d005-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Schwester",
+        "en": "sister",
+        "ar": "أخت",
+        "id": "d005-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "schon",
+        "en": "already",
+        "ar": "بالفعل",
+        "id": "d005-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "noch",
+        "en": "still",
+        "ar": "ما زال",
+        "id": "d005-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "draußen",
+        "en": "outside",
+        "ar": "في الخارج",
+        "id": "d005-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Deutschland",
+        "en": "Germany",
+        "ar": "ألمانيا",
+        "id": "d005-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Marokko",
+        "en": "Morocco",
+        "ar": "المغرب",
+        "id": "d005-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Spanien",
+        "en": "Spain",
+        "ar": "إسبانيا",
+        "id": "d005-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Frankreich",
+        "en": "France",
+        "ar": "فرنسا",
+        "id": "d005-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل",
+        "id": "d005-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Raum",
+        "en": "room",
+        "ar": "قاعة",
+        "id": "d005-card11",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "id": "d005-card12",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d005-repair",
+        "kind": "grammar",
+        "de": "Ihr seid neu.",
+        "en": "You are new (plural).",
+        "ar": "أنتم جدد."
+      },
+      {
+        "id": "d005-plural-review",
+        "kind": "vocabulary",
+        "de": "der Kurs / die Kurse",
+        "en": "course",
+        "ar": "دورة"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Work without notes. Only the selected answers count towards the score.",
+        "ar": "أجب دون ملاحظات. تُحتسب النقاط على الإجابات المحددة فقط."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d005-exam1",
+          "skill": "language",
+          "de": "Tom und du ___ früh hier.",
+          "options": [
+            "sind",
+            "bist",
+            "seid"
+          ],
+          "accepted": [
+            [
+              "seid"
+            ]
+          ],
+          "explanation": {
+            "en": "Tom and you together are ihr.",
+            "ar": "تخاطب توم وشخصًا آخر بصيغة ihr."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d005-exam2",
+          "skill": "language",
+          "de": "Frau Roth und ich ___ im Café.",
+          "options": [
+            "sind",
+            "seid",
+            "ist"
+          ],
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "The speaker is part of the group, so use wir.",
+            "ar": "المتكلم من أفراد المجموعة لذا نستعمل wir."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d005-exam3",
+          "skill": "language",
+          "de": "„Ist Lea da?“ – Ja, ___ ist draußen.",
+          "options": [
+            "wir",
+            "sie",
+            "es"
+          ],
+          "accepted": [
+            [
+              "sie"
+            ]
+          ],
+          "explanation": {
+            "en": "The pronoun refers back to Lea.",
+            "ar": "الضمير يعود على ليا."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d005-exam4",
+          "skill": "reading",
+          "de": "„Wir sind neu. Tom ist krank. Eva ist müde.“ Wer ist krank?",
+          "options": [
+            "Eva",
+            "alle",
+            "Tom"
+          ],
+          "accepted": [
+            [
+              "Tom"
+            ]
+          ],
+          "explanation": {
+            "en": "The second statement describes Tom.",
+            "ar": "الجملة الثانية تصف توم."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d005-exam5",
+          "skill": "language",
+          "de": "Die Kinder sind ___.",
+          "options": [
+            "bereit",
+            "bereite",
+            "bereiten"
+          ],
+          "accepted": [
+            [
+              "bereit"
+            ]
+          ],
+          "explanation": {
+            "en": "After sind the adjective has no agreement ending.",
+            "ar": "تبقى الصفة بعد sind بلا لاحقة مطابقة."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ]
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}

@@ -8,6 +8,19 @@ import en from '@/localization/en/common.json';
 import ar from '@/localization/ar/common.json';
 
 const first = LessonSchema.parse(bundledLessons['a1-day-001']);
+test('Week 1 preview preserves progress, hides drafts and leaves the next week locked', () => {
+  const lessons = Array.from({length:8}, (_,i)=>({
+    day:i+1, id:String(i+1), kind:'lesson' as const, prerequisites:i?[String(i)]:[],
+    status:i===4?'draft' as const:'published' as const,
+  }));
+  const done = new Set(['1']);
+  const normal = buildJourney(lessons,done);
+  const preview = buildJourney(lessons,done,new Set(),true).flatMap(w=>w.days);
+  expect(normal[0]!.days[2]!.state).toBe('locked');
+  expect(preview.slice(0,8).map(d=>d.state)).toEqual(['completed','available','available','available','unpublished','available','available','locked']);
+  expect(preview.filter(d=>d.current).map(d=>d.day)).toEqual([2]);
+  expect([...done]).toEqual(['1']);
+});
 const manifest = CurriculumManifestSchema.parse(bundledManifest);
 const entries = dayPlan.map((_, i) => ({
   ...manifest.lessons[0]!, day: i + 1, week: weekOfDay(i + 1),

@@ -1,0 +1,1475 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "listening",
+      "minutes": 15
+    },
+    {
+      "section": "reading",
+      "minutes": 15
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-003",
+  "day": 3,
+  "title": {
+    "de": "Zahlen und persönliche Daten",
+    "en": "Numbers and personal details",
+    "ar": "الأرقام والبيانات الشخصية"
+  },
+  "objectives": {
+    "en": "State an age, decode two-digit numbers and confirm a code including zero.",
+    "ar": "اذكر العمر وميّز الأعداد ذات الرقمين وأكّد رمزًا يبدأ بصفر."
+  },
+  "prerequisites": [
+    "a1-day-002"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "null",
+        "en": "zero",
+        "ar": "صفر",
+        "id": "d003-w01",
+        "examples": [
+          {
+            "de": "Ja, null, zwei, fünf, neun.",
+            "en": "Yes, zero, two, five, nine.",
+            "ar": "نعم، صفر، اثنان، خمسة، تسعة."
+          }
+        ]
+      },
+      {
+        "de": "eins",
+        "en": "one",
+        "ar": "واحد",
+        "id": "d003-w02",
+        "examples": [
+          {
+            "de": "Vier, eins, acht. Ist das hier richtig?",
+            "en": "Four, one, eight. Am I in the right place?",
+            "ar": "أربعة، واحد، ثمانية. هل أنا في المكان الصحيح؟"
+          }
+        ]
+      },
+      {
+        "de": "zwei",
+        "en": "two",
+        "ar": "اثنان",
+        "id": "d003-w03",
+        "examples": [
+          {
+            "de": "Ja, null, zwei, fünf, neun.",
+            "en": "Yes, zero, two, five, nine.",
+            "ar": "نعم، صفر، اثنان، خمسة، تسعة."
+          }
+        ]
+      },
+      {
+        "de": "drei",
+        "en": "three",
+        "ar": "ثلاثة",
+        "id": "d003-w04",
+        "examples": [
+          {
+            "de": "Meine neue Nummer endet auf drei, null, sechs. Ruf mich bitte nach dem Kurs an!",
+            "en": "My new number ends in three, zero, six. Please call me after class!",
+            "ar": "ينتهي رقمي الجديد بثلاثة، صفر، ستة. اتصلي بي من فضلك بعد الحصة!"
+          }
+        ]
+      },
+      {
+        "de": "vier",
+        "en": "four",
+        "ar": "أربعة",
+        "id": "d003-w05",
+        "examples": [
+          {
+            "de": "Vier, eins, acht. Ist das hier richtig?",
+            "en": "Four, one, eight. Am I in the right place?",
+            "ar": "أربعة، واحد، ثمانية. هل أنا في المكان الصحيح؟"
+          }
+        ]
+      },
+      {
+        "de": "fünf",
+        "en": "five",
+        "ar": "خمسة",
+        "id": "d003-w06",
+        "examples": [
+          {
+            "de": "Ja, null, zwei, fünf, neun.",
+            "en": "Yes, zero, two, five, nine.",
+            "ar": "نعم، صفر، اثنان، خمسة، تسعة."
+          }
+        ]
+      },
+      {
+        "de": "sechs",
+        "en": "six",
+        "ar": "ستة",
+        "id": "d003-w07",
+        "examples": [
+          {
+            "de": "Meine neue Nummer endet auf drei, null, sechs. Ruf mich bitte nach dem Kurs an!",
+            "en": "My new number ends in three, zero, six. Please call me after class!",
+            "ar": "ينتهي رقمي الجديد بثلاثة، صفر، ستة. اتصلي بي من فضلك بعد الحصة!"
+          }
+        ]
+      },
+      {
+        "de": "sieben",
+        "en": "seven",
+        "ar": "سبعة",
+        "id": "d003-w08",
+        "examples": [
+          {
+            "de": "Null, zwei, fünf, sieben?",
+            "en": "Zero, two, five, seven?",
+            "ar": "صفر، اثنان، خمسة، سبعة؟"
+          }
+        ]
+      },
+      {
+        "de": "acht",
+        "en": "eight",
+        "ar": "ثمانية",
+        "id": "d003-w09",
+        "examples": [
+          {
+            "de": "Vier, eins, acht. Ist das hier richtig?",
+            "en": "Four, one, eight. Am I in the right place?",
+            "ar": "أربعة، واحد، ثمانية. هل أنا في المكان الصحيح؟"
+          }
+        ]
+      },
+      {
+        "de": "neun",
+        "en": "nine",
+        "ar": "تسعة",
+        "id": "d003-w10",
+        "examples": [
+          {
+            "de": "Ja, null, zwei, fünf, neun.",
+            "en": "Yes, zero, two, five, nine.",
+            "ar": "نعم، صفر، اثنان، خمسة، تسعة."
+          }
+        ]
+      },
+      {
+        "de": "zehn",
+        "en": "ten",
+        "ar": "عشرة",
+        "id": "d003-w11",
+        "examples": [
+          {
+            "de": "Hallo Emma, hier ist Leo. Ich bin jetzt im Kurs Nummer vier. Mein Kurs beginnt um zehn Uhr.",
+            "en": "Hi Emma, it’s Leo. I’m in course number four now. My class starts at ten.",
+            "ar": "مرحبًا إيما، معك ليو. أنا الآن في الدورة رقم أربعة. تبدأ حصتي في العاشرة."
+          }
+        ]
+      },
+      {
+        "de": "elf",
+        "en": "eleven",
+        "ar": "أحد عشر",
+        "id": "d003-w12",
+        "examples": [
+          {
+            "de": "Heute lernen wir in Raum acht, morgen in Raum elf. Die Tür ist offen.",
+            "en": "Today we’re studying in room eight, tomorrow in room eleven. The door is open.",
+            "ar": "ندرس اليوم في القاعة الثامنة وغدًا في القاعة الحادية عشرة. الباب مفتوح."
+          }
+        ]
+      },
+      {
+        "de": "zwölf",
+        "en": "twelve",
+        "ar": "اثنا عشر",
+        "id": "d003-w13",
+        "examples": [
+          {
+            "de": "In Raum zwölf. Hast du den Code für die Tür?",
+            "en": "In room twelve. Do you have the door code?",
+            "ar": "في القاعة الثانية عشرة. هل لديك رمز الباب؟"
+          }
+        ]
+      },
+      {
+        "de": "zwanzig",
+        "en": "twenty",
+        "ar": "عشرون",
+        "id": "d003-w14",
+        "examples": [
+          {
+            "de": "Ja, ich bin zwanzig. Und wie alt bist du?",
+            "en": "Yes, I’m twenty. And how old are you?",
+            "ar": "نعم، عمري عشرون سنة. وكم عمرك؟"
+          }
+        ]
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d003-w15",
+        "examples": [
+          {
+            "de": "Einundzwanzig. In welchem Raum sind wir heute?",
+            "en": "Twenty-one. Which room are we in today?",
+            "ar": "إحدى وعشرون سنة. في أي قاعة نحن اليوم؟"
+          }
+        ]
+      },
+      {
+        "de": "dreißig",
+        "en": "thirty",
+        "ar": "ثلاثون",
+        "id": "d003-w16",
+        "examples": [
+          {
+            "de": "Ich bin dreißig Jahre alt.",
+            "en": "I’m thirty years old.",
+            "ar": "عمري ثلاثون عامًا."
+          }
+        ]
+      },
+      {
+        "de": "vierzig",
+        "en": "forty",
+        "ar": "أربعون",
+        "id": "d003-w17",
+        "examples": [
+          {
+            "de": "Mein Vater ist vierzig.",
+            "en": "My father is forty.",
+            "ar": "عمر أبي أربعون عامًا."
+          }
+        ]
+      },
+      {
+        "de": "alt",
+        "en": "old (age)",
+        "ar": "كبير في السنّ أو للدلالة على العمر",
+        "id": "d003-w18",
+        "examples": [
+          {
+            "de": "Ja, ich bin zwanzig. Und wie alt bist du?",
+            "en": "Yes, I’m twenty. And how old are you?",
+            "ar": "نعم، عمري عشرون سنة. وكم عمرك؟"
+          }
+        ]
+      },
+      {
+        "id": "d003-w19",
+        "de": "dreizehn",
+        "en": "thirteen",
+        "ar": "ثلاثة عشر",
+        "examples": [
+          {
+            "de": "Wir sind in Raum dreizehn.",
+            "en": "We’re in room thirteen.",
+            "ar": "نحن في القاعة الثالثة عشرة."
+          }
+        ]
+      },
+      {
+        "id": "d003-w20",
+        "de": "vierzehn",
+        "en": "fourteen",
+        "ar": "أربعة عشر",
+        "examples": [
+          {
+            "de": "Hier sind vierzehn Bücher.",
+            "en": "There are fourteen books here.",
+            "ar": "هنا أربعة عشر كتابًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w21",
+        "de": "fünfzehn",
+        "en": "fifteen",
+        "ar": "خمسة عشر",
+        "examples": [
+          {
+            "de": "Lina ist fünfzehn Jahre alt.",
+            "en": "Lina is fifteen years old.",
+            "ar": "عمر لينا خمسة عشر عامًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w22",
+        "de": "sechzehn",
+        "en": "sixteen",
+        "ar": "ستة عشر",
+        "examples": [
+          {
+            "de": "Wir sind sechzehn Personen.",
+            "en": "There are sixteen of us.",
+            "ar": "عددنا ستة عشر شخصًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w23",
+        "de": "siebzehn",
+        "en": "seventeen",
+        "ar": "سبعة عشر",
+        "examples": [
+          {
+            "de": "Die Nummer ist siebzehn.",
+            "en": "The number is seventeen.",
+            "ar": "الرقم هو سبعة عشر."
+          }
+        ]
+      },
+      {
+        "id": "d003-w24",
+        "de": "achtzehn",
+        "en": "eighteen",
+        "ar": "ثمانية عشر",
+        "examples": [
+          {
+            "de": "Ich bin achtzehn.",
+            "en": "I’m eighteen.",
+            "ar": "عمري ثمانية عشر عامًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w25",
+        "de": "neunzehn",
+        "en": "nineteen",
+        "ar": "تسعة عشر",
+        "examples": [
+          {
+            "de": "Wir sind zwölf Personen. Ich bin neunzehn Jahre alt. Meine Freundin Eva ist zweiundzwanzig.",
+            "en": "There are twelve of us. I’m nineteen years old. My friend Eva is twenty-two.",
+            "ar": "عددنا اثنا عشر شخصًا. عمري تسعة عشر عامًا، وعمر صديقتي إيفا اثنان وعشرون عامًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w26",
+        "de": "zweiundzwanzig",
+        "en": "twenty-two",
+        "ar": "اثنان وعشرون",
+        "examples": [
+          {
+            "de": "Wir sind zwölf Personen. Ich bin neunzehn Jahre alt. Meine Freundin Eva ist zweiundzwanzig.",
+            "en": "There are twelve of us. I’m nineteen years old. My friend Eva is twenty-two.",
+            "ar": "عددنا اثنا عشر شخصًا. عمري تسعة عشر عامًا، وعمر صديقتي إيفا اثنان وعشرون عامًا."
+          }
+        ]
+      },
+      {
+        "id": "d003-w27",
+        "de": "Nummer",
+        "en": "number",
+        "ar": "رقم",
+        "article": "die",
+        "plural": "die Nummern",
+        "examples": [
+          {
+            "de": "Hallo Emma, hier ist Leo. Ich bin jetzt im Kurs Nummer vier. Mein Kurs beginnt um zehn Uhr.",
+            "en": "Hi Emma, it’s Leo. I’m in course number four now. My class starts at ten.",
+            "ar": "مرحبًا إيما، معك ليو. أنا الآن في الدورة رقم أربعة. تبدأ حصتي في العاشرة."
+          }
+        ]
+      },
+      {
+        "id": "d003-w28",
+        "de": "Jahr",
+        "en": "year",
+        "ar": "سنة",
+        "article": "das",
+        "plural": "die Jahre",
+        "examples": [
+          {
+            "de": "Ein Jahr hat zwölf Monate.",
+            "en": "A year has twelve months.",
+            "ar": "في السنة اثنا عشر شهرًا."
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "State an age, decode two-digit numbers and confirm a code including zero.",
+          "ar": "اذكر العمر وميّز الأعداد ذات الرقمين وأكّد رمزًا يبدأ بصفر."
+        },
+        "body": {
+          "en": "Use sein for age: Ich bin zwanzig Jahre alt. Ask Wie alt bist du? or Wie alt sind Sie? Phone numbers are usually read digit by digit. From 21 to 99, non-round numbers put the unit before und and the tens.",
+          "ar": "نستخدم sein للتعبير عن العمر: Ich bin zwanzig Jahre alt. نسأل Wie alt bist du? أو Wie alt sind Sie? تُقرأ أرقام الهاتف عادة رقمًا رقمًا. في الأعداد غير المستديرة من 21 إلى 99 تسبق الآحاد كلمة und ثم العشرات."
+        },
+        "examples": [
+          {
+            "de": "Guten Tag, mein Name ist Klein. Wie heißen Sie?",
+            "en": "Hello, my name is Klein. What’s your name?",
+            "ar": "مرحبًا، اسمي كلاين. ما اسم حضرتك؟"
+          },
+          {
+            "de": "Lea Roth. Ich bin hier für den Kurs.",
+            "en": "Lea Roth. I’m here for the class.",
+            "ar": "ليا روث. جئت لحضور الدورة."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "1",
+            "eins"
+          ],
+          [
+            "11",
+            "elf"
+          ],
+          [
+            "12",
+            "zwölf"
+          ],
+          [
+            "16",
+            "sechzehn"
+          ],
+          [
+            "17",
+            "siebzehn"
+          ],
+          [
+            "20",
+            "zwanzig"
+          ],
+          [
+            "21",
+            "einundzwanzig"
+          ],
+          [
+            "30",
+            "dreißig"
+          ],
+          [
+            "40",
+            "vierzig"
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "Say eins on its own but ein before und. In sechzehn and siebzehn the first part is shorter. Compare dreizehn with dreißig. Dictate three codes, then read them back digit by digit.",
+          "ar": "قل eins منفردة وein قبل und. يختصر الجزء الأول في sechzehn وsiebzehn. قارن dreizehn وdreißig. أملِ ثلاثة رموز ثم اقرأ كل رمز رقمًا رقمًا."
+        },
+        "examples": [
+          {
+            "de": "Wie alt sind Sie, Frau Roth?",
+            "en": "How old are you, Ms Roth?",
+            "ar": "كم عمرك يا سيدة روث؟"
+          },
+          {
+            "de": "Ich bin dreißig Jahre alt.",
+            "en": "I’m thirty years old.",
+            "ar": "عمري ثلاثون عامًا."
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Ich habe zwanzig Jahre alt.",
+        "body": {
+          "en": "Use sein for age. Keep the initial zero when reading a code.",
+          "ar": "استخدم sein للعمر ولا تحذف الصفر الأول عند قراءة الرمز."
+        },
+        "examples": [
+          {
+            "de": "Ich bin zwanzig Jahre alt.",
+            "en": "I am twenty years old.",
+            "ar": "عمري عشرون عامًا."
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Make a number line from zero to twenty. Cover the odd numbers and say them. Write six fictional three-digit codes, including one starting with zero. Dictate them in reverse order and compare digit by digit.",
+          "ar": "ارسم خط أعداد من صفر إلى عشرين. غطِّ الأعداد الفردية وانطقها. اكتب ستة رموز افتراضية من ثلاثة أرقام يبدأ أحدها بصفر. أملِ الرموز من الأخير إلى الأول وقارن كل رقم."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "z",
+        "ipa": "ts",
+        "id": "d003-sound0",
+        "instructions": {
+          "en": "Start with a brief t and release into s. Keep both sounds in one beat.\nSay both examples slowly, then at conversational speed.",
+          "ar": "ابدأ بتاء قصيرة ثم انتقل مباشرة إلى السين في دفعة واحدة.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "zwei",
+            "en": "two",
+            "ar": "اثنان"
+          },
+          {
+            "de": "zehn",
+            "en": "ten",
+            "ar": "عشرة"
+          }
+        ]
+      },
+      {
+        "target": "ü",
+        "ipa": "ʏ",
+        "id": "d003-sound1",
+        "instructions": {
+          "en": "Start from a short i and round the lips without moving the tongue back.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "ابدأ بحركة i قصيرة ودوّر شفتيك دون إرجاع اللسان.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "fünf",
+            "en": "five",
+            "ar": "خمسة"
+          },
+          {
+            "de": "fünfzehn",
+            "en": "fifteen",
+            "ar": "خمسة عشر"
+          }
+        ]
+      },
+      {
+        "target": "ö",
+        "ipa": "œ",
+        "id": "d003-sound2",
+        "instructions": {
+          "en": "Say a short open e with rounded lips. Compare the lip shape with ü in fünf.\nUse each word in a short phrase. Repeat without reading.",
+          "ar": "انطق e مفتوحة قصيرة بشفتين مدورتين وقارنها بصوت ü في fünf.\nاستعمل كل كلمة في عبارة قصيرة ثم كررها من الذاكرة."
+        },
+        "words": [
+          {
+            "de": "zwölf",
+            "en": "twelve",
+            "ar": "اثنا عشر"
+          },
+          {
+            "de": "können",
+            "en": "can",
+            "ar": "يستطيع"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d003-track",
+        "title": {
+          "en": "The door code",
+          "ar": "رمز الباب"
+        },
+        "speakers": [
+          "Emma",
+          "Sami"
+        ],
+        "transcript": {
+          "de": "Hallo, ich bin Emma. Wie heißt du?\nIch heiße Sami. Bist du auch im Kurs für junge Erwachsene?\nJa, ich bin zwanzig. Und wie alt bist du?\nEinundzwanzig. In welchem Raum sind wir heute?\nIn Raum zwölf. Hast du den Code für die Tür?\nJa, null, zwei, fünf, neun.\nNull, zwei, fünf, sieben?\nNein, am Ende eine Neun.",
+          "en": "Hi, I’m Emma. What’s your name?\nMy name’s Sami. Are you in the young adults’ class too?\nYes, I’m twenty. And how old are you?\nTwenty-one. Which room are we in today?\nIn room twelve. Do you have the door code?\nYes, zero, two, five, nine.\nZero, two, five, seven?\nNo, a nine at the end.",
+          "ar": "مرحبًا، أنا إيما. ما اسمك؟\nاسمي سامي. هل أنتِ أيضًا في دورة الشباب؟\nنعم، عمري عشرون سنة. وكم عمرك؟\nإحدى وعشرون سنة. في أي قاعة نحن اليوم؟\nفي القاعة الثانية عشرة. هل لديك رمز الباب؟\nنعم، صفر، اثنان، خمسة، تسعة.\nصفر، اثنان، خمسة، سبعة؟\nلا، الرقم الأخير تسعة."
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for ages and the corrected last digit. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على الأعمار والرقم الأخير بعد تصحيحه. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d003-listening0",
+            "skill": "listening",
+            "de": "Wie alt ist Emma?",
+            "options": [
+              "einundzwanzig",
+              "zwölf",
+              "zwanzig"
+            ],
+            "accepted": [
+              [
+                "zwanzig"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Yes, I’m twenty. And how old are you?",
+              "ar": "الدليل: نعم، عمري عشرون سنة. وكم عمرك؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d003-listening1",
+            "skill": "listening",
+            "de": "Wie alt ist Sami?",
+            "options": [
+              "einundzwanzig",
+              "zwanzig",
+              "neunzehn"
+            ],
+            "accepted": [
+              [
+                "einundzwanzig"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Twenty-one. Which room are we in today?",
+              "ar": "الدليل: إحدى وعشرون سنة. في أي قاعة نحن اليوم؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d003-listening2",
+            "skill": "listening",
+            "de": "Wo ist der Kurs heute?",
+            "options": [
+              "Raum zwei",
+              "Raum zwölf",
+              "Raum neun"
+            ],
+            "accepted": [
+              [
+                "Raum zwölf"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: In room twelve. Do you have the door code?",
+              "ar": "الدليل: في القاعة الثانية عشرة. هل لديك رمز الباب؟"
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d003-listening3",
+            "skill": "listening",
+            "de": "Wie lautet der richtige Code?",
+            "options": [
+              "0257",
+              "2059",
+              "0259"
+            ],
+            "accepted": [
+              [
+                "0259"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Yes, zero, two, five, nine.",
+              "ar": "الدليل: نعم، صفر، اثنان، خمسة، تسعة."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d003-read",
+        "title": {
+          "de": "Leos Nachricht",
+          "en": "Leo’s message",
+          "ar": "رسالة ليو"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo Emma, hier ist Leo. Ich bin jetzt im Kurs Nummer vier. Mein Kurs beginnt um zehn Uhr.",
+            "en": "Hi Emma, it’s Leo. I’m in course number four now. My class starts at ten.",
+            "ar": "مرحبًا إيما، معك ليو. أنا الآن في الدورة رقم أربعة. تبدأ حصتي في العاشرة."
+          },
+          {
+            "de": "Wir sind zwölf Personen. Ich bin neunzehn Jahre alt. Meine Freundin Eva ist zweiundzwanzig.",
+            "en": "There are twelve of us. I’m nineteen years old. My friend Eva is twenty-two.",
+            "ar": "عددنا اثنا عشر شخصًا. عمري تسعة عشر عامًا، وعمر صديقتي إيفا اثنان وعشرون عامًا."
+          },
+          {
+            "de": "Heute lernen wir in Raum acht, morgen in Raum elf. Die Tür ist offen.",
+            "en": "Today we’re studying in room eight, tomorrow in room eleven. The door is open.",
+            "ar": "ندرس اليوم في القاعة الثامنة وغدًا في القاعة الحادية عشرة. الباب مفتوح."
+          },
+          {
+            "de": "Meine neue Nummer endet auf drei, null, sechs. Ruf mich bitte nach dem Kurs an!",
+            "en": "My new number ends in three, zero, six. Please call me after class!",
+            "ar": "ينتهي رقمي الجديد بثلاثة، صفر، ستة. اتصلي بي من فضلك بعد الحصة!"
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for person, age, room, number. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والعمر والقاعة والرقم. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d003-speak",
+      "instructions": {
+        "en": "Register for a course. Give a fictional age and three-digit course code. The clerk repeats one digit incorrectly. Correct it politely and switch roles.",
+        "ar": "سجّل في دورة. اذكر عمرًا افتراضيًا ورمز دورة من ثلاثة أرقام. يكرر الموظف رقمًا خطأ. صححه بأدب وتبادلا الأدوار."
+      },
+      "lines": [
+        {
+          "de": "Guten Tag, mein Name ist Klein. Wie heißen Sie?",
+          "en": "Hello, my name is Klein. What’s your name?",
+          "ar": "مرحبًا، اسمي كلاين. ما اسم حضرتك؟",
+          "speaker": "Frau Klein"
+        },
+        {
+          "de": "Lea Roth. Ich bin hier für den Kurs.",
+          "en": "Lea Roth. I’m here for the class.",
+          "ar": "ليا روث. جئت لحضور الدورة.",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Wie alt sind Sie, Frau Roth?",
+          "en": "How old are you, Ms Roth?",
+          "ar": "كم عمرك يا سيدة روث؟",
+          "speaker": "Frau Klein"
+        },
+        {
+          "de": "Ich bin dreißig Jahre alt.",
+          "en": "I’m thirty years old.",
+          "ar": "عمري ثلاثون عامًا.",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Und wie lautet Ihre Kursnummer?",
+          "en": "And what’s your course number?",
+          "ar": "وما رقم دورتك؟",
+          "speaker": "Frau Klein"
+        },
+        {
+          "de": "Vier, eins, acht. Ist das hier richtig?",
+          "en": "Four, one, eight. Am I in the right place?",
+          "ar": "أربعة، واحد، ثمانية. هل أنا في المكان الصحيح؟",
+          "speaker": "Lea"
+        },
+        {
+          "de": "Ja, genau. Willkommen!",
+          "en": "Yes, that’s right. Welcome!",
+          "ar": "نعم، بالضبط. أهلًا بك!",
+          "speaker": "Frau Klein"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Read the three digits separately. Confirm the corrected digit.",
+          "ar": "اقرأ الأرقام الثلاثة منفصلة وأكّد الرقم المصحح."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d003-write",
+      "instructions": {
+        "en": "Write a registration note with a fictional name, age, room and course code. Spell out the numbers. Convert them back to digits to check the order.",
+        "ar": "اكتب ملاحظة للتسجيل فيها اسم افتراضي وعمر وقاعة ورمز الدورة. اكتب الأعداد بالحروف ثم حوّلها إلى أرقام للتحقق من ترتيبها."
+      },
+      "starters": [
+        "Ich bin",
+        "Mein Kurs",
+        "Meine Kursnummer"
+      ],
+      "model": [
+        {
+          "de": "Ich bin Kim. Ich bin neunzehn Jahre alt. Mein Kurs ist in Raum elf. Meine Kursnummer ist null, drei, acht.",
+          "en": "I’m Kim. I’m nineteen. My class is in room eleven. My course number is zero, three, eight.",
+          "ar": "أنا كيم. عمري تسعة عشر عامًا. حصتي في القاعة الحادية عشرة. رقم دورتي صفر، ثلاثة، ثمانية."
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Use sein for age. Keep the initial zero when reading a code.",
+          "ar": "استخدم sein للعمر ولا تحذف الصفر الأول عند قراءة الرمز."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d003-q1",
+        "type": "conjugation",
+        "de": "Ich ___ elf Jahre alt. (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "bin"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: ich → sein → bin",
+          "ar": "الفاعل والصيغة: ich → sein → bin"
+        }
+      },
+      {
+        "id": "d003-q2",
+        "type": "conjugation",
+        "de": "Wie alt ___ Sie? (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: Sie → sein → sind",
+          "ar": "الفاعل والصيغة: Sie → sein → sind"
+        }
+      },
+      {
+        "id": "d003-q3",
+        "type": "conjugation",
+        "de": "Du ___ neunzehn. (sein)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "bist"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: du → sein → bist",
+          "ar": "الفاعل والصيغة: du → sein → bist"
+        }
+      },
+      {
+        "id": "d003-q4",
+        "type": "correction",
+        "de": "Ich bin sechszehn.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ich bin sechzehn."
+          ]
+        ],
+        "explanation": {
+          "en": "sechs → sechzehn → Ich bin sechzehn.",
+          "ar": "sechs → sechzehn → Ich bin sechzehn."
+        }
+      },
+      {
+        "id": "d003-q5",
+        "type": "correction",
+        "de": "Der Code ist sieben, ein.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Der Code ist sieben, eins."
+          ]
+        ],
+        "explanation": {
+          "en": "1 → eins → Der Code ist sieben, eins.",
+          "ar": "1 → eins → Der Code ist sieben, eins."
+        }
+      },
+      {
+        "id": "d003-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Wie.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Wie."
+        },
+        "accepted": [
+          [
+            "Wie alt bist du"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Wie alt + bist + du",
+          "ar": "الترتيب: Wie alt + bist + du"
+        },
+        "options": [
+          "du",
+          "bist",
+          "alt",
+          "Wie"
+        ]
+      },
+      {
+        "id": "d003-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Ich.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Ich."
+        },
+        "accepted": [
+          [
+            "Ich bin zwanzig Jahre alt"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: ich + bin + Alter",
+          "ar": "الترتيب: ich + bin + Alter"
+        },
+        "options": [
+          "alt",
+          "Jahre",
+          "zwanzig",
+          "bin",
+          "Ich"
+        ]
+      },
+      {
+        "id": "d003-q8",
+        "skill": "language",
+        "de": "21",
+        "options": [
+          "zwölf",
+          "zwanzigeins",
+          "einundzwanzig"
+        ],
+        "accepted": [
+          [
+            "einundzwanzig"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: 1 + und + 20",
+          "ar": "مفتاح الحل: 1 + und + 20"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d003-q9",
+        "skill": "language",
+        "de": "30",
+        "options": [
+          "dreißig",
+          "dreizehn",
+          "drei"
+        ],
+        "accepted": [
+          [
+            "dreißig"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: drei + ßig",
+          "ar": "مفتاح الحل: drei + ßig"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d003-q10",
+        "skill": "language",
+        "de": "017",
+        "options": [
+          "eins sieben null",
+          "null eins sieben",
+          "null sieben eins"
+        ],
+        "accepted": [
+          [
+            "null eins sieben"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: 0 · 1 · 7",
+          "ar": "مفتاح الحل: 0 · 1 · 7"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d003-reading0",
+        "skill": "reading",
+        "de": "In welchem Kurs ist Leo?",
+        "options": [
+          "acht",
+          "elf",
+          "vier"
+        ],
+        "accepted": [
+          [
+            "vier"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Hi Emma, it’s Leo. I’m in course number four now. My class starts at ten.",
+          "ar": "الدليل: مرحبًا إيما، معك ليو. أنا الآن في الدورة رقم أربعة. تبدأ حصتي في العاشرة."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for person, age, room, number. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والعمر والقاعة والرقم. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d003-reading1",
+        "skill": "reading",
+        "de": "Wie viele Personen sind im Kurs?",
+        "options": [
+          "zwölf",
+          "neunzehn",
+          "zehn"
+        ],
+        "accepted": [
+          [
+            "zwölf"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: There are twelve of us. I’m nineteen years old. My friend Eva is twenty-two.",
+          "ar": "الدليل: عددنا اثنا عشر شخصًا. عمري تسعة عشر عامًا، وعمر صديقتي إيفا اثنان وعشرون عامًا."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d003-reading2",
+        "skill": "reading",
+        "de": "Wie alt ist Eva?",
+        "options": [
+          "zwölf",
+          "zweiundzwanzig",
+          "neunzehn"
+        ],
+        "accepted": [
+          [
+            "zweiundzwanzig"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: There are twelve of us. I’m nineteen years old. My friend Eva is twenty-two.",
+          "ar": "الدليل: عددنا اثنا عشر شخصًا. عمري تسعة عشر عامًا، وعمر صديقتي إيفا اثنان وعشرون عامًا."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d003-reading3",
+        "skill": "reading",
+        "de": "Wo ist der Kurs morgen?",
+        "options": [
+          "Raum acht",
+          "Raum vier",
+          "Raum elf"
+        ],
+        "accepted": [
+          [
+            "Raum elf"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Today we’re studying in room eight, tomorrow in room eleven. The door is open.",
+          "ar": "الدليل: ندرس اليوم في القاعة الثامنة وغدًا في القاعة الحادية عشرة. الباب مفتوح."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d003-article",
+        "de": "Nummer",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "die"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "die Nummer → die Nummern",
+          "ar": "die Nummer → die Nummern"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d003-plural",
+        "de": "die Nummer",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Nummern"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Nummern",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Nummern"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "siebzehn",
+        "en": "seventeen",
+        "ar": "سبعة عشر",
+        "id": "d003-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "achtzehn",
+        "en": "eighteen",
+        "ar": "ثمانية عشر",
+        "id": "d003-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "neunzehn",
+        "en": "nineteen",
+        "ar": "تسعة عشر",
+        "id": "d003-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zweiundzwanzig",
+        "en": "twenty-two",
+        "ar": "اثنان وعشرون",
+        "id": "d003-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Nummer",
+        "en": "number",
+        "ar": "رقم",
+        "id": "d003-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "das Jahr",
+        "en": "year",
+        "ar": "سنة",
+        "id": "d003-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "ich",
+        "en": "I",
+        "ar": "أنا",
+        "id": "d003-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "du",
+        "en": "you (informal)",
+        "ar": "أنتَ أو أنتِ (للمفرد في خطاب غير رسمي)",
+        "id": "d003-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Sie",
+        "en": "you (formal)",
+        "ar": "حضرتك أو حضراتكم (خطاب رسمي)",
+        "id": "d003-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d003-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Wie geht’s?",
+        "en": "How are you?",
+        "ar": "كيف حالك؟",
+        "id": "d003-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Guten Morgen",
+        "en": "good morning",
+        "ar": "صباح الخير",
+        "id": "d003-card11",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Bis später",
+        "en": "see you later",
+        "ar": "أراك لاحقًا",
+        "id": "d003-card12",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d003-repair",
+        "kind": "grammar",
+        "de": "Ich bin zwanzig Jahre alt.",
+        "en": "I am twenty years old.",
+        "ar": "عمري عشرون عامًا."
+      },
+      {
+        "id": "d003-plural-review",
+        "kind": "vocabulary",
+        "de": "die Nummer / die Nummern",
+        "en": "number",
+        "ar": "رقم"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Work without notes. Only the selected answers count towards the score.",
+        "ar": "أجب دون ملاحظات. تُحتسب النقاط على الإجابات المحددة فقط."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d003-exam1",
+          "skill": "language",
+          "de": "Wie alt ___ dein Bruder?",
+          "options": [
+            "ist",
+            "bist",
+            "bin"
+          ],
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Your brother is one person in the third person.",
+            "ar": "الأخ مفرد غائب."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d003-exam2",
+          "skill": "language",
+          "de": "Kursnummer: acht, null, vier",
+          "options": [
+            "840",
+            "804",
+            "408"
+          ],
+          "accepted": [
+            [
+              "804"
+            ]
+          ],
+          "explanation": {
+            "en": "The zero sits between eight and four.",
+            "ar": "الصفر بين الثمانية والأربعة."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d003-exam3",
+          "skill": "reading",
+          "de": "„Ich bin siebzehn.“ Wie alt bin ich?",
+          "options": [
+            "70",
+            "7",
+            "17"
+          ],
+          "accepted": [
+            [
+              "17"
+            ]
+          ],
+          "explanation": {
+            "en": "The ending zehn adds ten.",
+            "ar": "تضيف النهاية zehn عشرة إلى العدد."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d003-exam4",
+          "skill": "reading",
+          "de": "„Lea ist 20. Tom ist ein Jahr älter.“ Wie alt ist Tom?",
+          "options": [
+            "21",
+            "19",
+            "22"
+          ],
+          "accepted": [
+            [
+              "21"
+            ]
+          ],
+          "explanation": {
+            "en": "One year older means adding one.",
+            "ar": "أكبر بسنة يعني إضافة واحد."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d003-exam5",
+          "skill": "language",
+          "de": "Raum 12, Kurs 16. Welche Kursnummer stimmt?",
+          "options": [
+            "zwölf",
+            "sechzehn",
+            "sechs"
+          ],
+          "accepted": [
+            [
+              "sechzehn"
+            ]
+          ],
+          "explanation": {
+            "en": "Look at the course number, not the room.",
+            "ar": "المطلوب رقم الدورة وهو 16، أما 12 فرقم القاعة."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ]
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}

@@ -1,7 +1,8 @@
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
-import { AppText, PrimaryButton, ProgressBar, SecondaryButton } from '@/components/ui';
+import { AppText, SecondaryButton } from '@/components/ui';
+import { Sheet, WineButton } from './ModuleKit';
 import type { Verdict } from '@/features/curriculum/engine';
 import { readRecord, writeRecord } from '@/repositories/learningRecords';
 import type { Question } from '@/schemas/learning';
@@ -53,16 +54,21 @@ export function ExerciseSession({ id, questions, language }: { id: string; quest
   </CompletionCard>;
   const q = questions[at]!;
   return <View style={s.wrap}>
-    <View style={s.head}>
-      <AppText variant="label" style={s.counter}>{ui.exercise} {at + 1} / {questions.length}</AppText>
-      <AppText variant="caption">{ui.correct} · {correct}</AppText>
-    </View>
-    <ProgressBar value={done / questions.length} accessibilityLabel={ui.progress} />
+    <Sheet>
+      <View style={s.head}>
+        <AppText variant="label" style={s.counter}>{ui.exercise} {'\u2066'}{at + 1} / {questions.length}{'\u2069'}</AppText>
+        <AppText variant="caption">{ui.correct} · {correct}</AppText>
+      </View>
+      <View style={s.bar} accessibilityRole="progressbar" accessibilityLabel={ui.progress}
+        accessibilityValue={{ min: 0, max: questions.length, now: done }}>
+        <View style={[s.fill, { width: `${(100 * done) / questions.length}%` }]} />
+      </View>
+    </Sheet>
     <QuestionCard key={q.id} q={q} language={language} onSubmit={(_, verdict) => void record(q, verdict)} />
     {error && <AppText>{ui.unavailable}</AppText>}
     <View style={s.nav}>
-      <View style={s.flex}><SecondaryButton label={ui.previous} disabled={!at} onPress={() => go(at - 1)} /></View>
-      <View style={s.flex}><PrimaryButton label={ui.next} disabled={!results[q.id]} onPress={() => go(at + 1)} /></View>
+      <WineButton tone="cream" label={ui.previous} disabled={!at} onPress={() => go(at - 1)} />
+      <WineButton tone="green" label={ui.next} disabled={!results[q.id]} onPress={() => go(at + 1)} />
     </View>
   </View>;
 }
@@ -70,7 +76,8 @@ export function ExerciseSession({ id, questions, language }: { id: string; quest
 const s = StyleSheet.create({
   wrap: { gap: 12 },
   head: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  counter: { color: '#244638' },
+  counter: { color: '#1F2B25', fontSize: 17 },
+  bar: { height: 10, borderRadius: 5, backgroundColor: '#EADBBE', overflow: 'hidden' },
+  fill: { height: 10, borderRadius: 5, backgroundColor: '#244638' },
   nav: { flexDirection: 'row', gap: 10 },
-  flex: { flex: 1 },
 });

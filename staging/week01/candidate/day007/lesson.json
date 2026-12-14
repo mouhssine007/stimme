@@ -1,0 +1,1733 @@
+{
+  "schemaVersion": "1.1.0",
+  "level": "A1",
+  "week": 1,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "schedule": [
+    {
+      "section": "pronunciation",
+      "minutes": 7
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 10
+    },
+    {
+      "section": "grammar",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 12
+    },
+    {
+      "section": "reading",
+      "minutes": 12
+    },
+    {
+      "section": "speaking",
+      "minutes": 8
+    },
+    {
+      "section": "writing",
+      "minutes": 8
+    },
+    {
+      "section": "exercises",
+      "minutes": 8
+    },
+    {
+      "section": "recall",
+      "minutes": 5
+    },
+    {
+      "section": "mastery",
+      "minutes": 40
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "id": "a1-day-007",
+  "day": 7,
+  "title": {
+    "de": "Wiederholung und Wochentest",
+    "en": "Review and weekly assessment",
+    "ar": "المراجعة والتقييم الأسبوعي"
+  },
+  "objectives": {
+    "en": "Combine greetings, personal details, numbers, languages and polite clarification in a new situation. Check your work without notes.",
+    "ar": "اجمع بين التحية والبيانات الشخصية والأعداد واللغات وطلب التوضيح بأدب في موقف جديد. اختبر نفسك دون ملاحظات."
+  },
+  "prerequisites": [
+    "a1-day-006"
+  ],
+  "audioStatus": "pending",
+  "integrationStatus": "staging",
+  "learning": {
+    "words": [
+      {
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى",
+        "id": "d007-w01",
+        "examples": [
+          {
+            "de": "Wie heißen Sie?",
+            "en": "What’s your name? (formal)",
+            "ar": "ما اسم حضرتك؟"
+          }
+        ]
+      },
+      {
+        "de": "wohnen",
+        "en": "to live",
+        "ar": "يسكن",
+        "id": "d007-w02",
+        "examples": [
+          {
+            "de": "Wo wohnen Sie jetzt?",
+            "en": "Where do you live now?",
+            "ar": "أين تسكن الآن؟"
+          }
+        ]
+      },
+      {
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث",
+        "id": "d007-w03",
+        "examples": [
+          {
+            "de": "Zu Hause sprechen wir Spanisch. Meine Schwester spricht auch Englisch. Ich lerne Deutsch.",
+            "en": "We speak Spanish at home. My sister also speaks English. I’m learning German.",
+            "ar": "نتحدث الإسبانية في البيت. وتتحدث أختي الإنجليزية أيضًا. أنا أتعلم الألمانية."
+          }
+        ]
+      },
+      {
+        "de": "einundzwanzig",
+        "en": "twenty-one",
+        "ar": "واحد وعشرون",
+        "id": "d007-w04",
+        "examples": [
+          {
+            "de": "Amira ist einundzwanzig und kommt aus Rabat. Jonas ist dreißig und kommt aus Hamburg. Beide wohnen jetzt in Leipzig.",
+            "en": "Amira is twenty-one and comes from Rabat. Jonas is thirty and comes from Hamburg. Both now live in Leipzig.",
+            "ar": "عمر أميرة واحد وعشرون عامًا وهي من الرباط. عمر يوناس ثلاثون عامًا وهو من هامبورغ. كلاهما يسكن الآن في لايبزيغ."
+          }
+        ]
+      },
+      {
+        "de": "bereit",
+        "en": "ready",
+        "ar": "مستعد",
+        "id": "d007-w05",
+        "examples": [
+          {
+            "de": "Ich bin noch ein bisschen müde, aber ich bin bereit. Und ihr? Wer seid ihr?",
+            "en": "I’m still a little tired, but I’m ready. And you? Who are you all?",
+            "ar": "ما زلت متعبة قليلًا، لكنني مستعدة. وأنتم؟ من أنتم؟"
+          }
+        ]
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d007-w06",
+        "examples": [
+          {
+            "de": "Woher kommt deine Schwester?",
+            "en": "Where’s your sister from?",
+            "ar": "من أين أختك؟"
+          }
+        ]
+      },
+      {
+        "de": "wann",
+        "en": "when",
+        "ar": "متى",
+        "id": "d007-w07",
+        "examples": [
+          {
+            "de": "In Köln. Entschuldigung, wann beginnt der Kurs?",
+            "en": "In Cologne. Excuse me, when does class start?",
+            "ar": "في كولونيا. عذرًا، متى تبدأ الحصة؟"
+          }
+        ]
+      },
+      {
+        "de": "noch einmal",
+        "en": "once again",
+        "ar": "مرة أخرى",
+        "id": "d007-w08",
+        "examples": [
+          {
+            "de": "Bitte sagen Sie das noch einmal.",
+            "en": "Please say that again.",
+            "ar": "أعد ذلك من فضلك."
+          }
+        ]
+      },
+      {
+        "id": "d007-w9",
+        "de": "Lerngruppe",
+        "en": "study group",
+        "ar": "مجموعة دراسة",
+        "article": "die",
+        "plural": "die Lerngruppen",
+        "examples": [
+          {
+            "de": "Hallo! Wir sind Amira und Jonas. Wir suchen zwei Personen für eine Lerngruppe in Leipzig.",
+            "en": "Hello! We’re Amira and Jonas. We’re looking for two people for a study group in Leipzig.",
+            "ar": "مرحبًا! نحن أميرة ويوناس. نبحث عن شخصين لمجموعة دراسة في لايبزيغ."
+          }
+        ]
+      },
+      {
+        "id": "d007-w10",
+        "de": "am Freitag",
+        "en": "on Friday",
+        "ar": "يوم الجمعة",
+        "examples": [
+          {
+            "de": "Am Freitag lernen wir.",
+            "en": "We study on Friday.",
+            "ar": "ندرس يوم الجمعة."
+          }
+        ]
+      },
+      {
+        "id": "d007-w11",
+        "de": "am Montag",
+        "en": "on Monday",
+        "ar": "يوم الاثنين",
+        "examples": [
+          {
+            "de": "Am Montag arbeite ich.",
+            "en": "I work on Monday.",
+            "ar": "أعمل يوم الاثنين."
+          }
+        ]
+      },
+      {
+        "id": "d007-w12",
+        "de": "beide",
+        "en": "both",
+        "ar": "كلاهما",
+        "examples": [
+          {
+            "de": "Amira ist einundzwanzig und kommt aus Rabat. Jonas ist dreißig und kommt aus Hamburg. Beide wohnen jetzt in Leipzig.",
+            "en": "Amira is twenty-one and comes from Rabat. Jonas is thirty and comes from Hamburg. Both now live in Leipzig.",
+            "ar": "عمر أميرة واحد وعشرون عامًا وهي من الرباط. عمر يوناس ثلاثون عامًا وهو من هامبورغ. كلاهما يسكن الآن في لايبزيغ."
+          }
+        ]
+      },
+      {
+        "id": "d007-w13",
+        "de": "suchen",
+        "en": "to look for",
+        "ar": "يبحث عن",
+        "examples": [
+          {
+            "de": "Hallo! Wir sind Amira und Jonas. Wir suchen zwei Personen für eine Lerngruppe in Leipzig.",
+            "en": "Hello! We’re Amira and Jonas. We’re looking for two people for a study group in Leipzig.",
+            "ar": "مرحبًا! نحن أميرة ويوناس. نبحث عن شخصين لمجموعة دراسة في لايبزيغ."
+          }
+        ]
+      },
+      {
+        "id": "d007-w14",
+        "de": "schreiben",
+        "en": "to write",
+        "ar": "يكتب",
+        "examples": [
+          {
+            "de": "Wir schreiben eine Nachricht.",
+            "en": "We’re writing a message.",
+            "ar": "نكتب رسالة."
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Combine greetings, personal details, numbers, languages and polite clarification in a new situation. Check your work without notes.",
+          "ar": "اجمع بين التحية والبيانات الشخصية والأعداد واللغات وطلب التوضيح بأدب في موقف جديد. اختبر نفسك دون ملاحظات."
+        },
+        "body": {
+          "en": "Review introductions, numbers, origin, languages, sein and question order. First retrieve the forms without notes, then check them. The test is a classroom-style checkpoint, not an official Goethe examination.",
+          "ar": "راجع التعريف بالنفس والأعداد والمنشأ واللغات وتصريف sein وترتيب السؤال. استرجع الصيغ دون ملاحظات أولًا ثم تحقق منها. هذا تقييم تعليمي وليس امتحان غوته رسميًا."
+        },
+        "examples": [
+          {
+            "de": "Guten Tag! Ich bin Rosa. Sind Sie neu hier?",
+            "en": "Hello! I’m Rosa. Are you new here?",
+            "ar": "مرحبًا! أنا روزا. هل أنت جديد هنا؟"
+          },
+          {
+            "de": "Ja, ich heiße Karim. Ich komme aus Marokko.",
+            "en": "Yes, my name’s Karim. I’m from Morocco.",
+            "ar": "نعم، اسمي كريم. أنا من المغرب."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Read across, then cover the last column",
+          "ar": "اقرأ كل صف ثم غطِّ العمود الأخير"
+        },
+        "rows": [
+          [
+            "Name",
+            "Wie heißen Sie?",
+            "Ich heiße Ali."
+          ],
+          [
+            "Alter",
+            "Wie alt bist du?",
+            "Ich bin zwanzig."
+          ],
+          [
+            "Herkunft",
+            "Woher kommt ihr?",
+            "Wir kommen aus Bonn."
+          ],
+          [
+            "Sprache",
+            "Was sprichst du?",
+            "Ich spreche Deutsch."
+          ],
+          [
+            "Zeit",
+            "Wann beginnt der Kurs?",
+            "Um zehn Uhr."
+          ]
+        ]
+      },
+      {
+        "type": "tip",
+        "title": {
+          "en": "Try a substitution",
+          "ar": "جرّب الاستبدال"
+        },
+        "body": {
+          "en": "Hide the answers. Respond as yourself, then as a pair. Compare ihr seid and wir sind. Change each informal question to Sie and check the verb. Keep the question word when switching register.",
+          "ar": "أخفِ الأجوبة وأجب عن نفسك ثم عنك وعن زميل. قارن ihr seid وwir sind. حوّل كل سؤال غير رسمي إلى صيغة Sie وراجع الفعل مع إبقاء أداة الاستفهام."
+        },
+        "examples": [
+          {
+            "de": "Wo wohnen Sie jetzt?",
+            "en": "Where do you live now?",
+            "ar": "أين تسكن الآن؟"
+          },
+          {
+            "de": "In Köln. Entschuldigung, wann beginnt der Kurs?",
+            "en": "In Cologne. Excuse me, when does class start?",
+            "ar": "في كولونيا. عذرًا، متى تبدأ الحصة؟"
+          }
+        ]
+      },
+      {
+        "type": "mistake",
+        "title": {
+          "en": "Find and repair the error",
+          "ar": "اكتشف الخطأ وصحّحه"
+        },
+        "incorrect": "Woher wohnen Sie?",
+        "body": {
+          "en": "Check that the reply fits the invitation. Circle each verb and check its subject and position.",
+          "ar": "تأكد من أن الرد يناسب الدعوة. أحط كل فعل بدائرة وراجع فاعله وموقعه."
+        },
+        "examples": [
+          {
+            "de": "Wo wohnen Sie?",
+            "en": "Where do you live? (formal)",
+            "ar": "أين تسكن حضرتك؟"
+          }
+        ]
+      },
+      {
+        "type": "example",
+        "title": {
+          "en": "Speaking to two classmates",
+          "ar": "مخاطبة زميلين"
+        },
+        "body": {
+          "en": "For ihr, use heißt, wohnt, sprecht and seid. Compare a group question with an individual question.",
+          "ar": "مع ihr نستخدم heißt وwohnt وsprecht وseid. قارن سؤال الجماعة بسؤال الفرد."
+        },
+        "examples": [
+          {
+            "de": "Wie heißt ihr?",
+            "en": "What are your names?",
+            "ar": "ما أسماؤكم؟"
+          },
+          {
+            "de": "Wie heißt du?",
+            "en": "What’s your name?",
+            "ar": "ما اسمك؟"
+          }
+        ]
+      },
+      {
+        "type": "guidance",
+        "title": {
+          "en": "From the page to conversation",
+          "ar": "من النص إلى المحادثة"
+        },
+        "body": {
+          "en": "Without notes, prepare an identity card and a class timetable for a visitor. Ask six questions. Check each answer against the card. Circle one sound and one verb form to revisit after the test.",
+          "ar": "أعد من الذاكرة بطاقة تعريف وجدول حصص لزائر. اطرح ستة أسئلة وطابق كل جواب مع البطاقة. حدّد صوتًا وصيغة فعل لمراجعتهما بعد الاختبار."
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "target": "ei · ie",
+        "ipa": "aɪ̯ · iː",
+        "id": "d007-sound0",
+        "instructions": {
+          "en": "Alternate the glide in heißen and the steady long vowel in wie. Say each in a question.\nSay both examples slowly, then at conversational speed.",
+          "ar": "ناوب بين الحركة المزدوجة في heißen والصوت الطويل الثابت في wie. استعمل كل كلمة في سؤال.\nانطق المثالين ببطء ثم بسرعة المحادثة."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          {
+            "de": "wie",
+            "en": "how",
+            "ar": "كيف"
+          }
+        ]
+      },
+      {
+        "target": "ch",
+        "ipa": "ç · x",
+        "id": "d007-sound1",
+        "instructions": {
+          "en": "Move from the front of the mouth in ich to the back in noch. Keep the friction gentle.\nRecord both words twice and compare the stressed vowels.",
+          "ar": "انتقل من مقدمة الفم في ich إلى مؤخرته في noch مع احتكاك خفيف.\nسجّل الكلمتين مرتين وقارن الحركات المنبورة."
+        },
+        "words": [
+          {
+            "de": "ich",
+            "en": "I",
+            "ar": "أنا"
+          },
+          {
+            "de": "noch",
+            "en": "still",
+            "ar": "ما زال"
+          }
+        ]
+      },
+      {
+        "target": "-zehn · -zig",
+        "ipa": "tseːn · tsɪç",
+        "id": "d007-sound2",
+        "instructions": {
+          "en": "Stress the first syllable and keep the two endings distinct. In standard northern pronunciation final ig sounds like ich.\nUse each word in a short phrase. Repeat without reading.",
+          "ar": "انبر المقطع الأول وميّز النهايتين. في النطق المعياري الشمالي تشبه نهاية ig صوت ich.\nاستعمل كل كلمة في عبارة قصيرة ثم كررها من الذاكرة."
+        },
+        "words": [
+          {
+            "de": "dreizehn",
+            "en": "thirteen",
+            "ar": "ثلاثة عشر"
+          },
+          {
+            "de": "dreißig",
+            "en": "thirty",
+            "ar": "ثلاثون"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "d007-track",
+        "title": {
+          "en": "Nora’s first day",
+          "ar": "يوم نورا الأول"
+        },
+        "speakers": [
+          "Nora"
+        ],
+        "transcript": {
+          "de": "Guten Morgen! Ich heiße Nora López und bin zweiundzwanzig Jahre alt.\nIch komme aus Spanien, aus Madrid. Jetzt wohne ich mit meiner Schwester in Bonn.\nZu Hause sprechen wir Spanisch. Meine Schwester spricht auch Englisch. Ich lerne Deutsch.\nHeute ist mein erster Tag im Kurs. Der Kurs beginnt um acht Uhr in Raum zwölf.\nIch bin noch ein bisschen müde, aber ich bin bereit. Und ihr? Wer seid ihr?",
+          "en": "Good morning! My name’s Nora López and I’m twenty-two years old.\nI’m from Madrid in Spain. I live with my sister in Bonn now.\nWe speak Spanish at home. My sister also speaks English. I’m learning German.\nToday is my first day in class. Class starts at eight in room twelve.\nI’m still a little tired, but I’m ready. And you? Who are you all?",
+          "ar": "صباح الخير! اسمي نورا لوبيز وعمري اثنان وعشرون عامًا.\nأنا من مدريد في إسبانيا. أسكن الآن مع أختي في بون.\nنتحدث الإسبانية في البيت. وتتحدث أختي الإنجليزية أيضًا. أنا أتعلم الألمانية.\nاليوم هو يومي الأول في الدورة. تبدأ الحصة في الثامنة في القاعة الثانية عشرة.\nما زلت متعبة قليلًا، لكنني مستعدة. وأنتم؟ من أنتم؟"
+        },
+        "instructions": {
+          "en": "First identify the setting. Listen again for home language, age and classroom. Answer without the script. On the third pass, pause and repeat each turn. Before recordings are available, work with a reader.",
+          "ar": "حدّد الموقف أولًا ثم ركّز على لغة البيت والعمر والقاعة. أجب دون النظر إلى النص. في المرة الثالثة توقف وردد كل عبارة. قبل توفر التسجيلات اطلب من زميل قراءة النص."
+        },
+        "questions": [
+          {
+            "id": "d007-listening0",
+            "skill": "listening",
+            "de": "Wie alt ist Nora?",
+            "options": [
+              "22",
+              "20",
+              "12"
+            ],
+            "accepted": [
+              [
+                "22"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Good morning! My name’s Nora López and I’m twenty-two years old.",
+              "ar": "الدليل: صباح الخير! اسمي نورا لوبيز وعمري اثنان وعشرون عامًا."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d007-listening1",
+            "skill": "listening",
+            "de": "Mit wem wohnt Nora zusammen?",
+            "options": [
+              "mit Jonas",
+              "mit ihrer Schwester",
+              "mit Amira"
+            ],
+            "accepted": [
+              [
+                "mit ihrer Schwester"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: I’m from Madrid in Spain. I live with my sister in Bonn now.",
+              "ar": "الدليل: أنا من مدريد في إسبانيا. أسكن الآن مع أختي في بون."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d007-listening2",
+            "skill": "listening",
+            "de": "Welche Sprache sprechen die beiden zu Hause?",
+            "options": [
+              "Deutsch",
+              "Englisch",
+              "Spanisch"
+            ],
+            "accepted": [
+              [
+                "Spanisch"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: We speak Spanish at home. My sister also speaks English. I’m learning German.",
+              "ar": "الدليل: نتحدث الإسبانية في البيت. وتتحدث أختي الإنجليزية أيضًا. أنا أتعلم الألمانية."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          },
+          {
+            "id": "d007-listening3",
+            "skill": "listening",
+            "de": "Wo beginnt der Kurs um acht?",
+            "options": [
+              "in Raum zwölf",
+              "in Raum acht",
+              "in Raum zwei"
+            ],
+            "accepted": [
+              [
+                "in Raum zwölf"
+              ]
+            ],
+            "explanation": {
+              "en": "Evidence: Today is my first day in class. Class starts at eight in room twelve.",
+              "ar": "الدليل: اليوم هو يومي الأول في الدورة. تبدأ الحصة في الثامنة في القاعة الثانية عشرة."
+            },
+            "prompt": {
+              "en": "Answer from the conversation or recording.",
+              "ar": "أجب اعتمادًا على الحوار أو التسجيل."
+            },
+            "type": "single"
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "d007-read",
+        "title": {
+          "de": "Eine Lerngruppe in Leipzig",
+          "en": "A study group in Leipzig",
+          "ar": "مجموعة دراسة في لايبزيغ"
+        },
+        "paragraphs": [
+          {
+            "de": "Hallo! Wir sind Amira und Jonas. Wir suchen zwei Personen für eine Lerngruppe in Leipzig.",
+            "en": "Hello! We’re Amira and Jonas. We’re looking for two people for a study group in Leipzig.",
+            "ar": "مرحبًا! نحن أميرة ويوناس. نبحث عن شخصين لمجموعة دراسة في لايبزيغ."
+          },
+          {
+            "de": "Amira ist einundzwanzig und kommt aus Rabat. Jonas ist dreißig und kommt aus Hamburg. Beide wohnen jetzt in Leipzig.",
+            "en": "Amira is twenty-one and comes from Rabat. Jonas is thirty and comes from Hamburg. Both now live in Leipzig.",
+            "ar": "عمر أميرة واحد وعشرون عامًا وهي من الرباط. عمر يوناس ثلاثون عامًا وهو من هامبورغ. كلاهما يسكن الآن في لايبزيغ."
+          },
+          {
+            "de": "Wir sprechen Deutsch und ein bisschen Englisch. Wir lernen am Freitag um vier Uhr im Café am Markt.",
+            "en": "We speak German and a little English. We study on Friday at four at the café by the market.",
+            "ar": "نتحدث الألمانية وقليلًا من الإنجليزية. ندرس يوم الجمعة في الرابعة في المقهى بجوار السوق."
+          },
+          {
+            "de": "Am Montag haben wir keine Zeit. Passt dir der Freitag? Dann schreib uns bitte deinen Namen und deine Telefonnummer.",
+            "en": "We have no time on Monday. Does Friday work for you? Then please send us your name and phone number.",
+            "ar": "ليس لدينا وقت يوم الاثنين. هل يناسبك يوم الجمعة؟ إذن أرسل لنا اسمك ورقم هاتفك من فضلك."
+          }
+        ],
+        "category": {
+          "en": "Read once without translation. Make a chart for person, age, origin, meeting time. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والعمر والمنشأ والموعد. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      }
+    ],
+    "speaking": {
+      "id": "d007-speak",
+      "instructions": {
+        "en": "Simulate arriving at a new course. Introduce yourself, ask about a classmate, check the room and time, and repair one misunderstanding. Repeat without looking.",
+        "ar": "مثّل وصولك إلى دورة جديدة. عرّف بنفسك واسأل عن زميل وتحقق من القاعة والوقت وصحح سوء فهم. أعد الحوار دون النظر إلى النص."
+      },
+      "lines": [
+        {
+          "de": "Guten Tag! Ich bin Rosa. Sind Sie neu hier?",
+          "en": "Hello! I’m Rosa. Are you new here?",
+          "ar": "مرحبًا! أنا روزا. هل أنت جديد هنا؟",
+          "speaker": "Rosa"
+        },
+        {
+          "de": "Ja, ich heiße Karim. Ich komme aus Marokko.",
+          "en": "Yes, my name’s Karim. I’m from Morocco.",
+          "ar": "نعم، اسمي كريم. أنا من المغرب.",
+          "speaker": "Karim"
+        },
+        {
+          "de": "Wo wohnen Sie jetzt?",
+          "en": "Where do you live now?",
+          "ar": "أين تسكن الآن؟",
+          "speaker": "Rosa"
+        },
+        {
+          "de": "In Köln. Entschuldigung, wann beginnt der Kurs?",
+          "en": "In Cologne. Excuse me, when does class start?",
+          "ar": "في كولونيا. عذرًا، متى تبدأ الحصة؟",
+          "speaker": "Karim"
+        },
+        {
+          "de": "Um zehn Uhr. Wir sind in Raum dreizehn.",
+          "en": "At ten. We’re in room thirteen.",
+          "ar": "في العاشرة. نحن في القاعة الثالثة عشرة.",
+          "speaker": "Rosa"
+        },
+        {
+          "de": "Noch einmal, bitte. Raum dreißig?",
+          "en": "Could you repeat that, please? Room thirty?",
+          "ar": "مرة أخرى من فضلك. القاعة الثلاثون؟",
+          "speaker": "Karim"
+        },
+        {
+          "de": "Nein, dreizehn. Kommen Sie, wir gehen zusammen.",
+          "en": "No, thirteen. Come on, let’s go together.",
+          "ar": "لا، الثالثة عشرة. تفضل، لنذهب معًا.",
+          "speaker": "Rosa"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Did you complete both roles without reading? Record a second attempt with different details.",
+          "ar": "هل أدّيت الدورين دون قراءة؟ سجّل محاولة ثانية بتفاصيل مختلفة."
+        },
+        {
+          "en": "Include a clarification request and repeat the corrected number.",
+          "ar": "اطلب توضيحًا وكرّر الرقم المصحح."
+        }
+      ]
+    },
+    "writing": {
+      "id": "d007-write",
+      "instructions": {
+        "en": "Reply to the study group in five or six sentences. Say who you are, where you live, which languages you speak and whether Friday suits you. Ask about the meeting place.",
+        "ar": "أجب مجموعة الدراسة في خمس أو ست جمل. عرّف بنفسك واذكر سكنك ولغاتك وهل يناسبك الجمعة واسأل عن مكان اللقاء."
+      },
+      "starters": [
+        "Hallo"
+      ],
+      "model": [
+        {
+          "de": "Hallo! Ich heiße Ida. Ich wohne in Leipzig. Ich spreche Deutsch und Englisch. Am Freitag habe ich Zeit. Wo ist das Café?",
+          "en": "Hello! My name’s Ida. I live in Leipzig. I speak German and English. I’m free on Friday. Where’s the café?",
+          "ar": "مرحبًا! اسمي إيدا. أسكن في لايبزيغ. أتحدث الألمانية والإنجليزية. لدي وقت يوم الجمعة. أين المقهى؟"
+        }
+      ],
+      "rubric": [
+        {
+          "en": "Check that the reply fits the invitation. Circle each verb and check its subject and position.",
+          "ar": "تأكد من أن الرد يناسب الدعوة. أحط كل فعل بدائرة وراجع فاعله وموقعه."
+        },
+        {
+          "en": "Check every requested detail. Rewrite once without the sentence starters.",
+          "ar": "راجع كل معلومة مطلوبة ثم أعد الكتابة دون الاستعانة ببدايات الجمل."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "d007-q1",
+        "type": "conjugation",
+        "de": "Wie ___ ihr? (heißen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "heißt"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: ihr → heißt → heißt",
+          "ar": "الفاعل والصيغة: ihr → heißt → heißt"
+        }
+      },
+      {
+        "id": "d007-q2",
+        "type": "conjugation",
+        "de": "Wir ___ in Leipzig. (wohnen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "wohnen"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: wir → wohnen → wohnen",
+          "ar": "الفاعل والصيغة: wir → wohnen → wohnen"
+        }
+      },
+      {
+        "id": "d007-q3",
+        "type": "conjugation",
+        "de": "Mara ___ Spanisch. (sprechen)",
+        "prompt": {
+          "en": "Write only the missing verb in the present tense.",
+          "ar": "اكتب الفعل الناقص فقط بصيغة المضارع."
+        },
+        "accepted": [
+          [
+            "spricht"
+          ]
+        ],
+        "explanation": {
+          "en": "Subject and form: sie → spricht → spricht",
+          "ar": "الفاعل والصيغة: sie → spricht → spricht"
+        }
+      },
+      {
+        "id": "d007-q4",
+        "type": "correction",
+        "de": "Ich bin zwanzigundzwei.",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Ich bin zweiundzwanzig."
+          ]
+        ],
+        "explanation": {
+          "en": "2 + und + 20 → Ich bin zweiundzwanzig.",
+          "ar": "2 + und + 20 → Ich bin zweiundzwanzig."
+        }
+      },
+      {
+        "id": "d007-q5",
+        "type": "correction",
+        "de": "Wann der Kurs beginnt?",
+        "prompt": {
+          "en": "Rewrite the entire sentence. Keep the intended meaning and the same subject. Change only what is wrong.",
+          "ar": "أعد كتابة الجملة كاملة مع الحفاظ على المعنى والفاعل. غيّر الخطأ فقط."
+        },
+        "accepted": [
+          [
+            "Wann beginnt der Kurs?"
+          ]
+        ],
+        "explanation": {
+          "en": "Wann + beginnt → Wann beginnt der Kurs?",
+          "ar": "Wann + beginnt → Wann beginnt der Kurs?"
+        }
+      },
+      {
+        "id": "d007-q6",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Use all the words. Start with Woher.",
+          "ar": "استعمل كل الكلمات وابدأ بـ Woher."
+        },
+        "accepted": [
+          [
+            "Woher kommen Sie"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: Woher + kommen + Sie",
+          "ar": "الترتيب: Woher + kommen + Sie"
+        },
+        "options": [
+          "Sie",
+          "kommen",
+          "Woher"
+        ]
+      },
+      {
+        "id": "d007-q7",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Start with Wir and put the place last.",
+          "ar": "ابدأ بـ Wir وضع المكان في آخر الجملة."
+        },
+        "accepted": [
+          [
+            "Wir sind heute im Café"
+          ]
+        ],
+        "explanation": {
+          "en": "Pattern: wir + sind",
+          "ar": "الترتيب: wir + sind"
+        },
+        "options": [
+          "Café",
+          "im",
+          "heute",
+          "sind",
+          "Wir"
+        ]
+      },
+      {
+        "id": "d007-q8",
+        "skill": "language",
+        "de": "___? – Aus Rabat.",
+        "options": [
+          "Woher kommst du",
+          "Wo wohnst du",
+          "Wann kommst du"
+        ],
+        "accepted": [
+          [
+            "Woher kommst du"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Woher → aus",
+          "ar": "مفتاح الحل: Woher → aus"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d007-q9",
+        "skill": "language",
+        "de": "14",
+        "options": [
+          "vierzig",
+          "vierzehn",
+          "vier"
+        ],
+        "accepted": [
+          [
+            "vierzehn"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: 4 + 10",
+          "ar": "مفتاح الحل: 4 + 10"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d007-q10",
+        "skill": "language",
+        "de": "Frau Klein, ___ Sie Deutsch?",
+        "options": [
+          "sprecht",
+          "sprichst",
+          "sprechen"
+        ],
+        "accepted": [
+          [
+            "sprechen"
+          ]
+        ],
+        "explanation": {
+          "en": "Clue: Sie → sprechen",
+          "ar": "مفتاح الحل: Sie → sprechen"
+        },
+        "prompt": {
+          "en": "Select the answer that fits.",
+          "ar": "اختر الإجابة المناسبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d007-reading0",
+        "skill": "reading",
+        "de": "Wie viele Personen sucht die Gruppe noch?",
+        "options": [
+          "zwei",
+          "drei",
+          "vier"
+        ],
+        "accepted": [
+          [
+            "zwei"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Hello! We’re Amira and Jonas. We’re looking for two people for a study group in Leipzig.",
+          "ar": "الدليل: مرحبًا! نحن أميرة ويوناس. نبحث عن شخصين لمجموعة دراسة في لايبزيغ."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single",
+        "instructions": {
+          "en": "Read once without translation. Make a chart for person, age, origin, meeting time. Locate evidence for each answer, then cover the text and retell it in three sentences.",
+          "ar": "اقرأ دون ترجمة ثم أنشئ جدولًا يشمل الشخص والعمر والمنشأ والموعد. حدّد دليل كل جواب ثم أخف النص وأعد سرد مضمونه في ثلاث جمل."
+        }
+      },
+      {
+        "id": "d007-reading1",
+        "skill": "reading",
+        "de": "Wer kommt aus Hamburg?",
+        "options": [
+          "Amira",
+          "Jonas",
+          "Nora"
+        ],
+        "accepted": [
+          [
+            "Jonas"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: Amira is twenty-one and comes from Rabat. Jonas is thirty and comes from Hamburg. Both now live in Leipzig.",
+          "ar": "الدليل: عمر أميرة واحد وعشرون عامًا وهي من الرباط. عمر يوناس ثلاثون عامًا وهو من هامبورغ. كلاهما يسكن الآن في لايبزيغ."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d007-reading2",
+        "skill": "reading",
+        "de": "Wo lernt die Gruppe?",
+        "options": [
+          "in der Schule",
+          "zu Hause",
+          "im Café am Markt"
+        ],
+        "accepted": [
+          [
+            "im Café am Markt"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: We speak German and a little English. We study on Friday at four at the café by the market.",
+          "ar": "الدليل: نتحدث الألمانية وقليلًا من الإنجليزية. ندرس يوم الجمعة في الرابعة في المقهى بجوار السوق."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "id": "d007-reading3",
+        "skill": "reading",
+        "de": "An welchem Tag hat die Gruppe keine Zeit?",
+        "options": [
+          "am Montag",
+          "am Freitag",
+          "am Sonntag"
+        ],
+        "accepted": [
+          [
+            "am Montag"
+          ]
+        ],
+        "explanation": {
+          "en": "Evidence: We have no time on Monday. Does Friday work for you? Then please send us your name and phone number.",
+          "ar": "الدليل: ليس لدينا وقت يوم الاثنين. هل يناسبك يوم الجمعة؟ إذن أرسل لنا اسمك ورقم هاتفك من فضلك."
+        },
+        "prompt": {
+          "en": "Use the written message.",
+          "ar": "استعن بالرسالة المكتوبة."
+        },
+        "type": "single"
+      },
+      {
+        "type": "article",
+        "id": "d007-article",
+        "de": "Lerngruppe",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "accepted": [
+          [
+            "die"
+          ]
+        ],
+        "prompt": {
+          "en": "Supply the definite article in the nominative singular.",
+          "ar": "اختر أداة التعريف للمفرد في حالة الرفع."
+        },
+        "explanation": {
+          "en": "die Lerngruppe → die Lerngruppen",
+          "ar": "die Lerngruppe → die Lerngruppen"
+        }
+      },
+      {
+        "type": "plural",
+        "id": "d007-plural",
+        "de": "die Lerngruppe",
+        "prompt": {
+          "en": "Write the nominative plural with its definite article.",
+          "ar": "اكتب الجمع مع أداة التعريف في حالة الرفع."
+        },
+        "accepted": [
+          [
+            "die Lerngruppen"
+          ]
+        ],
+        "explanation": {
+          "en": "All definite nominative plurals take die. die Lerngruppen",
+          "ar": "أداة تعريف الجمع في حالة الرفع هي die. die Lerngruppen"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "de": "die Lerngruppe",
+        "en": "study group",
+        "ar": "مجموعة دراسة",
+        "id": "d007-card0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "am Freitag",
+        "en": "on Friday",
+        "ar": "يوم الجمعة",
+        "id": "d007-card1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "am Montag",
+        "en": "on Monday",
+        "ar": "يوم الاثنين",
+        "id": "d007-card2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "beide",
+        "en": "both",
+        "ar": "كلاهما",
+        "id": "d007-card3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "suchen",
+        "en": "to look for",
+        "ar": "يبحث عن",
+        "id": "d007-card4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "schreiben",
+        "en": "to write",
+        "ar": "يكتب",
+        "id": "d007-card5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "was",
+        "en": "what",
+        "ar": "ماذا",
+        "id": "d007-card6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wer",
+        "en": "who",
+        "ar": "من",
+        "id": "d007-card7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wo",
+        "en": "where",
+        "ar": "أين",
+        "id": "d007-card8",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين",
+        "id": "d007-card9",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zu Hause",
+        "en": "at home",
+        "ar": "في البيت",
+        "id": "d007-card10",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "zuerst",
+        "en": "first",
+        "ar": "أولًا",
+        "id": "d007-card11",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "dann",
+        "en": "then",
+        "ar": "ثم",
+        "id": "d007-card12",
+        "kind": "vocabulary"
+      },
+      {
+        "id": "d007-repair",
+        "kind": "grammar",
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live? (formal)",
+        "ar": "أين تسكن حضرتك؟"
+      },
+      {
+        "id": "d007-plural-review",
+        "kind": "vocabulary",
+        "de": "die Lerngruppe / die Lerngruppen",
+        "en": "study group",
+        "ar": "مجموعة دراسة"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Complete 22 objective items without notes. The last four short notices are reading items until recordings are verified. Review your written and spoken responses separately. They do not affect the score.",
+        "ar": "أجب عن 22 سؤالًا موضوعيًا دون ملاحظات. تُقيّم الإعلانات الأربعة الأخيرة بوصفها قراءة حتى اعتماد التسجيلات. قيّم الكتابة والمحادثة بشكل منفصل دون احتسابهما في النتيجة."
+      },
+      "minimumPercent": 80,
+      "requireHumanReview": false,
+      "questions": [
+        {
+          "id": "d007-exam1",
+          "skill": "language",
+          "de": "Es ist 8 Uhr morgens. Sie begrüßen Frau Winter.",
+          "options": [
+            "Gute Nacht!",
+            "Guten Morgen!",
+            "Bis später!"
+          ],
+          "accepted": [
+            [
+              "Guten Morgen!"
+            ]
+          ],
+          "explanation": {
+            "en": "This is a morning arrival.",
+            "ar": "هذا لقاء في الصباح."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam2",
+          "skill": "language",
+          "de": "„Vielen Dank!“ – „___.“",
+          "options": [
+            "Guten Abend",
+            "Ich bin neu",
+            "Bitte schön"
+          ],
+          "accepted": [
+            [
+              "Bitte schön"
+            ]
+          ],
+          "explanation": {
+            "en": "Bitte schön acknowledges thanks.",
+            "ar": "نقول Bitte schön ردًا على الشكر."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam3",
+          "skill": "language",
+          "de": "Wie fragt die Lehrerin einen erwachsenen Gast formell nach seinem Namen?",
+          "options": [
+            "Wie heißen Sie?",
+            "Wie heißt du?",
+            "Wer seid ihr?"
+          ],
+          "accepted": [
+            [
+              "Wie heißen Sie?"
+            ]
+          ],
+          "explanation": {
+            "en": "Formal singular uses Sie with heißen.",
+            "ar": "نستخدم Sie مع heißen للمخاطب الرسمي المفرد."
+          },
+          "prompt": {
+            "en": "Ask an adult visitor for his name using formal address.",
+            "ar": "اسأل زائرًا بالغًا عن اسمه بصيغة رسمية."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam4",
+          "skill": "reading",
+          "de": "„Ich heiße Jan. Mein Familienname ist Bach.“ Wie ist der Vorname?",
+          "options": [
+            "Bach",
+            "Jan",
+            "Johann"
+          ],
+          "accepted": [
+            [
+              "Jan"
+            ]
+          ],
+          "explanation": {
+            "en": "The first sentence gives the given name.",
+            "ar": "تذكر الجملة الأولى الاسم الشخصي."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam5",
+          "skill": "language",
+          "de": "Meine Schwester und ich ___ aus Graz.",
+          "options": [
+            "kommt",
+            "kommst",
+            "kommen"
+          ],
+          "accepted": [
+            [
+              "kommen"
+            ]
+          ],
+          "explanation": {
+            "en": "The pair includes the speaker. Use wir.",
+            "ar": "المتكلم ضمن المجموعة فنستعمل wir."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam6",
+          "skill": "reading",
+          "de": "„Heute sind wir in Raum vierundzwanzig.“ Welcher Raum?",
+          "options": [
+            "42",
+            "14",
+            "24"
+          ],
+          "accepted": [
+            [
+              "24"
+            ]
+          ],
+          "explanation": {
+            "en": "The units come first in the German compound.",
+            "ar": "نسمع الآحاد قبل العشرات."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam7",
+          "skill": "reading",
+          "de": "„Der Code ist sieben, null, eins, vier.“",
+          "options": [
+            "7104",
+            "7014",
+            "7041"
+          ],
+          "accepted": [
+            [
+              "7014"
+            ]
+          ],
+          "explanation": {
+            "en": "The second digit is zero and the third is one.",
+            "ar": "الرقم الثاني صفر والثالث واحد."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam8",
+          "skill": "language",
+          "de": "Frau Bauer ___ heute nicht im Kurs.",
+          "options": [
+            "sind",
+            "seid",
+            "ist"
+          ],
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "One named person takes ist.",
+            "ar": "نتحدث عن شخص واحد فنقول ist."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam9",
+          "skill": "language",
+          "de": "„Paul und Lisa, wo ___ ihr?“",
+          "options": [
+            "wohnt",
+            "wohnst",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "wohnt"
+            ]
+          ],
+          "explanation": {
+            "en": "The pronoun ihr takes the ending t.",
+            "ar": "مع ihr نضيف t."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam10",
+          "skill": "language",
+          "de": "„___?“ – „Um zwölf Uhr.“",
+          "options": [
+            "Wo ist die Pause",
+            "Wann ist die Pause",
+            "Wer ist da"
+          ],
+          "accepted": [
+            [
+              "Wann ist die Pause"
+            ]
+          ],
+          "explanation": {
+            "en": "The reply gives a time.",
+            "ar": "الجواب يحدد الوقت."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam11",
+          "skill": "reading",
+          "de": "„Ich verstehe das nicht.“ Sie möchten den Satz ein zweites Mal hören.",
+          "options": [
+            "Danke, gut!",
+            "Gute Nacht!",
+            "Noch einmal bitte!"
+          ],
+          "accepted": [
+            [
+              "Noch einmal bitte!"
+            ]
+          ],
+          "explanation": {
+            "en": "Noch einmal asks for repetition.",
+            "ar": "نطلب إعادة الكلام بعبارة noch einmal."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam12",
+          "skill": "reading",
+          "de": "„Kannst du bitte langsamer sprechen?“ Zu wem passt diese Frage?",
+          "options": [
+            "zu zwei Freunden",
+            "zu einem Freund",
+            "zu einer Gruppe"
+          ],
+          "accepted": [
+            [
+              "zu einem Freund"
+            ]
+          ],
+          "explanation": {
+            "en": "Du addresses one person informally.",
+            "ar": "نخاطب شخصًا واحدًا دون رسمية بالضمير du."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam13",
+          "skill": "reading",
+          "de": "Ich heiße Mira und komme aus Wien. Seit Montag wohne ich in Kiel. Wo wohne ich jetzt?",
+          "options": [
+            "Wien",
+            "Kiel",
+            "Berlin"
+          ],
+          "accepted": [
+            [
+              "Kiel"
+            ]
+          ],
+          "explanation": {
+            "en": "Seit Montag introduces the new situation.",
+            "ar": "تصف العبارة seit Montag الوضع الجديد."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam14",
+          "skill": "reading",
+          "de": "Sam spricht Englisch und lernt Italienisch. Was lernt Sam?",
+          "options": [
+            "Englisch",
+            "Spanisch",
+            "Italienisch"
+          ],
+          "accepted": [
+            [
+              "Italienisch"
+            ]
+          ],
+          "explanation": {
+            "en": "The question asks about learning.",
+            "ar": "المطلوب اللغة التي يتعلمها سام."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam15",
+          "skill": "reading",
+          "de": "Am Freitag lernen wir zu Hause. Am Montag sind wir im Café. Wo sind wir am Montag?",
+          "options": [
+            "im Café",
+            "zu Hause",
+            "im Kursraum"
+          ],
+          "accepted": [
+            [
+              "im Café"
+            ]
+          ],
+          "explanation": {
+            "en": "Use the second sentence for Monday.",
+            "ar": "تخص الجملة الثانية يوم الاثنين."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam16",
+          "skill": "reading",
+          "de": "Eva ist 18. Ben ist 20. Ali ist 19. Wer ist neunzehn?",
+          "options": [
+            "Ben",
+            "Ali",
+            "Eva"
+          ],
+          "accepted": [
+            [
+              "Ali"
+            ]
+          ],
+          "explanation": {
+            "en": "Neunzehn is nineteen.",
+            "ar": "neunzehn تعني تسعة عشر."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam17",
+          "skill": "reading",
+          "de": "Der Kurs beginnt um zehn Uhr. Um neun ist der Raum noch leer. Wann beginnt der Kurs?",
+          "options": [
+            "um neun",
+            "um elf",
+            "um zehn"
+          ],
+          "accepted": [
+            [
+              "um zehn"
+            ]
+          ],
+          "explanation": {
+            "en": "The earlier time describes the empty room.",
+            "ar": "يشير الوقت الأول زمنيًا إلى خلو القاعة."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam18",
+          "skill": "reading",
+          "de": "Lea und Emil sind neu. Sie wohnen zusammen. Wer wohnt zusammen?",
+          "options": [
+            "Lea und Emil",
+            "nur Emil",
+            "nur Lea"
+          ],
+          "accepted": [
+            [
+              "Lea und Emil"
+            ]
+          ],
+          "explanation": {
+            "en": "The plural verb points back to both people.",
+            "ar": "يدل تصريف الجمع على الشخصين معًا."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam19",
+          "skill": "reading",
+          "de": "Guten Tag, hier ist Frau Koch. Der Kurs ist heute in Raum sechzehn. Welcher Raum?",
+          "options": [
+            "60",
+            "16",
+            "6"
+          ],
+          "accepted": [
+            [
+              "16"
+            ]
+          ],
+          "explanation": {
+            "en": "Sechzehn ends in zehn.",
+            "ar": "نهاية sechzehn هي zehn."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam20",
+          "skill": "reading",
+          "de": "Hallo, ich bin Max. Ich komme aus Rom und lerne Französisch. Welche Sprache lerne ich?",
+          "options": [
+            "Italienisch",
+            "Deutsch",
+            "Französisch"
+          ],
+          "accepted": [
+            [
+              "Französisch"
+            ]
+          ],
+          "explanation": {
+            "en": "Listen for the word after lerne.",
+            "ar": "انتبه إلى الكلمة التي تلي lerne."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam21",
+          "skill": "reading",
+          "de": "Hier ist Lena. Meine Nummer endet auf fünf, eins, null. Welche Ziffer ist die letzte?",
+          "options": [
+            "0",
+            "5",
+            "1"
+          ],
+          "accepted": [
+            [
+              "0"
+            ]
+          ],
+          "explanation": {
+            "en": "The final digit is null.",
+            "ar": "الرقم الأخير هو صفر."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        },
+        {
+          "id": "d007-exam22",
+          "skill": "reading",
+          "de": "Wir sind im Café. Tom ist noch zu Hause. Wo ist Tom?",
+          "options": [
+            "im Café",
+            "zu Hause",
+            "im Kurs"
+          ],
+          "accepted": [
+            [
+              "zu Hause"
+            ]
+          ],
+          "explanation": {
+            "en": "Tom is in a different place from the speakers.",
+            "ar": "توم في مكان مختلف عن المتحدثين."
+          },
+          "prompt": {
+            "en": "Select the answer that fits.",
+            "ar": "اختر الإجابة المناسبة."
+          },
+          "type": "single"
+        }
+      ],
+      "writing": {
+        "id": "d007-exam-write",
+        "instructions": {
+          "en": "A new classmate wants to meet. Write 5–7 sentences. Introduce yourself, give your age and languages, suggest a time and ask a question about the place. Use fictional details.",
+          "ar": "يريد زميل جديد لقاءك. اكتب من خمس إلى سبع جمل. عرّف بنفسك واذكر عمرك ولغاتك واقترح موعدًا واسأل عن المكان. استخدم بيانات افتراضية."
+        },
+        "rubric": [
+          {
+            "en": "Check all five details, capitals, verb position and a clear question.",
+            "ar": "راجع المعلومات الخمس والحروف الكبيرة وموقع الفعل ووضوح السؤال."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "d007-exam-speak",
+        "instructions": {
+          "en": "Leave a 30–45 second message for a teacher. Greet them formally, identify yourself, give your course code digit by digit, ask for the room and request a repeat. Say goodbye.",
+          "ar": "اترك رسالة صوتية لمدرّس مدتها 30 إلى 45 ثانية. ابدأ بتحية رسمية وعرّف بنفسك واذكر رمز الدورة رقمًا رقمًا واسأل عن القاعة واطلب إعادة المعلومة ثم ودّع المدرّس."
+        },
+        "rubric": [
+          {
+            "en": "Could a listener write down the code? Did you use Sie and close politely?",
+            "ar": "هل يستطيع المستمع تدوين الرمز؟ هل استخدمت صيغة Sie وختمت بأدب؟"
+          }
+        ]
+      }
+    }
+  },
+  "recallInstructions": {
+    "en": "Say the meaning before you reveal it. Then cover the German, produce the phrase and use it in a new exchange. Rate only what you recalled unaided.",
+    "ar": "قل المعنى قبل كشفه، ثم أخفِ الألمانية واسترجع العبارة واستعملها في حوار جديد. قيّم فقط ما تذكّرته دون مساعدة."
+  }
+}
