@@ -125,4 +125,4 @@ Blockers before any Play release:
 - Interface: 511 keys in English and Arabic, no gaps, placeholders match. Glossary terms corrected (shadowing, flashcards, continue learning, learning progress, speaking). Arabic plural forms added for minutes, days and due cards.
 - Content: 2,500+ English/Arabic pairs scanned across bundled Day 1, Week 1 candidate, Story 001, Podcast v3 and the café conversation: no missing, empty or copied-English translations. German stays German.
 - Automated: 227 tests pass, including new glossary, hardcoded-string, content and plural tests.
-- **Not verified on device:** Arabic layouts, restart in Arabic, offline Arabic, Arabic ad dialog. Native Arabic review of Week 1 is still recommended.
+- Device (Arabic mode, Galaxy A12): Stories detail, Home, Learn, Speak, Listen, Profile and the Arabic rewarded dialog looked correct; one RTL overlap on Listen (brand over the hero picture) was fixed and re-checked. **Not verified on device:** lessons, Vocabulary, Grammar tables, Sound Lab, conversation and shadowing detail, restart and offline in Arabic. Native Arabic review of Week 1 is still recommended.

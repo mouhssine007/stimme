@@ -58,11 +58,17 @@ New content: the existing zod schemas already require `en` and `ar` for every lo
 - Existing parity tests (`homeDiscovery`, `a1Course`) now ignore the Arabic plural suffix keys.
 - `npx tsc --noEmit` 0 errors, `npx expo lint` clean.
 
-## 7. Device verification
-**Not performed.** Switching the app to Arabic restarts it, and the test phone is in use at 10% battery, so I did not change its language. Still owed: Arabic Home, Learn map, a lesson, Vocabulary, Grammar tables, Sound Lab, Stories, Podcasts, Conversations, Shadowing, Profile, the Arabic rewarded-ad dialog, restart in Arabic, Arabic offline, language switch keeping progress and unlocks.
+## 7. Device verification (Galaxy A12, Android 12, dev build, Arabic interface)
+Performed on 2026-12-15 by screenshot after the owner switched the phone to Arabic. Screens seen: Stories detail, Home, Learn map, Speak, Listen, Profile, and the rewarded-ad confirmation dialog.
+- Layout is mirrored everywhere: titles, back arrows, chevrons and stat cards run right to left; the tab bar order is reversed (Home on the right). German titles and words stay left-to-right and are not reversed. Numbers, durations and percentages read correctly.
+- Arabic text rendered without clipping on all screens above.
+- **RTL defect found and fixed:** on Listen, the "STIMME" brand sat under the hero picture in Arabic. It is now right-aligned, clear of the picture (re-checked on the phone).
+- The rewarded dialog appears in Arabic before the podcast opens (title in German, message فتح المحتوى لمدة 24 ساعة, buttons رجوع and شاهد إعلانًا لفتح المحتوى). I pressed Back; I did not play the ad in Arabic.
+- Not seen on screen: a lesson, Vocabulary, Grammar tables, Sound Lab, conversations and shadowing detail, Settings, onboarding, assessments, Fritz messages, offline Arabic, restart in Arabic, language switch back to English. Those remain unverified.
+- The Android dev menu button overlaps one row on Profile; it exists only in development builds.
 Google's consent and ad interfaces were not modified; they follow the device language through the SDK.
 
 ## 8. Remaining limitations
 1. Native Arabic educator review of Week 1 and the stories is still recommended before publication.
 2. `Assessment.tsx` question/task counts use the generic plural form.
-3. Device checks in section 7.
+3. Device checks listed as unseen in section 7.

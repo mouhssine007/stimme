@@ -25,7 +25,7 @@ export function ListenHero({ heading }: { heading: string }) {
   return (
     <View>
       <Image source={require('../../../assets/illustrations/heidelberg/home-hero.webp')} style={l.scene} />
-      <GermanText variant="headline" style={l.brand}>STIMME</GermanText>
+      <GermanText variant="headline" style={[l.brand, lang === 'ar' && { alignSelf: 'flex-end' }]}>STIMME</GermanText>
       <View style={l.flag}>{['#1C1C1C', '#C0392B', '#E0A82E'].map(c => <View key={c} style={{ height: 3, backgroundColor: c }} />)}</View>
       <View style={[kit.row, { gap: 14, marginTop: 14 }]}>
         <View style={l.badge}><Headphones color="#FFD779" size={30} /></View>
