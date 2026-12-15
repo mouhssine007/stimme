@@ -1,3 +1,4 @@
+import {AdaptiveBanner} from '@/components/ads/AdBannerSlot';
 import ArrowLeft from 'lucide-react-native/icons/arrow-left';
 import { createContext, type ComponentRef, type ReactNode, useContext, useLayoutEffect, useRef, useState } from 'react';
 import { Image } from 'expo-image';
@@ -30,10 +31,10 @@ function TabStrip({ bar, language }: { bar: TabBar; language: Language }) {
 }
 
 type FrameProps = {
-  section: ModuleType; language: Language; back: string; onBack: () => void; children: ReactNode;
+  adsAllowed?:boolean; section: ModuleType; language: Language; back: string; onBack: () => void; children: ReactNode;
 };
 
-export function ModuleFrame({ section, language, back, onBack, children }: FrameProps) {
+export function ModuleFrame({ adsAllowed,section, language, back, onBack, children }: FrameProps) {
   const { width } = useWindowDimensions();
   const ui = engineLabels[language];
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
@@ -68,6 +69,14 @@ export function ModuleFrame({ section, language, back, onBack, children }: Frame
         <PinnedTabs.Provider value={section === 'mastery' ? null : pin}>
           {children}
         </PinnedTabs.Provider>
+        {adsAllowed && bar && (
+          (section==='vocabulary' && bar.selected==='learn') ||
+          (section==='grammar' && ['explanation','examples'].includes(bar.selected)) ||
+          (section==='pronunciation' && ['alphabet','sounds','words'].includes(bar.selected)) ||
+          (section==='reading' && bar.selected==='text') ||
+          (section==='listening' && bar.selected==='audio') ||
+          (section==='speaking' && bar.selected==='model')
+        ) && <AdaptiveBanner placement={section}/>}
       </ScrollView>
     </SafeAreaView>
   );

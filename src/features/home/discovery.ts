@@ -1,12 +1,12 @@
 import type { Entry, Stream } from '@/schemas/libraries';
 import type { Collection } from '@/repositories/libraries';
 
-export const homeStreams = ['stories', 'podcasts', 'assisted', 'conversations', 'shadowing'] as const;
+export const homeStreams = ['stories', 'podcasts', 'conversations', 'shadowing'] as const;
 export function discoveryRows(collections: Partial<Record<Stream, Collection>>) {
   const recent = (...streams: Stream[]) =>
     streams
       .flatMap((k) => collections[k]?.items ?? [])
-      .filter((e) => e.status === 'published' && (e.kind !== 'podcasts' || e.format === 'podcast'))
+      .filter((e) => e.status === 'published' && Date.parse(e.publishedAt) <= Date.now() && (e.kind !== 'podcasts' || e.format === 'podcast'))
       .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
       .slice(0, 6);
   return [

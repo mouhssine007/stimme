@@ -1,3 +1,4 @@
+import { VoiceManager } from '@/features/fritz/VoiceManager';
 import { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useSQLiteContext, type SQLiteDatabase } from 'expo-sqlite';
@@ -81,6 +82,7 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
   }, [until, submitted]);
 
   async function submit() {
+    const audioEpoch = VoiceManager.generation;
     if (busy) return;
     wait(true);
     try {
@@ -91,7 +93,7 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
       onResult?.(outcome.status === 'passed' || outcome.status === 'recorded', selected);
       finish(true);
       fail(false);
-      FritzController.emit('assessmentComplete');
+      if (audioEpoch === VoiceManager.generation) FritzController.emit('assessmentComplete');
     } catch { fail(true); }
     finally { wait(false); }
   }

@@ -1,3 +1,4 @@
+import { useIsFocused } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Animated, View } from 'react-native';
 import { useReducedMotion } from 'react-native-reanimated';
@@ -8,14 +9,15 @@ import { C } from './ModuleKit';
 export function Articulation({ shape, label }: { shape: NonNullable<LabCard['shape']>; label: string }) {
   const { opening:h, width:w, tongueY:y, rounded } = shape;
   const reduced = useReducedMotion();
+  const focused = useIsFocused();
   const [pulse] = useState(() => new Animated.Value(1));
   useEffect(() => {
-    if (reduced) return;
+    if (reduced || !focused) return;
     const loop = Animated.loop(Animated.sequence([0.55,1].map(toValue =>
       Animated.timing(pulse,{toValue,duration:850,useNativeDriver:true}))));
     loop.start();
     return () => { loop.stop(); pulse.setValue(1); };
-  },[pulse,reduced]);
+  },[pulse,reduced,focused]);
   const outer = w + (rounded ? 21 : 14);
   return <View accessible accessibilityLabel={label} style={{aspectRatio:360/166, width:'100%', borderRadius:18,overflow:'hidden', backgroundColor:C.paperDeep}}>
     <Svg width="100%" height="100%" viewBox="0 0 360 166">

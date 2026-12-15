@@ -1,3 +1,4 @@
+import { VoiceManager } from '@/features/fritz/VoiceManager';
 import { useRouter } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
@@ -30,11 +31,13 @@ export function FritzWelcomes() {
   const showDaily = shouldShowDailyWelcome(prefs, today);
 
   // Greet once when a welcome actually appears (daily welcome waits for its data).
+  const [audioEpoch] = useState(() => VoiceManager.generation);
   const dailyReady = showDaily && !!stats && !!manifest;
   useEffect(() => {
+    if (audioEpoch !== VoiceManager.generation) return;
     if (showFirst) FritzController.emit('welcomeFirst');
     else if (dailyReady) FritzController.emit('welcomeBack');
-  }, [showFirst, dailyReady]);
+  }, [showFirst, dailyReady, audioEpoch]);
 
   useEffect(() => {
     if (!showDaily) return;

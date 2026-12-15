@@ -1,6 +1,6 @@
 import { useAudioPlayer } from 'expo-audio';
 import Volume2 from 'lucide-react-native/icons/volume-2';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useLayoutEffect, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText, GermanText } from '@/components/ui';
 import { VoiceManager } from '@/features/fritz/VoiceManager';
@@ -53,15 +53,20 @@ export function Alphabet({ lesson, language }: StudyProps) {
   const [error, fail] = useState(false);
   const player = useAudioPlayer(null);
   const stop = useCallback(() => player.pause(), [player]);
-  useEffect(() => () => VoiceManager.releaseMedia(stop), [stop]);
+  useLayoutEffect(() => {
+    const listener = player.addListener('playbackStatusUpdate', status => {
+      if (status.didJustFinish) VoiceManager.releaseMedia(stop);
+    });
+    return () => { listener.remove(); VoiceManager.releaseMedia(stop); };
+  }, [player,stop]);
   const play = (letter: string) => {
     select(letter);
     fail(false);
     try {
-      VoiceManager.claimMedia(stop);
+      if (!VoiceManager.claimMedia(stop)) return;
       player.replace(clips[letter]!);
       player.play();
-    } catch { fail(true); }
+    } catch { VoiceManager.releaseMedia(stop); fail(true); }
   };
   const tile = (letter: string) => {
     const active = selected === letter;

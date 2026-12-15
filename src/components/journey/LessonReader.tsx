@@ -1,3 +1,4 @@
+import { VoiceManager } from '@/features/fritz/VoiceManager';
 import { Pronunciation } from './Study';
 import { engineLabels } from './engineLabels';
 import { ModuleBody } from './ModuleBody';
@@ -101,6 +102,7 @@ export function LessonReader({ lesson, version, sections, language, started, rev
   const needsAnswers = !review && index !== null && part.section === 'exercises' && !score.ready;
 
   async function advance() {
+    const audioEpoch = VoiceManager.generation;
     if (busy || needsAnswers) return;
     setBusy(true);
     setError(false);
@@ -119,9 +121,9 @@ export function LessonReader({ lesson, version, sections, language, started, rev
       onSaved();
       if (next < 0) {
         setComplete(true);
-        FritzController.emit(exam ? 'assessmentComplete' : 'lessonComplete');
+        if (audioEpoch === VoiceManager.generation) FritzController.emit(exam ? 'assessmentComplete' : 'lessonComplete');
       } else {
-        if (index === null) FritzController.emit('lessonStart');
+        if (index === null && audioEpoch === VoiceManager.generation) FritzController.emit('lessonStart');
         setIndex(next);
       }
     } catch {

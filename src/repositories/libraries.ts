@@ -8,6 +8,7 @@ import {
   type Entry,
 } from '../schemas/libraries';
 import { readRecord, writeRecord } from './learningRecords';
+import { fetchJson, HttpError } from '../services/net/fetchJson';
 
 export type Collection = ReturnType<typeof validateFeed>;
 // Keep preview feeds isolated from production, including after switching back offline.
@@ -31,15 +32,11 @@ export async function cached(db: SQLiteDatabase, stream: Stream) {
 }
 
 async function json(url: string) {
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 10000);
   try {
-    const res = await fetch(url, { signal: controller.signal, headers: { 'Cache-Control': 'no-cache' } });
-    if (res.status === 404 && url.endsWith('/latest.json')) return null;
-    if (!res.ok) throw Error(String(res.status));
-    return await res.json();
-  } finally {
-    clearTimeout(timeout);
+    return await fetchJson(url, { headers: { 'Cache-Control': 'no-cache' } });
+  } catch (error) {
+    if (error instanceof HttpError && error.status === 404 && url.endsWith('/latest.json')) return null;
+    throw error;
   }
 }
 export async function updateFeed(

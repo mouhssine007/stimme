@@ -52,7 +52,7 @@ export async function refreshLibrary(db: SQLiteDatabase, stream: Stream, force =
       });
     await ready;
     const old = getState().collections[stream] ?? (await cached(db, stream).catch(() => undefined));
-    if (old) put(old);
+    if (old && old !== getState().collections[stream]) put(old);
     const base =
       env.contentBaseUrl ?? (env.contentManifestUrl ? new URL(env.contentManifestUrl).origin : undefined);
     if (!base) throw Error('origin');

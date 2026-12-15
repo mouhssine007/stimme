@@ -1,5 +1,5 @@
 import { useAudioPlayer } from 'expo-audio';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useLayoutEffect, useState } from 'react';
 import { PanResponder, StyleSheet, View } from 'react-native';
 import Play from 'lucide-react-native/icons/play';
 import Clock from 'lucide-react-native/icons/clock';
@@ -24,22 +24,27 @@ export function SoundLab({ cards, language, audio }: {
   const card = cards[index];
   const player = useAudioPlayer(null);
   const stop = useCallback(() => player.pause(),[player]);
-  useEffect(() => () => VoiceManager.releaseMedia(stop), [stop]);
+  useLayoutEffect(() => {
+    const listener = player.addListener('playbackStatusUpdate', status => {
+      if (status.didJustFinish) VoiceManager.releaseMedia(stop);
+    });
+    return () => { listener.remove(); VoiceManager.releaseMedia(stop); };
+  }, [player,stop]);
   if (!card) return null;
   const source = card.audio ? undefined : audio[card.letter];
   const play = (speed:number) => {
     if (source == null) return;
     try {
-      VoiceManager.claimMedia(stop);
+      if (!VoiceManager.claimMedia(stop)) return;
       player.replace(source);
       player.setPlaybackRate(speed,'high');
       player.play();
       fail(false);
-    } catch { fail(true); }
+    } catch { VoiceManager.releaseMedia(stop); fail(true); }
   };
   const move = (delta:number) => {
     if (!delta || index+delta < 0 || index+delta >= cards.length) return;
-    stop(); fail(false); select(index+delta);
+    VoiceManager.releaseMedia(stop); fail(false); select(index+delta);
   };
   const swipe = PanResponder.create({
     onMoveShouldSetPanResponder: (_,g) => Math.abs(g.dx)>12 && Math.abs(g.dx)>Math.abs(g.dy)*1.5,

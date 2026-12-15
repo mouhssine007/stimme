@@ -1,3 +1,4 @@
+import { useIsFocused } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, View, type ViewStyle } from 'react-native';
 import Animated, {
@@ -70,7 +71,8 @@ export function AnimatedFritz({ restPose, size, style, reactive = true, bounce =
   const enabled = usePreferencesStore((s) => s.prefs.companionEnabled);
   const reaction = useFritzController((s) => s.current);
   const [endedSeq, setEndedSeq] = useState<number | null>(null);
-  const still = reduced || !enabled;
+  const focused = useIsFocused();
+  const still = reduced || !enabled || !focused;
 
   const active = reactive && enabled && reaction && reaction.seq !== endedSeq ? reaction : null;
   // Only switch to a reaction pose whose art is delivered; otherwise move in the rest pose.
@@ -126,7 +128,7 @@ export function AnimatedFritz({ restPose, size, style, reactive = true, bounce =
       }, 3500 + Math.random() * 3000);
     };
     next();
-    return () => clearTimeout(id);
+    return () => { clearTimeout(id); cancelAnimation(blink); blink.value = 0; };
   }, [still, canBlink, blink]);
 
   // Reaction motion, once per reaction.
@@ -135,6 +137,10 @@ export function AnimatedFritz({ restPose, size, style, reactive = true, bounce =
   useEffect(() => {
     if (seq === undefined || !motion || still) return;
     play(motion, { ty, rot, scale });
+    return () => {
+      cancelAnimation(ty); cancelAnimation(rot); cancelAnimation(scale);
+      ty.value = 0; rot.value = 0; scale.value = 1;
+    };
   }, [seq, motion, still, ty, rot, scale]);
 
   const body = useAnimatedStyle(() => ({

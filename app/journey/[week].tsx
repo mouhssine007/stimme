@@ -1,3 +1,4 @@
+import {AdaptiveBanner} from '@/components/ads/AdBannerSlot';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { ActivityIndicator, ScrollView, useWindowDimensions } from 'react-native';
@@ -40,6 +41,7 @@ export default function JourneyRoute() {
             ? router.dismissTo({ pathname: '/(tabs)/learn', params: { lesson: String(day.day), fromWeek: '' } })
             : router.setParams({ day: String(day.day) })} />
       </ScrollView>
+      <AdaptiveBanner placement="week"/>
       <DaySheet day={selected && (!selected.lessonId || lesson) ? selected : null} lesson={lesson}
         version={manifest?.lessons.find(e => e.id === selected?.lessonId)?.contentVersion}
         sections={lesson ? stats.sections?.[lesson.id] ?? [] : []} onSaved={() => refresh(n => n + 1)}

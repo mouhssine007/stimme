@@ -1,4 +1,6 @@
 import 'react-native-url-polyfill/auto';
+import { VoiceManager } from '@/features/fritz/VoiceManager';
+import { useLayoutEffect } from 'react';
 
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
@@ -24,6 +26,7 @@ useLanguageStore.getState().hydrate(initialLanguage);
 void SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
+  useLayoutEffect(() => VoiceManager.attach(), []);
   const [fontsLoaded, fontError] = useFonts(appFonts);
   // Fall back to system fonts rather than block startup.
   if (!fontsLoaded && !fontError) return null;
@@ -35,7 +38,7 @@ export default function RootLayout() {
           <SQLiteProvider databaseName={DATABASE_NAME} onInit={migrateDatabase} useSuspense={false}>
             <AppGate>
               <StatusBar style="dark" />
-              <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.background } }}>
+              <Stack screenListeners={{ transitionStart: ({data}) => { if (data.closing) VoiceManager.stop(); }, blur: () => VoiceManager.stop() }} screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.background } }}>
                 <Stack.Screen name="index" />
                 <Stack.Screen name="(onboarding)" />
                 <Stack.Screen name="(tabs)" />

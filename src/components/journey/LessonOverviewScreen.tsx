@@ -1,3 +1,7 @@
+import {AdaptiveBanner} from '@/components/ads/AdBannerSlot';
+import {action,completion} from '@/components/ads/manager';
+import { useFocusEffect } from 'expo-router';
+import { VoiceManager } from '@/features/fritz/VoiceManager';
 import { ModuleBody } from './ModuleBody';
 import ArrowLeft from 'lucide-react-native/icons/arrow-left';
 import ChevronRight from 'lucide-react-native/icons/chevron-right';
@@ -7,7 +11,7 @@ import Bookmark from 'lucide-react-native/icons/bookmark';
 import Target from 'lucide-react-native/icons/target';
 import { Image } from 'expo-image';
 import { useSQLiteContext } from 'expo-sqlite';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { BackHandler, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -31,6 +35,7 @@ const green = '#244638';
 const wine = '#863D40';
 const gold = '#967341';
 type Props = {
+  initialSection?: string | null;
   lesson: Lesson; language: Language; version: string; sections: string[];
   started: boolean; review: boolean; exam: boolean; onSaved: () => void; onClose: () => void;
 };
@@ -40,7 +45,10 @@ export function LessonOverviewScreen(props: Props) {
   const { t } = useTranslation();
   const ui = engineLabels[language];
   const db = useSQLiteContext();
-  const [section, open] = useState<ModuleType | null>(null);
+  const [section, open] = useState<ModuleType | null>(() =>
+    props.initialSection && !review
+      ? modules(lesson).find(m => m.section === props.initialSection && moduleAvailable(lesson, m.section))?.section ?? null
+      : null);
   const [marked, mark] = useState(false);
   const [error, fail] = useState(false);
 
@@ -53,10 +61,12 @@ export function LessonOverviewScreen(props: Props) {
   const fraction = review ? 1 : progress(lesson, stored);
   const [finished, setFinished] = useState<'section' | 'lesson' | 'milestone' | null>(null);
   const [saving, setSaving] = useState(false);
+  const completed=useRef(false);
   const [startedAt] = useState(Date.now);
   const order = modules(lesson).filter(m => moduleAvailable(lesson, m.section));
   const following = order.find(m => !done.includes(m.section))?.section;
   async function completeSection(quiet = false) {
+    const audioEpoch = VoiceManager.generation;
     if (!section || saving || (quiet && done.includes(section))) return;
     setSaving(true);
     try {
@@ -67,18 +77,24 @@ export function LessonOverviewScreen(props: Props) {
       onSaved();
       fail(false);
       const all = order.every(m => ids.includes(m.section));
+      if(!props.exam&&!review){action();completed.current=all;}
       if (quiet) return;
       setFinished(all ? (lesson.day === A1_TOTAL_DAYS ? 'milestone' : 'lesson') : 'section');
-      FritzController.emit(all ? (props.exam ? 'assessmentComplete' : 'lessonComplete') : 'answerCorrect');
+      if (audioEpoch === VoiceManager.generation) FritzController.emit(all ? (props.exam ? 'assessmentComplete' : 'lessonComplete') : 'answerCorrect');
     } catch { fail(true); }
     finally { setSaving(false); }
   }
-  const close = () => { open(null); setFinished(null); };
-  useEffect(() => {
+  const close = useCallback(() => {
+    VoiceManager.stop();
+    if(completed.current){completed.current=false;completion("lesson")}
+    open(null);
+    setFinished(null);
+  }, []);
+  useFocusEffect(useCallback(() => {
     if (!section) return;
-    const sub = BackHandler.addEventListener('hardwareBackPress', () => { open(null); setFinished(null); return true; });
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => { close(); return true; });
     return () => sub.remove();
-  }, [section]);
+  }, [section,close]));
   const orientation = lesson.schedule.find(p => p.section === 'orientation');
   const [readerKey, closeReader] = useState(0);
   useEffect(() => {
@@ -95,7 +111,7 @@ export function LessonOverviewScreen(props: Props) {
   }
   // Modules open in place (not as a modal) so the six-tab bar stays visible, as in the reference.
   if (section) return <>
-      <ModuleFrame key={section} section={section} language={language} back={ui.backToLesson} onBack={close}>
+      <ModuleFrame adsAllowed={!props.exam&&!error&&!finished} key={section} section={section} language={language} back={ui.backToLesson} onBack={close}>
         {finished ? <CompletionCard kind={finished} language={language} subtitle={ui[section]} lines={[
           { label: ui.modulesDone, value: `${order.filter(m => done.includes(m.section)).length} / ${order.length}` },
         ]}>
@@ -192,6 +208,7 @@ export function LessonOverviewScreen(props: Props) {
             }} /> : <LessonReader key={readerKey} {...props} onClose={() => closeReader(k => k + 1)} />}
         </View>
       </View>
+    {!props.exam&&!error&&<AdaptiveBanner placement="lesson"/>}
     </ScrollView>
   </SafeAreaView>;
 }

@@ -1,4 +1,5 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import {AdaptiveBanner} from '@/components/ads/AdBannerSlot';
+import { router, useNavigation, useLocalSearchParams } from 'expo-router';
 import { LessonOverviewScreen } from '@/components/journey/LessonOverviewScreen';
 import { useRepositories } from '@/hooks/useRepositories';
 import { VoiceManager } from '@/features/fritz/VoiceManager';
@@ -51,7 +52,7 @@ export default function Learn() {
   const manifest = useCurriculumStore(s => s.manifest);
   const [revision, refresh] = useState(0);
   const stats = useLearnerStats(revision);
-  const { lesson: lessonParam, fromWeek } = useLocalSearchParams<{lesson?: string; fromWeek?: string}>();
+  const { lesson: lessonParam, fromWeek, resume } = useLocalSearchParams<{lesson?: string; fromWeek?: string; resume?: string}>();
   const dayNumber = Number(lessonParam);
   const { content } = useRepositories();
   const { lessons, loadWeek, failures } = useCurriculumStore();
@@ -124,11 +125,12 @@ export default function Learn() {
       // Navigation remains available if the device cannot play audio.
     });
   }, [soundEnabled]);
+  const navigation = useNavigation();
   const previousWeek = useRef(guideIndex);
   useEffect(() => {
-    if (guideIndex > previousWeek.current) playEffect('advance');
+    if (navigation.isFocused() && guideIndex > previousWeek.current) playEffect('advance');
     previousWeek.current = guideIndex;
-  }, [guideIndex, playEffect]);
+  }, [guideIndex, playEffect, navigation]);
   const mapHeight = weeks.length * WEEK_HEIGHT;
   const trail = weeks.slice(1).map((_, i) => {
     const y = (i + 0.5) * WEEK_HEIGHT;
@@ -142,13 +144,13 @@ export default function Learn() {
   const lesson = entry && lessons[entry.id];
   const playable = day?.state === 'available' || day?.state === 'completed';
   if (day && lesson && entry && stats && playable) {
-    return <LessonOverviewScreen key={lesson.id + entry.contentVersion} lesson={lesson} language={language} version={entry.contentVersion}
+    return <LessonOverviewScreen key={lesson.id + entry.contentVersion + (resume ?? '')} initialSection={resume ? stats.resumePositions?.[lesson.id] : undefined} lesson={lesson} language={language} version={entry.contentVersion}
       started={day.inProgress} review={day.state === 'completed'} exam={day.kind === 'assessment'}
       sections={stats.sections?.[lesson.id] ?? []} onSaved={() => refresh(n => n + 1)}
       onClose={() => {
         if (fromWeek && router.canGoBack()) router.back();
         else {
-          router.setParams({ lesson: '', fromWeek: '' });
+          router.setParams({ lesson: '', fromWeek: '', resume: '' });
           openWeek(day.week);
         }
       }} />;
@@ -224,6 +226,7 @@ export default function Learn() {
             <View style={{ height: TRAIL_FOOTER }} />
           </View>
       </ScrollView>)}
+      {!!weeks.length && <AdaptiveBanner placement="journey"/>}
 
       {/* Keeps scrolled content out from under the clock and status icons. */}
       <View style={[styles.statusScrim, { height: insets.top }]} pointerEvents="none" />

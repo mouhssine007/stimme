@@ -1,3 +1,5 @@
+import {useAdLifecycle} from '@/components/ads/manager';
+import { VoiceManager } from '@/features/fritz/VoiceManager';
 import CircleUserRound from 'lucide-react-native/icons/circle-user-round';
 import Headphones from 'lucide-react-native/icons/headphones';
 import House from 'lucide-react-native/icons/house';
@@ -41,12 +43,14 @@ function TabBarBackground() {
 
 /** Six primary tabs (spec §9). React Navigation mirrors the order in RTL. */
 export default function TabsLayout() {
+  useAdLifecycle();
   const { t } = useTranslation();
   const isArabic = useLanguageStore((s) => s.language === 'ar');
   const insets = useSafeAreaInsets();
   return (
     <>
       <Tabs
+        screenListeners={{ tabPress: () => VoiceManager.stop(), blur: () => VoiceManager.stop() }}
         screenOptions={{
           headerShown: false,
           tabBarActiveTintColor: colors.onPrimary,

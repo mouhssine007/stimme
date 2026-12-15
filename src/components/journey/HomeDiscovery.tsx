@@ -1,136 +1,92 @@
-import { useMemo, Fragment } from 'react';
-import { FlatList, View, Pressable, useWindowDimensions } from 'react-native';
+import { useCallback, useMemo, useState } from 'react';
+import { View, Pressable, useWindowDimensions } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useRouter } from 'expo-router';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { Image } from 'expo-image';
-import Play from 'lucide-react-native/icons/play';
 import ChevronRight from 'lucide-react-native/icons/chevron-right';
 import { AppText, GermanText, Icon } from '@/components/ui';
-import { AdBannerSlot } from '@/components/ads/AdBannerSlot';
-import { discoveryRows, homeStreams, type DiscoveryItem } from '@/features/home/discovery';
+import { discoveryRows } from '@/features/home/discovery';
 import { keyOf } from '@/schemas/libraries';
 import { useLibraries, refreshLibrary } from '@/stores/libraryStore';
-import { s, green, paper, media, clock, useCopy } from './LibraryKit';
+import { readRecord } from '@/repositories/learningRecords';
+import { requestAccess } from '@/components/ads/access';
+import { s, green, useCopy } from './LibraryKit';
 
-export function HomeDiscovery({ retry }: { retry: () => void }) {
-  const { collections, busy, errors } = useLibraries();
-  const rows = useMemo(() => discoveryRows(collections), [collections]);
-  const router = useRouter(),
-    db = useSQLiteContext();
-  const { t } = useTranslation();
-  const pending = homeStreams.some((x) => busy[x]);
-  return (
-    <>
-      {rows.map((row) => {
-        const open = (item?: DiscoveryItem) => {
-          if (item && ('wordIds' in item ? item.wordIds.length : item.chapters.some((c) => c.wordIds.length)))
-            void refreshLibrary(db, 'vocabulary');
-          router.navigate({
-            pathname: row.route,
-            params: { visit: String(Date.now()), filter: row.filter, item: item ? keyOf(item) : '' },
-          });
-        };
-        return (
-          <Fragment key={row.label}>
-            {!!row.items.length && (
-              <View style={{ marginTop: 16 }}>
-                <View style={[s.row, { paddingHorizontal: 14 }]}>
-                  <AppText accessibilityRole="header" variant="display" style={[s.title, { flex: 1 }]}>
-                    {t('home.' + row.label)}
-                  </AppText>
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel={t('home.seeAll') + ' ' + t('home.' + row.label)}
-                    onPress={() => open()}
-                    style={[s.row, { minHeight: 44, gap: 2 }]}
-                  >
-                    <AppText variant="small">{t('home.seeAll')}</AppText>
-                    <Icon icon={ChevronRight} size="sm" directional color={green} />
-                  </Pressable>
-                </View>
-                <FlatList
-                  horizontal
-                  showsHorizontalScrollIndicator={false}
-                  contentContainerStyle={{ paddingHorizontal: 12, gap: 10, paddingBottom: 6 }}
-                  data={row.items}
-                  initialNumToRender={3}
-                  keyExtractor={keyOf}
-                  renderItem={({ item }) =>
-                    item.kind === 'grammar' || item.kind === 'vocabulary' ? null : (
-                      <Cover entry={item} open={() => open(item)} />
-                    )
-                  }
-                />
-              </View>
-            )}
-            {row.filter === 'podcast' && <AdBannerSlot placement="home-native" />}
-          </Fragment>
-        );
-      })}
-      {pending && !rows.some((r) => r.items.length) && (
-        <View style={[s.row, { margin: 14 }]}>
-          {[0, 1, 2].map((i) => (
-            <View key={i} style={{ height: 114, flex: 1, backgroundColor: '#EBDDCA', borderRadius: 16 }} />
-          ))}
-        </View>
-      )}
-      {!pending && homeStreams.some((x) => errors[x]) && (
-        <View style={[s.row, { marginHorizontal: 14, marginTop: 12 }]}>
-          <AppText variant="small" tone="secondary" style={{ flex: 1 }}>
-            {t('home.refreshError')}
-          </AppText>
-          <Pressable accessibilityRole="button" onPress={retry} style={s.pill}>
-            <AppText variant="small">{t('home.tryAgain')}</AppText>
-          </Pressable>
-        </View>
-      )}
-      <AdBannerSlot placement="home-bottom" />
-    </>
-  );
+// Only illustration windows from the approved board. Text, badges and actions are native.
+const windows = {
+  storyCard:[45,930,244,170], podcastCard:[350,930,240,164], shadowCard:[658,930,238,163],
+  timer:[305,674,145,150], calendar:[42,1305,118,99], crest:[420,20,104,53],
+} as const;
+export function HomeArt({name,width}:{name:keyof typeof windows; width:number}) {
+  const [x,y,w,h]=windows[name];
+  const scale=width/w;
+  return <View pointerEvents="none" style={{direction:'ltr',width,height:h*scale,overflow:'hidden'}}>
+    <Image source={require('../../../assets/illustrations/home-board.png')} accessible={false}
+      contentFit="fill" cachePolicy="memory" style={{position:'absolute',start:-x*scale,top:-y*scale,width:941*scale,height:1670*scale}}/>
+  </View>;
 }
 
-function Cover({ entry: e, open }: { entry: DiscoveryItem; open: () => void }) {
-  const { width } = useWindowDimensions(),
-    { lang, t } = useCopy();
-  const mark = useLibraries((state) => state.marks[keyOf(e)]);
-  const story = e.kind === 'stories';
-  const size = story ? Math.max(126, Math.min(174, width * 0.385)) : Math.min(270, width * 0.67);
-  const done = story ? e.chapters.filter((c) => mark?.done?.includes(c.id)).length : 0;
-  return (
-    <Pressable accessibilityRole="button" onPress={open} style={[s.card, { width: size, padding: 7 }]}>
-      <Image
-        source={media(e.cover)}
-        cachePolicy="memory-disk"
-        recyclingKey={keyOf(e)}
-        style={{ height: size * (story ? 1.22 : 0.54), borderRadius: 12 }}
-      />
-      <GermanText variant="headline" numberOfLines={2} style={{ fontSize: 18, lineHeight: 23 }}>
-        {e.title}
-      </GermanText>
-      {!story && (
-        <AppText numberOfLines={2} variant="small">
-          {e.description[lang]}
+function NewBadge({id}:{id:string}) {
+  const db=useSQLiteContext();
+  const {t}=useTranslation();
+  const mark=useLibraries(state=>state.marks[id]);
+  const [fresh,set]=useState(false);
+  useFocusEffect(useCallback(()=>{
+    let live=true;
+    readRecord(db,'discovery:viewed:'+id,false).then(seen=>{if(live)set(!seen)}).catch(()=>set(false));
+    return ()=>{live=false;set(false)};
+  },[id,db]));
+  if (!fresh || mark?.chapter || mark?.seconds || mark?.done?.length || mark?.saved) return null;
+  return <View style={{position:'absolute',top:6,start:6,borderRadius:14,backgroundColor:'#A7331C',paddingHorizontal:7}}>
+    <AppText variant="caption" style={{color:'#FFF9E9',fontSize:11,lineHeight:18}}>✦ {t('home.newBadge')}</AppText>
+  </View>;
+}
+
+export function HomeDiscovery({retry}:{retry:()=>void}) {
+  const collections=useLibraries(state=>state.collections);
+  const busy=useLibraries(state=>state.busy);
+  const errors=useLibraries(state=>state.errors);
+  const [stories,podcasts,,practice]=useMemo(()=>discoveryRows(collections),[collections]);
+  const router=useRouter(), db=useSQLiteContext();
+  const {t}=useTranslation(),copy=useCopy();
+  const {width,fontScale}=useWindowDimensions();
+  const artWidth=Math.min(119,(width-40)/3-14);
+  const cards=[
+    {name:'storyCard',row:stories,stream:'stories'},
+    {name:'podcastCard',row:podcasts,stream:'podcasts'},
+    {name:'shadowCard',row:practice,stream:'shadowing'},
+  ] as const;
+  return <View style={{flexDirection:'row',alignItems:'stretch',marginHorizontal:10,marginVertical:10,gap:8}}>
+    {cards.map(({name,row,stream})=>{
+      const item=row.items.find(e=>e.kind==='stories'||e.kind==='podcasts'||'lines' in e);
+      const failed=!item && (errors[stream] || (stream==='shadowing' && errors.conversations));
+      const pending=busy[stream] || (stream==='shadowing' && busy.conversations);
+      const open=()=>{
+        if(failed) return retry();
+        if(item && ('wordIds' in item ? item.wordIds.length : 'chapters' in item && item.chapters.some(c=>c.wordIds.length)))
+          void refreshLibrary(db,'vocabulary',false);
+        const go=()=>router.navigate({pathname:row.route,params:{visit:String(Date.now()),filter:row.filter,item:item?keyOf(item):''}});
+        if(item)requestAccess(db,t,item,go);else go();
+      };
+      return <Pressable key={name} accessibilityRole="button" onPress={open}
+        style={({pressed})=>[s.card,{flex:1,padding:6,paddingTop:18,gap:3,borderRadius:16,borderColor:'#DFB977',
+          backgroundColor:pressed?'#F9E4B8':'#FFF5DF',boxShadow:'0 3px 4px #88551B22'}]}>
+        <View style={{alignItems:'center'}}><HomeArt name={name} width={artWidth}/></View>
+        <AppText variant="headline" numberOfLines={fontScale>1.2?2:1} adjustsFontSizeToFit style={{fontSize:17,lineHeight:22,color:green}}>
+          {t('home.'+name)}
         </AppText>
-      )}
-      <View style={[s.row, { marginTop: 'auto', gap: 5 }]}>
-        <GermanText variant="caption" style={s.tag}>
-          {e.level}
-        </GermanText>
-        <AppText variant="caption" style={{ flex: 1 }}>
-          {story ? t.chapters + ' ' + (done ? done + '/' : '') + e.chapters.length : clock(e.durationSeconds)}
-        </AppText>
-        {!story && (
-          <View style={{ padding: 8, backgroundColor: green, borderRadius: 20 }}>
-            <Play size={14} color={paper} fill={paper} />
+        <View style={{flexDirection:'row',alignItems:'center',gap:1}}>
+          <View style={{flex:1}}>
+            {item ? <GermanText variant="small" numberOfLines={3} style={{fontSize:13,lineHeight:17,color:green}}>{item.title}</GermanText>
+              : <AppText variant="caption">{pending?copy.t.loading:failed?copy.t.retry:copy.t.empty}</AppText>}
           </View>
-        )}
-      </View>
-      {'lines' in e && (
-        <AppText variant="caption" tone="accent">
-          {t[e.kind]}
-        </AppText>
-      )}
-    </Pressable>
-  );
+          {width>=355 && fontScale<=1.15 && <View style={{backgroundColor:'#FFEAC1',borderRadius:12,padding:2}}>
+            <Icon icon={ChevronRight} size="sm" color={green} directional/>
+          </View>}
+        </View>
+        {item && <NewBadge key={keyOf(item)} id={keyOf(item)}/>}
+      </Pressable>
+    })}
+  </View>;
 }

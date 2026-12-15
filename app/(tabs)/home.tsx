@@ -1,21 +1,19 @@
-import { HomeDiscovery } from '@/components/journey/HomeDiscovery';
+import { HomeDiscovery, HomeArt } from '@/components/journey/HomeDiscovery';
 import { homeStreams } from '@/features/home/discovery';
 import { refreshLibrary } from '@/stores/libraryStore';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useRepositories } from '@/hooks/useRepositories';
 import { Track } from '@/components/journey/AudioTools';
-import { ModuleArt } from '@/components/journey/ModuleArt';
 import { progress as lessonProgress } from '@/features/curriculum/engine';
-import { ContentShelf, ToolGrid, isTool } from '@/components/journey/ContentShelf';
-import Castle from 'lucide-react-native/icons/castle';
+import { ContentShelf, isTool } from '@/components/journey/ContentShelf';
 import ChevronRight from 'lucide-react-native/icons/chevron-right';
 import Play from 'lucide-react-native/icons/play';
 import UserRound from 'lucide-react-native/icons/user-round';
 import { Image, type ImageSource } from 'expo-image';
 import { useRouter, useLocalSearchParams } from 'expo-router';
-import { useId, useMemo, useState, useRef, useEffect, useCallback } from 'react';
+import { useId, useMemo, useState, useEffect, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Pressable, RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, RefreshControl, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import { AdBannerSlot } from '@/components/ads/AdBannerSlot';
@@ -33,9 +31,9 @@ import { usePreferencesStore } from '@/stores/preferencesStore';
 import { colors, fontFamilies, letterSpacings, radii, shadows, spacing } from '@/theme';
 
 /** Layout constants taken from the Home board (dp on a 360–390 dp phone). */
-const GREETING_BAND = 49; // greeting on plain parchment, above the picture
-const HERO_IMAGE = 139; // the Heidelberg picture, its own block under the header
-const FRITZ_SIZE = 184;
+const GREETING_BAND = 38; // greeting on plain parchment, above the picture
+const HERO_IMAGE = 114; // the Heidelberg picture, its own block under the header
+const FRITZ_SIZE = 151;
 const CARD_OVERLAP = 44;
 /** How much of Fritz sits behind the journey card (his lower body). */
 const FRITZ_TUCK = 32;
@@ -44,7 +42,6 @@ const FRITZ_TUCK = 32;
 const PARCHMENT = require('../../assets/backgrounds/bg-parchment.webp');
 const GOAL_ART = require('../../assets/decor/daily-goal-illustration.png');
 const WORD_ART = require('../../assets/decor/word-of-the-day.png');
-const DIVIDER = require('../../assets/decor/divider-ornament.png');
 
 const GOLD_SOFT = 'rgba(180, 147, 83, 0.16)';
 const IVORY_72 = 'rgba(255, 252, 245, 0.72)';
@@ -63,16 +60,14 @@ export default function Home() {
   const { content } = useRepositories();
   const [pulling, pull] = useState(false);
   const [expanded, expand] = useState(false);
-  const [discover, setDiscover] = useState(false);
-  const bottom = useRef(0),
-    boundary = useRef(Infinity);
+  const {width,fontScale} = useWindowDimensions();
   const request = useCallback(
     (force = true) => Promise.all(homeStreams.map((k) => refreshLibrary(db, k, force))),
     [db],
   );
   useEffect(() => {
-    if (discover) void request(false);
-  }, [discover, request]);
+    void request(false);
+  }, [request]);
   const reload = async () => {
     pull(true);
     bump((v) => v + 1);
@@ -126,7 +121,7 @@ export default function Home() {
   const openLearn = () =>
     router.navigate({
       pathname: '/(tabs)/learn',
-      params: { lesson: nextLesson ? String(nextLesson.day) : '', fromWeek: '' },
+      params: { lesson: nextLesson ? String(nextLesson.day) : '', fromWeek: '', resume: String(Date.now()) },
     });
   const dayOf = !stats ? '…' : t('home.dayOf', { day: currentDay, total });
   const completedLabel = t('home.progressCaption', { completed, total });
@@ -144,25 +139,15 @@ export default function Home() {
             progressViewOffset={insets.top}
           />
         }
-        onLayout={(e) => {
-          bottom.current = e.nativeEvent.layout.height;
-          if (bottom.current + 180 >= boundary.current) setDiscover(true);
-        }}
-        onScroll={
-          discover
-            ? undefined
-            : (e) => {
-                if (e.nativeEvent.contentOffset.y + bottom.current + 180 >= boundary.current) setDiscover(true);
-              }
-        }
-        scrollEventThrottle={120}
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
         {/* Header on plain parchment: always readable, never over the picture. */}
         <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
-          <View style={styles.flex}>
-            <AppText style={styles.wordmark} numberOfLines={1} adjustsFontSizeToFit accessibilityRole="header">
+          <View style={{width:78}}><LanguageSelector compact /></View>
+          <View style={[styles.flex,{alignItems:'center'}]}>
+            <HomeArt name="crest" width={34}/>
+            <AppText center style={styles.wordmark} numberOfLines={1} adjustsFontSizeToFit accessibilityRole="header">
               STIMME
             </AppText>
             <AppText
@@ -175,7 +160,6 @@ export default function Home() {
             </AppText>
           </View>
           <View style={styles.headerActions}>
-            <LanguageSelector compact />
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={t('home.profileShortcut')}
@@ -189,18 +173,18 @@ export default function Home() {
         </View>
 
         {/* Hero: greeting on parchment, then the Heidelberg picture (WC-04) as its own block; Fritz (FR-03) spans both. */}
-        <View style={styles.hero}>
+        <View style={[styles.hero,{minHeight:108+CARD_OVERLAP+Math.max(0,fontScale-1)*55}]}>
           <View style={styles.heroImage}>
             <Illustration
               id="WC-04"
               style={StyleSheet.absoluteFill}
               contentPosition={{ left: '62%', top: '45%' }}
             />
-            <Veil position="top" height={103} />
+            <Veil position="top" height={79} />
             <Veil position="bottom" height={22} />
           </View>
 
-          <View style={styles.greeting}>
+          <View style={[styles.greeting,{start:Math.min(width*0.31,114)}]}>
             <AppText
               variant="display"
               style={styles.greetingTitle}
@@ -210,7 +194,7 @@ export default function Home() {
             >
               {prefs.learnerName ? t('home.greetingName', { name: prefs.learnerName }) : t('home.greeting')}
             </AppText>
-            <AppText variant="small" style={{ color: colors.primary }} numberOfLines={1} adjustsFontSizeToFit>
+            <AppText variant="small" style={{ color: colors.primary }} numberOfLines={fontScale>1.2?2:1} adjustsFontSizeToFit>
               {t('home.subtitle')}
             </AppText>
             <View
@@ -225,19 +209,19 @@ export default function Home() {
           </View>
 
           {/* Fritz overlaps the journey card. */}
-          <AnimatedFritz restPose="listening" size={FRITZ_SIZE} style={styles.fritz} />
+          <AnimatedFritz restPose="listening" size={Math.min(width*0.42,FRITZ_SIZE)} style={styles.fritz} />
         </View>
 
         {/* Journey card overlapping the hero. */}
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={`${t('home.journeyTitle')}, ${dayOf}, ${completedLabel}`}
-          onPress={openLearn}
+          onPress={()=>router.navigate({pathname:'/(tabs)/learn',params:{lesson:'',fromWeek:'',resume:''}})}
           style={({ pressed }) => [styles.journey, pressed && styles.pressed]}
         >
           <Image
             source={require('../../assets/illustrations/heidelberg/home-hero.webp')}
-            style={{ position: 'absolute', end: 0, top: 0, bottom: 0, width: '43%', opacity: 0.62 }}
+            style={{ position: 'absolute', end: 0, top: 0, bottom: 0, width: '52%', opacity: 0.92 }}
             contentPosition="right top"
           />
           <View pointerEvents="none" style={StyleSheet.absoluteFill}>
@@ -251,7 +235,7 @@ export default function Home() {
                   y2="0%"
                 >
                   <Stop offset="0.57" stopColor={colors.primary} />
-                  <Stop offset="1" stopColor={colors.primary} stopOpacity={0.29} />
+                  <Stop offset="1" stopColor={colors.primary} stopOpacity={0.16} />
                 </LinearGradient>
               </Defs>
               <Rect width="100%" height="100%" fill="url(#fade)" />
@@ -262,11 +246,11 @@ export default function Home() {
               <AppText variant="caption" style={styles.eyebrow}>
                 {(manifest?.level ?? 'A1') + ' · ' + t('home.heroTitle')}
               </AppText>
-              <AppText variant="headline" style={styles.journeyTitle} numberOfLines={1} adjustsFontSizeToFit>
+              <AppText variant="headline" style={styles.journeyTitle} numberOfLines={fontScale>1.2?2:1} adjustsFontSizeToFit>
                 {t('home.journeyTitle')}
               </AppText>
             </View>
-            <Icon icon={Castle} size="xl" color={colors.accentGold} />
+            <View style={{backgroundColor:colors.primary,borderRadius:20,padding:5,alignSelf:"center"}}><Icon icon={ChevronRight} size="md" color={colors.onPrimary} directional/></View>
           </View>
           <View style={styles.journeyDayRow}>
             <AppText variant="small" style={styles.onPrimary}>
@@ -276,7 +260,7 @@ export default function Home() {
               <AppText variant="caption" style={styles.ivoryMuted}>
                 {stats ? Math.round(progress * 100) + '%' : '…'}
               </AppText>
-              <Icon icon={ChevronRight} size="md" color={colors.onPrimary} directional />
+
             </View>
           </View>
           <View
@@ -292,6 +276,7 @@ export default function Home() {
         <View style={styles.pair}>
           <View style={styles.tile}>
             <TileHeader art={GOAL_ART} label={t('home.dailyGoal')} />
+            {width>=350 && fontScale<=1.05 && typeof goal==='number' && goal<100 && <View pointerEvents="none" style={{position:"absolute",end:4,top:31}}><HomeArt name="timer" width={45}/></View>}
             <AppText variant="headline" style={styles.tileValue}>
               {goal === 'flexible' || goal === null
                 ? t('home.goalFlexible')
@@ -328,7 +313,7 @@ export default function Home() {
                   <GermanText
                     variant="headline"
                     style={styles.tileValue}
-                    numberOfLines={1}
+                    numberOfLines={fontScale>1.2?2:1}
                     adjustsFontSizeToFit
                   >
                     {dailyWord.article ? `${dailyWord.article} ${dailyWord.de}` : dailyWord.de}
@@ -369,51 +354,30 @@ export default function Home() {
             </Pressable>
           </View>
         )}
-        <ToolGrid open={(tool) => router.setParams({ tool })} />
-        {/* Continue learning. */}
+        <HomeDiscovery retry={()=>void request()}/>
         {nextLesson ? (
           <View style={styles.section}>
-            <AppText variant="display" style={styles.sectionTitle}>
-              {t('home.continueTitle')}
-            </AppText>
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel={`${t('home.dayShort', { day: nextLesson.day })}, ${nextLesson.title[language]}`}
+              accessibilityLabel={[t("home.continueTitle"), t("home.dayShort",{day:nextLesson.day}), nextLesson.title[language], Math.round(fraction*100)+"%"].join(", ")}
               onPress={openLearn}
               style={({ pressed }) => [styles.continueCard, pressed && styles.pressed]}
             >
-              {nextLesson.illustration ? (
-                <ModuleArt name={nextLesson.illustration} width={80} height={68} />
-              ) : (
-                <Illustration id="CA-01" style={styles.thumb} />
-              )}
+              <View style={{borderRadius:10,overflow:'hidden'}}><HomeArt name="calendar" width={44}/></View>
               <View style={styles.flex}>
-                <AppText variant="title" style={styles.continueDay}>
-                  {t('home.dayShort', { day: nextLesson.day })} · {Math.round(fraction * 100)}%
-                </AppText>
-                <AppText variant="headline" style={styles.continueTitle} numberOfLines={2}>
-                  {nextLesson.title[language]}
+                <AppText variant="headline" style={styles.continueTitle}>{t('home.continueTitle')}</AppText>
+                <AppText variant="small" style={styles.continueDay}>
+                  {t('home.dayShort', { day: nextLesson.day })} · {nextLesson.title[language]} · {Math.round(fraction * 100)}%
                 </AppText>
               </View>
               <View style={styles.playButton}>
-                <Play size={18} color={colors.onPrimary} fill={colors.onPrimary} strokeWidth={1.75} />
+                <Play size={18} color={colors.primary} fill={colors.primary} strokeWidth={1.75} />
               </View>
             </Pressable>
           </View>
         ) : null}
 
-        {/* Planned adaptive banner: Home, at the section boundary after the learning content. */}
-        <AdBannerSlot placement="home" />
-        <View
-          onLayout={(e) => {
-            boundary.current = e.nativeEvent.layout.y;
-            if (bottom.current + 180 >= boundary.current) setDiscover(true);
-          }}
-        >
-          {discover && <HomeDiscovery retry={() => void request()} />}
-        </View>
-
-        <Image source={DIVIDER} style={styles.divider} contentFit="contain" accessible={false} />
+        <AdBannerSlot placement="home-native" />
       </ScrollView>
       {/* Keeps scrolled content out from under the clock and status icons. */}
       <View style={[styles.statusScrim, { height: insets.top }]} pointerEvents="none" />
@@ -430,7 +394,7 @@ function TileHeader({ art, label }: { art: ImageSource; label: string }) {
       <AppText
         variant="headline"
         style={styles.tileLabel}
-        numberOfLines={1}
+        numberOfLines={2}
         adjustsFontSizeToFit
         minimumFontScale={0.8}
       >
@@ -464,7 +428,7 @@ function Veil({ position, height }: { position: 'top' | 'bottom'; height: number
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.background },
-  content: { paddingBottom: spacing.xxl },
+  content: { paddingBottom: 14 },
   flex: { flex: 1 },
   pressed: { opacity: 0.9 },
   veil: { position: 'absolute', left: 0, right: 0 },
@@ -473,18 +437,18 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: spacing.lg,
+    paddingHorizontal: 10,
   },
   wordmark: {
     flexShrink: 1,
     fontFamily: fontFamilies.serifBold,
     fontSize: 26,
-    lineHeight: 36,
+    lineHeight: 29,
     letterSpacing: letterSpacings.eyebrow + 1,
     color: colors.primary,
     writingDirection: 'ltr',
   },
-  headerActions: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  headerActions: { width:78, justifyContent:'flex-end', flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   profileButton: {
     width: 38,
     height: 38,
@@ -500,31 +464,31 @@ const styles = StyleSheet.create({
   heroImage: { position: 'absolute', top: GREETING_BAND, left: 0, right: 0, bottom: 0 },
   fritz: {
     position: 'absolute',
-    start: -26,
+    start: -22,
     bottom: CARD_OVERLAP - FRITZ_TUCK,
   },
   greeting: {
     position: 'absolute',
     top: 10,
-    start: 132,
+    
     end: spacing.lg,
     gap: 2,
   },
-  greetingTitle: { color: colors.primary, fontSize: 24, lineHeight: 30 },
+  greetingTitle: { color: colors.primary, fontSize: 27, lineHeight: 32 },
   statusScrim: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: colors.background },
 
   journey: {
     overflow: 'hidden',
     marginTop: -CARD_OVERLAP,
-    marginHorizontal: 12,
+    marginHorizontal: 10,
     backgroundColor: colors.primary,
     borderRadius: 22,
     borderWidth: 1,
     borderColor: 'rgba(180, 147, 83, 0.45)',
     paddingHorizontal: spacing.xl,
-    paddingTop: 11,
-    paddingBottom: 12,
-    gap: 6,
+    paddingTop: 8,
+    paddingBottom: 9,
+    gap: 2,
     ...shadows.card,
   },
   journeyTop: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
@@ -538,28 +502,28 @@ const styles = StyleSheet.create({
   },
   journeyTitle: { color: colors.onPrimary, fontSize: 25, lineHeight: 28 },
   onPrimary: { color: colors.onPrimary },
-  ivoryMuted: { color: IVORY_72 },
+  ivoryMuted: { color: colors.onPrimary, backgroundColor: '#113A29EB', borderRadius: 10, paddingHorizontal: 7, overflow:'hidden' },
   journeyDayRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   journeyDayEnd: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
   track: { height: 6, borderRadius: radii.pill, backgroundColor: IVORY_18, overflow: 'hidden' },
   fill: { height: '100%', borderRadius: radii.pill, backgroundColor: colors.accentGold },
 
-  pair: { flexDirection: 'row', gap: spacing.md, marginTop: 11, marginHorizontal: 12 },
+  pair: { flexDirection: 'row', gap: 8, marginTop: 9, marginHorizontal: 10 },
   tile: {
     flex: 1,
     backgroundColor: colors.surface,
     borderRadius: radii.lg,
     borderWidth: 1,
-    borderColor: colors.border,
-    paddingHorizontal: spacing.md,
-    paddingVertical: 8,
-    gap: spacing.xs,
+    borderColor: "#DFB977",
+    paddingHorizontal: 9,
+    paddingVertical: 6,
+    gap: 0,
     ...shadows.card,
   },
   tileHeader: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 1 },
   tileIcon: {
-    width: 28,
-    height: 28,
+    width: 22,
+    height: 22,
     borderRadius: 14,
     backgroundColor: GOLD_SOFT,
     alignItems: 'center',
@@ -567,32 +531,29 @@ const styles = StyleSheet.create({
   },
   tileArt: { width: 20, height: 20 },
   tileLabel: { flex: 1, fontSize: 15, lineHeight: 22 },
-  tileValue: { fontSize: 24, lineHeight: 31 },
+  tileValue: { fontSize: 21, lineHeight: 26 },
 
-  section: { marginTop: 3, marginHorizontal: 12, gap: 7 },
-  sectionTitle: { fontSize: 17, lineHeight: 24 },
+  section: { marginHorizontal: 10 },
   continueCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: spacing.lg,
-    backgroundColor: colors.surface,
+    gap: 10,
+    backgroundColor: colors.primary,
     borderRadius: radii.lg,
     borderWidth: 1,
     borderColor: colors.border,
     padding: spacing.md,
     ...shadows.card,
   },
-  thumb: { width: 80, height: 68, borderRadius: radii.md },
-  continueDay: { fontSize: 14, lineHeight: 20, color: colors.textSecondary },
-  continueTitle: { fontSize: 17, lineHeight: 23 },
+  continueDay: { fontSize: 13, lineHeight: 18, color: colors.onPrimary },
+  continueTitle: { color: colors.onPrimary, fontSize: 19, lineHeight: 24 },
   playButton: {
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: colors.primary,
+    backgroundColor: colors.surface,
     alignItems: 'center',
     justifyContent: 'center',
   },
 
-  divider: { alignSelf: 'center', width: '62%', aspectRatio: 1080 / 80, marginTop: spacing.xl, opacity: 0.9 },
 });

@@ -1,5 +1,5 @@
 import { useSQLiteContext } from 'expo-sqlite';
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText, GermanText, PrimaryButton, SecondaryButton, TextField } from '@/components/ui';
@@ -54,12 +54,13 @@ export function Listening({ item, language }: { item: Lesson['listening'][number
   const [failed, fail] = useState(false);
   const { t } = useTranslation();
   const source = item.audio;
-  useEffect(() => () => VoiceManager.stop(), []);
+  const [owner] = useState(()=>Symbol('listening'));
+  useLayoutEffect(() => () => VoiceManager.stop(owner), [owner,source]);
   return <View style={styles.panel}>
     {source.type === 'file' ? <SecondaryButton label={t('practice.play')} onPress={async () => {
       fail(false);
       try {
-        const played = await VoiceManager.play({ kind: 'content', path: source.url }, { enabled: true });
+        const played = await VoiceManager.play({ kind: 'content', path: source.url }, { enabled: true, owner });
         fail(!played);
       } catch { fail(true); }
     }} /> : <AppText variant="small">{t('practice.script')}</AppText>}

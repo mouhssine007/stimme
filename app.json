@@ -4,7 +4,7 @@
     "slug": "stimme",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/branding/icon.png",
+    "icon": "./assets/branding/stimme-launcher.png",
     "scheme": [
       "stimme",
       "appwrite-callback-6b1d6c25000ad7d1e230"
@@ -17,10 +17,8 @@
     "android": {
       "package": "com.stimme.mrlazarus",
       "adaptiveIcon": {
-        "backgroundColor": "#F5F0E4",
-        "foregroundImage": "./assets/branding/android-icon-foreground.png",
-        "backgroundImage": "./assets/branding/android-icon-background.png",
-        "monochromeImage": "./assets/branding/android-icon-monochrome.png"
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/branding/stimme-launcher.png"
       },
       "predictiveBackGestureEnabled": false
     },
@@ -35,7 +33,10 @@
         "expo-localization",
         {
           "supportsRTL": true,
-          "supportedLocales": ["en", "ar"]
+          "supportedLocales": [
+            "en",
+            "ar"
+          ]
         }
       ],
       "expo-font",
@@ -56,7 +57,9 @@
       ],
       "expo-image",
       "expo-asset",
-      "./plugins/withWindowsCmake"
+      "./plugins/withWindowsCmake",
+      "./plugins/withOptionalHardware",
+      "./plugins/withLauncherInset"
     ],
     "experiments": {
       "typedRoutes": true

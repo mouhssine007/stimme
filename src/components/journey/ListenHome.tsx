@@ -8,6 +8,7 @@ import Grid from 'lucide-react-native/icons/layout-grid';
 import Headphones from 'lucide-react-native/icons/headphones';
 import Mic from 'lucide-react-native/icons/mic';
 import Play from 'lucide-react-native/icons/play';
+import { LockBadge } from '@/components/ads/access';
 import { AppText, GermanText } from '@/components/ui';
 import type { Entry } from '@/schemas/libraries';
 import { gold, green, media, paper, s as kit, useCopy } from './LibraryKit';
@@ -81,8 +82,7 @@ export function CategoryCards({ items, choose }: {
     <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingBottom: 4 }}>
       {items.map(item => (
         <Pressable key={item.id} accessibilityRole="button" onPress={() => choose(item.id)} style={l.category}>
-          {item.art && <Image source={media(item.art)} cachePolicy="memory-disk" contentFit="cover"
-            contentPosition={{ top: '28%' }} style={l.categoryArt} />}
+          {item.art && <Image source={media(item.art)} cachePolicy="memory-disk" contentFit="cover" style={l.categoryArt} />}
           <View style={{ padding: 9, gap: 6, flex: 1, justifyContent: 'space-between' }}>
             <AppText variant="headline" style={l.name}>{item.title}</AppText>
             <View style={[kit.row, { justifyContent: 'space-between' }]}>
@@ -102,7 +102,7 @@ export function AudioRow({ entry, open, play }: { entry: Entry; open: () => void
   const seconds = 'durationSeconds' in entry ? entry.durationSeconds : 0;
   return (
     <Pressable accessibilityRole="button" onPress={open} style={[kit.card, kit.row, { padding: 8, gap: 10 }]}>
-      <Image source={media(entry.cover)} cachePolicy="memory-disk" contentFit="cover" contentPosition={{ top: '28%' }} style={l.thumb} />
+      <View><Image source={media(entry.cover)} cachePolicy="memory-disk" contentFit="cover" style={l.thumb} /><LockBadge entry={entry} compact style={{ start: 4, bottom: 4 }} /></View>
       <View style={{ flex: 1, gap: 4 }}>
         <GermanText variant="headline" style={l.name}>{'title' in entry ? entry.title : ''}</GermanText>
         <AppText variant="caption" numberOfLines={2}>{entry.description[lang]}</AppText>

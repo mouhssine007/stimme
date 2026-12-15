@@ -14,6 +14,7 @@ function fakeDb() {
   const lessons = new Map<string, string>();
   const manifests = new Map<string, string>();
   const db = {
+    withTransactionAsync: async (run: () => Promise<void>) => run(),
     getFirstAsync: async (sql: string, ...args: string[]) => {
       if (sql.includes('FROM content_manifests')) {
         const json = manifests.get('A1');

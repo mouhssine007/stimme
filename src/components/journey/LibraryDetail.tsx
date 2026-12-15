@@ -1,13 +1,21 @@
+import {AdaptiveBanner} from '@/components/ads/AdBannerSlot';
+import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
+import Book from 'lucide-react-native/icons/book-open';
+import Headphones from 'lucide-react-native/icons/headphones';
+import Chevron from 'lucide-react-native/icons/chevron-right';
+import Star from 'lucide-react-native/icons/star';
+import Check from 'lucide-react-native/icons/check';
 import { useCallback, useMemo, useState } from 'react';
 import { useSQLiteContext } from 'expo-sqlite';
 import { View, Pressable } from 'react-native';
 import { GermanText, AppText } from '@/components/ui';
 import { keyOf, type Entry } from '@/schemas/libraries';
 import { useLibraries, mark, type Mark } from '@/stores/libraryStore';
-import { Track, Recorder } from './AudioTools';
+import { Track } from './AudioTools';
+import { SpeakSession } from './SpeakSession';
 import { BlockView } from './Grammar';
 import { QuestionCard } from './QuestionCard';
-import { Artwork, Pill, Choices, WordRow, Save, s, title, clock, useCopy } from './LibraryKit';
+import { Artwork, green, gold, Pill, Choices, WordRow, Save, s, title, clock, useCopy } from './LibraryKit';
 import type { Label } from './libraryLabels';
 
 function Words({ ids, open }: { ids: string[]; open: (e: Entry) => void }) {
@@ -34,13 +42,15 @@ function Stepper({ at, count, move }: { at: number; count: number; move: (i: num
   );
 }
 export function LibraryDetail({
-  autoplay, entry: e,
+  onFinished,focusLine,
+  playIntent, entry: e,
   open,
   episodes,
   replace,
   category,
 }: {
-  autoplay?:boolean; entry: Entry;
+  onFinished?:()=>void;playIntent?:number; entry: Entry;
+  focusLine?:()=>void;
   open: (x: Entry) => void;
   episodes: Entry[];
   replace: (x: Entry) => void;
@@ -52,21 +62,14 @@ export function LibraryDetail({
   const state = useLibraries((x) => x.marks[key]) ?? {};
   const onPosition = useCallback((seconds: number) => mark(db, key, { seconds }), [db, key]);
   const change = (patch: Mark) => mark(db, key, patch);
-  const [at, move] = useState(0),
-    [show, toggle] = useState(false),
+  const [show, toggle] = useState(false),
     [size, resize] = useState(19);
   const [reading, setReading] = useState(false);
   const transcript = useMemo(() => 'transcript' in e ? {
     text:e.transcript, cues:e.cues, timingsVerified:e.timingsVerified,
   } : undefined,[e]);
   const [tab, select] = useState<Label>(
-    e.kind === 'shadowing'
-      ? 'shadowing'
-      : e.kind === 'assisted'
-        ? 'questions'
-        : 'lines' in e
-          ? 'dialogue'
-          : 'transcript',
+    e.kind === 'assisted' ? 'questions' : 'transcript',
   );
   const header = (
     <View style={s.row}>
@@ -127,7 +130,6 @@ export function LibraryDetail({
     const start = (i: number) => {
       setReading(true);
       change({ chapter: e.chapters[i]!.id });
-      move(i);
       toggle(false);
     };
     const duration = e.chapters.reduce((n, c) => n + (c.recording?.durationSeconds ?? 0), 0);
@@ -140,7 +142,7 @@ export function LibraryDetail({
             story={e}
             index={e.chapters.findIndex((c) => c.id === state.chapter)}
             open={open}
-            change={change}
+            change={patch=>{change(patch);if(patch.done?.length===e.chapters.length&&done.length<e.chapters.length)onFinished?.()}}
             state={state}
             size={size}
             resize={resize}
@@ -150,36 +152,76 @@ export function LibraryDetail({
           />
         </>
       );
+    const current = e.chapters.findIndex(c => c.id === state.chapter);
+    const Arrow = () => <Chevron size={19} color={gold} style={{transform:[{scaleX:lang==='ar'?-1:1}]}} />;
     return (
       <>
-        <Artwork path={e.cover} height={260} />
-        {header}
-        <AppText>
-          {t.readTime} · {e.readingMinutes} {t.minutes}
-          {duration ? '   ' + t.audio + ' · ' + clock(duration) : ''}
-        </AppText>
-        <Pill
-          on
-          label={state.chapter ? t.resume : t.read}
-          press={() =>
-            start(
-              Math.max(
-                0,
-                e.chapters.findIndex((c) => c.id === state.chapter),
-              ),
-            )
-          }
-        />
-        <AppText variant="headline">{t.chapters}</AppText>
-        {e.chapters.map((c, i) => (
-          <Pressable key={c.id} style={s.card} onPress={() => start(i)}>
-            <GermanText>
-              {done.includes(c.id) ? '✓ ' : ''}
-              {pins.includes(c.id) ? '★ ' : ''}
-              {i + 1}. {c.title}
-            </GermanText>
-          </Pressable>
-        ))}
+        <View style={[s.card,{padding:0,gap:0,overflow:'hidden',borderRadius:21,borderColor:'#D6AF69'}]}>
+          <View style={{backgroundColor:'#132A20'}}>
+            <Artwork path={e.cover} height={226}/>
+            <View pointerEvents="none" style={{position:'absolute',inset:0}}>
+              <Svg width="100%" height="100%">
+                <Defs>
+                  <LinearGradient id="storyShade" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <Stop offset="30%" stopColor="#081811" stopOpacity={0}/>
+                    <Stop offset="82%" stopColor="#081811" stopOpacity={0.92}/>
+                    <Stop offset="100%" stopColor="#081811"/>
+                  </LinearGradient>
+                </Defs>
+                <Rect width="100%" height="100%" fill="url(#storyShade)"/>
+              </Svg>
+            </View>
+            <View style={{position:'absolute',top:12,end:12,borderRadius:24,backgroundColor:'#FFF7E6'}}>
+              <Save entry={e}/>
+            </View>
+            <View style={{marginTop:-89,padding:15,gap:6}}>
+              <View style={s.row}>
+                <GermanText variant="small" style={{backgroundColor:'#FFDD92',color:'#382108',borderRadius:14,overflow:'hidden',paddingHorizontal:10}}>{e.level}</GermanText>
+                <AppText variant="small" style={{color:'#FFEDC4',flex:1}}>{category}</AppText>
+              </View>
+              <GermanText variant="display" style={{fontSize:29,lineHeight:35,color:'#FFF9E9'}}>{title(e)}</GermanText>
+            </View>
+          </View>
+          <View style={{padding:14,gap:12}}>
+            <AppText style={{fontSize:15,lineHeight:22,color:'#413423'}}>{e.description[lang]}</AppText>
+            <View style={[s.row,{flexWrap:'wrap',borderTopWidth:1,borderColor:'#EAD8B6',paddingTop:10}]}>
+              <Book size={17} color={gold}/>
+              <AppText variant="small">{t.readTime} · {e.readingMinutes} {t.minutes}</AppText>
+              {!!duration && <><Headphones size={17} color={gold}/><AppText variant="small">{t.audio} · {clock(duration)}</AppText></>}
+            </View>
+            <Pressable accessibilityRole="button" onPress={()=>{start(Math.max(0,current));focusLine?.();}}
+              style={({pressed})=>[s.row,{backgroundColor:pressed?'#23583B':green,borderRadius:26,minHeight:48,justifyContent:'center'}]}>
+              <Book size={20} color="#F7D384"/>
+              <AppText variant="headline" style={{color:'#FFF9EA',fontSize:19}}>{current>=0?t.resume:t.read}</AppText>
+            </Pressable>
+          </View>
+        </View>
+        <View style={s.row}>
+          <AppText variant="display" style={s.title}>{t.chapters}</AppText>
+          <View style={{height:1,backgroundColor:'#DABB84',flex:1}}/>
+          <GermanText variant="headline" style={{fontSize:17,color:gold}}>{e.chapters.length}</GermanText>
+        </View>
+        <AdaptiveBanner placement="story"/>
+        {e.chapters.map((c,i)=>{
+          const active=i===current, complete=done.includes(c.id);
+          return (
+            <Pressable key={c.id} accessibilityRole="button" accessibilityState={{selected:active}}
+              style={({pressed})=>[s.card,s.row,{gap:11,borderColor:active?gold:'#E3CCA3',backgroundColor:pressed||active?'#FFF0CF':'#FFFAEE'}]}
+              onPress={()=>{start(i);focusLine?.();}}>
+              <View style={{width:38,height:38,borderRadius:20,alignItems:'center',justifyContent:'center',borderWidth:1,borderColor:'#DAB16A',backgroundColor:active||complete?green:'#FAEBCB'}}>
+                {complete?<Check color="#FFDB89" size={18}/>:<GermanText center variant="headline" style={{color:active?'#FFE1A1':green,fontSize:18}}>{i+1}</GermanText>}
+              </View>
+              <View style={{flex:1}}>
+                <GermanText variant="headline" style={{fontSize:18,lineHeight:24,color:green}}>{c.title}</GermanText>
+                {!!c.recording?.durationSeconds && <View style={[s.row,{gap:5}]}>
+                  <Headphones size={13} color={gold}/><GermanText variant="caption">{clock(c.recording.durationSeconds)}</GermanText>
+                </View>}
+              </View>
+              {pins.includes(c.id)&&<Star size={16} color={gold} fill="#EDBD54"/>}
+              <Arrow/>
+            </Pressable>
+          );
+        })}
       </>
     );
   }
@@ -194,15 +236,14 @@ export function LibraryDetail({
         {questions}
       </>
     );
-  const dialogue = 'lines' in e;
-  const tabs: Label[] = dialogue
-    ? ['dialogue', 'shadowing', 'vocabulary', 'practice']
-    : ['transcript', 'vocabulary', 'questions'];
+  if ('lines' in e) return <SpeakSession onFinished={onFinished} entry={e} key={key} resume={state.seconds} onPosition={onPosition}
+    focusLine={focusLine} vocabulary={<Words ids={e.wordIds} open={open}/>} practice={questions}/>;
+  const tabs: Label[] = ['transcript', 'vocabulary', 'questions'];
   const index = episodes.findIndex((x) => keyOf(x) === key);
   return (
     <>
-      {e.kind === 'podcasts' ? <Artwork path={e.cover} ratio={1195 / 1316} />
-        : <Artwork path={e.cover} height={dialogue ? 155 : 215} />}
+      {e.kind === 'podcasts' ? <Artwork path={e.cover} ratio={16 / 9} />
+        : <Artwork path={e.cover} height={215} />}
       {header}
       <Choices
         values={tabs.filter((x) => x !== 'vocabulary' || e.wordIds.length)}
@@ -211,47 +252,19 @@ export function LibraryDetail({
         label={(x) => t[x]}
       />
       <Track
-        path={e.audio}
-        autoplay={autoplay} resume={state.seconds}
+        onEnded={e.kind==="podcasts"&&e.format==="podcast"&&tab!=="questions"?onFinished:undefined}
+        path={e.audio} background={e.kind==='podcasts'?e.title:undefined}
+        playIntent={playIntent} resume={state.seconds}
         onPosition={onPosition}
         transcript={tab === 'transcript' ? transcript : undefined}
       />
-      {!dialogue && index >= 0 && episodes.length > 1 && (
+      {e.kind==="podcasts"&&tab==="transcript"&&<AdaptiveBanner placement="podcast"/>}
+      {index >= 0 && episodes.length > 1 && (
         <Stepper at={index} count={episodes.length} move={(i) => replace(episodes[i]!)} />
       )}
 
       {tab === 'vocabulary' && <Words ids={e.wordIds} open={open} />}
       {(tab === 'practice' || tab === 'questions') && questions}
-      {dialogue && (tab === 'dialogue' || tab === 'shadowing') && (
-        <>
-          <Stepper at={at} count={e.lines.length} move={move} />
-          {tab === 'dialogue' && (
-            <View style={s.card}>
-              <GermanText editorial>{e.lines[at]?.de}</GermanText>
-              <Track key={at} path={e.lines[at]!.audio} />
-            </View>
-          )}
-          {e.lines.map((line, i) =>
-            i === at || tab === 'dialogue' ? (
-              <View key={i} style={[s.card, s.row, at === i && { borderColor: '#B98532' }]}>
-                <Track compact path={line.audio} />
-                <Pressable onPress={() => move(i)} style={{ flex: 1 }}>
-                  <GermanText editorial>
-                    {line.speaker} · {line.de}
-                  </GermanText>
-                  <AppText>{line[lang]}</AppText>
-                </Pressable>
-              </View>
-            ) : null,
-          )}
-          {tab === 'shadowing' && (
-            <>
-              <AppText>{t.repeat}</AppText>
-              <Recorder key={at} />
-            </>
-          )}
-        </>
-      )}
     </>
   );
 }
@@ -281,6 +294,10 @@ function Reader({
 }) {
   const { lang, t } = useCopy(),
     c = story.chapters[index];
+  const db = useSQLiteContext();
+  const chapterKey = JSON.stringify(['chapter',story.id,c?.id]);
+  const [seconds] = useState(()=>useLibraries.getState().marks[chapterKey]?.seconds);
+  const savePosition = useCallback((value:number)=>mark(db,chapterKey,{seconds:value}),[db,chapterKey]);
   if (!c) return null;
   const pins = state.pins ?? [],
     done = state.done ?? [],
@@ -307,7 +324,7 @@ function Reader({
           press={() => change({ pins: pinned ? pins.filter((x) => x !== c.id) : [...pins, c.id] })}
         />
       </View>
-      {c.recording && <Track path={c.recording.audio} transcript={timed} />}
+      {c.recording && <Track path={c.recording.audio} transcript={timed} chapter background={story.title+' · '+c.title} resume={seconds} onPosition={savePosition} />}
       {!timed && c.paragraphs.map((p, i) => (
         <View key={i}>
           <GermanText editorial style={{ fontSize: size, lineHeight: size * 1.6 }}>
@@ -317,6 +334,7 @@ function Reader({
         </View>
       ))}
       <Words ids={c.wordIds} open={open} />
+      {!c.questions?.length&&<AdaptiveBanner placement="reader"/>}
       {c.questions?.map((q) => <QuestionCard key={q.id} q={q} language={lang} />)}
       <Pill
         on

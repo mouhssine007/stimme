@@ -5,6 +5,7 @@ import { CurriculumManifestSchema, type CurriculumManifest } from '@/schemas/man
 import type { CurriculumRepository, LessonRepository, LoadResult } from '@/repositories/types';
 import { extractVocabulary } from '@/features/curriculum/vocabularyIndex';
 import { bundledLessons, bundledManifest } from './bundled';
+import { fetchJson as download } from '../net/fetchJson';
 
 type Config = {
   /** https base for lesson paths in the manifest (R2 delivery domain). */
@@ -24,15 +25,7 @@ const issuesOf = (e: { issues: { path: PropertyKey[]; message: string }[] }) =>
 
 async function fetchJson(url: string, fetchImpl: typeof fetch, timeoutMs: number): Promise<unknown> {
   if (!url.startsWith('https://')) throw new Error('Remote content must use HTTPS');
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  try {
-    const res = await fetchImpl(url, { signal: controller.signal, headers: { Accept: 'application/json' } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.json();
-  } finally {
-    clearTimeout(timer);
-  }
+  return download(url, { fetchImpl, timeoutMs, headers: { Accept: 'application/json' } });
 }
 
 /**
@@ -112,6 +105,8 @@ export function createContentRepository(
   }
 
   async function cacheLesson(lesson: Lesson, contentVersion: string, source: 'bundled' | 'remote', sourceJson: unknown) {
+    // One transaction: a lesson and its vocabulary index rows are stored together or not at all.
+    await db.withTransactionAsync(async () => {
     await db.runAsync(
       `INSERT OR REPLACE INTO cached_lessons (lesson_id, content_version, json, source, cached_at)
        VALUES (?, ?, ?, ?, ?)`,
@@ -139,6 +134,7 @@ export function createContentRepository(
         v.meaning.ar,
       );
     }
+    });
   }
 
   async function resolveLesson(lessonId: string, manifest: CurriculumManifest): Promise<LoadResult<Lesson>> {
