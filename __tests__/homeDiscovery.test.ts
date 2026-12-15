@@ -2,6 +2,8 @@ import { discoveryRows } from '../src/features/home/discovery';
 import type { Collection } from '../src/repositories/libraries';
 import en from '../src/localization/en/common.json';
 import ar from '../src/localization/ar/common.json';
+// Arabic adds CLDR plural forms next to the shared base key.
+const plainKey = (k: string) => !/_(zero|one|two|few|many|other)$/.test(k);
 
 // Metadata only. These fixtures are never imported by the app.
 function batch(kind: string, count: number, format?: string) {
@@ -37,6 +39,6 @@ test('bounded newest-first selection leaves cached order intact', () => {
   expect(discoveryRows({}).every((row) => !row.items.length)).toBe(true);
 });
 test('English and Arabic Home keys match', () => {
-  expect(Object.keys(en.home).sort()).toEqual(Object.keys(ar.home).sort());
+  expect(Object.keys(en.home).sort()).toEqual(Object.keys(ar.home).filter(plainKey).sort());
   for (const row of discoveryRows({})) expect(ar.home[row.label]).toMatch(/[ء-ي]/);
 });

@@ -119,3 +119,10 @@ Blockers before any Play release:
 
 **APK readiness:** the debug APK runs on the test phone with Google test ads. A release APK was not built.
 **AAB readiness:** not generated, as instructed. It must not be built until the blockers above are cleared and the owner approves.
+
+## 13. Arabic localization and RTL (summary, details in `docs/ARABIC_LOCALIZATION_AUDIT.md`)
+
+- Interface: 511 keys in English and Arabic, no gaps, placeholders match. Glossary terms corrected (shadowing, flashcards, continue learning, learning progress, speaking). Arabic plural forms added for minutes, days and due cards.
+- Content: 2,500+ English/Arabic pairs scanned across bundled Day 1, Week 1 candidate, Story 001, Podcast v3 and the café conversation: no missing, empty or copied-English translations. German stays German.
+- Automated: 227 tests pass, including new glossary, hardcoded-string, content and plural tests.
+- **Not verified on device:** Arabic layouts, restart in Arabic, offline Arabic, Arabic ad dialog. Native Arabic review of Week 1 is still recommended.

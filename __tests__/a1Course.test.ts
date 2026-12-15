@@ -6,6 +6,8 @@ import { LessonSchema } from '@/schemas/lesson';
 import { bundledLessons, bundledManifest } from '@/services/content/bundled';
 import en from '@/localization/en/common.json';
 import ar from '@/localization/ar/common.json';
+// Arabic adds CLDR plural forms next to the shared base key.
+const plainKey = (k: string) => !/_(zero|one|two|few|many|other)$/.test(k);
 
 const first = LessonSchema.parse(bundledLessons['a1-day-001']);
 test('Week 1 preview preserves progress, hides drafts and leaves the next week locked', () => {
@@ -31,8 +33,8 @@ const entries = dayPlan.map((_, i) => ({
 test('ten units and localized controls', () => {
   expect(entries).toHaveLength(70);
   expect(units).toHaveLength(10);
-  expect(Object.keys(ar.practice).sort()).toEqual(Object.keys(en.practice).sort());
-  expect(Object.keys(ar.learn).sort()).toEqual(Object.keys(en.learn).sort());
+  expect(Object.keys(ar.practice).filter(plainKey).sort()).toEqual(Object.keys(en.practice).sort());
+  expect(Object.keys(ar.learn).filter(plainKey).sort()).toEqual(Object.keys(en.learn).sort());
   expect(CurriculumManifestSchema.safeParse({ ...manifest, lessons: entries }).success).toBe(true);
   expect(CurriculumManifestSchema.safeParse({ ...manifest, lessons: [entries[0], entries[0]] }).success).toBe(false);
 });
