@@ -8,9 +8,12 @@ import catalogTemplate from '../docs/content/CATALOG_TEMPLATE.json';
 import weekTemplate from '../docs/content/WEEK_1_MANIFEST_TEMPLATE.json';
 import examTemplate from '../docs/content/DAY_007_TEMPLATE.json';
 import { CurriculumManifestSchema } from '@/schemas/manifest';
+import { buildJourney, visibleWeeks } from '@/features/curriculum/journey';
 
 /** Minimal in-memory stand-in for the two content tables. */
+const writes: string[] = [];
 function fakeDb() {
+  writes.length = 0;
   const lessons = new Map<string, string>();
   const manifests = new Map<string, string>();
   const db = {
@@ -24,6 +27,7 @@ function fakeDb() {
       return json ? { json } : null;
     },
     runAsync: async (sql: string, ...args: (string | number)[]) => {
+      writes.push(sql);
       if (sql.includes('cached_lessons')) lessons.set(`${args[0]}@${args[1]}`, String(args[2]));
       if (sql.includes('content_manifests')) manifests.set('A1', String(args[1]));
       return { changes: 1, lastInsertRowId: 0 };
@@ -109,6 +113,12 @@ describe('content repository (offline-first)', () => {
       const published = store.getState().manifest!.lessons.filter(l => l.status === 'published').map(l => l.week);
       expect(new Set(published)).toEqual(new Set([1, 2]));
       expect(store.getState().lessons['a1-day-008']?.week).toBe(2);
+      // Week 1 stays available, completed progress survives, and no progress table was written.
+      const journey = visibleWeeks(buildJourney(store.getState().manifest!.lessons, new Set(['a1-day-001'])));
+      expect(journey.map(w => w.week)).toEqual([1, 2]);
+      expect(journey[0]!.days[0]!.state).toBe('completed');
+      expect(store.getState().lessons['a1-day-001']?.id).toBe('a1-day-001');
+      expect(writes.filter(sql => /lesson_progress|study_sessions|flashcard|saved_words|user_preferences|learning_records/.test(sql))).toEqual([]);
       // A later invalid publication must not replace the valid manifest or hide Week 2.
       serve = { ...week2(true), manifestVersion: 'w2-broken' };
       await store.getState().refresh(repo);
