@@ -126,3 +126,14 @@ Blockers before any Play release:
 - Content: 2,500+ English/Arabic pairs scanned across bundled Day 1, Week 1 candidate, Story 001, Podcast v3 and the café conversation: no missing, empty or copied-English translations. German stays German.
 - Automated: 227 tests pass, including new glossary, hardcoded-string, content and plural tests.
 - Device (Arabic mode, Galaxy A12): Stories detail, Home, Learn, Speak, Listen, Profile and the Arabic rewarded dialog looked correct; one RTL overlap on Listen (brand over the hero picture) was fixed and re-checked. **Not verified on device:** lessons, Vocabulary, Grammar tables, Sound Lab, conversation and shadowing detail, restart and offline in Arabic. Native Arabic review of Week 1 is still recommended.
+
+## 14. Publication-driven curriculum visibility
+
+- The Learn overview, the map and the week screen show only weeks that have at least one published day, and inside a week only published days (`visibleWeeks` in `src/features/curriculum/journey.ts`). Unpublished weeks and days, drafts, "Coming soon" labels, and empty module or assessment rows are no longer rendered. The 70-day structure, schemas and routes are unchanged (`buildJourney` still returns 10 weeks of 7 days; the "of 70 days" goal is kept).
+- A published day that is locked by an earlier lesson stays visible and locked; an unpublished day is hidden. These are different states.
+- Opening a week that is not published (deep link) goes back to the map.
+- Discovery without a rebuild: the app reads the R2 manifest (cached in SQLite, refreshed in the background). A manifest that lists Week 2 now makes the app download and validate every published lesson of every week before the manifest is adopted; if any lesson is invalid or the download fails, the previous manifest and weeks stay (all-or-nothing), progress is untouched, and the next refresh retries.
+- Stories, Podcasts, Conversations and Shadowing were already publication-driven: only published feed items are listed, and an empty library shows the honest "Nothing published yet" message with no fake cards. Exam preparation is curriculum Week 10 and follows the same rule.
+- Automated: 6 new journey tests (nothing published, only Week 1, Week 2 appears from the manifest alone with no duplicates, locked vs unpublished, drafts, progress kept) and 1 repository test (a newly published Week 2 appears from the manifest alone; a later invalid publication does not replace the valid manifest). 234 tests pass.
+- Device: the Learn tab showed only Week 1 ("Published days · 7"), no other weeks and no placeholders. The Week 1 detail screen itself was **not** inspected on the phone.
+- No remote content or manifest was published.

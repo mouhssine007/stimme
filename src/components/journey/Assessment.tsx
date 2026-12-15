@@ -112,7 +112,7 @@ export function Assessment({ lesson, language, onResult }: StudyProps & {
         {weekly ? ui.assessment : ui.dayAssessment.replace('{{day}}', String(lesson.day))}</AppText>
       <AppText center tone="secondary">{spec?.instructions[language] ?? lesson.exercises.instructions.multipleChoice[language]}</AppText>
       {weekly && <AppText center variant="small" tone="secondary">{ui.weeklyIntro}</AppText>}
-      {outcome.skills.filter(sk => sk.tasks || (weekly && sk.skill !== 'language')).map(sk => {
+      {outcome.skills.filter(sk => sk.tasks || (weekly && sk.skill !== 'language' && sk.total)).map(sk => {
         const Glyph = icons[sk.skill];
         return <View key={sk.skill} style={s.skill}>
           <Glyph size={34} color={C.ink} strokeWidth={1.5} />

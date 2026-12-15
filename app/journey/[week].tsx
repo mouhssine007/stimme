@@ -5,7 +5,7 @@ import { ActivityIndicator, ScrollView, useWindowDimensions } from 'react-native
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DaySheet } from '@/components/journey/DaySheet';
 import { WeekJourneyScreen } from '@/components/journey/MapSegment';
-import { buildJourney, previewWeekOne } from '@/features/curriculum/journey';
+import { buildJourney, previewWeekOne, visibleWeeks } from '@/features/curriculum/journey';
 import { env } from '@/config/env';
 import { units } from '@/features/curriculum/framework';
 import { useLearnerStats } from '@/hooks/useLearnerStats';
@@ -27,8 +27,10 @@ export default function JourneyRoute() {
   }, [number, content, manifest, loadWeek]);
   if (!units[number - 1]) return <Redirect href="/(tabs)/learn" />;
   if (!stats) return <ActivityIndicator style={{ flex: 1 }} />;
-  const week = buildJourney(manifest?.lessons ?? [], new Set(stats.completedLessonIds),
-    new Set(stats.inProgressLessonIds), previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))[number - 1]!;
+  const week = visibleWeeks(buildJourney(manifest?.lessons ?? [], new Set(stats.completedLessonIds),
+    new Set(stats.inProgressLessonIds), previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))).find(w => w.week === number);
+  // A week that is not published yet has no screen: go back to the map instead of showing a placeholder.
+  if (!week) return <Redirect href="/(tabs)/learn" />;
   const selected = week.days.find(d => d.day === Number(params.day));
   const lesson = selected?.lessonId ? lessons[selected.lessonId] : undefined;
   return (

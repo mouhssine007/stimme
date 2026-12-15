@@ -30,6 +30,17 @@ export function previewWeekOne(version?: string, url?: string) {
     !!url?.split(/[?#]/)[0]?.endsWith('/manifest/' + version + '.json');
 }
 
+/**
+ * What the learner may see: weeks with at least one published day, and only their published days.
+ * Unpublished days and weeks are never shown (no placeholders); published days that are still locked
+ * by an earlier lesson stay visible. The full 70-day structure is kept by `buildJourney`.
+ */
+export function visibleWeeks(weeks: readonly JourneyWeek[]): JourneyWeek[] {
+  return weeks
+    .map((w) => ({ ...w, days: w.days.filter((d) => d.state !== 'unpublished') }))
+    .filter((w) => w.days.length > 0);
+}
+
 /** Real states from the manifest and local progress only; nothing is invented. */
 export function buildJourney(
   lessons: readonly (Pick<ManifestLesson, 'id' | 'day' | 'kind'> & Partial<Pick<ManifestLesson, 'status' | 'prerequisites'>>)[],

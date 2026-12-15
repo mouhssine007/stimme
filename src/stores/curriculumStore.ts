@@ -90,7 +90,7 @@ export const useCurriculumStore = create<State>((set, get) => ({
         const local = previous.lessons[entry.id];
         if (local && previous.manifest?.lessons.some(old => old.id === entry.id && old.contentVersion === entry.contentVersion)) {
           lessons[entry.id] = local;
-        } else if (entry.week === 1) {
+        } else {
           const loaded = await repo.getLesson(entry.id);
           if (!loaded.ok) throw new Error('Incomplete week');
           lessons[entry.id] = loaded.value;

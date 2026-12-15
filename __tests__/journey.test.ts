@@ -45,3 +45,41 @@ describe('buildJourney', () => {
     expect(days[2]!.state).toBe('locked');
   });
 });
+
+describe('publication-driven visibility', () => {
+  const week = (n: number) => Array.from({ length: 7 }, (_, i) => lesson((n - 1) * 7 + i + 1, i === 6 ? 'assessment' : 'lesson'));
+  const { visibleWeeks } = jest.requireActual('@/features/curriculum/journey') as typeof import('@/features/curriculum/journey');
+
+  it('shows nothing when nothing is published and never invents placeholders', () => {
+    expect(visibleWeeks(buildJourney([], new Set()))).toEqual([]);
+  });
+  it('shows only the published Week 1 with its seven days', () => {
+    const weeks = visibleWeeks(buildJourney(week(1), new Set()));
+    expect(weeks).toHaveLength(1);
+    expect(weeks[0]!.week).toBe(1);
+    expect(weeks[0]!.days).toHaveLength(7);
+  });
+  it('a newly published Week 2 appears from the manifest alone, with no duplicates', () => {
+    const before = visibleWeeks(buildJourney(week(1), new Set()));
+    const after = visibleWeeks(buildJourney([...week(1), ...week(2)], new Set()));
+    expect(before.map((w) => w.week)).toEqual([1]);
+    expect(after.map((w) => w.week)).toEqual([1, 2]);
+    expect(new Set(after.map((w) => w.week)).size).toBe(after.length);
+  });
+  it('a published day locked by an earlier lesson stays visible; unpublished days are hidden', () => {
+    const weeks = visibleWeeks(buildJourney([lesson(1), lesson(2), lesson(10)], new Set()));
+    expect(weeks.map((w) => w.week)).toEqual([1, 2]);
+    expect(weeks[0]!.days.map((d) => [d.day, d.state])).toEqual([[1, 'available'], [2, 'locked']]);
+    expect(weeks[1]!.days.map((d) => [d.day, d.state])).toEqual([[10, 'locked']]);
+  });
+  it('drafts stay hidden and the 70-day structure is kept', () => {
+    const draft = { ...lesson(8), status: 'draft' as const };
+    expect(visibleWeeks(buildJourney([...week(1), draft], new Set())).map((w) => w.week)).toEqual([1]);
+    expect(buildJourney([], new Set())).toHaveLength(10);
+  });
+  it('keeps completed progress visible when the manifest changes', () => {
+    const weeks = visibleWeeks(buildJourney([...week(1), ...week(2)], new Set(['a1-day-001'])));
+    expect(weeks[0]!.days[0]!.state).toBe('completed');
+    expect(weeks[0]!.days[1]!.state).toBe('available');
+  });
+});

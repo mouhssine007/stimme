@@ -29,7 +29,7 @@ import BookOpen from 'lucide-react-native/icons/book-open';
 import { A1CourseOverview } from '@/components/journey/A1CourseOverview';
 import { AppText, Icon } from '@/components/ui';
 import { A1_TOTAL_DAYS, units, weekOfDay } from '@/features/curriculum/framework';
-import { buildJourney, previewWeekOne, type JourneyWeek } from '@/features/curriculum/journey';
+import { buildJourney, previewWeekOne, visibleWeeks, type JourneyWeek } from '@/features/curriculum/journey';
 import { useLearnerStats } from '@/hooks/useLearnerStats';
 import { useCurriculumStore } from '@/stores/curriculumStore';
 import { useLanguageStore } from '@/stores/languageStore';
@@ -66,8 +66,8 @@ export default function Learn() {
   const completedIds = useMemo(() => new Set(stats?.completedLessonIds ?? []), [stats]);
   const inProgressIds = useMemo(() => new Set(stats?.inProgressLessonIds ?? []), [stats]);
   const weeks = useMemo(
-    () => buildJourney(manifest?.lessons ?? [], completedIds, inProgressIds,
-      previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl)),
+    () => visibleWeeks(buildJourney(manifest?.lessons ?? [], completedIds, inProgressIds,
+      previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))),
     [manifest, completedIds, inProgressIds],
   );
   const openWeek = (id: number) => router.push({ pathname: '/journey/[week]', params: { week: String(id) } });

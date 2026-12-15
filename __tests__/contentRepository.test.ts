@@ -84,6 +84,42 @@ describe('content repository (offline-first)', () => {
     }
   });
 
+  it('shows a newly published week from the remote manifest alone, and keeps the old weeks if the new one is invalid', async () => {
+    const { db } = fakeDb();
+    const store = useCurriculumStore;
+    const origin = 'https://example.invalid';
+    const base = bundledManifest as { lessons: Record<string, unknown>[] };
+    const week2 = (broken = false) => ({
+      ...(bundledManifest as object), manifestVersion: broken ? 'w2-broken' : 'w2',
+      lessons: [...base.lessons.map(l => ({ ...l, bundled: true })),
+        { ...base.lessons[0], id: 'a1-day-008', day: 8, week: 2, kind: 'lesson', bundled: false, status: 'published',
+          contentVersion: broken ? 'v2' : 'v1', path: 'a1/day-008.json' }],
+    });
+    // `load` starts a background refresh; wait for it instead of racing it.
+    const settle = async () => { while (store.getState().refreshing) await new Promise(r => setTimeout(r, 0)); };
+    let serve: unknown = week2();
+    const lessonJson = (broken: boolean) => broken ? {} : { ...(bundledLessons['a1-day-001'] as object), id: 'a1-day-008', day: 8, week: 2 };
+    const fetchImpl = jest.fn(async (url: string) => ({ ok: true, status: 200,
+      json: async () => url.endsWith('/manifest') ? serve : lessonJson((serve as { manifestVersion: string }).manifestVersion === 'w2-broken') }));
+    const repo = createContentRepository(db, { contentBaseUrl: origin, manifestUrl: origin + '/manifest',
+      fetchImpl: fetchImpl as unknown as typeof fetch });
+    try {
+      await store.getState().load(repo);
+      await settle();
+      const published = store.getState().manifest!.lessons.filter(l => l.status === 'published').map(l => l.week);
+      expect(new Set(published)).toEqual(new Set([1, 2]));
+      expect(store.getState().lessons['a1-day-008']?.week).toBe(2);
+      // A later invalid publication must not replace the valid manifest or hide Week 2.
+      serve = { ...week2(true), manifestVersion: 'w2-broken' };
+      await store.getState().refresh(repo);
+      await settle();
+      expect(store.getState().manifest!.manifestVersion).toBe('w2');
+      expect(store.getState().lessons['a1-day-008']).toBeDefined();
+    } finally {
+      store.setState(store.getInitialState(), true);
+    }
+  });
+
   it('recovers a damaged local manifest and lesson from the bundled copy', async () => {
     const { db, manifests, lessons } = fakeDb();
     manifests.set('A1', '{');

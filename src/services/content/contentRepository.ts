@@ -83,9 +83,10 @@ export function createContentRepository(
       }
       const local = await getLocalManifest();
       if (JSON.stringify(parsed.data) === JSON.stringify(local) && (!local.catalog || await getCatalog(local,true))) return { ok: true, value: local, source: 'remote' };
-      // Validate and cache the small pilot before switching the active manifest.
+      // Validate and cache every published lesson before switching the active manifest, so a newly
+      // published week only becomes visible once all of its lessons are valid on this device.
       await getCatalog(parsed.data);
-      for (const entry of parsed.data.lessons.filter(l => l.week === 1 && l.status === 'published')) {
+      for (const entry of parsed.data.lessons.filter(l => l.status === 'published')) {
         const staged = await resolveLesson(entry.id, parsed.data);
         if (!staged.ok) return staged;
       }

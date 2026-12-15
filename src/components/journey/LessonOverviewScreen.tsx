@@ -173,8 +173,8 @@ export function LessonOverviewScreen(props: Props) {
           {width >= 350 && <ModuleArt name="orientation" width={87} height={72} />}
         </View>
       </Pressable>
-      {modules(lesson).filter(item => item.section !== 'orientation').map(item => {
-        const ready = moduleAvailable(lesson, item.section);
+      {modules(lesson).filter(item => item.section !== 'orientation' && moduleAvailable(lesson, item.section)).map(item => {
+        const ready = true;
         const complete = review || done.includes(item.section);
         return (
         <Pressable key={item.section} accessibilityRole="button" disabled={!ready}
