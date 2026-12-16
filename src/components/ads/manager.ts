@@ -75,7 +75,8 @@ function preload(k:Kind,placement:string){
  if(ok&&k!=='rewarded')preload(k,k==='appOpen'?'home':'break')
  if(!ok&&k==='rewarded')set({reward:'failed'})
  }
- const listen=({type}:{type:string})=>{
+ const listen=({type,payload}:{type:string,payload?:unknown})=>{
+ if(__DEV__&&type===A.ERROR)console.warn('[ads]',k,'error',(payload as Error|undefined)?.message)
  if(type===A.ERROR||type===A.CLOSED){finish(type===A.CLOSED);return}
  if(type===A.LOADED||type===R.LOADED){
  track(k,placement,'loaded')

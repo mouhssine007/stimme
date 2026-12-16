@@ -8,7 +8,7 @@ jest.mock('@/features/fritz/VoiceManager', () => ({ VoiceManager: { available: t
 jest.mock('@/stores/preferencesStore', () => ({ usePreferencesStore: jest.fn() }));
 jest.mock('@/features/onboarding/preferences', () => ({ localDateKey: () => '2026-01-01' }));
 jest.mock('expo-constants', () => ({ expoConfig: { extra: {} } }));
-jest.mock('zustand', () => ({ create: (init: () => object) => { let s = init(); const get = () => s; const f = () => s; f.getState = get; f.setState = (p: object) => { s = { ...s, ...p }; }; return f; } }));
+jest.mock('zustand', () => ({ create: (init: () => object) => { let s = init(); const get = () => s; const f = () => s; f.getState = get; const l = new Set<() => void>(); f.setState = (p: object) => { s = { ...s, ...p }; l.forEach((fn) => fn()); }; f.subscribe = (fn: () => void) => { l.add(fn); return () => l.delete(fn); }; return f; } }));
 const mockRecord = new Map<string, unknown>();
 jest.mock('@/repositories/learningRecords', () => ({
   readRecord: async (_d: unknown, k: string, fallback: unknown) => (mockRecord.has(k) ? mockRecord.get(k) : fallback),
@@ -70,6 +70,23 @@ describe('rewarded access control', () => {
     requestAccess(db, t, story, proceed);
     await tick();
     expect(Alert.alert).toHaveBeenCalledTimes(2);
+    (Alert.alert as jest.Mock).mock.calls[1][2][0].onPress(); // close the second offer
+  });
+  it('after a failed load, still offers the ad and waits for the new load instead of refusing', async () => {
+    useAds.setState({ ready: true, foreground: true, busy: false, reward: 'failed' });
+    const proceed = jest.fn();
+    requestAccess(db, t, podcast, proceed);
+    await tick();
+    expect((Alert.alert as jest.Mock).mock.calls[0][0]).toBe('Pod');
+    useAds.setState({ reward: 'loading' });
+    const buttons = (Alert.alert as jest.Mock).mock.calls[0][2] as { onPress: () => void }[];
+    buttons[1]!.onPress(); // Watch
+    await tick();
+    expect(Alert.alert).toHaveBeenCalledTimes(1);
+    useAds.setState({ reward: 'failed' });
+    await tick();
+    expect((Alert.alert as jest.Mock).mock.calls[1][0]).toBe('ads.failed');
+    expect(proceed).not.toHaveBeenCalled();
   });
   it('grants a single 24 hour entitlement even when the reward callback repeats', async () => {
     const service = new RewardEntitlementService(db);
