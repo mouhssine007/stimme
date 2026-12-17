@@ -3,7 +3,7 @@ import { router, useNavigation, useLocalSearchParams } from 'expo-router';
 import { LessonOverviewScreen } from '@/components/journey/LessonOverviewScreen';
 import { useRepositories } from '@/hooks/useRepositories';
 import { VoiceManager } from '@/features/fritz/VoiceManager';
-import { env } from '@/config/env';
+import { env, isCurriculumPreview } from '@/config/env';
 import { AnimatedFritz } from '@/components/companion';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { usePreferencesStore } from '@/stores/preferencesStore';
@@ -67,7 +67,7 @@ export default function Learn() {
   const inProgressIds = useMemo(() => new Set(stats?.inProgressLessonIds ?? []), [stats]);
   const weeks = useMemo(
     () => visibleWeeks(buildJourney(manifest?.lessons ?? [], completedIds, inProgressIds,
-      previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))),
+      isCurriculumPreview ? 'published' : previewWeekOne(manifest?.manifestVersion, env.contentManifestUrl))),
     [manifest, completedIds, inProgressIds],
   );
   const openWeek = (id: number) => router.push({ pathname: '/journey/[week]', params: { week: String(id) } });

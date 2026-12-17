@@ -57,6 +57,8 @@ export const LessonSchema = z.object({
   /** Lesson ids that must be completed first (in addition to the day order). */
   prerequisites: z.array(z.string().regex(/^a1-day-\d{3}$/)).default([]),
   learning: learningSchema.optional(),
+  /** Exact measured duration in seconds, keyed by the same path as each audio reference. */
+  audioDurations: z.record(nonEmpty, z.number().positive()).optional(),
   durationMinutes: z.number().int().positive(),
   targetLanguage: z.literal('de'),
   supportLanguages: z.array(z.enum(['en', 'ar'])).min(1),

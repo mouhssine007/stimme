@@ -1,0 +1,694 @@
+{
+  "8": [
+    {
+      "de": "die Familie",
+      "plural": "die Familien",
+      "en": "family",
+      "ar": "العائلة"
+    },
+    {
+      "de": "der Vater",
+      "plural": "die Väter",
+      "en": "father",
+      "ar": "الأب"
+    },
+    {
+      "de": "die Mutter",
+      "plural": "die Mütter",
+      "en": "mother",
+      "ar": "الأم"
+    },
+    {
+      "de": "die Eltern",
+      "plural": "plural only",
+      "en": "parents",
+      "ar": "الوالدان"
+    },
+    {
+      "de": "der Bruder",
+      "plural": "die Brüder",
+      "en": "brother",
+      "ar": "الأخ"
+    },
+    {
+      "de": "die Schwester",
+      "plural": "die Schwestern",
+      "en": "sister",
+      "ar": "الأخت"
+    },
+    {
+      "de": "die Geschwister",
+      "plural": "plural in this context",
+      "en": "siblings",
+      "ar": "الإخوة والأخوات"
+    },
+    {
+      "de": "der Sohn",
+      "plural": "die Söhne",
+      "en": "son",
+      "ar": "الابن"
+    },
+    {
+      "de": "die Tochter",
+      "plural": "die Töchter",
+      "en": "daughter",
+      "ar": "الابنة"
+    },
+    {
+      "de": "das Kind",
+      "plural": "die Kinder",
+      "en": "child",
+      "ar": "الطفل"
+    },
+    {
+      "de": "der Großvater",
+      "plural": "die Großväter",
+      "en": "grandfather",
+      "ar": "الجد"
+    },
+    {
+      "de": "die Großmutter",
+      "plural": "die Großmütter",
+      "en": "grandmother",
+      "ar": "الجدة"
+    },
+    {
+      "de": "die Großeltern",
+      "plural": "plural only",
+      "en": "grandparents",
+      "ar": "الأجداد"
+    },
+    {
+      "de": "der Onkel",
+      "plural": "die Onkel",
+      "en": "uncle",
+      "ar": "العم أو الخال"
+    },
+    {
+      "de": "die Tante",
+      "plural": "die Tanten",
+      "en": "aunt",
+      "ar": "العمة أو الخالة"
+    },
+    {
+      "de": "der Cousin",
+      "plural": "die Cousins",
+      "en": "male cousin",
+      "ar": "ابن العم أو العمة أو الخال أو الخالة"
+    },
+    {
+      "de": "die Cousine",
+      "plural": "die Cousinen",
+      "en": "female cousin",
+      "ar": "ابنة العم أو العمة أو الخال أو الخالة"
+    },
+    {
+      "de": "der Mann",
+      "plural": "die Männer",
+      "en": "man / husband",
+      "ar": "الرجل / الزوج"
+    },
+    {
+      "de": "die Frau",
+      "plural": "die Frauen",
+      "en": "woman / wife",
+      "ar": "المرأة / الزوجة"
+    },
+    {
+      "de": "das Baby",
+      "plural": "die Babys",
+      "en": "baby",
+      "ar": "الرضيع"
+    }
+  ],
+  "9": [
+    {
+      "de": "die Person",
+      "plural": "die Personen",
+      "en": "person",
+      "ar": "الشخص"
+    },
+    {
+      "de": "der Freund",
+      "plural": "die Freunde",
+      "en": "male friend",
+      "ar": "الصديق"
+    },
+    {
+      "de": "die Freundin",
+      "plural": "die Freundinnen",
+      "en": "female friend",
+      "ar": "الصديقة"
+    },
+    {
+      "de": "der Nachbar",
+      "plural": "die Nachbarn",
+      "en": "male neighbour",
+      "ar": "الجار"
+    },
+    {
+      "de": "die Nachbarin",
+      "plural": "die Nachbarinnen",
+      "en": "female neighbour",
+      "ar": "الجارة"
+    },
+    {
+      "de": "der Kollege",
+      "plural": "die Kollegen",
+      "en": "male colleague",
+      "ar": "الزميل"
+    },
+    {
+      "de": "die Kollegin",
+      "plural": "die Kolleginnen",
+      "en": "female colleague",
+      "ar": "الزميلة"
+    },
+    {
+      "de": "der Lehrer",
+      "plural": "die Lehrer",
+      "en": "male teacher",
+      "ar": "المعلّم"
+    },
+    {
+      "de": "die Lehrerin",
+      "plural": "die Lehrerinnen",
+      "en": "female teacher",
+      "ar": "المعلّمة"
+    },
+    {
+      "de": "der Arzt",
+      "plural": "die Ärzte",
+      "en": "male doctor",
+      "ar": "الطبيب"
+    },
+    {
+      "de": "die Ärztin",
+      "plural": "die Ärztinnen",
+      "en": "female doctor",
+      "ar": "الطبيبة"
+    },
+    {
+      "de": "der Student",
+      "plural": "die Studenten",
+      "en": "male university student",
+      "ar": "الطالب الجامعي"
+    },
+    {
+      "de": "die Studentin",
+      "plural": "die Studentinnen",
+      "en": "female university student",
+      "ar": "الطالبة الجامعية"
+    },
+    {
+      "de": "heißen",
+      "plural": "—",
+      "en": "to be called",
+      "ar": "يُدعى"
+    },
+    {
+      "de": "wohnen",
+      "plural": "—",
+      "en": "to live / reside",
+      "ar": "يسكن"
+    },
+    {
+      "de": "kommen",
+      "plural": "—",
+      "en": "to come",
+      "ar": "يأتي"
+    },
+    {
+      "de": "arbeiten",
+      "plural": "—",
+      "en": "to work",
+      "ar": "يعمل"
+    },
+    {
+      "de": "wer",
+      "plural": "—",
+      "en": "who",
+      "ar": "من"
+    },
+    {
+      "de": "wo",
+      "plural": "—",
+      "en": "where",
+      "ar": "أين"
+    },
+    {
+      "de": "woher",
+      "plural": "—",
+      "en": "where from",
+      "ar": "من أين"
+    }
+  ],
+  "10": [
+    {
+      "de": "haben",
+      "plural": "—",
+      "en": "to have",
+      "ar": "لديه / يملك"
+    },
+    {
+      "de": "das Haustier",
+      "plural": "die Haustiere",
+      "en": "pet",
+      "ar": "الحيوان الأليف"
+    },
+    {
+      "de": "der Hund",
+      "plural": "die Hunde",
+      "en": "dog",
+      "ar": "الكلب"
+    },
+    {
+      "de": "die Katze",
+      "plural": "die Katzen",
+      "en": "cat",
+      "ar": "القطة"
+    },
+    {
+      "de": "der Vogel",
+      "plural": "die Vögel",
+      "en": "bird",
+      "ar": "الطائر"
+    },
+    {
+      "de": "das Kaninchen",
+      "plural": "die Kaninchen",
+      "en": "rabbit",
+      "ar": "الأرنب"
+    },
+    {
+      "de": "das Haus",
+      "plural": "die Häuser",
+      "en": "house",
+      "ar": "المنزل"
+    },
+    {
+      "de": "die Wohnung",
+      "plural": "die Wohnungen",
+      "en": "apartment",
+      "ar": "الشقة"
+    },
+    {
+      "de": "das Zimmer",
+      "plural": "die Zimmer",
+      "en": "room",
+      "ar": "الغرفة"
+    },
+    {
+      "de": "das Auto",
+      "plural": "die Autos",
+      "en": "car",
+      "ar": "السيارة"
+    },
+    {
+      "de": "das Fahrrad",
+      "plural": "die Fahrräder",
+      "en": "bicycle",
+      "ar": "الدراجة"
+    },
+    {
+      "de": "das Foto",
+      "plural": "die Fotos",
+      "en": "photograph",
+      "ar": "الصورة"
+    },
+    {
+      "de": "das Buch",
+      "plural": "die Bücher",
+      "en": "book",
+      "ar": "الكتاب"
+    },
+    {
+      "de": "der Garten",
+      "plural": "die Gärten",
+      "en": "garden",
+      "ar": "الحديقة"
+    },
+    {
+      "de": "die Frage",
+      "plural": "die Fragen",
+      "en": "question",
+      "ar": "السؤال"
+    },
+    {
+      "de": "die Antwort",
+      "plural": "die Antworten",
+      "en": "answer",
+      "ar": "الإجابة"
+    },
+    {
+      "de": "allein",
+      "plural": "—",
+      "en": "alone",
+      "ar": "بمفرده"
+    },
+    {
+      "de": "zusammen",
+      "plural": "—",
+      "en": "together",
+      "ar": "معًا"
+    },
+    {
+      "de": "auch",
+      "plural": "—",
+      "en": "also",
+      "ar": "أيضًا"
+    },
+    {
+      "de": "nur",
+      "plural": "—",
+      "en": "only",
+      "ar": "فقط"
+    }
+  ],
+  "11": [
+    {
+      "de": "der Name",
+      "plural": "die Namen",
+      "en": "name",
+      "ar": "الاسم"
+    },
+    {
+      "de": "der Vorname",
+      "plural": "die Vornamen",
+      "en": "first name",
+      "ar": "الاسم الشخصي"
+    },
+    {
+      "de": "der Nachname",
+      "plural": "die Nachnamen",
+      "en": "surname",
+      "ar": "اسم العائلة"
+    },
+    {
+      "de": "das Alter",
+      "plural": "—",
+      "en": "age",
+      "ar": "العمر"
+    },
+    {
+      "de": "der Geburtstag",
+      "plural": "die Geburtstage",
+      "en": "birthday",
+      "ar": "عيد الميلاد"
+    },
+    {
+      "de": "die Adresse",
+      "plural": "die Adressen",
+      "en": "address",
+      "ar": "العنوان"
+    },
+    {
+      "de": "die Stadt",
+      "plural": "die Städte",
+      "en": "city",
+      "ar": "المدينة"
+    },
+    {
+      "de": "das Land",
+      "plural": "die Länder",
+      "en": "country",
+      "ar": "البلد"
+    },
+    {
+      "de": "die Sprache",
+      "plural": "die Sprachen",
+      "en": "language",
+      "ar": "اللغة"
+    },
+    {
+      "de": "der Beruf",
+      "plural": "die Berufe",
+      "en": "profession",
+      "ar": "المهنة"
+    },
+    {
+      "de": "die Schule",
+      "plural": "die Schulen",
+      "en": "school",
+      "ar": "المدرسة"
+    },
+    {
+      "de": "die Universität",
+      "plural": "die Universitäten",
+      "en": "university",
+      "ar": "الجامعة"
+    },
+    {
+      "de": "der Partner",
+      "plural": "die Partner",
+      "en": "male partner",
+      "ar": "الشريك"
+    },
+    {
+      "de": "die Partnerin",
+      "plural": "die Partnerinnen",
+      "en": "female partner",
+      "ar": "الشريكة"
+    },
+    {
+      "de": "das Ehepaar",
+      "plural": "die Ehepaare",
+      "en": "married couple",
+      "ar": "الزوجان"
+    },
+    {
+      "de": "verheiratet",
+      "plural": "—",
+      "en": "married",
+      "ar": "متزوج"
+    },
+    {
+      "de": "ledig",
+      "plural": "—",
+      "en": "single / unmarried",
+      "ar": "أعزب / غير متزوج"
+    },
+    {
+      "de": "leben",
+      "plural": "—",
+      "en": "to live",
+      "ar": "يعيش"
+    },
+    {
+      "de": "mein",
+      "plural": "—",
+      "en": "my",
+      "ar": "لي / الخاص بي"
+    },
+    {
+      "de": "dein",
+      "plural": "—",
+      "en": "your, informal singular",
+      "ar": "لك / الخاص بك"
+    }
+  ],
+  "12": [
+    {
+      "de": "groß",
+      "en": "tall / large",
+      "ar": "طويل القامة / كبير"
+    },
+    {
+      "de": "klein",
+      "en": "short / small",
+      "ar": "قصير القامة / صغير"
+    },
+    {
+      "de": "jung",
+      "en": "young",
+      "ar": "شاب / صغير السن"
+    },
+    {
+      "de": "alt",
+      "en": "old",
+      "ar": "كبير السن / قديم"
+    },
+    {
+      "de": "nett",
+      "en": "nice",
+      "ar": "لطيف"
+    },
+    {
+      "de": "freundlich",
+      "en": "friendly",
+      "ar": "ودود"
+    },
+    {
+      "de": "ruhig",
+      "en": "calm / quiet",
+      "ar": "هادئ"
+    },
+    {
+      "de": "lustig",
+      "en": "funny",
+      "ar": "مرح"
+    },
+    {
+      "de": "sportlich",
+      "en": "athletic",
+      "ar": "رياضي"
+    },
+    {
+      "de": "müde",
+      "en": "tired",
+      "ar": "متعب"
+    },
+    {
+      "de": "glücklich",
+      "en": "happy",
+      "ar": "سعيد"
+    },
+    {
+      "de": "traurig",
+      "en": "sad",
+      "ar": "حزين"
+    },
+    {
+      "de": "fleißig",
+      "en": "hardworking",
+      "ar": "مجتهد"
+    },
+    {
+      "de": "hilfsbereit",
+      "en": "helpful",
+      "ar": "متعاون"
+    },
+    {
+      "de": "schön",
+      "en": "beautiful",
+      "ar": "جميل"
+    },
+    {
+      "de": "braun",
+      "en": "brown",
+      "ar": "بني"
+    },
+    {
+      "de": "blau",
+      "en": "blue",
+      "ar": "أزرق"
+    },
+    {
+      "de": "grün",
+      "en": "green",
+      "ar": "أخضر"
+    },
+    {
+      "de": "schwarz",
+      "en": "black",
+      "ar": "أسود"
+    },
+    {
+      "de": "blond",
+      "en": "blond",
+      "ar": "أشقر"
+    }
+  ],
+  "13": [
+    {
+      "de": "besuchen",
+      "en": "to visit",
+      "ar": "يزور"
+    },
+    {
+      "de": "telefonieren",
+      "en": "to talk on the phone",
+      "ar": "يتحدث عبر الهاتف"
+    },
+    {
+      "de": "sprechen",
+      "en": "to speak",
+      "ar": "يتحدث"
+    },
+    {
+      "de": "erzählen",
+      "en": "to tell / talk about",
+      "ar": "يحكي"
+    },
+    {
+      "de": "wohnen",
+      "en": "to reside",
+      "ar": "يسكن"
+    },
+    {
+      "de": "arbeiten",
+      "en": "to work",
+      "ar": "يعمل"
+    },
+    {
+      "de": "studieren",
+      "en": "to study at university",
+      "ar": "يدرس في الجامعة"
+    },
+    {
+      "de": "lernen",
+      "en": "to learn",
+      "ar": "يتعلّم"
+    },
+    {
+      "de": "oft",
+      "en": "often",
+      "ar": "غالبًا"
+    },
+    {
+      "de": "manchmal",
+      "en": "sometimes",
+      "ar": "أحيانًا"
+    },
+    {
+      "de": "immer",
+      "en": "always",
+      "ar": "دائمًا"
+    },
+    {
+      "de": "heute",
+      "en": "today",
+      "ar": "اليوم"
+    },
+    {
+      "de": "morgen",
+      "en": "tomorrow",
+      "ar": "غدًا"
+    },
+    {
+      "de": "das Wochenende",
+      "en": "weekend",
+      "ar": "عطلة نهاية الأسبوع"
+    },
+    {
+      "de": "die Freizeit",
+      "en": "free time",
+      "ar": "وقت الفراغ"
+    },
+    {
+      "de": "der Besuch",
+      "en": "visit",
+      "ar": "الزيارة"
+    },
+    {
+      "de": "gern",
+      "en": "gladly / like doing",
+      "ar": "يحب القيام بـ"
+    },
+    {
+      "de": "und",
+      "en": "and",
+      "ar": "و"
+    },
+    {
+      "de": "aber",
+      "en": "but",
+      "ar": "لكن"
+    },
+    {
+      "de": "oder",
+      "en": "or",
+      "ar": "أو"
+    }
+  ]
+}

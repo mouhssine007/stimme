@@ -1,0 +1,1558 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-009",
+  "level": "A1",
+  "week": 2,
+  "day": 9,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Wer ist das?",
+    "en": "Who Is That?",
+    "ar": "من هذا؟"
+  },
+  "objectives": {
+    "en": "Practise who is that? in everyday German.",
+    "ar": "تدرّب على موضوع «من هذا؟» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day009.webp",
+  "prerequisites": [
+    "a1-day-008"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "Person",
+        "en": "person",
+        "ar": "الشخص",
+        "article": "die",
+        "plural": "die Personen"
+      },
+      {
+        "id": "word-1",
+        "de": "Freund",
+        "en": "male friend",
+        "ar": "الصديق",
+        "article": "der",
+        "plural": "die Freunde"
+      },
+      {
+        "id": "word-2",
+        "de": "Freundin",
+        "en": "female friend",
+        "ar": "الصديقة",
+        "article": "die",
+        "plural": "die Freundinnen"
+      },
+      {
+        "id": "word-3",
+        "de": "Nachbar",
+        "en": "male neighbour",
+        "ar": "الجار",
+        "article": "der",
+        "plural": "die Nachbarn"
+      },
+      {
+        "id": "word-4",
+        "de": "Nachbarin",
+        "en": "female neighbour",
+        "ar": "الجارة",
+        "article": "die",
+        "plural": "die Nachbarinnen"
+      },
+      {
+        "id": "word-5",
+        "de": "Kollege",
+        "en": "male colleague",
+        "ar": "الزميل",
+        "article": "der",
+        "plural": "die Kollegen"
+      },
+      {
+        "id": "word-6",
+        "de": "Kollegin",
+        "en": "female colleague",
+        "ar": "الزميلة",
+        "article": "die",
+        "plural": "die Kolleginnen"
+      },
+      {
+        "id": "word-7",
+        "de": "Lehrer",
+        "en": "male teacher",
+        "ar": "المعلّم",
+        "article": "der",
+        "plural": "die Lehrer"
+      },
+      {
+        "id": "word-8",
+        "de": "Lehrerin",
+        "en": "female teacher",
+        "ar": "المعلّمة",
+        "article": "die",
+        "plural": "die Lehrerinnen"
+      },
+      {
+        "id": "word-9",
+        "de": "Arzt",
+        "en": "male doctor",
+        "ar": "الطبيب",
+        "article": "der",
+        "plural": "die Ärzte"
+      },
+      {
+        "id": "word-10",
+        "de": "Ärztin",
+        "en": "female doctor",
+        "ar": "الطبيبة",
+        "article": "die",
+        "plural": "die Ärztinnen"
+      },
+      {
+        "id": "word-11",
+        "de": "Student",
+        "en": "male university student",
+        "ar": "الطالب الجامعي",
+        "article": "der",
+        "plural": "die Studenten"
+      },
+      {
+        "id": "word-12",
+        "de": "Studentin",
+        "en": "female university student",
+        "ar": "الطالبة الجامعية",
+        "article": "die",
+        "plural": "die Studentinnen"
+      },
+      {
+        "id": "word-13",
+        "de": "heißen",
+        "en": "to be called",
+        "ar": "يُدعى"
+      },
+      {
+        "id": "word-14",
+        "de": "wohnen",
+        "en": "to live / reside",
+        "ar": "يسكن"
+      },
+      {
+        "id": "word-15",
+        "de": "kommen",
+        "en": "to come",
+        "ar": "يأتي"
+      },
+      {
+        "id": "word-16",
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل"
+      },
+      {
+        "id": "word-17",
+        "de": "wer",
+        "en": "who",
+        "ar": "من"
+      },
+      {
+        "id": "word-18",
+        "de": "wo",
+        "en": "where",
+        "ar": "أين"
+      },
+      {
+        "id": "word-19",
+        "de": "woher",
+        "en": "where from",
+        "ar": "من أين"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "Use er or sie with ist, heißt, wohnt, kommt and arbeitet. In a W-question put the finite verb after the question word. Use professions without an article after sein in these examples.",
+          "ar": "استخدم er أو sie مع ist وheißt وwohnt وkommt وarbeitet. في السؤال الاستفهامي يأتي الفعل المصرف بعد أداة الاستفهام. ترد المهنة هنا بعد sein بلا أداة."
+        },
+        "examples": [
+          {
+            "de": "Er heißt Paul.",
+            "en": "His name is Paul.",
+            "ar": "اسمه باول."
+          },
+          {
+            "de": "Sie wohnt in Berlin.",
+            "en": "She lives in Berlin.",
+            "ar": "تسكن في برلين."
+          },
+          {
+            "de": "Er ist Lehrer.",
+            "en": "He is a teacher.",
+            "ar": "هو معلّم."
+          },
+          {
+            "de": "Woher kommt sie?",
+            "en": "Where does she come from?",
+            "ar": "من أين أتت؟"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "Verb",
+            "ich",
+            "du",
+            "er / sie"
+          ],
+          [
+            "sein",
+            "bin",
+            "bist",
+            "ist"
+          ],
+          [
+            "heißen",
+            "heiße",
+            "heißt",
+            "heißt"
+          ],
+          [
+            "wohnen",
+            "wohne",
+            "wohnst",
+            "wohnt"
+          ],
+          [
+            "kommen",
+            "komme",
+            "kommst",
+            "kommt"
+          ],
+          [
+            "arbeiten",
+            "arbeite",
+            "arbeitest",
+            "arbeitet"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "wer",
+        "ipa": "/veːɐ̯/",
+        "instructions": {
+          "en": "Listen for /veːɐ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /veːɐ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "wer",
+            "en": "who",
+            "ar": "من"
+          }
+        ]
+      },
+      {
+        "id": "sound-1",
+        "target": "wie",
+        "ipa": "/viː/",
+        "instructions": {
+          "en": "Listen for /viː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /viː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "wie",
+            "en": "how",
+            "ar": "كيف"
+          }
+        ]
+      },
+      {
+        "id": "sound-2",
+        "target": "wo",
+        "ipa": "/voː/",
+        "instructions": {
+          "en": "Listen for /voː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /voː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "wo",
+            "en": "where",
+            "ar": "أين"
+          }
+        ]
+      },
+      {
+        "id": "sound-3",
+        "target": "z",
+        "ipa": "/ts/",
+        "instructions": {
+          "en": "Listen for /ts/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ts/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Arzt",
+            "en": "male doctor",
+            "ar": "الطبيب"
+          }
+        ]
+      },
+      {
+        "id": "sound-4",
+        "target": "ä",
+        "ipa": "/ɛː/",
+        "instructions": {
+          "en": "Listen for /ɛː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ɛː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Ärztin",
+            "en": "female doctor",
+            "ar": "الطبيبة"
+          }
+        ]
+      },
+      {
+        "id": "sound-5",
+        "target": "ei",
+        "ipa": "/aɪ̯/",
+        "instructions": {
+          "en": "Listen for /aɪ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /aɪ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "arbeiten",
+            "en": "to work",
+            "ar": "يعمل"
+          }
+        ]
+      },
+      {
+        "id": "sound-6",
+        "target": "ß",
+        "ipa": "/s/",
+        "instructions": {
+          "en": "Listen for /s/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /s/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "heißen",
+            "en": "to be called",
+            "ar": "يُدعى"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Anna",
+          "Lukas"
+        ],
+        "transcript": {
+          "de": "Anna: Wer ist das?\n\nLukas: Das ist mein Bruder.\n\nAnna: Wie heißt er?\n\nLukas: Er heißt Daniel.\n\nAnna: Wo wohnt er?\n\nLukas: Er wohnt in München.\n\nAnna: Was macht er beruflich?\n\nLukas: Er ist Lehrer.",
+          "en": "Anna: Who is that?\n\nLukas: That is my brother.\n\nAnna: What is his name?\n\nLukas: His name is Daniel.\n\nAnna: Where does he live?\n\nLukas: He lives in Munich.\n\nAnna: What does he do for a living?\n\nLukas: He is a teacher.",
+          "ar": "آنا: من هذا؟\n\nلوكاس: هذا أخي.\n\nآنا: ما اسمه؟\n\nلوكاس: اسمه دانيال.\n\nآنا: أين يسكن؟\n\nلوكاس: يسكن في ميونخ.\n\nآنا: ما مهنته؟\n\nلوكاس: هو معلّم."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt der Bruder?",
+            "options": [
+              "Daniel",
+              "Lukas",
+              "Paul",
+              "Max"
+            ],
+            "accepted": [
+              [
+                "Daniel"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Daniel",
+              "ar": "الإجابة الصحيحة: Daniel"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wo wohnt er?",
+            "options": [
+              "Berlin",
+              "München",
+              "Wien",
+              "Graz"
+            ],
+            "accepted": [
+              [
+                "München"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: München",
+              "ar": "الإجابة الصحيحة: München"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Was ist er von Beruf?",
+            "options": [
+              "Arzt",
+              "Student",
+              "Lehrer",
+              "Nachbar"
+            ],
+            "accepted": [
+              [
+                "Lehrer"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Lehrer",
+              "ar": "الإجابة الصحيحة: Lehrer"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wer fragt?",
+            "options": [
+              "Lea",
+              "Emma",
+              "Julia",
+              "Anna"
+            ],
+            "accepted": [
+              [
+                "Anna"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Anna",
+              "ar": "الإجابة الصحيحة: Anna"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wer ist Daniel?",
+            "options": [
+              "der Bruder",
+              "der Vater",
+              "der Freund",
+              "der Onkel"
+            ],
+            "accepted": [
+              [
+                "der Bruder"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: der Bruder",
+              "ar": "الإجابة الصحيحة: der Bruder"
+            },
+            "skill": "listening"
+          }
+        ],
+        "sourceLines": [
+          {
+            "speaker": "Anna",
+            "de": "Wer ist das?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Das ist mein Bruder."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Wie heißt er?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Er heißt Daniel."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Wo wohnt er?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Er wohnt in München."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Was macht er beruflich?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Er ist Lehrer."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Wer ist das?",
+          "en": "Who Is That?",
+          "ar": "من هذا؟"
+        },
+        "paragraphs": [
+          {
+            "de": "Das ist Lea. Sie ist meine Freundin. Sie kommt aus Österreich. Sie wohnt in Wien. Sie ist Studentin. Ihr Bruder heißt Max. Er wohnt in Graz. Er ist Arzt.",
+            "en": "This is Lea. She is my friend. She comes from Austria. She lives in Vienna. She is a university student. Her brother's name is Max. He lives in Graz. He is a doctor.",
+            "ar": "هذه ليا. إنها صديقتي. هي من النمسا. تسكن في فيينا. هي طالبة جامعية. اسم أخيها ماكس. يسكن في غراتس. هو طبيب."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Wer ist das?",
+          "en": "Who is that?",
+          "ar": "من هذا؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Das ist mein Freund.",
+          "en": "This is my friend.",
+          "ar": "هذا صديقي.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wie heißt er?",
+          "en": "What is his name?",
+          "ar": "ما اسمه؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Er heißt Daniel.",
+          "en": "His name is Daniel.",
+          "ar": "اسمه دانيال.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wo wohnt er?",
+          "en": "Where does he live?",
+          "ar": "أين يسكن؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Er wohnt in München.",
+          "en": "He lives in Munich.",
+          "ar": "يسكن في ميونخ.",
+          "speaker": "B"
+        },
+        {
+          "de": "Was macht er beruflich?",
+          "en": "What is his job?",
+          "ar": "ما مهنته؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Er ist Lehrer.",
+          "en": "He is a teacher.",
+          "ar": "هو معلّم.",
+          "speaker": "B"
+        }
+      ]
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Introduce a real or fictional person in six sentences. Include name, origin, home and profession.",
+        "ar": "عرّف بشخص حقيقي أو خيالي في ست جمل، واذكر الاسم والأصل ومكان السكن والمهنة."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Das ist meine Freundin. Sie heißt Lina. Sie kommt aus Marokko. Sie wohnt in Köln. Sie ist Studentin. Sie ist sehr nett.",
+          "en": "This is my friend. Her name is Lina. She is from Morocco. She lives in Cologne. She is a student. She is very nice.",
+          "ar": "هذه صديقتي. اسمها لينا. هي من المغرب. تسكن في كولونيا. وهي طالبة ولطيفة جدًا."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "grammar-0",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Er ___ Paul. (heißen)",
+        "accepted": [
+          [
+            "heißt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Er heißt Paul.",
+          "ar": "النموذج: Er heißt Paul."
+        }
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sie ___ in Berlin. (wohnen)",
+        "accepted": [
+          [
+            "wohnt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sie wohnt in Berlin.",
+          "ar": "النموذج: Sie wohnt in Berlin."
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Er ___ aus Deutschland. (kommen)",
+        "accepted": [
+          [
+            "kommt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Er kommt aus Deutschland.",
+          "ar": "النموذج: Er kommt aus Deutschland."
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sie ___ in Köln. (arbeiten)",
+        "accepted": [
+          [
+            "arbeitet"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sie arbeitet in Köln.",
+          "ar": "النموذج: Sie arbeitet in Köln."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Er ___ Lehrer. (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Er ist Lehrer.",
+          "ar": "النموذج: Er ist Lehrer."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wo ___ er? (wohnen)",
+        "accepted": [
+          [
+            "wohnt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wo wohnt er?",
+          "ar": "النموذج: Wo wohnt er?"
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Woher ___ sie? (kommen)",
+        "accepted": [
+          [
+            "kommt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Woher kommt sie?",
+          "ar": "النموذج: Woher kommt sie?"
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wie ___ sie? (heißen)",
+        "accepted": [
+          [
+            "heißt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wie heißt sie?",
+          "ar": "النموذج: Wie heißt sie?"
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wer ___ das? (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wer ist das?",
+          "ar": "النموذج: Wer ist das?"
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Was ___ er beruflich? (machen)",
+        "accepted": [
+          [
+            "macht"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Was macht er beruflich?",
+          "ar": "النموذج: Was macht er beruflich?"
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "person",
+          "ar": "الشخص"
+        },
+        "options": [
+          "Person",
+          "Freund",
+          "Freundin",
+          "Nachbar",
+          "Nachbarin"
+        ],
+        "accepted": [
+          [
+            "Person"
+          ]
+        ],
+        "explanation": {
+          "en": "Person means person.",
+          "ar": "Person تعني الشخص."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "male friend",
+          "ar": "الصديق"
+        },
+        "options": [
+          "Person",
+          "Freund",
+          "Freundin",
+          "Nachbar",
+          "Nachbarin"
+        ],
+        "accepted": [
+          [
+            "Freund"
+          ]
+        ],
+        "explanation": {
+          "en": "Freund means male friend.",
+          "ar": "Freund تعني الصديق."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "female friend",
+          "ar": "الصديقة"
+        },
+        "options": [
+          "Person",
+          "Freund",
+          "Freundin",
+          "Nachbar",
+          "Nachbarin"
+        ],
+        "accepted": [
+          [
+            "Freundin"
+          ]
+        ],
+        "explanation": {
+          "en": "Freundin means female friend.",
+          "ar": "Freundin تعني الصديقة."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "male neighbour",
+          "ar": "الجار"
+        },
+        "options": [
+          "Person",
+          "Freund",
+          "Freundin",
+          "Nachbar",
+          "Nachbarin"
+        ],
+        "accepted": [
+          [
+            "Nachbar"
+          ]
+        ],
+        "explanation": {
+          "en": "Nachbar means male neighbour.",
+          "ar": "Nachbar تعني الجار."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "female neighbour",
+          "ar": "الجارة"
+        },
+        "options": [
+          "Person",
+          "Freund",
+          "Freundin",
+          "Nachbar",
+          "Nachbarin"
+        ],
+        "accepted": [
+          [
+            "Nachbarin"
+          ]
+        ],
+        "explanation": {
+          "en": "Nachbarin means female neighbour.",
+          "ar": "Nachbarin تعني الجارة."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "heißt",
+          "Paul.",
+          "Er"
+        ],
+        "accepted": [
+          [
+            "Er heißt Paul."
+          ]
+        ],
+        "explanation": {
+          "en": "His name is Paul.",
+          "ar": "اسمه باول."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "wohnt",
+          "in",
+          "Berlin.",
+          "Sie"
+        ],
+        "accepted": [
+          [
+            "Sie wohnt in Berlin."
+          ]
+        ],
+        "explanation": {
+          "en": "She lives in Berlin.",
+          "ar": "تسكن في برلين."
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "Lehrer.",
+          "Er"
+        ],
+        "accepted": [
+          [
+            "Er ist Lehrer."
+          ]
+        ],
+        "explanation": {
+          "en": "He is a teacher.",
+          "ar": "هو معلّم."
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "kommt",
+          "sie?",
+          "Woher"
+        ],
+        "accepted": [
+          [
+            "Woher kommt sie?"
+          ]
+        ],
+        "explanation": {
+          "en": "Where does she come from?",
+          "ar": "من أين أتت؟"
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Er heißt Paul.",
+          "Sie wohnt in Berlin.",
+          "Er ist Lehrer.",
+          "Woher kommt sie?"
+        ],
+        "accepted": [
+          [
+            "Er heißt Paul."
+          ]
+        ],
+        "explanation": {
+          "en": "His name is Paul.",
+          "ar": "اسمه باول."
+        },
+        "skill": "listening",
+        "tts": "Er heißt Paul."
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt die Freundin?",
+        "options": [
+          "Lea",
+          "Lina",
+          "Anna",
+          "Emma"
+        ],
+        "accepted": [
+          [
+            "Lea"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Lea",
+          "ar": "الإجابة الصحيحة: Lea"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Woher kommt sie?",
+        "options": [
+          "Deutschland",
+          "Österreich",
+          "Marokko",
+          "Schweiz"
+        ],
+        "accepted": [
+          [
+            "Österreich"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Österreich",
+          "ar": "الإجابة الصحيحة: Österreich"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt sie?",
+        "options": [
+          "Graz",
+          "Bonn",
+          "Wien",
+          "Berlin"
+        ],
+        "accepted": [
+          [
+            "Wien"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Wien",
+          "ar": "الإجابة الصحيحة: Wien"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wer ist Max?",
+        "options": [
+          "ihr Vater",
+          "ihr Onkel",
+          "ihr Nachbar",
+          "ihr Bruder"
+        ],
+        "accepted": [
+          [
+            "ihr Bruder"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: ihr Bruder",
+          "ar": "الإجابة الصحيحة: ihr Bruder"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Was ist er von Beruf?",
+        "options": [
+          "Arzt",
+          "Lehrer",
+          "Student",
+          "Verkäufer"
+        ],
+        "accepted": [
+          [
+            "Arzt"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Arzt",
+          "ar": "الإجابة الصحيحة: Arzt"
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "female doctor",
+            "ar": "الطبيبة"
+          },
+          "options": [
+            "Ärztin",
+            "Student",
+            "Studentin",
+            "heißen",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "Ärztin"
+            ]
+          ],
+          "explanation": {
+            "en": "Ärztin means female doctor.",
+            "ar": "Ärztin تعني الطبيبة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "male university student",
+            "ar": "الطالب الجامعي"
+          },
+          "options": [
+            "Ärztin",
+            "Student",
+            "Studentin",
+            "heißen",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "Student"
+            ]
+          ],
+          "explanation": {
+            "en": "Student means male university student.",
+            "ar": "Student تعني الطالب الجامعي."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "female university student",
+            "ar": "الطالبة الجامعية"
+          },
+          "options": [
+            "Ärztin",
+            "Student",
+            "Studentin",
+            "heißen",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "Studentin"
+            ]
+          ],
+          "explanation": {
+            "en": "Studentin means female university student.",
+            "ar": "Studentin تعني الطالبة الجامعية."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "to be called",
+            "ar": "يُدعى"
+          },
+          "options": [
+            "Ärztin",
+            "Student",
+            "Studentin",
+            "heißen",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "heißen"
+            ]
+          ],
+          "explanation": {
+            "en": "heißen means to be called.",
+            "ar": "heißen تعني يُدعى."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "to live / reside",
+            "ar": "يسكن"
+          },
+          "options": [
+            "Ärztin",
+            "Student",
+            "Studentin",
+            "heißen",
+            "wohnen"
+          ],
+          "accepted": [
+            [
+              "wohnen"
+            ]
+          ],
+          "explanation": {
+            "en": "wohnen means to live / reside.",
+            "ar": "wohnen تعني يسكن."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "His name is Paul.",
+            "ar": "اسمه باول."
+          },
+          "accepted": [
+            [
+              "Er heißt Paul."
+            ]
+          ],
+          "explanation": {
+            "en": "His name is Paul.",
+            "ar": "اسمه باول."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "She lives in Berlin.",
+            "ar": "تسكن في برلين."
+          },
+          "accepted": [
+            [
+              "Sie wohnt in Berlin."
+            ]
+          ],
+          "explanation": {
+            "en": "She lives in Berlin.",
+            "ar": "تسكن في برلين."
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "He is a teacher.",
+            "ar": "هو معلّم."
+          },
+          "accepted": [
+            [
+              "Er ist Lehrer."
+            ]
+          ],
+          "explanation": {
+            "en": "He is a teacher.",
+            "ar": "هو معلّم."
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Where does she come from?",
+            "ar": "من أين أتت؟"
+          },
+          "accepted": [
+            [
+              "Woher kommt sie?"
+            ]
+          ],
+          "explanation": {
+            "en": "Where does she come from?",
+            "ar": "من أين أتت؟"
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Wer ___ das? (sein)",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Wer ist das?",
+            "ar": "النموذج: Wer ist das?"
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "die Person",
+        "en": "person",
+        "ar": "الشخص",
+        "id": "recall-word-0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Freund",
+        "en": "male friend",
+        "ar": "الصديق",
+        "id": "recall-word-1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Freundin",
+        "en": "female friend",
+        "ar": "الصديقة",
+        "id": "recall-word-2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Nachbar",
+        "en": "male neighbour",
+        "ar": "الجار",
+        "id": "recall-word-3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Nachbarin",
+        "en": "female neighbour",
+        "ar": "الجارة",
+        "id": "recall-word-4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Kollege",
+        "en": "male colleague",
+        "ar": "الزميل",
+        "id": "recall-word-5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Kollegin",
+        "en": "female colleague",
+        "ar": "الزميلة",
+        "id": "recall-word-6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Lehrer",
+        "en": "male teacher",
+        "ar": "المعلّم",
+        "id": "recall-word-7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Er heißt Paul.",
+        "en": "His name is Paul.",
+        "ar": "اسمه باول.",
+        "id": "recall-rule-0",
+        "kind": "grammar"
+      },
+      {
+        "de": "Sie wohnt in Berlin.",
+        "en": "She lives in Berlin.",
+        "ar": "تسكن في برلين.",
+        "id": "recall-rule-1",
+        "kind": "grammar"
+      },
+      {
+        "de": "Er ist Lehrer.",
+        "en": "He is a teacher.",
+        "ar": "هو معلّم.",
+        "id": "recall-rule-2",
+        "kind": "grammar"
+      },
+      {
+        "de": "Woher kommt sie?",
+        "en": "Where does she come from?",
+        "ar": "من أين أتت؟",
+        "id": "recall-rule-3",
+        "kind": "grammar"
+      }
+    ]
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  }
+}

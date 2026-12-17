@@ -12,6 +12,9 @@ import { buildJourney, visibleWeeks } from '@/features/curriculum/journey';
 
 /** Minimal in-memory stand-in for the two content tables. */
 const writes: string[] = [];
+async function settleRefresh() {
+  while (useCurriculumStore.getState().refreshing) await new Promise(resolve => setTimeout(resolve, 0));
+}
 function fakeDb() {
   writes.length = 0;
   const lessons = new Map<string, string>();
@@ -20,7 +23,7 @@ function fakeDb() {
     withTransactionAsync: async (run: () => Promise<void>) => run(),
     getFirstAsync: async (sql: string, ...args: string[]) => {
       if (sql.includes('FROM content_manifests')) {
-        const json = manifests.get('A1');
+        const json = manifests.get(args[0]!);
         return json ? { json } : null;
       }
       const json = lessons.get(`${args[0]}@${args[1]}`);
@@ -29,7 +32,7 @@ function fakeDb() {
     runAsync: async (sql: string, ...args: (string | number)[]) => {
       writes.push(sql);
       if (sql.includes('cached_lessons')) lessons.set(`${args[0]}@${args[1]}`, String(args[2]));
-      if (sql.includes('content_manifests')) manifests.set('A1', String(args[1]));
+      if (sql.includes('content_manifests')) manifests.set(String(args[0]), String(args[2]));
       return { changes: 1, lastInsertRowId: 0 };
     },
   };
@@ -84,6 +87,7 @@ describe('content repository (offline-first)', () => {
       expect(store.getState().lessons[day]?.title.en).toBe('v2');
       expect(store.getState().catalog?.items).toHaveLength(4);
     } finally {
+      await settleRefresh();
       store.setState(store.getInitialState(), true);
     }
   });
@@ -99,8 +103,6 @@ describe('content repository (offline-first)', () => {
         { ...base.lessons[0], id: 'a1-day-008', day: 8, week: 2, kind: 'lesson', bundled: false, status: 'published',
           contentVersion: broken ? 'v2' : 'v1', path: 'a1/day-008.json' }],
     });
-    // `load` starts a background refresh; wait for it instead of racing it.
-    const settle = async () => { while (store.getState().refreshing) await new Promise(r => setTimeout(r, 0)); };
     let serve: unknown = week2();
     const lessonJson = (broken: boolean) => broken ? {} : { ...(bundledLessons['a1-day-001'] as object), id: 'a1-day-008', day: 8, week: 2 };
     const fetchImpl = jest.fn(async (url: string) => ({ ok: true, status: 200,
@@ -109,7 +111,7 @@ describe('content repository (offline-first)', () => {
       fetchImpl: fetchImpl as unknown as typeof fetch });
     try {
       await store.getState().load(repo);
-      await settle();
+      await settleRefresh();
       const published = store.getState().manifest!.lessons.filter(l => l.status === 'published').map(l => l.week);
       expect(new Set(published)).toEqual(new Set([1, 2]));
       expect(store.getState().lessons['a1-day-008']?.week).toBe(2);
@@ -122,10 +124,31 @@ describe('content repository (offline-first)', () => {
       // A later invalid publication must not replace the valid manifest or hide Week 2.
       serve = { ...week2(true), manifestVersion: 'w2-broken' };
       await store.getState().refresh(repo);
-      await settle();
+      await settleRefresh();
       expect(store.getState().manifest!.manifestVersion).toBe('w2');
       expect(store.getState().lessons['a1-day-008']).toBeDefined();
+
+      const productionUrl = origin + '/production.json';
+      const production = createContentRepository(db, {
+        manifestUrl: productionUrl,
+        fetchImpl: (async () => ({
+          ok: true, status: 200, json: async () => ({
+            ...(bundledManifest as object), manifestVersion: 'production',
+            lessons: base.lessons.map(lesson => ({ ...lesson, bundled: true })),
+          }),
+        })) as unknown as typeof fetch,
+      });
+      expect((await production.refreshManifest()).ok).toBe(true);
+      expect((await production.getLocalManifest()).manifestVersion).toBe('production');
+      const restartedPreview = createContentRepository(db, {
+        manifestUrl: origin + '/manifest',
+        fetchImpl: (async () => { throw new Error('Offline'); }) as typeof fetch,
+      });
+      expect((await restartedPreview.refreshManifest()).ok).toBe(false);
+      expect((await restartedPreview.getLocalManifest()).manifestVersion).toBe('w2');
+      expect(await restartedPreview.getLesson('a1-day-008')).toMatchObject({ ok: true, source: 'cache' });
     } finally {
+      await settleRefresh();
       store.setState(store.getInitialState(), true);
     }
   });
@@ -144,7 +167,7 @@ describe('content repository (offline-first)', () => {
     const manifest = CurriculumManifestSchema.parse(bundledManifest);
     const entry = manifest.lessons[0]!;
     entry.bundled = false;
-    manifests.set('A1', JSON.stringify(manifest));
+    manifests.set('A1:https://example.invalid/manifest', JSON.stringify(manifest));
     lessons.set(entry.id + '@' + entry.contentVersion, JSON.stringify(bundledLessons[entry.id]));
     const repo = createContentRepository(db, {
       manifestUrl: 'https://example.invalid/manifest',
@@ -158,6 +181,7 @@ describe('content repository (offline-first)', () => {
       expect(fetchLesson).toHaveBeenCalledTimes(1);
       expect(store.getState().lessons[entry.id]?.id).toBe(entry.id);
     } finally {
+      await settleRefresh();
       store.setState(store.getInitialState(), true);
     }
   });

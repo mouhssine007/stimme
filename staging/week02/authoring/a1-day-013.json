@@ -1,0 +1,1561 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-013",
+  "level": "A1",
+  "week": 2,
+  "day": 13,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Über meine Familie sprechen",
+    "en": "Talking About My Family",
+    "ar": "الحديث عن عائلتي"
+  },
+  "objectives": {
+    "en": "Practise talking about my family in everyday German.",
+    "ar": "تدرّب على موضوع «الحديث عن عائلتي» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day013.webp",
+  "prerequisites": [
+    "a1-day-012"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "besuchen",
+        "en": "to visit",
+        "ar": "يزور"
+      },
+      {
+        "id": "word-1",
+        "de": "telefonieren",
+        "en": "to talk on the phone",
+        "ar": "يتحدث عبر الهاتف"
+      },
+      {
+        "id": "word-2",
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث"
+      },
+      {
+        "id": "word-3",
+        "de": "erzählen",
+        "en": "to tell / talk about",
+        "ar": "يحكي"
+      },
+      {
+        "id": "word-4",
+        "de": "wohnen",
+        "en": "to reside",
+        "ar": "يسكن"
+      },
+      {
+        "id": "word-5",
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل"
+      },
+      {
+        "id": "word-6",
+        "de": "studieren",
+        "en": "to study at university",
+        "ar": "يدرس في الجامعة"
+      },
+      {
+        "id": "word-7",
+        "de": "lernen",
+        "en": "to learn",
+        "ar": "يتعلّم"
+      },
+      {
+        "id": "word-8",
+        "de": "oft",
+        "en": "often",
+        "ar": "غالبًا"
+      },
+      {
+        "id": "word-9",
+        "de": "manchmal",
+        "en": "sometimes",
+        "ar": "أحيانًا"
+      },
+      {
+        "id": "word-10",
+        "de": "immer",
+        "en": "always",
+        "ar": "دائمًا"
+      },
+      {
+        "id": "word-11",
+        "de": "heute",
+        "en": "today",
+        "ar": "اليوم"
+      },
+      {
+        "id": "word-12",
+        "de": "morgen",
+        "en": "tomorrow",
+        "ar": "غدًا"
+      },
+      {
+        "id": "word-13",
+        "de": "Wochenende",
+        "en": "weekend",
+        "ar": "عطلة نهاية الأسبوع",
+        "article": "das"
+      },
+      {
+        "id": "word-14",
+        "de": "Freizeit",
+        "en": "free time",
+        "ar": "وقت الفراغ",
+        "article": "die"
+      },
+      {
+        "id": "word-15",
+        "de": "Besuch",
+        "en": "visit",
+        "ar": "الزيارة",
+        "article": "der"
+      },
+      {
+        "id": "word-16",
+        "de": "gern",
+        "en": "gladly / like doing",
+        "ar": "يحب القيام بـ"
+      },
+      {
+        "id": "word-17",
+        "de": "und",
+        "en": "and",
+        "ar": "و"
+      },
+      {
+        "id": "word-18",
+        "de": "aber",
+        "en": "but",
+        "ar": "لكن"
+      },
+      {
+        "id": "word-19",
+        "de": "oder",
+        "en": "or",
+        "ar": "أو"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "Use und to add a detail, aber to contrast and oder to offer a choice. In a statement that starts with Am Wochenende, put the verb before the subject.",
+          "ar": "تضيف und معلومة، وتدل aber على المقابلة، وتعرض oder خيارًا. عندما تبدأ الجملة الخبرية بـ Am Wochenende، قدّم الفعل على الفاعل."
+        },
+        "examples": [
+          {
+            "de": "Am Wochenende besuche ich meine Eltern.",
+            "en": "At the weekend I visit my parents.",
+            "ar": "أزور والديّ في عطلة نهاية الأسبوع."
+          },
+          {
+            "de": "Wir essen zusammen und sprechen viel.",
+            "en": "We eat together and talk a lot.",
+            "ar": "نأكل معًا ونتحدث كثيرًا."
+          },
+          {
+            "de": "Hast du ein Haustier?",
+            "en": "Do you have a pet?",
+            "ar": "هل لديك حيوان أليف؟"
+          },
+          {
+            "de": "Ich habe einen Bruder, aber keine Schwester.",
+            "en": "I have a brother but no sister.",
+            "ar": "لدي أخ وليس لدي أخت."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "und",
+            "Wir essen und sprechen."
+          ],
+          [
+            "aber",
+            "Ich habe einen Bruder, aber keine Schwester."
+          ],
+          [
+            "oder",
+            "Hast du einen Hund oder eine Katze?"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "ch",
+        "ipa": "/x/",
+        "instructions": {
+          "en": "Listen for /x/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /x/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Woche",
+            "en": "week",
+            "ar": "الأسبوع"
+          }
+        ]
+      },
+      {
+        "id": "sound-1",
+        "target": "ch",
+        "ipa": "/ç/",
+        "instructions": {
+          "en": "Listen for /ç/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ç/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "sprechen",
+            "en": "to speak",
+            "ar": "يتحدث"
+          }
+        ]
+      },
+      {
+        "id": "sound-2",
+        "target": "ie",
+        "ipa": "/iː/",
+        "instructions": {
+          "en": "Listen for /iː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /iː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "viel",
+            "en": "a lot",
+            "ar": "كثيرًا"
+          }
+        ]
+      },
+      {
+        "id": "sound-3",
+        "target": "eu",
+        "ipa": "/ɔʏ̯/",
+        "instructions": {
+          "en": "Listen for /ɔʏ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ɔʏ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "heute",
+            "en": "today",
+            "ar": "اليوم"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Anna",
+          "Lukas"
+        ],
+        "transcript": {
+          "de": "Anna: Hast du eine große Familie?\n\nLukas: Nein, meine Familie ist klein.\n\nAnna: Hast du Geschwister?\n\nLukas: Ja, ich habe eine Schwester.\n\nAnna: Wie heißt sie?\n\nLukas: Sie heißt Laura. Sie ist 22 Jahre alt.\n\nAnna: Wo wohnt sie?\n\nLukas: Sie wohnt in Hamburg.\n\nAnna: Und deine Eltern?\n\nLukas: Meine Eltern wohnen in Bremen.\n\nAnna: Besuchst du deine Eltern oft?\n\nLukas: Ja, ich besuche sie gern.",
+          "en": "Anna: Do you have a large family?\n\nLukas: No, my family is small.\n\nAnna: Do you have siblings?\n\nLukas: Yes, I have a sister.\n\nAnna: What is her name?\n\nLukas: Her name is Laura. She is 22 years old.\n\nAnna: Where does she live?\n\nLukas: She lives in Hamburg.\n\nAnna: And your parents?\n\nLukas: My parents live in Bremen.\n\nAnna: Do you visit your parents often?\n\nLukas: Yes, I like visiting them.",
+          "ar": "آنا: هل لديك عائلة كبيرة؟\n\nلوكاس: لا، عائلتي صغيرة.\n\nآنا: هل لديك إخوة أو أخوات؟\n\nلوكاس: نعم، لدي أخت.\n\nآنا: ما اسمها؟\n\nلوكاس: اسمها لاورا. عمرها 22 سنة.\n\nآنا: أين تسكن؟\n\nلوكاس: تسكن في هامبورغ.\n\nآنا: وماذا عن والديك؟\n\nلوكاس: يسكن والداي في بريمن.\n\nآنا: هل تزور والديك كثيرًا؟\n\nلوكاس: نعم، أحب زيارتهما."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie groß ist Lukas’ Familie?",
+            "options": [
+              "klein",
+              "groß",
+              "riesig",
+              "sehr groß"
+            ],
+            "accepted": [
+              [
+                "klein"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: klein",
+              "ar": "الإجابة الصحيحة: klein"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt seine Schwester?",
+            "options": [
+              "Anna",
+              "Laura",
+              "Lisa",
+              "Emma"
+            ],
+            "accepted": [
+              [
+                "Laura"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Laura",
+              "ar": "الإجابة الصحيحة: Laura"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie alt ist sie?",
+            "options": [
+              "24",
+              "25",
+              "22",
+              "21"
+            ],
+            "accepted": [
+              [
+                "22"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: 22",
+              "ar": "الإجابة الصحيحة: 22"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wo wohnt sie?",
+            "options": [
+              "Bremen",
+              "Köln",
+              "Bonn",
+              "Hamburg"
+            ],
+            "accepted": [
+              [
+                "Hamburg"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Hamburg",
+              "ar": "الإجابة الصحيحة: Hamburg"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wo wohnen seine Eltern?",
+            "options": [
+              "Bremen",
+              "Hamburg",
+              "Köln",
+              "Bonn"
+            ],
+            "accepted": [
+              [
+                "Bremen"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Bremen",
+              "ar": "الإجابة الصحيحة: Bremen"
+            },
+            "skill": "listening"
+          }
+        ],
+        "sourceLines": [
+          {
+            "speaker": "Anna",
+            "de": "Hast du eine große Familie?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Nein, meine Familie ist klein."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Hast du Geschwister?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Ja, ich habe eine Schwester."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Wie heißt sie?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Sie heißt Laura. Sie ist 22 Jahre alt."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Wo wohnt sie?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Sie wohnt in Hamburg."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Und deine Eltern?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Meine Eltern wohnen in Bremen."
+          },
+          {
+            "speaker": "Anna",
+            "de": "Besuchst du deine Eltern oft?"
+          },
+          {
+            "speaker": "Lukas",
+            "de": "Ja, ich besuche sie gern."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Über meine Familie sprechen",
+          "en": "Talking About My Family",
+          "ar": "الحديث عن عائلتي"
+        },
+        "paragraphs": [
+          {
+            "de": "Ich heiße Nina. Ich bin 25 Jahre alt und wohne in Köln. Meine Eltern wohnen in Bonn. Ich habe einen Bruder. Er heißt Tim und ist 21 Jahre alt. Tim ist Student. Meine Mutter ist Lehrerin und mein Vater ist Arzt.\n\nAm Wochenende besuche ich oft meine Familie. Wir essen zusammen und sprechen viel. Meine Familie ist sehr wichtig für mich.",
+            "en": "My name is Nina. I am 25 years old and live in Cologne. My parents live in Bonn. I have a brother. His name is Tim and he is 21 years old. Tim is a university student. My mother is a teacher and my father is a doctor.\n\nAt the weekend, I often visit my family. We eat together and talk a lot. My family is very important to me.",
+            "ar": "اسمي نينا. عمري 25 سنة وأسكن في كولونيا. يسكن والداي في بون. لدي أخ اسمه تيم وعمره 21 سنة. تيم طالب جامعي. أمي معلّمة وأبي طبيب.\n\nفي عطلة نهاية الأسبوع، أزور عائلتي كثيرًا. نأكل معًا ونتحدث كثيرًا. عائلتي مهمة جدًا بالنسبة إليّ."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Wie heißt du?",
+          "en": "What is your name?",
+          "ar": "ما اسمك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich heiße Nina.",
+          "en": "My name is Nina.",
+          "ar": "اسمي نينا.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wie alt bist du?",
+          "en": "How old are you?",
+          "ar": "كم عمرك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich bin 25 Jahre alt.",
+          "en": "I am 25 years old.",
+          "ar": "عمري خمس وعشرون سنة.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wo wohnst du?",
+          "en": "Where do you live?",
+          "ar": "أين تسكن؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ich wohne in Köln.",
+          "en": "I live in Cologne.",
+          "ar": "أسكن في كولونيا.",
+          "speaker": "B"
+        },
+        {
+          "de": "Hast du Geschwister?",
+          "en": "Do you have siblings?",
+          "ar": "هل لديك إخوة أو أخوات؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, ich habe einen Bruder.",
+          "en": "Yes, I have a brother.",
+          "ar": "نعم، لدي أخ.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wie heißt dein Bruder oder deine Schwester?",
+          "en": "What is your brother’s or sister’s name?",
+          "ar": "ما اسم أخيك أو أختك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Mein Bruder heißt Tim.",
+          "en": "My brother’s name is Tim.",
+          "ar": "اسم أخي تيم.",
+          "speaker": "B"
+        },
+        {
+          "de": "Wo wohnen deine Eltern?",
+          "en": "Where do your parents live?",
+          "ar": "أين يسكن والداك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Eltern wohnen in Bonn.",
+          "en": "My parents live in Bonn.",
+          "ar": "يسكن والداي في بون.",
+          "speaker": "B"
+        },
+        {
+          "de": "Was machen deine Eltern beruflich?",
+          "en": "What do your parents do for a living?",
+          "ar": "ما مهنتا والديك؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Mutter ist Lehrerin und mein Vater ist Arzt.",
+          "en": "My mother is a teacher and my father is a doctor.",
+          "ar": "أمي معلّمة وأبي طبيب.",
+          "speaker": "B"
+        },
+        {
+          "de": "Hast du ein Haustier?",
+          "en": "Do you have a pet?",
+          "ar": "هل لديك حيوان أليف؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Nein, ich habe kein Haustier.",
+          "en": "No, I do not have a pet.",
+          "ar": "لا، ليس لدي حيوان أليف.",
+          "speaker": "B"
+        },
+        {
+          "de": "Ist deine Familie groß oder klein?",
+          "en": "Is your family large or small?",
+          "ar": "هل عائلتك كبيرة أم صغيرة؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Familie ist klein.",
+          "en": "My family is small.",
+          "ar": "عائلتي صغيرة.",
+          "speaker": "B"
+        },
+        {
+          "de": "Besuchst du deine Familie oft?",
+          "en": "Do you visit your family often?",
+          "ar": "هل تزور عائلتك كثيرًا؟",
+          "speaker": "A"
+        },
+        {
+          "de": "Ja, ich besuche meine Familie oft.",
+          "en": "Yes, I visit my family often.",
+          "ar": "نعم، أزور عائلتي كثيرًا.",
+          "speaker": "B"
+        }
+      ]
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Write 40–60 words about a real or fictional family.",
+        "ar": "اكتب ٤٠ إلى ٦٠ كلمة عن عائلة حقيقية أو خيالية."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Ich heiße Karim und bin 30 Jahre alt. Ich wohne in Köln. Meine Eltern wohnen in Casablanca. Ich habe einen Bruder und eine Schwester. Mein Bruder ist Lehrer. Meine Schwester ist Studentin. Meine Familie ist sehr nett. Ich telefoniere oft mit meinen Eltern.",
+          "en": "My name is Karim and I am 30. I live in Cologne. My parents live in Casablanca. I have a brother and a sister. My brother is a teacher. My sister is a university student. My family is very nice. I often call my parents.",
+          "ar": "اسمي كريم وعمري ثلاثون سنة. أسكن في كولونيا. يسكن والداي في الدار البيضاء. لدي أخ وأخت. أخي معلّم وأختي طالبة جامعية. عائلتي لطيفة جدًا. أتصل بوالديّ كثيرًا."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "grammar-0",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich ___ meine Familie. (besuchen)",
+        "accepted": [
+          [
+            "besuche"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich besuche meine Familie.",
+          "ar": "النموذج: Ich besuche meine Familie."
+        }
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Er ___ in Köln. (wohnen)",
+        "accepted": [
+          [
+            "wohnt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Er wohnt in Köln.",
+          "ar": "النموذج: Er wohnt in Köln."
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wir ___ zwei Kinder. (haben)",
+        "accepted": [
+          [
+            "haben"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wir haben zwei Kinder.",
+          "ar": "النموذج: Wir haben zwei Kinder."
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Meine Schwester ___ Studentin. (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Meine Schwester ist Studentin.",
+          "ar": "النموذج: Meine Schwester ist Studentin."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich besuche ___ Eltern. (ich)",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich besuche meine Eltern.",
+          "ar": "النموذج: Ich besuche meine Eltern."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Hast du ___ Hund? (+)",
+        "accepted": [
+          [
+            "einen"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Hast du einen Hund?",
+          "ar": "النموذج: Hast du einen Hund?"
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Katze. (−)",
+        "accepted": [
+          [
+            "keine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe keine Katze.",
+          "ar": "النموذج: Ich habe keine Katze."
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Am Wochenende ___ ich meine Eltern. (besuchen)",
+        "accepted": [
+          [
+            "besuche"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Am Wochenende besuche ich meine Eltern.",
+          "ar": "النموذج: Am Wochenende besuche ich meine Eltern."
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "___ alt bist du?",
+        "accepted": [
+          [
+            "Wie"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wie alt bist du?",
+          "ar": "النموذج: Wie alt bist du?"
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "___ wohnst du?",
+        "accepted": [
+          [
+            "Wo"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wo wohnst du?",
+          "ar": "النموذج: Wo wohnst du?"
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "to visit",
+          "ar": "يزور"
+        },
+        "options": [
+          "besuchen",
+          "telefonieren",
+          "sprechen",
+          "erzählen",
+          "wohnen"
+        ],
+        "accepted": [
+          [
+            "besuchen"
+          ]
+        ],
+        "explanation": {
+          "en": "besuchen means to visit.",
+          "ar": "besuchen تعني يزور."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "to talk on the phone",
+          "ar": "يتحدث عبر الهاتف"
+        },
+        "options": [
+          "besuchen",
+          "telefonieren",
+          "sprechen",
+          "erzählen",
+          "wohnen"
+        ],
+        "accepted": [
+          [
+            "telefonieren"
+          ]
+        ],
+        "explanation": {
+          "en": "telefonieren means to talk on the phone.",
+          "ar": "telefonieren تعني يتحدث عبر الهاتف."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "to speak",
+          "ar": "يتحدث"
+        },
+        "options": [
+          "besuchen",
+          "telefonieren",
+          "sprechen",
+          "erzählen",
+          "wohnen"
+        ],
+        "accepted": [
+          [
+            "sprechen"
+          ]
+        ],
+        "explanation": {
+          "en": "sprechen means to speak.",
+          "ar": "sprechen تعني يتحدث."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "to tell / talk about",
+          "ar": "يحكي"
+        },
+        "options": [
+          "besuchen",
+          "telefonieren",
+          "sprechen",
+          "erzählen",
+          "wohnen"
+        ],
+        "accepted": [
+          [
+            "erzählen"
+          ]
+        ],
+        "explanation": {
+          "en": "erzählen means to tell / talk about.",
+          "ar": "erzählen تعني يحكي."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "to reside",
+          "ar": "يسكن"
+        },
+        "options": [
+          "besuchen",
+          "telefonieren",
+          "sprechen",
+          "erzählen",
+          "wohnen"
+        ],
+        "accepted": [
+          [
+            "wohnen"
+          ]
+        ],
+        "explanation": {
+          "en": "wohnen means to reside.",
+          "ar": "wohnen تعني يسكن."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "Wochenende",
+          "besuche",
+          "ich",
+          "meine",
+          "Eltern.",
+          "Am"
+        ],
+        "accepted": [
+          [
+            "Am Wochenende besuche ich meine Eltern."
+          ]
+        ],
+        "explanation": {
+          "en": "At the weekend I visit my parents.",
+          "ar": "أزور والديّ في عطلة نهاية الأسبوع."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "essen",
+          "zusammen",
+          "und",
+          "sprechen",
+          "viel.",
+          "Wir"
+        ],
+        "accepted": [
+          [
+            "Wir essen zusammen und sprechen viel."
+          ]
+        ],
+        "explanation": {
+          "en": "We eat together and talk a lot.",
+          "ar": "نأكل معًا ونتحدث كثيرًا."
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "du",
+          "ein",
+          "Haustier?",
+          "Hast"
+        ],
+        "accepted": [
+          [
+            "Hast du ein Haustier?"
+          ]
+        ],
+        "explanation": {
+          "en": "Do you have a pet?",
+          "ar": "هل لديك حيوان أليف؟"
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "habe",
+          "einen",
+          "Bruder,",
+          "aber",
+          "keine",
+          "Schwester.",
+          "Ich"
+        ],
+        "accepted": [
+          [
+            "Ich habe einen Bruder, aber keine Schwester."
+          ]
+        ],
+        "explanation": {
+          "en": "I have a brother but no sister.",
+          "ar": "لدي أخ وليس لدي أخت."
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Am Wochenende besuche ich meine Eltern.",
+          "Wir essen zusammen und sprechen viel.",
+          "Hast du ein Haustier?",
+          "Ich habe einen Bruder, aber keine Schwester."
+        ],
+        "accepted": [
+          [
+            "Am Wochenende besuche ich meine Eltern."
+          ]
+        ],
+        "explanation": {
+          "en": "At the weekend I visit my parents.",
+          "ar": "أزور والديّ في عطلة نهاية الأسبوع."
+        },
+        "skill": "listening",
+        "tts": "Am Wochenende besuche ich meine Eltern."
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie alt ist Nina?",
+        "options": [
+          "25",
+          "21",
+          "22",
+          "30"
+        ],
+        "accepted": [
+          [
+            "25"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: 25",
+          "ar": "الإجابة الصحيحة: 25"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt sie?",
+        "options": [
+          "Bonn",
+          "Köln",
+          "Hamburg",
+          "Bremen"
+        ],
+        "accepted": [
+          [
+            "Köln"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Köln",
+          "ar": "الإجابة الصحيحة: Köln"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnen ihre Eltern?",
+        "options": [
+          "Köln",
+          "Berlin",
+          "Bonn",
+          "Bremen"
+        ],
+        "accepted": [
+          [
+            "Bonn"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Bonn",
+          "ar": "الإجابة الصحيحة: Bonn"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Was macht Tim?",
+        "options": [
+          "Er ist Arzt.",
+          "Er ist Lehrer.",
+          "Er arbeitet im Hotel.",
+          "Er studiert."
+        ],
+        "accepted": [
+          [
+            "Er studiert."
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Er studiert.",
+          "ar": "الإجابة الصحيحة: Er studiert."
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Was macht die Familie zusammen?",
+        "options": [
+          "Sie isst und spricht.",
+          "Sie arbeitet im Hotel.",
+          "Sie fährt nach Berlin.",
+          "Sie liest in der Schule."
+        ],
+        "accepted": [
+          [
+            "Sie isst und spricht."
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Sie isst und spricht.",
+          "ar": "الإجابة الصحيحة: Sie isst und spricht."
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "always",
+            "ar": "دائمًا"
+          },
+          "options": [
+            "immer",
+            "heute",
+            "morgen",
+            "Wochenende",
+            "Freizeit"
+          ],
+          "accepted": [
+            [
+              "immer"
+            ]
+          ],
+          "explanation": {
+            "en": "immer means always.",
+            "ar": "immer تعني دائمًا."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "today",
+            "ar": "اليوم"
+          },
+          "options": [
+            "immer",
+            "heute",
+            "morgen",
+            "Wochenende",
+            "Freizeit"
+          ],
+          "accepted": [
+            [
+              "heute"
+            ]
+          ],
+          "explanation": {
+            "en": "heute means today.",
+            "ar": "heute تعني اليوم."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "tomorrow",
+            "ar": "غدًا"
+          },
+          "options": [
+            "immer",
+            "heute",
+            "morgen",
+            "Wochenende",
+            "Freizeit"
+          ],
+          "accepted": [
+            [
+              "morgen"
+            ]
+          ],
+          "explanation": {
+            "en": "morgen means tomorrow.",
+            "ar": "morgen تعني غدًا."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "weekend",
+            "ar": "عطلة نهاية الأسبوع"
+          },
+          "options": [
+            "immer",
+            "heute",
+            "morgen",
+            "Wochenende",
+            "Freizeit"
+          ],
+          "accepted": [
+            [
+              "Wochenende"
+            ]
+          ],
+          "explanation": {
+            "en": "Wochenende means weekend.",
+            "ar": "Wochenende تعني عطلة نهاية الأسبوع."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "free time",
+            "ar": "وقت الفراغ"
+          },
+          "options": [
+            "immer",
+            "heute",
+            "morgen",
+            "Wochenende",
+            "Freizeit"
+          ],
+          "accepted": [
+            [
+              "Freizeit"
+            ]
+          ],
+          "explanation": {
+            "en": "Freizeit means free time.",
+            "ar": "Freizeit تعني وقت الفراغ."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "At the weekend I visit my parents.",
+            "ar": "أزور والديّ في عطلة نهاية الأسبوع."
+          },
+          "accepted": [
+            [
+              "Am Wochenende besuche ich meine Eltern."
+            ]
+          ],
+          "explanation": {
+            "en": "At the weekend I visit my parents.",
+            "ar": "أزور والديّ في عطلة نهاية الأسبوع."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "We eat together and talk a lot.",
+            "ar": "نأكل معًا ونتحدث كثيرًا."
+          },
+          "accepted": [
+            [
+              "Wir essen zusammen und sprechen viel."
+            ]
+          ],
+          "explanation": {
+            "en": "We eat together and talk a lot.",
+            "ar": "نأكل معًا ونتحدث كثيرًا."
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Do you have a pet?",
+            "ar": "هل لديك حيوان أليف؟"
+          },
+          "accepted": [
+            [
+              "Hast du ein Haustier?"
+            ]
+          ],
+          "explanation": {
+            "en": "Do you have a pet?",
+            "ar": "هل لديك حيوان أليف؟"
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "I have a brother but no sister.",
+            "ar": "لدي أخ وليس لدي أخت."
+          },
+          "accepted": [
+            [
+              "Ich habe einen Bruder, aber keine Schwester."
+            ]
+          ],
+          "explanation": {
+            "en": "I have a brother but no sister.",
+            "ar": "لدي أخ وليس لدي أخت."
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "___ alt bist du?",
+          "accepted": [
+            [
+              "Wie"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Wie alt bist du?",
+            "ar": "النموذج: Wie alt bist du?"
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "besuchen",
+        "en": "to visit",
+        "ar": "يزور",
+        "id": "recall-word-0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "telefonieren",
+        "en": "to talk on the phone",
+        "ar": "يتحدث عبر الهاتف",
+        "id": "recall-word-1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "sprechen",
+        "en": "to speak",
+        "ar": "يتحدث",
+        "id": "recall-word-2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "erzählen",
+        "en": "to tell / talk about",
+        "ar": "يحكي",
+        "id": "recall-word-3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "wohnen",
+        "en": "to reside",
+        "ar": "يسكن",
+        "id": "recall-word-4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "arbeiten",
+        "en": "to work",
+        "ar": "يعمل",
+        "id": "recall-word-5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "studieren",
+        "en": "to study at university",
+        "ar": "يدرس في الجامعة",
+        "id": "recall-word-6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "lernen",
+        "en": "to learn",
+        "ar": "يتعلّم",
+        "id": "recall-word-7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Am Wochenende besuche ich meine Eltern.",
+        "en": "At the weekend I visit my parents.",
+        "ar": "أزور والديّ في عطلة نهاية الأسبوع.",
+        "id": "recall-rule-0",
+        "kind": "grammar"
+      },
+      {
+        "de": "Wir essen zusammen und sprechen viel.",
+        "en": "We eat together and talk a lot.",
+        "ar": "نأكل معًا ونتحدث كثيرًا.",
+        "id": "recall-rule-1",
+        "kind": "grammar"
+      },
+      {
+        "de": "Hast du ein Haustier?",
+        "en": "Do you have a pet?",
+        "ar": "هل لديك حيوان أليف؟",
+        "id": "recall-rule-2",
+        "kind": "grammar"
+      },
+      {
+        "de": "Ich habe einen Bruder, aber keine Schwester.",
+        "en": "I have a brother but no sister.",
+        "ar": "لدي أخ وليس لدي أخت.",
+        "id": "recall-rule-3",
+        "kind": "grammar"
+      }
+    ]
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  }
+}

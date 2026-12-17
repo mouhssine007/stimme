@@ -1,0 +1,79 @@
+[
+  {
+    "path": "art/a1/week02/v1/cover.webp",
+    "sha256": "d654652b303e6b6cdcfe090a902672f7a9e26aa95916b551243ea079ca718fb8",
+    "bytes": 65394,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day008-family-tree.webp",
+    "sha256": "9a6412928fb5a680568c1d51d0bf8842aafc044f0ecc358313d3d1ac6153975c",
+    "bytes": 253396,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day008.webp",
+    "sha256": "07cf830b9e97790cdc112b0daeda70fe05d066a5e454e460aaf5e596f0571014",
+    "bytes": 63618,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day009.webp",
+    "sha256": "7826a84927ace18618e7af035d6be6fe89a7f4b7ff2b14520d188957f801f2ff",
+    "bytes": 56438,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day010.webp",
+    "sha256": "ebadf384e74559b21db36d985066ac4474e72b6dc1bced8be34c79243e373055",
+    "bytes": 58844,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day011-family-album.webp",
+    "sha256": "e913c3db2f5cc739d1d6582863cadb3319ea64744444218d6bf0dd1ea9825cc9",
+    "bytes": 274648,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day011.webp",
+    "sha256": "6585b7852aabbd2a30e0c6103613cff08efb1898be74094b9a45b66963e65268",
+    "bytes": 55528,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day012-person-identification.webp",
+    "sha256": "4370077051044c247b57669157d9c71531dc9570ac390d23b29ea0412fdd6f41",
+    "bytes": 300830,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day012.webp",
+    "sha256": "90147107c7708447cb88e62866a213df5b0de4f97c754c7327fff78d8ff39126",
+    "bytes": 53952,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day013.webp",
+    "sha256": "9cc475010cdacbb6e43926d4cf8c41849888ed088875637e83ae4f474adcd7f2",
+    "bytes": 63290,
+    "uploadStatus": 200,
+    "verified": true
+  },
+  {
+    "path": "art/a1/week02/v1/day014.webp",
+    "sha256": "c3e6df9bfb639ba298df611ad497c624be54f19c4e19d51bec5f9e9053178d1b",
+    "bytes": 46640,
+    "uploadStatus": 200,
+    "verified": true
+  }
+]

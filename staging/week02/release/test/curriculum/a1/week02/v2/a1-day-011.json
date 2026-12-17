@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-011",
+  "level": "A1",
+  "week": 2,
+  "day": 11,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Deine Familie und meine Familie",
+    "en": "Your Family and My Family",
+    "ar": "عائلتك وعائلتي"
+  },
+  "objectives": {
+    "en": "Practise your family and my family in everyday German.",
+    "ar": "تدرّب على موضوع «عائلتك وعائلتي» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day011.webp",
+  "prerequisites": [
+    "a1-day-010"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "Name",
+        "en": "name",
+        "ar": "الاسم",
+        "article": "der",
+        "plural": "die Namen",
+        "audio": "day001-547db40c2e9e/d001-word-17.mp3"
+      },
+      {
+        "id": "word-1",
+        "de": "Vorname",
+        "en": "first name",
+        "ar": "الاسم الشخصي",
+        "article": "der",
+        "plural": "die Vornamen",
+        "audio": "audio/a1/week02/v1/7e80de0b1573f5fb532492ee.mp3"
+      },
+      {
+        "id": "word-2",
+        "de": "Nachname",
+        "en": "surname",
+        "ar": "اسم العائلة",
+        "article": "der",
+        "plural": "die Nachnamen",
+        "audio": "audio/a1/week02/v1/949f697c3551175837fd2f33.mp3"
+      },
+      {
+        "id": "word-3",
+        "de": "Alter",
+        "en": "age",
+        "ar": "العمر",
+        "article": "das",
+        "audio": "audio/a1/week02/v1/27fddd5d960b0089cdc9912b.mp3"
+      },
+      {
+        "id": "word-4",
+        "de": "Geburtstag",
+        "en": "birthday",
+        "ar": "عيد الميلاد",
+        "article": "der",
+        "plural": "die Geburtstage",
+        "audio": "audio/a1/week02/v1/73742f6d380af64c1f3de179.mp3"
+      },
+      {
+        "id": "word-5",
+        "de": "Adresse",
+        "en": "address",
+        "ar": "العنوان",
+        "article": "die",
+        "plural": "die Adressen",
+        "audio": "audio/a1/week02/v1/bfc54c3bdd4ba353ca73f7b3.mp3"
+      },
+      {
+        "id": "word-6",
+        "de": "Stadt",
+        "en": "city",
+        "ar": "المدينة",
+        "article": "die",
+        "plural": "die Städte",
+        "audio": "audio/a1/week02/v1/c858b7c6b8cc3d7abb210351.mp3"
+      },
+      {
+        "id": "word-7",
+        "de": "Land",
+        "en": "country",
+        "ar": "البلد",
+        "article": "das",
+        "plural": "die Länder",
+        "audio": "audio/a1/week02/v1/d833953a2ff048ad02a1c64b.mp3"
+      },
+      {
+        "id": "word-8",
+        "de": "Sprache",
+        "en": "language",
+        "ar": "اللغة",
+        "article": "die",
+        "plural": "die Sprachen",
+        "audio": "day001-547db40c2e9e/d001-word-22.mp3"
+      },
+      {
+        "id": "word-9",
+        "de": "Beruf",
+        "en": "profession",
+        "ar": "المهنة",
+        "article": "der",
+        "plural": "die Berufe",
+        "audio": "audio/a1/week02/v1/19aae087e1032906314ed595.mp3"
+      },
+      {
+        "id": "word-10",
+        "de": "Schule",
+        "en": "school",
+        "ar": "المدرسة",
+        "article": "die",
+        "plural": "die Schulen",
+        "audio": "audio/a1/week02/v1/b62640f12a97f4b379175242.mp3"
+      },
+      {
+        "id": "word-11",
+        "de": "Universität",
+        "en": "university",
+        "ar": "الجامعة",
+        "article": "die",
+        "plural": "die Universitäten",
+        "audio": "audio/a1/week02/v1/73c7c6b7d7545c775c3bbd68.mp3"
+      },
+      {
+        "id": "word-12",
+        "de": "Partner",
+        "en": "male partner",
+        "ar": "الشريك",
+        "article": "der",
+        "plural": "die Partner",
+        "audio": "audio/a1/week02/v1/e1063a38a9e337e382012104.mp3"
+      },
+      {
+        "id": "word-13",
+        "de": "Partnerin",
+        "en": "female partner",
+        "ar": "الشريكة",
+        "article": "die",
+        "plural": "die Partnerinnen",
+        "audio": "audio/a1/week02/v1/738df8a5607f07440405dcb8.mp3"
+      },
+      {
+        "id": "word-14",
+        "de": "Ehepaar",
+        "en": "married couple",
+        "ar": "الزوجان",
+        "article": "das",
+        "plural": "die Ehepaare",
+        "audio": "audio/a1/week02/v1/b5e774e4246f2730cb5e10ae.mp3"
+      },
+      {
+        "id": "word-15",
+        "de": "verheiratet",
+        "en": "married",
+        "ar": "متزوج",
+        "audio": "audio/a1/week02/v1/b1aa6a9d9b13184711e2c4fb.mp3"
+      },
+      {
+        "id": "word-16",
+        "de": "ledig",
+        "en": "single / unmarried",
+        "ar": "أعزب / غير متزوج",
+        "audio": "audio/a1/week02/v1/7b44b1b4bafddb34aa0367f9.mp3"
+      },
+      {
+        "id": "word-17",
+        "de": "leben",
+        "en": "to live",
+        "ar": "يعيش",
+        "audio": "audio/a1/week02/v1/40b8e001bc677791d96ef462.mp3"
+      },
+      {
+        "id": "word-18",
+        "de": "mein",
+        "en": "my",
+        "ar": "لي / الخاص بي",
+        "audio": "day001-547db40c2e9e/d001-sound-02-2.mp3"
+      },
+      {
+        "id": "word-19",
+        "de": "dein",
+        "en": "your, informal singular",
+        "ar": "لك / الخاص بك",
+        "audio": "audio/a1/week02/v1/4caeda8ef53146ea922e0b93.mp3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "Mein and dein identify the owner. Add -e before a feminine or plural noun in these examples. With haben, add -en before a masculine object.",
+          "ar": "تدل mein على المتكلم وdein على المخاطب. أضف ‎-e قبل الاسم المؤنث أو الجمع في هذه الأمثلة، و‎-en قبل المفعول به المذكر مع haben."
+        },
+        "examples": [
+          {
+            "de": "Das ist dein Vater.",
+            "en": "This is your father.",
+            "ar": "هذا أبوك.",
+            "audio": "audio/a1/week02/v1/3515dfbc9149565ff4f8b383.mp3"
+          },
+          {
+            "de": "Ist das deine Mutter?",
+            "en": "Is this your mother?",
+            "ar": "أهذه أمك؟",
+            "audio": "audio/a1/week02/v1/14cbf93ecbb185d58ea671ba.mp3"
+          },
+          {
+            "de": "Das sind meine Geschwister.",
+            "en": "These are my siblings.",
+            "ar": "هؤلاء إخوتي وأخواتي.",
+            "audio": "audio/a1/week02/v1/c79e16369d4ffb04930bc5cf.mp3"
+          },
+          {
+            "de": "Ich sehe deinen Bruder.",
+            "en": "I see your brother.",
+            "ar": "أرى أخاك.",
+            "audio": "audio/a1/week02/v1/358d6d9dbf0c3c8be6263a7b.mp3"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "Nomen",
+            "ich",
+            "du"
+          ],
+          [
+            "der Vater",
+            "mein Vater",
+            "dein Vater"
+          ],
+          [
+            "die Mutter",
+            "meine Mutter",
+            "deine Mutter"
+          ],
+          [
+            "das Kind",
+            "mein Kind",
+            "dein Kind"
+          ],
+          [
+            "die Eltern",
+            "meine Eltern",
+            "deine Eltern"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "ei",
+        "ipa": "/aɪ̯/",
+        "instructions": {
+          "en": "Listen for /aɪ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /aɪ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "mein",
+            "en": "my",
+            "ar": "لي / الخاص بي",
+            "audio": "day001-547db40c2e9e/d001-sound-02-2.mp3"
+          }
+        ],
+        "audio": "day001-547db40c2e9e/d001-sound-02-2.mp3"
+      },
+      {
+        "id": "sound-1",
+        "target": "ei",
+        "ipa": "/aɪ̯/",
+        "instructions": {
+          "en": "Listen for /aɪ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /aɪ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "dein",
+            "en": "your, informal singular",
+            "ar": "لك / الخاص بك",
+            "audio": "audio/a1/week02/v1/4caeda8ef53146ea922e0b93.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/4caeda8ef53146ea922e0b93.mp3"
+      },
+      {
+        "id": "sound-2",
+        "target": "e",
+        "ipa": "/ə/",
+        "instructions": {
+          "en": "Listen for /ə/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ə/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "meine",
+            "en": "my",
+            "ar": "لي",
+            "audio": "audio/a1/week02/v1/eba3911643366bdc7bc16323.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/eba3911643366bdc7bc16323.mp3"
+      },
+      {
+        "id": "sound-3",
+        "target": "e",
+        "ipa": "/ə/",
+        "instructions": {
+          "en": "Listen for /ə/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ə/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "deine",
+            "en": "your",
+            "ar": "لك",
+            "audio": "audio/a1/week02/v1/05d1cfebc40e78e2c5678e9b.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/05d1cfebc40e78e2c5678e9b.mp3"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Lukas",
+          "Anna"
+        ],
+        "transcript": {
+          "de": "Lukas: Ist das deine Familie?\n\nAnna: Ja, das ist meine Familie.\n\nLukas: Ist das dein Vater?\n\nAnna: Ja, er heißt Martin.\n\nLukas: Und ist das deine Mutter?\n\nAnna: Ja, sie heißt Claudia.\n\nLukas: Wo wohnen deine Eltern?\n\nAnna: Sie wohnen in Bonn.\n\nLukas: Ist dein Bruder Student?\n\nAnna: Ja, er studiert in Köln.",
+          "en": "Lukas: Is that your family?\n\nAnna: Yes, that is my family.\n\nLukas: Is that your father?\n\nAnna: Yes, his name is Martin.\n\nLukas: And is that your mother?\n\nAnna: Yes, her name is Claudia.\n\nLukas: Where do your parents live?\n\nAnna: They live in Bonn.\n\nLukas: Is your brother a university student?\n\nAnna: Yes, he studies in Cologne.",
+          "ar": "لوكاس: هل هذه عائلتك؟\n\nآنا: نعم، هذه عائلتي.\n\nلوكاس: هل هذا أبوك؟\n\nآنا: نعم، اسمه مارتين.\n\nلوكاس: وهل هذه أمك؟\n\nآنا: نعم، اسمها كلاوديا.\n\nلوكاس: أين يسكن والداك؟\n\nآنا: يسكنان في بون.\n\nلوكاس: هل أخوك طالب جامعي؟\n\nآنا: نعم، يدرس في كولونيا."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt Annas Vater?",
+            "options": [
+              "Martin",
+              "Lukas",
+              "Peter",
+              "David"
+            ],
+            "accepted": [
+              [
+                "Martin"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Martin",
+              "ar": "الإجابة الصحيحة: Martin"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt ihre Mutter?",
+            "options": [
+              "Anna",
+              "Claudia",
+              "Maria",
+              "Sophie"
+            ],
+            "accepted": [
+              [
+                "Claudia"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Claudia",
+              "ar": "الإجابة الصحيحة: Claudia"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wo wohnen ihre Eltern?",
+            "options": [
+              "Köln",
+              "Berlin",
+              "Bonn",
+              "Bremen"
+            ],
+            "accepted": [
+              [
+                "Bonn"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Bonn",
+              "ar": "الإجابة الصحيحة: Bonn"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wer studiert?",
+            "options": [
+              "ihr Vater",
+              "ihre Mutter",
+              "ihre Schwester",
+              "ihr Bruder"
+            ],
+            "accepted": [
+              [
+                "ihr Bruder"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: ihr Bruder",
+              "ar": "الإجابة الصحيحة: ihr Bruder"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wo studiert er?",
+            "options": [
+              "Köln",
+              "Bonn",
+              "Bremen",
+              "Wien"
+            ],
+            "accepted": [
+              [
+                "Köln"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Köln",
+              "ar": "الإجابة الصحيحة: Köln"
+            },
+            "skill": "listening"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/06726107cb946d027add79bf.mp3"
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Deine Familie und meine Familie",
+          "en": "Your Family and My Family",
+          "ar": "عائلتك وعائلتي"
+        },
+        "paragraphs": [
+          {
+            "de": "Das ist ein Foto von meiner Familie. Mein Vater heißt Peter. Meine Mutter heißt Maria. Meine Schwester heißt Sophie. Sie ist verheiratet. Ihr Mann heißt David. Sie haben ein Kind. Das Kind heißt Emil.",
+            "en": "This is a photograph of my family. My father's name is Peter. My mother's name is Maria. My sister's name is Sophie. She is married. Her husband's name is David. They have one child. The child's name is Emil.",
+            "ar": "هذه صورة لعائلتي. اسم أبي بيتر. اسم أمي ماريا. اسم أختي صوفي. هي متزوجة. اسم زوجها دافيد. لديهما طفل واحد. اسم الطفل إميل."
+          }
+        ],
+        "audio": "audio/a1/week02/v1/5a63f545bb9762a15c2fc376.mp3"
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Ist das dein Vater?",
+          "en": "Is this your father?",
+          "ar": "أهذا أبوك؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/b4eb1eb027688509ab873f27.mp3"
+        },
+        {
+          "de": "Ja, das ist mein Vater.",
+          "en": "Yes, this is my father.",
+          "ar": "نعم، هذا أبي.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/a1384b8c8f321dca92f07f37.mp3"
+        },
+        {
+          "de": "Wie heißt deine Mutter?",
+          "en": "What is your mother’s name?",
+          "ar": "ما اسم أمك؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/1fecd797333ec7a03bba7e14.mp3"
+        },
+        {
+          "de": "Meine Mutter heißt Salma.",
+          "en": "My mother’s name is Salma.",
+          "ar": "اسم أمي سلمى.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/a06946e3ad999f0ba698944f.mp3"
+        },
+        {
+          "de": "Wo wohnen deine Eltern?",
+          "en": "Where do your parents live?",
+          "ar": "أين يسكن والداك؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/cc010e74d14d16fba50d608c.mp3"
+        },
+        {
+          "de": "Meine Eltern wohnen in Rabat.",
+          "en": "My parents live in Rabat.",
+          "ar": "يسكن والداي في الرباط.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/4191a385cb146ba243c1cfd0.mp3"
+        },
+        {
+          "de": "Wie alt ist dein Bruder?",
+          "en": "How old is your brother?",
+          "ar": "كم عمر أخيك؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/474f064ac4e25dfbf4096a10.mp3"
+        },
+        {
+          "de": "Mein Bruder ist zwölf Jahre alt.",
+          "en": "My brother is twelve.",
+          "ar": "عمر أخي اثنتا عشرة سنة.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/16cd1a43d433a91e6b6a3c44.mp3"
+        },
+        {
+          "de": "Ist deine Schwester verheiratet?",
+          "en": "Is your sister married?",
+          "ar": "هل أختك متزوجة؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/0ac67fa9b842dba408ad0df0.mp3"
+        },
+        {
+          "de": "Nein, sie ist nicht verheiratet.",
+          "en": "No, she is not married.",
+          "ar": "لا، هي غير متزوجة.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/85006e0597e189ddfa23112a.mp3"
+        }
+      ],
+      "audio": "audio/a1/week02/v1/80e68cd569d49bfb26184426.mp3"
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Describe a family photo from your perspective and ask two questions about the other person’s family.",
+        "ar": "صِف صورة عائلية من وجهة نظرك، واطرح سؤالين عن عائلة مخاطبك."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Das ist meine Mutter und das ist mein Vater. Sind das deine Eltern? Ist das dein Bruder?",
+          "en": "This is my mother and this is my father. Are these your parents? Is this your brother?",
+          "ar": "هذه أمي وهذا أبي. أهما والداك؟ أهذا أخوك؟"
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "album-photo",
+        "type": "single",
+        "prompt": {
+          "en": "You are a child in the photo. Which caption introduces your mother?",
+          "ar": "تخيّل أنك أحد الأطفال في الصورة. أي عبارة تعرّف بأمك؟"
+        },
+        "options": [
+          "Das ist mein Vater.",
+          "Das ist meine Mutter.",
+          "Das sind deine Eltern."
+        ],
+        "accepted": [
+          [
+            "Das ist meine Mutter."
+          ]
+        ],
+        "explanation": {
+          "en": "Mutter is feminine, so use meine.",
+          "ar": "كلمة Mutter مؤنثة، لذا نستخدم meine."
+        },
+        "skill": "language",
+        "illustration": "art/a1/week02/v1/day011-family-album.webp"
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ist das ___ Mutter? (du)",
+        "accepted": [
+          [
+            "deine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ist das deine Mutter?",
+          "ar": "النموذج: Ist das deine Mutter?"
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sind das ___ Eltern? (du)",
+        "accepted": [
+          [
+            "deine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sind das deine Eltern?",
+          "ar": "النموذج: Sind das deine Eltern?"
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Schwester. (ich)",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist meine Schwester.",
+          "ar": "النموذج: Das ist meine Schwester."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Kind. (ich)",
+        "accepted": [
+          [
+            "mein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Kind.",
+          "ar": "النموذج: Das ist mein Kind."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Bruder. (ich)",
+        "accepted": [
+          [
+            "mein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Bruder.",
+          "ar": "النموذج: Das ist mein Bruder."
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich besuche ___ Bruder. (du)",
+        "accepted": [
+          [
+            "deinen"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich besuche deinen Bruder.",
+          "ar": "النموذج: Ich besuche deinen Bruder."
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Oma. (du)",
+        "accepted": [
+          [
+            "deine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist deine Oma.",
+          "ar": "النموذج: Das ist deine Oma."
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das sind ___ Fotos. (ich)",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das sind meine Fotos.",
+          "ar": "النموذج: Das sind meine Fotos."
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ist das ___ Foto? (du)",
+        "accepted": [
+          [
+            "dein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ist das dein Foto?",
+          "ar": "النموذج: Ist das dein Foto?"
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "name",
+          "ar": "الاسم"
+        },
+        "options": [
+          "Name",
+          "Vorname",
+          "Nachname",
+          "Alter",
+          "Geburtstag"
+        ],
+        "accepted": [
+          [
+            "Name"
+          ]
+        ],
+        "explanation": {
+          "en": "Name means name.",
+          "ar": "Name تعني الاسم."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "first name",
+          "ar": "الاسم الشخصي"
+        },
+        "options": [
+          "Name",
+          "Vorname",
+          "Nachname",
+          "Alter",
+          "Geburtstag"
+        ],
+        "accepted": [
+          [
+            "Vorname"
+          ]
+        ],
+        "explanation": {
+          "en": "Vorname means first name.",
+          "ar": "Vorname تعني الاسم الشخصي."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "surname",
+          "ar": "اسم العائلة"
+        },
+        "options": [
+          "Name",
+          "Vorname",
+          "Nachname",
+          "Alter",
+          "Geburtstag"
+        ],
+        "accepted": [
+          [
+            "Nachname"
+          ]
+        ],
+        "explanation": {
+          "en": "Nachname means surname.",
+          "ar": "Nachname تعني اسم العائلة."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "age",
+          "ar": "العمر"
+        },
+        "options": [
+          "Name",
+          "Vorname",
+          "Nachname",
+          "Alter",
+          "Geburtstag"
+        ],
+        "accepted": [
+          [
+            "Alter"
+          ]
+        ],
+        "explanation": {
+          "en": "Alter means age.",
+          "ar": "Alter تعني العمر."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "birthday",
+          "ar": "عيد الميلاد"
+        },
+        "options": [
+          "Name",
+          "Vorname",
+          "Nachname",
+          "Alter",
+          "Geburtstag"
+        ],
+        "accepted": [
+          [
+            "Geburtstag"
+          ]
+        ],
+        "explanation": {
+          "en": "Geburtstag means birthday.",
+          "ar": "Geburtstag تعني عيد الميلاد."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "dein",
+          "Vater.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das ist dein Vater."
+          ]
+        ],
+        "explanation": {
+          "en": "This is your father.",
+          "ar": "هذا أبوك."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "das",
+          "deine",
+          "Mutter?",
+          "Ist"
+        ],
+        "accepted": [
+          [
+            "Ist das deine Mutter?"
+          ]
+        ],
+        "explanation": {
+          "en": "Is this your mother?",
+          "ar": "أهذه أمك؟"
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "sind",
+          "meine",
+          "Geschwister.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das sind meine Geschwister."
+          ]
+        ],
+        "explanation": {
+          "en": "These are my siblings.",
+          "ar": "هؤلاء إخوتي وأخواتي."
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "sehe",
+          "deinen",
+          "Bruder.",
+          "Ich"
+        ],
+        "accepted": [
+          [
+            "Ich sehe deinen Bruder."
+          ]
+        ],
+        "explanation": {
+          "en": "I see your brother.",
+          "ar": "أرى أخاك."
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Das ist dein Vater.",
+          "Ist das deine Mutter?",
+          "Das sind meine Geschwister.",
+          "Ich sehe deinen Bruder."
+        ],
+        "accepted": [
+          [
+            "Das ist dein Vater."
+          ]
+        ],
+        "explanation": {
+          "en": "This is your father.",
+          "ar": "هذا أبوك."
+        },
+        "skill": "listening",
+        "audio": "audio/a1/week02/v1/3515dfbc9149565ff4f8b383.mp3"
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt der Vater?",
+        "options": [
+          "Peter",
+          "David",
+          "Emil",
+          "Martin"
+        ],
+        "accepted": [
+          [
+            "Peter"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Peter",
+          "ar": "الإجابة الصحيحة: Peter"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt die Mutter?",
+        "options": [
+          "Sophie",
+          "Maria",
+          "Claudia",
+          "Anna"
+        ],
+        "accepted": [
+          [
+            "Maria"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Maria",
+          "ar": "الإجابة الصحيحة: Maria"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt die Schwester?",
+        "options": [
+          "Maria",
+          "Anna",
+          "Sophie",
+          "Lena"
+        ],
+        "accepted": [
+          [
+            "Sophie"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Sophie",
+          "ar": "الإجابة الصحيحة: Sophie"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt ihr Mann?",
+        "options": [
+          "Peter",
+          "Emil",
+          "Paul",
+          "David"
+        ],
+        "accepted": [
+          [
+            "David"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: David",
+          "ar": "الإجابة الصحيحة: David"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt das Kind?",
+        "options": [
+          "Emil",
+          "David",
+          "Peter",
+          "Max"
+        ],
+        "accepted": [
+          [
+            "Emil"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Emil",
+          "ar": "الإجابة الصحيحة: Emil"
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "school",
+            "ar": "المدرسة"
+          },
+          "options": [
+            "Schule",
+            "Universität",
+            "Partner",
+            "Partnerin",
+            "Ehepaar"
+          ],
+          "accepted": [
+            [
+              "Schule"
+            ]
+          ],
+          "explanation": {
+            "en": "Schule means school.",
+            "ar": "Schule تعني المدرسة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "university",
+            "ar": "الجامعة"
+          },
+          "options": [
+            "Schule",
+            "Universität",
+            "Partner",
+            "Partnerin",
+            "Ehepaar"
+          ],
+          "accepted": [
+            [
+              "Universität"
+            ]
+          ],
+          "explanation": {
+            "en": "Universität means university.",
+            "ar": "Universität تعني الجامعة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "male partner",
+            "ar": "الشريك"
+          },
+          "options": [
+            "Schule",
+            "Universität",
+            "Partner",
+            "Partnerin",
+            "Ehepaar"
+          ],
+          "accepted": [
+            [
+              "Partner"
+            ]
+          ],
+          "explanation": {
+            "en": "Partner means male partner.",
+            "ar": "Partner تعني الشريك."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "female partner",
+            "ar": "الشريكة"
+          },
+          "options": [
+            "Schule",
+            "Universität",
+            "Partner",
+            "Partnerin",
+            "Ehepaar"
+          ],
+          "accepted": [
+            [
+              "Partnerin"
+            ]
+          ],
+          "explanation": {
+            "en": "Partnerin means female partner.",
+            "ar": "Partnerin تعني الشريكة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "married couple",
+            "ar": "الزوجان"
+          },
+          "options": [
+            "Schule",
+            "Universität",
+            "Partner",
+            "Partnerin",
+            "Ehepaar"
+          ],
+          "accepted": [
+            [
+              "Ehepaar"
+            ]
+          ],
+          "explanation": {
+            "en": "Ehepaar means married couple.",
+            "ar": "Ehepaar تعني الزوجان."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "This is your father.",
+            "ar": "هذا أبوك."
+          },
+          "accepted": [
+            [
+              "Das ist dein Vater."
+            ]
+          ],
+          "explanation": {
+            "en": "This is your father.",
+            "ar": "هذا أبوك."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Is this your mother?",
+            "ar": "أهذه أمك؟"
+          },
+          "accepted": [
+            [
+              "Ist das deine Mutter?"
+            ]
+          ],
+          "explanation": {
+            "en": "Is this your mother?",
+            "ar": "أهذه أمك؟"
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "These are my siblings.",
+            "ar": "هؤلاء إخوتي وأخواتي."
+          },
+          "accepted": [
+            [
+              "Das sind meine Geschwister."
+            ]
+          ],
+          "explanation": {
+            "en": "These are my siblings.",
+            "ar": "هؤلاء إخوتي وأخواتي."
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "I see your brother.",
+            "ar": "أرى أخاك."
+          },
+          "accepted": [
+            [
+              "Ich sehe deinen Bruder."
+            ]
+          ],
+          "explanation": {
+            "en": "I see your brother.",
+            "ar": "أرى أخاك."
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das sind ___ Fotos. (ich)",
+          "accepted": [
+            [
+              "meine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das sind meine Fotos.",
+            "ar": "النموذج: Das sind meine Fotos."
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "der Name",
+        "en": "name",
+        "ar": "الاسم",
+        "id": "recall-word-0",
+        "kind": "vocabulary",
+        "audio": "day001-547db40c2e9e/d001-word-17.mp3"
+      },
+      {
+        "de": "der Vorname",
+        "en": "first name",
+        "ar": "الاسم الشخصي",
+        "id": "recall-word-1",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/7e80de0b1573f5fb532492ee.mp3"
+      },
+      {
+        "de": "der Nachname",
+        "en": "surname",
+        "ar": "اسم العائلة",
+        "id": "recall-word-2",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/949f697c3551175837fd2f33.mp3"
+      },
+      {
+        "de": "das Alter",
+        "en": "age",
+        "ar": "العمر",
+        "id": "recall-word-3",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/27fddd5d960b0089cdc9912b.mp3"
+      },
+      {
+        "de": "der Geburtstag",
+        "en": "birthday",
+        "ar": "عيد الميلاد",
+        "id": "recall-word-4",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/73742f6d380af64c1f3de179.mp3"
+      },
+      {
+        "de": "die Adresse",
+        "en": "address",
+        "ar": "العنوان",
+        "id": "recall-word-5",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/bfc54c3bdd4ba353ca73f7b3.mp3"
+      },
+      {
+        "de": "die Stadt",
+        "en": "city",
+        "ar": "المدينة",
+        "id": "recall-word-6",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/c858b7c6b8cc3d7abb210351.mp3"
+      },
+      {
+        "de": "das Land",
+        "en": "country",
+        "ar": "البلد",
+        "id": "recall-word-7",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/d833953a2ff048ad02a1c64b.mp3"
+      },
+      {
+        "de": "Das ist dein Vater.",
+        "en": "This is your father.",
+        "ar": "هذا أبوك.",
+        "id": "recall-rule-0",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/3515dfbc9149565ff4f8b383.mp3"
+      },
+      {
+        "de": "Ist das deine Mutter?",
+        "en": "Is this your mother?",
+        "ar": "أهذه أمك؟",
+        "id": "recall-rule-1",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/14cbf93ecbb185d58ea671ba.mp3"
+      },
+      {
+        "de": "Das sind meine Geschwister.",
+        "en": "These are my siblings.",
+        "ar": "هؤلاء إخوتي وأخواتي.",
+        "id": "recall-rule-2",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/c79e16369d4ffb04930bc5cf.mp3"
+      },
+      {
+        "de": "Ich sehe deinen Bruder.",
+        "en": "I see your brother.",
+        "ar": "أرى أخاك.",
+        "id": "recall-rule-3",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/358d6d9dbf0c3c8be6263a7b.mp3"
+      }
+    ]
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  },
+  "audioDurations": {
+    "audio/a1/week02/v1/05d1cfebc40e78e2c5678e9b.mp3": 1.136583,
+    "audio/a1/week02/v1/06726107cb946d027add79bf.mp3": 17.55075,
+    "audio/a1/week02/v1/0ac67fa9b842dba408ad0df0.mp3": 2.204708,
+    "audio/a1/week02/v1/14cbf93ecbb185d58ea671ba.mp3": 1.693875,
+    "audio/a1/week02/v1/16cd1a43d433a91e6b6a3c44.mp3": 2.669125,
+    "audio/a1/week02/v1/19aae087e1032906314ed595.mp3": 1.2295,
+    "audio/a1/week02/v1/1fecd797333ec7a03bba7e14.mp3": 1.78675,
+    "audio/a1/week02/v1/27fddd5d960b0089cdc9912b.mp3": 1.2295,
+    "audio/a1/week02/v1/3515dfbc9149565ff4f8b383.mp3": 1.647458,
+    "audio/a1/week02/v1/358d6d9dbf0c3c8be6263a7b.mp3": 1.926083,
+    "audio/a1/week02/v1/40b8e001bc677791d96ef462.mp3": 0.997292,
+    "audio/a1/week02/v1/4191a385cb146ba243c1cfd0.mp3": 2.297583,
+    "audio/a1/week02/v1/474f064ac4e25dfbf4096a10.mp3": 1.78675,
+    "audio/a1/week02/v1/4caeda8ef53146ea922e0b93.mp3": 0.950833,
+    "audio/a1/week02/v1/5a63f545bb9762a15c2fc376.mp3": 14.882833,
+    "audio/a1/week02/v1/73742f6d380af64c1f3de179.mp3": 1.41525,
+    "audio/a1/week02/v1/738df8a5607f07440405dcb8.mp3": 1.322375,
+    "audio/a1/week02/v1/73c7c6b7d7545c775c3bbd68.mp3": 1.554542,
+    "audio/a1/week02/v1/7b44b1b4bafddb34aa0367f9.mp3": 0.950833,
+    "audio/a1/week02/v1/7e80de0b1573f5fb532492ee.mp3": 1.322375,
+    "audio/a1/week02/v1/80e68cd569d49bfb26184426.mp3": 19.08325,
+    "audio/a1/week02/v1/85006e0597e189ddfa23112a.mp3": 2.483375,
+    "audio/a1/week02/v1/949f697c3551175837fd2f33.mp3": 1.461667,
+    "audio/a1/week02/v1/a06946e3ad999f0ba698944f.mp3": 2.065417,
+    "audio/a1/week02/v1/a1384b8c8f321dca92f07f37.mp3": 2.018958,
+    "audio/a1/week02/v1/b1aa6a9d9b13184711e2c4fb.mp3": 1.322375,
+    "audio/a1/week02/v1/b4eb1eb027688509ab873f27.mp3": 1.693875,
+    "audio/a1/week02/v1/b5e774e4246f2730cb5e10ae.mp3": 1.322375,
+    "audio/a1/week02/v1/b62640f12a97f4b379175242.mp3": 1.2295,
+    "audio/a1/week02/v1/bfc54c3bdd4ba353ca73f7b3.mp3": 1.2295,
+    "audio/a1/week02/v1/c79e16369d4ffb04930bc5cf.mp3": 1.879625,
+    "audio/a1/week02/v1/c858b7c6b8cc3d7abb210351.mp3": 1.136583,
+    "audio/a1/week02/v1/cc010e74d14d16fba50d608c.mp3": 1.926083,
+    "audio/a1/week02/v1/d833953a2ff048ad02a1c64b.mp3": 1.136583,
+    "audio/a1/week02/v1/e1063a38a9e337e382012104.mp3": 1.2295,
+    "audio/a1/week02/v1/eba3911643366bdc7bc16323.mp3": 0.950833,
+    "day001-547db40c2e9e/d001-sound-02-2.mp3": 0.922042,
+    "day001-547db40c2e9e/d001-word-17.mp3": 1.312042,
+    "day001-547db40c2e9e/d001-word-22.mp3": 1.622042
+  }
+}

@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-008",
+  "level": "A1",
+  "week": 2,
+  "day": 8,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Meine Familie",
+    "en": "My Family",
+    "ar": "عائلتي"
+  },
+  "objectives": {
+    "en": "Practise my family in everyday German.",
+    "ar": "تدرّب على موضوع «عائلتي» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day008.webp",
+  "prerequisites": [
+    "a1-day-007"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "Familie",
+        "en": "family",
+        "ar": "العائلة",
+        "article": "die",
+        "plural": "die Familien"
+      },
+      {
+        "id": "word-1",
+        "de": "Vater",
+        "en": "father",
+        "ar": "الأب",
+        "article": "der",
+        "plural": "die Väter"
+      },
+      {
+        "id": "word-2",
+        "de": "Mutter",
+        "en": "mother",
+        "ar": "الأم",
+        "article": "die",
+        "plural": "die Mütter"
+      },
+      {
+        "id": "word-3",
+        "de": "Eltern",
+        "en": "parents",
+        "ar": "الوالدان",
+        "article": "die"
+      },
+      {
+        "id": "word-4",
+        "de": "Bruder",
+        "en": "brother",
+        "ar": "الأخ",
+        "article": "der",
+        "plural": "die Brüder"
+      },
+      {
+        "id": "word-5",
+        "de": "Schwester",
+        "en": "sister",
+        "ar": "الأخت",
+        "article": "die",
+        "plural": "die Schwestern"
+      },
+      {
+        "id": "word-6",
+        "de": "Geschwister",
+        "en": "siblings",
+        "ar": "الإخوة والأخوات",
+        "article": "die"
+      },
+      {
+        "id": "word-7",
+        "de": "Sohn",
+        "en": "son",
+        "ar": "الابن",
+        "article": "der",
+        "plural": "die Söhne"
+      },
+      {
+        "id": "word-8",
+        "de": "Tochter",
+        "en": "daughter",
+        "ar": "الابنة",
+        "article": "die",
+        "plural": "die Töchter"
+      },
+      {
+        "id": "word-9",
+        "de": "Kind",
+        "en": "child",
+        "ar": "الطفل",
+        "article": "das",
+        "plural": "die Kinder"
+      },
+      {
+        "id": "word-10",
+        "de": "Großvater",
+        "en": "grandfather",
+        "ar": "الجد",
+        "article": "der",
+        "plural": "die Großväter"
+      },
+      {
+        "id": "word-11",
+        "de": "Großmutter",
+        "en": "grandmother",
+        "ar": "الجدة",
+        "article": "die",
+        "plural": "die Großmütter"
+      },
+      {
+        "id": "word-12",
+        "de": "Großeltern",
+        "en": "grandparents",
+        "ar": "الأجداد",
+        "article": "die"
+      },
+      {
+        "id": "word-13",
+        "de": "Onkel",
+        "en": "uncle",
+        "ar": "العم أو الخال",
+        "article": "der",
+        "plural": "die Onkel"
+      },
+      {
+        "id": "word-14",
+        "de": "Tante",
+        "en": "aunt",
+        "ar": "العمة أو الخالة",
+        "article": "die",
+        "plural": "die Tanten"
+      },
+      {
+        "id": "word-15",
+        "de": "Cousin",
+        "en": "male cousin",
+        "ar": "ابن العم أو العمة أو الخال أو الخالة",
+        "article": "der",
+        "plural": "die Cousins"
+      },
+      {
+        "id": "word-16",
+        "de": "Cousine",
+        "en": "female cousin",
+        "ar": "ابنة العم أو العمة أو الخال أو الخالة",
+        "article": "die",
+        "plural": "die Cousinen"
+      },
+      {
+        "id": "word-17",
+        "de": "Mann",
+        "en": "man / husband",
+        "ar": "الرجل / الزوج",
+        "article": "der",
+        "plural": "die Männer"
+      },
+      {
+        "id": "word-18",
+        "de": "Frau",
+        "en": "woman / wife",
+        "ar": "المرأة / الزوجة",
+        "article": "die",
+        "plural": "die Frauen"
+      },
+      {
+        "id": "word-19",
+        "de": "Baby",
+        "en": "baby",
+        "ar": "الرضيع",
+        "article": "das",
+        "plural": "die Babys"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "Use mein for masculine and neuter nouns, and meine for feminine and plural nouns. Use ist for one person and sind for several.",
+          "ar": "تأتي mein مع المذكر والمحايد، وmeine مع المؤنث والجمع. استخدم ist لشخص واحد وsind لأكثر من شخص."
+        },
+        "examples": [
+          {
+            "de": "Das ist mein Vater.",
+            "en": "This is my father.",
+            "ar": "هذا أبي."
+          },
+          {
+            "de": "Das ist meine Mutter.",
+            "en": "This is my mother.",
+            "ar": "هذه أمي."
+          },
+          {
+            "de": "Das ist mein Kind.",
+            "en": "This is my child.",
+            "ar": "هذا طفلي."
+          },
+          {
+            "de": "Das sind meine Eltern.",
+            "en": "These are my parents.",
+            "ar": "هذان والداي."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "der Vater",
+            "mein Vater"
+          ],
+          [
+            "die Mutter",
+            "meine Mutter"
+          ],
+          [
+            "das Kind",
+            "mein Kind"
+          ],
+          [
+            "die Eltern",
+            "meine Eltern"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "v",
+        "ipa": "/f/",
+        "instructions": {
+          "en": "Listen for /f/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /f/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Vater",
+            "en": "father",
+            "ar": "الأب"
+          }
+        ]
+      },
+      {
+        "id": "sound-1",
+        "target": "sch",
+        "ipa": "/ʃ/",
+        "instructions": {
+          "en": "Listen for /ʃ/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ʃ/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Schwester",
+            "en": "sister",
+            "ar": "الأخت"
+          }
+        ]
+      },
+      {
+        "id": "sound-2",
+        "target": "u",
+        "ipa": "/uː/",
+        "instructions": {
+          "en": "Listen for /uː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /uː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Bruder",
+            "en": "brother",
+            "ar": "الأخ"
+          }
+        ]
+      },
+      {
+        "id": "sound-3",
+        "target": "u",
+        "ipa": "/ʊ/",
+        "instructions": {
+          "en": "Listen for /ʊ/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ʊ/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Mutter",
+            "en": "mother",
+            "ar": "الأم"
+          }
+        ]
+      },
+      {
+        "id": "sound-4",
+        "target": "ch",
+        "ipa": "/x/",
+        "instructions": {
+          "en": "Listen for /x/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /x/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Tochter",
+            "en": "daughter",
+            "ar": "الابنة"
+          }
+        ]
+      },
+      {
+        "id": "sound-5",
+        "target": "ö",
+        "ipa": "/øː/",
+        "instructions": {
+          "en": "Listen for /øː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /øː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Söhne",
+            "en": "sons",
+            "ar": "الأبناء"
+          }
+        ]
+      },
+      {
+        "id": "sound-6",
+        "target": "ß",
+        "ipa": "/s/",
+        "instructions": {
+          "en": "Listen for /s/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /s/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Großmutter",
+            "en": "grandmother",
+            "ar": "الجدة"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Narrator"
+        ],
+        "transcript": {
+          "de": "Hallo! Ich heiße Anna. Das ist meine Familie. Mein Vater heißt Thomas. Meine Mutter heißt Julia. Mein Bruder heißt Paul. Meine Schwester heißt Emma. Das sind meine Großeltern. Meine Familie ist groß.",
+          "en": "Hello! My name is Anna. This is my family. My father's name is Thomas. My mother's name is Julia. My brother's name is Paul. My sister's name is Emma. These are my grandparents. My family is large.",
+          "ar": "مرحبًا! اسمي آنا. هذه عائلتي. اسم أبي توماس. اسم أمي يوليا. اسم أخي باول. اسم أختي إيما. هذان جدي وجدتي. عائلتي كبيرة."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt die Mutter?",
+            "options": [
+              "Julia",
+              "Sandra",
+              "Emma",
+              "Anna"
+            ],
+            "accepted": [
+              [
+                "Julia"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Julia",
+              "ar": "الإجابة الصحيحة: Julia"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt der Bruder?",
+            "options": [
+              "Thomas",
+              "Paul",
+              "Felix",
+              "Michael"
+            ],
+            "accepted": [
+              [
+                "Paul"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Paul",
+              "ar": "الإجابة الصحيحة: Paul"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt der Vater?",
+            "options": [
+              "Paul",
+              "Daniel",
+              "Thomas",
+              "Lukas"
+            ],
+            "accepted": [
+              [
+                "Thomas"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Thomas",
+              "ar": "الإجابة الصحيحة: Thomas"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt die Schwester?",
+            "options": [
+              "Julia",
+              "Laura",
+              "Anna",
+              "Emma"
+            ],
+            "accepted": [
+              [
+                "Emma"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Emma",
+              "ar": "الإجابة الصحيحة: Emma"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wer spricht?",
+            "options": [
+              "Anna",
+              "Emma",
+              "Julia",
+              "Laura"
+            ],
+            "accepted": [
+              [
+                "Anna"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Anna",
+              "ar": "الإجابة الصحيحة: Anna"
+            },
+            "skill": "listening"
+          }
+        ],
+        "sourceLines": [
+          {
+            "speaker": "Narrator",
+            "de": "Hallo! Ich heiße Anna. Das ist meine Familie. Mein Vater heißt Thomas. Meine Mutter heißt Julia. Mein Bruder heißt Paul. Meine Schwester heißt Emma. Das sind meine Großeltern. Meine Familie ist groß."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Meine Familie",
+          "en": "My Family",
+          "ar": "عائلتي"
+        },
+        "paragraphs": [
+          {
+            "de": "Ich heiße Lukas. Ich komme aus Deutschland. Ich wohne in Berlin. Das ist meine Familie. Mein Vater heißt Michael. Meine Mutter heißt Sandra. Mein Bruder heißt Felix. Meine Schwester heißt Laura. Meine Großeltern wohnen in Hamburg. Meine Familie ist sehr nett.",
+            "en": "My name is Lukas. I come from Germany. I live in Berlin. This is my family. My father's name is Michael. My mother's name is Sandra. My brother's name is Felix. My sister's name is Laura. My grandparents live in Hamburg. My family is very nice.",
+            "ar": "اسمي لوكاس. أنا من ألمانيا. أسكن في برلين. هذه عائلتي. اسم أبي ميشائيل. اسم أمي ساندرا. اسم أخي فيليكس. اسم أختي لاورا. يسكن جدي وجدتي في هامبورغ. عائلتي لطيفة جدًا."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Das ist meine Familie.",
+          "en": "This is my family.",
+          "ar": "هذه عائلتي.",
+          "speaker": "A"
+        },
+        {
+          "de": "Mein Bruder heißt Paul.",
+          "en": "My brother’s name is Paul.",
+          "ar": "اسم أخي باول.",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Schwester heißt Emma.",
+          "en": "My sister’s name is Emma.",
+          "ar": "اسم أختي إيما.",
+          "speaker": "A"
+        },
+        {
+          "de": "Das sind meine Großeltern.",
+          "en": "These are my grandparents.",
+          "ar": "هذان جدي وجدتي.",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Familie ist groß.",
+          "en": "My family is large.",
+          "ar": "عائلتي كبيرة.",
+          "speaker": "A"
+        },
+        {
+          "de": "Meine Familie ist klein.",
+          "en": "My family is small.",
+          "ar": "عائلتي صغيرة.",
+          "speaker": "A"
+        }
+      ]
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Introduce a real or fictional family in five to seven sentences.",
+        "ar": "عرّف بعائلة حقيقية أو خيالية في خمس إلى سبع جمل."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Ich heiße Sara. Das ist meine Familie. Mein Vater heißt Karim. Meine Mutter heißt Nadia. Mein Bruder heißt Adam. Meine Familie ist klein.",
+          "en": "My name is Sara. This is my family. My father is Karim. My mother is Nadia. My brother is Adam. My family is small.",
+          "ar": "اسمي سارة. هذه عائلتي. اسم أبي كريم. اسم أمي نادية. اسم أخي آدم. عائلتي صغيرة."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "grammar-0",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ___ mein Vater.",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Vater.",
+          "ar": "النموذج: Das ist mein Vater."
+        }
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ___ meine Eltern.",
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das sind meine Eltern.",
+          "ar": "النموذج: Das sind meine Eltern."
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Mutter.",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist meine Mutter.",
+          "ar": "النموذج: Das ist meine Mutter."
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Kind.",
+        "accepted": [
+          [
+            "mein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Kind.",
+          "ar": "النموذج: Das ist mein Kind."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Bruder.",
+        "accepted": [
+          [
+            "mein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Bruder.",
+          "ar": "النموذج: Das ist mein Bruder."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das sind ___ Großeltern.",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das sind meine Großeltern.",
+          "ar": "النموذج: Das sind meine Großeltern."
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ___ mein Kind.",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Kind.",
+          "ar": "النموذج: Das ist mein Kind."
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ___ meine Geschwister.",
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das sind meine Geschwister.",
+          "ar": "النموذج: Das sind meine Geschwister."
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Schwester.",
+        "accepted": [
+          [
+            "meine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist meine Schwester.",
+          "ar": "النموذج: Das ist meine Schwester."
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das ist ___ Onkel.",
+        "accepted": [
+          [
+            "mein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das ist mein Onkel.",
+          "ar": "النموذج: Das ist mein Onkel."
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "family",
+          "ar": "العائلة"
+        },
+        "options": [
+          "Familie",
+          "Vater",
+          "Mutter",
+          "Eltern",
+          "Bruder"
+        ],
+        "accepted": [
+          [
+            "Familie"
+          ]
+        ],
+        "explanation": {
+          "en": "Familie means family.",
+          "ar": "Familie تعني العائلة."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "father",
+          "ar": "الأب"
+        },
+        "options": [
+          "Familie",
+          "Vater",
+          "Mutter",
+          "Eltern",
+          "Bruder"
+        ],
+        "accepted": [
+          [
+            "Vater"
+          ]
+        ],
+        "explanation": {
+          "en": "Vater means father.",
+          "ar": "Vater تعني الأب."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "mother",
+          "ar": "الأم"
+        },
+        "options": [
+          "Familie",
+          "Vater",
+          "Mutter",
+          "Eltern",
+          "Bruder"
+        ],
+        "accepted": [
+          [
+            "Mutter"
+          ]
+        ],
+        "explanation": {
+          "en": "Mutter means mother.",
+          "ar": "Mutter تعني الأم."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "parents",
+          "ar": "الوالدان"
+        },
+        "options": [
+          "Familie",
+          "Vater",
+          "Mutter",
+          "Eltern",
+          "Bruder"
+        ],
+        "accepted": [
+          [
+            "Eltern"
+          ]
+        ],
+        "explanation": {
+          "en": "Eltern means parents.",
+          "ar": "Eltern تعني الوالدان."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "brother",
+          "ar": "الأخ"
+        },
+        "options": [
+          "Familie",
+          "Vater",
+          "Mutter",
+          "Eltern",
+          "Bruder"
+        ],
+        "accepted": [
+          [
+            "Bruder"
+          ]
+        ],
+        "explanation": {
+          "en": "Bruder means brother.",
+          "ar": "Bruder تعني الأخ."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "mein",
+          "Vater.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das ist mein Vater."
+          ]
+        ],
+        "explanation": {
+          "en": "This is my father.",
+          "ar": "هذا أبي."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "meine",
+          "Mutter.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das ist meine Mutter."
+          ]
+        ],
+        "explanation": {
+          "en": "This is my mother.",
+          "ar": "هذه أمي."
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "mein",
+          "Kind.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das ist mein Kind."
+          ]
+        ],
+        "explanation": {
+          "en": "This is my child.",
+          "ar": "هذا طفلي."
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "sind",
+          "meine",
+          "Eltern.",
+          "Das"
+        ],
+        "accepted": [
+          [
+            "Das sind meine Eltern."
+          ]
+        ],
+        "explanation": {
+          "en": "These are my parents.",
+          "ar": "هذان والداي."
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Das ist mein Vater.",
+          "Das ist meine Mutter.",
+          "Das ist mein Kind.",
+          "Das sind meine Eltern."
+        ],
+        "accepted": [
+          [
+            "Das ist mein Vater."
+          ]
+        ],
+        "explanation": {
+          "en": "This is my father.",
+          "ar": "هذا أبي."
+        },
+        "skill": "listening",
+        "tts": "Das ist mein Vater."
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt Lukas?",
+        "options": [
+          "Berlin",
+          "Hamburg",
+          "Wien",
+          "Köln"
+        ],
+        "accepted": [
+          [
+            "Berlin"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Berlin",
+          "ar": "الإجابة الصحيحة: Berlin"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt sein Vater?",
+        "options": [
+          "Felix",
+          "Michael",
+          "Lukas",
+          "Thomas"
+        ],
+        "accepted": [
+          [
+            "Michael"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Michael",
+          "ar": "الإجابة الصحيحة: Michael"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt seine Mutter?",
+        "options": [
+          "Laura",
+          "Julia",
+          "Sandra",
+          "Lisa"
+        ],
+        "accepted": [
+          [
+            "Sandra"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Sandra",
+          "ar": "الإجابة الصحيحة: Sandra"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt seine Schwester?",
+        "options": [
+          "Sandra",
+          "Emma",
+          "Anna",
+          "Laura"
+        ],
+        "accepted": [
+          [
+            "Laura"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Laura",
+          "ar": "الإجابة الصحيحة: Laura"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnen seine Großeltern?",
+        "options": [
+          "Hamburg",
+          "Berlin",
+          "Köln",
+          "Bonn"
+        ],
+        "accepted": [
+          [
+            "Hamburg"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Hamburg",
+          "ar": "الإجابة الصحيحة: Hamburg"
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "grandfather",
+            "ar": "الجد"
+          },
+          "options": [
+            "Großvater",
+            "Großmutter",
+            "Großeltern",
+            "Onkel",
+            "Tante"
+          ],
+          "accepted": [
+            [
+              "Großvater"
+            ]
+          ],
+          "explanation": {
+            "en": "Großvater means grandfather.",
+            "ar": "Großvater تعني الجد."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "grandmother",
+            "ar": "الجدة"
+          },
+          "options": [
+            "Großvater",
+            "Großmutter",
+            "Großeltern",
+            "Onkel",
+            "Tante"
+          ],
+          "accepted": [
+            [
+              "Großmutter"
+            ]
+          ],
+          "explanation": {
+            "en": "Großmutter means grandmother.",
+            "ar": "Großmutter تعني الجدة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "grandparents",
+            "ar": "الأجداد"
+          },
+          "options": [
+            "Großvater",
+            "Großmutter",
+            "Großeltern",
+            "Onkel",
+            "Tante"
+          ],
+          "accepted": [
+            [
+              "Großeltern"
+            ]
+          ],
+          "explanation": {
+            "en": "Großeltern means grandparents.",
+            "ar": "Großeltern تعني الأجداد."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "uncle",
+            "ar": "العم أو الخال"
+          },
+          "options": [
+            "Großvater",
+            "Großmutter",
+            "Großeltern",
+            "Onkel",
+            "Tante"
+          ],
+          "accepted": [
+            [
+              "Onkel"
+            ]
+          ],
+          "explanation": {
+            "en": "Onkel means uncle.",
+            "ar": "Onkel تعني العم أو الخال."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "aunt",
+            "ar": "العمة أو الخالة"
+          },
+          "options": [
+            "Großvater",
+            "Großmutter",
+            "Großeltern",
+            "Onkel",
+            "Tante"
+          ],
+          "accepted": [
+            [
+              "Tante"
+            ]
+          ],
+          "explanation": {
+            "en": "Tante means aunt.",
+            "ar": "Tante تعني العمة أو الخالة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "This is my father.",
+            "ar": "هذا أبي."
+          },
+          "accepted": [
+            [
+              "Das ist mein Vater."
+            ]
+          ],
+          "explanation": {
+            "en": "This is my father.",
+            "ar": "هذا أبي."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "This is my mother.",
+            "ar": "هذه أمي."
+          },
+          "accepted": [
+            [
+              "Das ist meine Mutter."
+            ]
+          ],
+          "explanation": {
+            "en": "This is my mother.",
+            "ar": "هذه أمي."
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "This is my child.",
+            "ar": "هذا طفلي."
+          },
+          "accepted": [
+            [
+              "Das ist mein Kind."
+            ]
+          ],
+          "explanation": {
+            "en": "This is my child.",
+            "ar": "هذا طفلي."
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "These are my parents.",
+            "ar": "هذان والداي."
+          },
+          "accepted": [
+            [
+              "Das sind meine Eltern."
+            ]
+          ],
+          "explanation": {
+            "en": "These are my parents.",
+            "ar": "هذان والداي."
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ist ___ Schwester.",
+          "accepted": [
+            [
+              "meine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist meine Schwester.",
+            "ar": "النموذج: Das ist meine Schwester."
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "die Familie",
+        "en": "family",
+        "ar": "العائلة",
+        "id": "recall-word-0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Vater",
+        "en": "father",
+        "ar": "الأب",
+        "id": "recall-word-1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Mutter",
+        "en": "mother",
+        "ar": "الأم",
+        "id": "recall-word-2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Eltern",
+        "en": "parents",
+        "ar": "الوالدان",
+        "id": "recall-word-3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother",
+        "ar": "الأخ",
+        "id": "recall-word-4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Schwester",
+        "en": "sister",
+        "ar": "الأخت",
+        "id": "recall-word-5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "die Geschwister",
+        "en": "siblings",
+        "ar": "الإخوة والأخوات",
+        "id": "recall-word-6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "der Sohn",
+        "en": "son",
+        "ar": "الابن",
+        "id": "recall-word-7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Das ist mein Vater.",
+        "en": "This is my father.",
+        "ar": "هذا أبي.",
+        "id": "recall-rule-0",
+        "kind": "grammar"
+      },
+      {
+        "de": "Das ist meine Mutter.",
+        "en": "This is my mother.",
+        "ar": "هذه أمي.",
+        "id": "recall-rule-1",
+        "kind": "grammar"
+      },
+      {
+        "de": "Das ist mein Kind.",
+        "en": "This is my child.",
+        "ar": "هذا طفلي.",
+        "id": "recall-rule-2",
+        "kind": "grammar"
+      },
+      {
+        "de": "Das sind meine Eltern.",
+        "en": "These are my parents.",
+        "ar": "هذان والداي.",
+        "id": "recall-rule-3",
+        "kind": "grammar"
+      }
+    ],
+    "vocabularyImage": {
+      "illustration": "art/a1/week02/v1/day008-family-tree.webp",
+      "width": 1120,
+      "height": 747,
+      "instructions": {
+        "en": "Tap a family member to reveal the German word and hear it.",
+        "ar": "اضغط على أحد أفراد العائلة لتظهر الكلمة الألمانية وتسمع نطقها."
+      },
+      "hotspots": [
+        {
+          "wordId": "word-10",
+          "x": 0.368,
+          "y": 0.167
+        },
+        {
+          "wordId": "word-11",
+          "x": 0.637,
+          "y": 0.167
+        },
+        {
+          "wordId": "word-1",
+          "x": 0.333,
+          "y": 0.486
+        },
+        {
+          "wordId": "word-2",
+          "x": 0.668,
+          "y": 0.486
+        },
+        {
+          "wordId": "word-4",
+          "x": 0.211,
+          "y": 0.824
+        },
+        {
+          "wordId": "word-7",
+          "x": 0.504,
+          "y": 0.825
+        },
+        {
+          "wordId": "word-8",
+          "x": 0.79,
+          "y": 0.826
+        }
+      ]
+    }
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  }
+}

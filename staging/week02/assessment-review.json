@@ -1,0 +1,440 @@
+{
+  "reading": [
+    {
+      "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.",
+      "en": "Hello! My name is Marie and I am 23. I live in Frankfurt. My parents live in Mainz. I have two brothers. Leon is 20 and Ben is 17. We have a dog named Rocky.",
+      "ar": "مرحبًا! اسمي ماري وعمري ٢٣ عامًا. أسكن في فرانكفورت. يسكن والداي في ماينتس. لدي أخوان، ليون عمره ٢٠ عامًا وبن عمره ١٧ عامًا. عندنا كلب اسمه روكي."
+    },
+    {
+      "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.",
+      "en": "This is my friend Sara. She is from Austria and lives in Munich. She is 26 and is a teacher. Her sister is Lena. Lena lives in Vienna. Sara is friendly and athletic.",
+      "ar": "هذه صديقتي سارة. هي من النمسا وتسكن في ميونخ. عمرها ٢٦ عامًا وهي معلّمة. اسم أختها لينا وهي تسكن في فيينا. سارة ودودة ورياضية."
+    }
+  ],
+  "listening": [
+    {
+      "de": "Guten Tag! Mein Name ist Daniel. Ich bin 28 Jahre alt. Ich wohne in Berlin. Meine Familie wohnt in Dresden. Ich habe eine Schwester. Sie heißt Laura. Sie ist 24 Jahre alt und arbeitet in Dresden.",
+      "en": "Hello! My name is Daniel. I am 28 and live in Berlin. My family lives in Dresden. I have a sister named Laura. She is 24 and works in Dresden.",
+      "ar": "مرحبًا! اسمي دانيال. عمري ٢٨ عامًا وأسكن في برلين. عائلتي تسكن في دريسدن. لدي أخت اسمها لاورا. عمرها ٢٤ عامًا وتعمل في دريسدن."
+    },
+    {
+      "de": "Emma: Hallo, Paul! Ist das deine Familie?\nPaul: Ja. Das ist mein Vater und das ist meine Mutter.\nEmma: Hast du Geschwister?\nPaul: Ja, ich habe zwei Brüder.\nEmma: Wohnen deine Brüder auch in Hamburg?\nPaul: Nein. Ein Bruder wohnt in Berlin und ein Bruder wohnt in Köln.",
+      "en": "Emma: Hi, Paul. Is that your family?\nPaul: Yes. This is my father and this is my mother.\nEmma: Do you have siblings?\nPaul: Yes, I have two brothers.\nEmma: Do your brothers live in Hamburg too?\nPaul: No. One lives in Berlin and one lives in Cologne.",
+      "ar": "إيما: مرحبًا يا باول، أهذه عائلتك؟\nباول: نعم. هذا أبي وهذه أمي.\nإيما: هل لديك إخوة أو أخوات؟\nباول: نعم، لدي أخوان.\nإيما: هل يسكن أخواك أيضًا في هامبورغ؟\nباول: لا. أحدهما يسكن في برلين والآخر في كولونيا."
+    }
+  ],
+  "answers": [
+    {
+      "id": "knowledge-0-0",
+      "answer": [
+        [
+          "mein"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-0-1",
+      "answer": [
+        [
+          "meine"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-0-2",
+      "answer": [
+        [
+          "ist"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-0-3",
+      "answer": [
+        [
+          "sind"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-0-4",
+      "answer": [
+        [
+          "meine"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-1-0",
+      "answer": [
+        [
+          "ist"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-1-1",
+      "answer": [
+        [
+          "wohnt"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-1-2",
+      "answer": [
+        [
+          "kommt"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-1-3",
+      "answer": [
+        [
+          "heißt"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-1-4",
+      "answer": [
+        [
+          "ist"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-2-0",
+      "answer": [
+        [
+          "habt"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-2-1",
+      "answer": [
+        [
+          "einen"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-2-2",
+      "answer": [
+        [
+          "eine"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-2-3",
+      "answer": [
+        [
+          "ein"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-2-4",
+      "answer": [
+        [
+          "keinen"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-3-0",
+      "answer": [
+        [
+          "mein"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-3-1",
+      "answer": [
+        [
+          "deinen"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-3-2",
+      "answer": [
+        [
+          "deine"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-3-3",
+      "answer": [
+        [
+          "meine"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-3-4",
+      "answer": [
+        [
+          "dein"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-4-0",
+      "answer": [
+        [
+          "Jahre"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-4-1",
+      "answer": [
+        [
+          "seid"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-4-2",
+      "answer": [
+        [
+          "ist"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-4-3",
+      "answer": [
+        [
+          "sind"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "knowledge-4-4",
+      "answer": [
+        [
+          "ist"
+        ]
+      ],
+      "points": 1
+    },
+    {
+      "id": "reading-0-0",
+      "answer": [
+        [
+          "23"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-0-1",
+      "answer": [
+        [
+          "Frankfurt"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-0-2",
+      "answer": [
+        [
+          "Mainz"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-0-3",
+      "answer": [
+        [
+          "17"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-0-4",
+      "answer": [
+        [
+          "Rocky"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-1-0",
+      "answer": [
+        [
+          "Österreich"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-1-1",
+      "answer": [
+        [
+          "München"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-1-2",
+      "answer": [
+        [
+          "Lehrerin"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-1-3",
+      "answer": [
+        [
+          "Lena"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "reading-1-4",
+      "answer": [
+        [
+          "freundlich und sportlich"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-0-0",
+      "answer": [
+        [
+          "Daniel"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-0-1",
+      "answer": [
+        [
+          "28"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-0-2",
+      "answer": [
+        [
+          "Berlin"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-0-3",
+      "answer": [
+        [
+          "Laura"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-0-4",
+      "answer": [
+        [
+          "Dresden"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-1-0",
+      "answer": [
+        [
+          "Emma"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-1-1",
+      "answer": [
+        [
+          "seine Eltern"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-1-2",
+      "answer": [
+        [
+          "zwei"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-1-3",
+      "answer": [
+        [
+          "Berlin"
+        ]
+      ],
+      "points": 2
+    },
+    {
+      "id": "listening-1-4",
+      "answer": [
+        [
+          "Köln"
+        ]
+      ],
+      "points": 2
+    }
+  ],
+  "productiveScoring": {
+    "language": 25,
+    "reading": 20,
+    "listening": 20,
+    "writing": 15,
+    "speaking": 20
+  }
+}

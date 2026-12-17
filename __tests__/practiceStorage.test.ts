@@ -43,7 +43,8 @@ sqliteTest('real in-memory SQLite resumes, schedules reviews, and protects compl
     });
     expect((await repo.refreshManifest()).ok).toBe(true);
     expect((await loadLearnerStats(db)).sections?.[lesson.id]).toEqual([ids[0]]);
-    const offline = createContentRepository(db);
+    // Same manifest URL as the online run: the cached manifest is stored per source.
+    const offline = createContentRepository(db, { manifestUrl: 'https://example.invalid/latest.json' });
     expect(await offline.getLesson(lesson.id)).toMatchObject({ ok:true, source:'cache' });
     const answers = Object.fromEntries(lesson.exercises.multipleChoice.map(q => [q.id, q.correctIndex]));
     await saveSection(db, lesson, '1', ids, -1, answers, started);

@@ -1,0 +1,1212 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-014",
+  "level": "A1",
+  "week": 2,
+  "day": 14,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Wochenprüfung 2",
+    "en": "Week 2 Assessment",
+    "ar": "تقييم الأسبوع الثاني"
+  },
+  "objectives": {
+    "en": "Practise week 2 assessment in everyday German.",
+    "ar": "تدرّب على موضوع «تقييم الأسبوع الثاني» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day014.webp",
+  "prerequisites": [
+    "a1-day-013"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 105
+    },
+    {
+      "section": "orientation",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "reviews": [
+      {
+        "de": "die Familie",
+        "en": "family",
+        "ar": "العائلة",
+        "id": "recall-word-0",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/51d92a149ba10ade3acc2436.mp3"
+      },
+      {
+        "de": "der Vater",
+        "en": "father",
+        "ar": "الأب",
+        "id": "recall-word-1",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/4fd15c244fded365e06053d8.mp3"
+      },
+      {
+        "de": "die Mutter",
+        "en": "mother",
+        "ar": "الأم",
+        "id": "recall-word-2",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/1d2a35873920f2990f9d67a7.mp3"
+      },
+      {
+        "de": "die Eltern",
+        "en": "parents",
+        "ar": "الوالدان",
+        "id": "recall-word-3",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/28e0cc96163bf41865aa31ca.mp3"
+      },
+      {
+        "de": "der Bruder",
+        "en": "brother",
+        "ar": "الأخ",
+        "id": "recall-word-4",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/2e9819aa546166900079e916.mp3"
+      },
+      {
+        "de": "die Schwester",
+        "en": "sister",
+        "ar": "الأخت",
+        "id": "recall-word-5",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/b7009c6989e0e651c6d96bd7.mp3"
+      },
+      {
+        "de": "die Geschwister",
+        "en": "siblings",
+        "ar": "الإخوة والأخوات",
+        "id": "recall-word-6",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/8f775ec0838130688d1e88e6.mp3"
+      },
+      {
+        "de": "der Sohn",
+        "en": "son",
+        "ar": "الابن",
+        "id": "recall-word-7",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/757e6fa21b707bd9a2fa374e.mp3"
+      },
+      {
+        "de": "Das ist mein Vater.",
+        "en": "This is my father.",
+        "ar": "هذا أبي.",
+        "id": "recall-rule-0",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/610dc30dfe2a801a2e2b607f.mp3"
+      },
+      {
+        "de": "Das ist meine Mutter.",
+        "en": "This is my mother.",
+        "ar": "هذه أمي.",
+        "id": "recall-rule-1",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/93fe0e4f7ff781dc76a8c89f.mp3"
+      },
+      {
+        "de": "Das ist mein Kind.",
+        "en": "This is my child.",
+        "ar": "هذا طفلي.",
+        "id": "recall-rule-2",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/7e844d9640dafbc6fca2ff66.mp3"
+      },
+      {
+        "de": "Das sind meine Eltern.",
+        "en": "These are my parents.",
+        "ar": "هذان والداي.",
+        "id": "recall-rule-3",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/86c4d3dfe6dfdc89da3605ab.mp3"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Complete the vocabulary, reading and listening questions. Then write and record your answers.",
+        "ar": "أجب عن أسئلة المفردات والقراءة والاستماع، ثم اكتب إجاباتك وسجّلها."
+      },
+      "durationSeconds": 6300,
+      "questions": [
+        {
+          "id": "knowledge-0-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ist ___ Bruder.",
+          "accepted": [
+            [
+              "mein"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist mein Bruder.",
+            "ar": "النموذج: Das ist mein Bruder."
+          }
+        },
+        {
+          "id": "knowledge-0-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das sind ___ Großeltern.",
+          "accepted": [
+            [
+              "meine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das sind meine Großeltern.",
+            "ar": "النموذج: Das sind meine Großeltern."
+          }
+        },
+        {
+          "id": "knowledge-0-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ___ mein Kind.",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist mein Kind.",
+            "ar": "النموذج: Das ist mein Kind."
+          }
+        },
+        {
+          "id": "knowledge-0-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ___ meine Geschwister.",
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das sind meine Geschwister.",
+            "ar": "النموذج: Das sind meine Geschwister."
+          }
+        },
+        {
+          "id": "knowledge-0-4",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ist ___ Schwester.",
+          "accepted": [
+            [
+              "meine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist meine Schwester.",
+            "ar": "النموذج: Das ist meine Schwester."
+          }
+        },
+        {
+          "id": "knowledge-1-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Er ___ Lehrer. (sein)",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Er ist Lehrer.",
+            "ar": "النموذج: Er ist Lehrer."
+          }
+        },
+        {
+          "id": "knowledge-1-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Wo ___ er? (wohnen)",
+          "accepted": [
+            [
+              "wohnt"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Wo wohnt er?",
+            "ar": "النموذج: Wo wohnt er?"
+          }
+        },
+        {
+          "id": "knowledge-1-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Woher ___ sie? (kommen)",
+          "accepted": [
+            [
+              "kommt"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Woher kommt sie?",
+            "ar": "النموذج: Woher kommt sie?"
+          }
+        },
+        {
+          "id": "knowledge-1-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Wie ___ sie? (heißen)",
+          "accepted": [
+            [
+              "heißt"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Wie heißt sie?",
+            "ar": "النموذج: Wie heißt sie?"
+          }
+        },
+        {
+          "id": "knowledge-1-4",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Wer ___ das? (sein)",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Wer ist das?",
+            "ar": "النموذج: Wer ist das?"
+          }
+        },
+        {
+          "id": "knowledge-2-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ihr ___ ein Haus. (haben)",
+          "accepted": [
+            [
+              "habt"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ihr habt ein Haus.",
+            "ar": "النموذج: Ihr habt ein Haus."
+          }
+        },
+        {
+          "id": "knowledge-2-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich habe ___ Hund. (+)",
+          "accepted": [
+            [
+              "einen"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich habe einen Hund.",
+            "ar": "النموذج: Ich habe einen Hund."
+          }
+        },
+        {
+          "id": "knowledge-2-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich habe ___ Katze. (+)",
+          "accepted": [
+            [
+              "eine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich habe eine Katze.",
+            "ar": "النموذج: Ich habe eine Katze."
+          }
+        },
+        {
+          "id": "knowledge-2-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich habe ___ Kaninchen. (+)",
+          "accepted": [
+            [
+              "ein"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich habe ein Kaninchen.",
+            "ar": "النموذج: Ich habe ein Kaninchen."
+          }
+        },
+        {
+          "id": "knowledge-2-4",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich habe ___ Bruder. (−)",
+          "accepted": [
+            [
+              "keinen"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich habe keinen Bruder.",
+            "ar": "النموذج: Ich habe keinen Bruder."
+          }
+        },
+        {
+          "id": "knowledge-3-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ist ___ Bruder. (ich)",
+          "accepted": [
+            [
+              "mein"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist mein Bruder.",
+            "ar": "النموذج: Das ist mein Bruder."
+          }
+        },
+        {
+          "id": "knowledge-3-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich besuche ___ Bruder. (du)",
+          "accepted": [
+            [
+              "deinen"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich besuche deinen Bruder.",
+            "ar": "النموذج: Ich besuche deinen Bruder."
+          }
+        },
+        {
+          "id": "knowledge-3-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das ist ___ Oma. (du)",
+          "accepted": [
+            [
+              "deine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das ist deine Oma.",
+            "ar": "النموذج: Das ist deine Oma."
+          }
+        },
+        {
+          "id": "knowledge-3-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das sind ___ Fotos. (ich)",
+          "accepted": [
+            [
+              "meine"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das sind meine Fotos.",
+            "ar": "النموذج: Das sind meine Fotos."
+          }
+        },
+        {
+          "id": "knowledge-3-4",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ist das ___ Foto? (du)",
+          "accepted": [
+            [
+              "dein"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ist das dein Foto?",
+            "ar": "النموذج: Ist das dein Foto?"
+          }
+        },
+        {
+          "id": "knowledge-4-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Er ist zehn ___ alt.",
+          "accepted": [
+            [
+              "Jahre"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Er ist zehn Jahre alt.",
+            "ar": "النموذج: Er ist zehn Jahre alt."
+          }
+        },
+        {
+          "id": "knowledge-4-1",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ihr ___ jung. (sein)",
+          "accepted": [
+            [
+              "seid"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ihr seid jung.",
+            "ar": "النموذج: Ihr seid jung."
+          }
+        },
+        {
+          "id": "knowledge-4-2",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Meine Schwester ___ alt. (sein)",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Meine Schwester ist alt.",
+            "ar": "النموذج: Meine Schwester ist alt."
+          }
+        },
+        {
+          "id": "knowledge-4-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Die Kinder ___ lustig. (sein)",
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Die Kinder sind lustig.",
+            "ar": "النموذج: Die Kinder sind lustig."
+          }
+        },
+        {
+          "id": "knowledge-4-4",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Das Kind ___ müde. (sein)",
+          "accepted": [
+            [
+              "ist"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Das Kind ist müde.",
+            "ar": "النموذج: Das Kind ist müde."
+          }
+        },
+        {
+          "id": "reading-0-0",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.\n\nWie alt ist Marie?",
+          "options": [
+            "23",
+            "20",
+            "17",
+            "26"
+          ],
+          "accepted": [
+            [
+              "23"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: 23",
+            "ar": "الإجابة الصحيحة: 23"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-0-1",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.\n\nWo wohnt Marie?",
+          "options": [
+            "Mainz",
+            "Frankfurt",
+            "Berlin",
+            "Wien"
+          ],
+          "accepted": [
+            [
+              "Frankfurt"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Frankfurt",
+            "ar": "الإجابة الصحيحة: Frankfurt"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-0-2",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.\n\nWo wohnen ihre Eltern?",
+          "options": [
+            "Frankfurt",
+            "München",
+            "Mainz",
+            "Graz"
+          ],
+          "accepted": [
+            [
+              "Mainz"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Mainz",
+            "ar": "الإجابة الصحيحة: Mainz"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-0-3",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.\n\nWie alt ist Ben?",
+          "options": [
+            "20",
+            "23",
+            "26",
+            "17"
+          ],
+          "accepted": [
+            [
+              "17"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: 17",
+            "ar": "الإجابة الصحيحة: 17"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-0-4",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Hallo! Ich heiße Marie und bin 23 Jahre alt. Ich wohne in Frankfurt. Meine Eltern wohnen in Mainz. Ich habe zwei Brüder. Mein Bruder Leon ist 20 Jahre alt. Mein Bruder Ben ist 17 Jahre alt. Wir haben einen Hund. Er heißt Rocky.\n\nWie heißt der Hund?",
+          "options": [
+            "Rocky",
+            "Leon",
+            "Ben",
+            "Sara"
+          ],
+          "accepted": [
+            [
+              "Rocky"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Rocky",
+            "ar": "الإجابة الصحيحة: Rocky"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-1-0",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.\n\nWoher kommt Sara?",
+          "options": [
+            "Österreich",
+            "Deutschland",
+            "Schweiz",
+            "Marokko"
+          ],
+          "accepted": [
+            [
+              "Österreich"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Österreich",
+            "ar": "الإجابة الصحيحة: Österreich"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-1-1",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.\n\nWo wohnt Sara?",
+          "options": [
+            "Wien",
+            "München",
+            "Berlin",
+            "Frankfurt"
+          ],
+          "accepted": [
+            [
+              "München"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: München",
+            "ar": "الإجابة الصحيحة: München"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-1-2",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.\n\nWas ist Sara von Beruf?",
+          "options": [
+            "Ärztin",
+            "Studentin",
+            "Lehrerin",
+            "Verkäuferin"
+          ],
+          "accepted": [
+            [
+              "Lehrerin"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Lehrerin",
+            "ar": "الإجابة الصحيحة: Lehrerin"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-1-3",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.\n\nWie heißt Saras Schwester?",
+          "options": [
+            "Marie",
+            "Anna",
+            "Emma",
+            "Lena"
+          ],
+          "accepted": [
+            [
+              "Lena"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Lena",
+            "ar": "الإجابة الصحيحة: Lena"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "reading-1-4",
+          "type": "single",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Das ist meine Freundin Sara. Sie kommt aus Österreich und wohnt in München. Sie ist 26 Jahre alt. Sie ist Lehrerin. Ihre Schwester heißt Lena. Lena wohnt in Wien. Sara ist freundlich und sportlich.\n\nWie ist Sara?",
+          "options": [
+            "freundlich und sportlich",
+            "müde und traurig",
+            "ruhig und klein",
+            "alt und müde"
+          ],
+          "accepted": [
+            [
+              "freundlich und sportlich"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: freundlich und sportlich",
+            "ar": "الإجابة الصحيحة: freundlich und sportlich"
+          },
+          "skill": "reading"
+        },
+        {
+          "id": "listening-0-0",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wie heißt der Sprecher?",
+          "options": [
+            "Daniel",
+            "Paul",
+            "Tim",
+            "Leon"
+          ],
+          "accepted": [
+            [
+              "Daniel"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Daniel",
+            "ar": "الإجابة الصحيحة: Daniel"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3"
+        },
+        {
+          "id": "listening-0-1",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wie alt ist er?",
+          "options": [
+            "24",
+            "28",
+            "26",
+            "20"
+          ],
+          "accepted": [
+            [
+              "28"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: 28",
+            "ar": "الإجابة الصحيحة: 28"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3"
+        },
+        {
+          "id": "listening-0-2",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wo wohnt er?",
+          "options": [
+            "Dresden",
+            "Köln",
+            "Berlin",
+            "Hamburg"
+          ],
+          "accepted": [
+            [
+              "Berlin"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Berlin",
+            "ar": "الإجابة الصحيحة: Berlin"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3"
+        },
+        {
+          "id": "listening-0-3",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wie heißt seine Schwester?",
+          "options": [
+            "Lena",
+            "Lisa",
+            "Sara",
+            "Laura"
+          ],
+          "accepted": [
+            [
+              "Laura"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Laura",
+            "ar": "الإجابة الصحيحة: Laura"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3"
+        },
+        {
+          "id": "listening-0-4",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wo arbeitet sie?",
+          "options": [
+            "Dresden",
+            "Berlin",
+            "Köln",
+            "Mainz"
+          ],
+          "accepted": [
+            [
+              "Dresden"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Dresden",
+            "ar": "الإجابة الصحيحة: Dresden"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3"
+        },
+        {
+          "id": "listening-1-0",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wer spricht mit Paul?",
+          "options": [
+            "Emma",
+            "Lisa",
+            "Anna",
+            "Sara"
+          ],
+          "accepted": [
+            [
+              "Emma"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Emma",
+            "ar": "الإجابة الصحيحة: Emma"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3"
+        },
+        {
+          "id": "listening-1-1",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wen zeigt Paul?",
+          "options": [
+            "seine Freunde",
+            "seine Eltern",
+            "seine Nachbarn",
+            "seine Lehrer"
+          ],
+          "accepted": [
+            [
+              "seine Eltern"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: seine Eltern",
+            "ar": "الإجابة الصحيحة: seine Eltern"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3"
+        },
+        {
+          "id": "listening-1-2",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wie viele Brüder hat Paul?",
+          "options": [
+            "einen",
+            "drei",
+            "zwei",
+            "vier"
+          ],
+          "accepted": [
+            [
+              "zwei"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: zwei",
+            "ar": "الإجابة الصحيحة: zwei"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3"
+        },
+        {
+          "id": "listening-1-3",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wo wohnt ein Bruder?",
+          "options": [
+            "Dresden",
+            "Mainz",
+            "Wien",
+            "Berlin"
+          ],
+          "accepted": [
+            [
+              "Berlin"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Berlin",
+            "ar": "الإجابة الصحيحة: Berlin"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3"
+        },
+        {
+          "id": "listening-1-4",
+          "type": "listening",
+          "prompt": {
+            "en": "Choose the correct answer.",
+            "ar": "اختر الإجابة الصحيحة."
+          },
+          "de": "Wo wohnt der andere Bruder?",
+          "options": [
+            "Köln",
+            "Hamburg",
+            "Wien",
+            "Frankfurt"
+          ],
+          "accepted": [
+            [
+              "Köln"
+            ]
+          ],
+          "explanation": {
+            "en": "Correct answer: Köln",
+            "ar": "الإجابة الصحيحة: Köln"
+          },
+          "skill": "listening",
+          "audio": "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3"
+        }
+      ],
+      "retry": true,
+      "minimumPercent": 80,
+      "writing": {
+        "id": "exam-writing",
+        "instructions": {
+          "en": "Write 40–60 words introducing yourself and a real or fictional family.",
+          "ar": "اكتب ٤٠ إلى ٦٠ كلمة تعرّف فيها بنفسك وبعائلة حقيقية أو خيالية."
+        },
+        "rubric": [
+          {
+            "en": "Include all requested information.",
+            "ar": "اذكر المعلومات المطلوبة كلها."
+          },
+          {
+            "en": "Check verb placement and article endings.",
+            "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+          },
+          {
+            "en": "Check capitalization and punctuation.",
+            "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+          }
+        ]
+      },
+      "speaking": {
+        "id": "exam-speaking",
+        "instructions": {
+          "en": "Introduce yourself, answer three family questions, ask two questions, and describe one person.",
+          "ar": "عرّف بنفسك، وأجب عن ثلاثة أسئلة عن عائلتك، واطرح سؤالين، ثم صِف شخصًا."
+        },
+        "rubric": [
+          {
+            "en": "Self-check task completion, intelligibility and sentence structure.",
+            "ar": "راجع إنجاز المطلوب ووضوح النطق وبنية الجمل."
+          }
+        ],
+        "starters": [
+          "Wie heißt du?",
+          "Hast du Geschwister?",
+          "Wie ist deine Familie?"
+        ]
+      }
+    }
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  },
+  "assessment": {
+    "maximumScore": 100,
+    "components": {
+      "language": 25,
+      "reading": 20,
+      "listening": 20,
+      "writing": 15,
+      "speaking": 20
+    },
+    "thresholds": [
+      {
+        "min": 0,
+        "max": 59,
+        "label": {
+          "en": "Keep practising",
+          "ar": "واصل التدريب"
+        }
+      },
+      {
+        "min": 60,
+        "max": 79,
+        "label": {
+          "en": "Developing",
+          "ar": "في طور التقدّم"
+        }
+      },
+      {
+        "min": 80,
+        "max": 100,
+        "label": {
+          "en": "Week 2 mastered",
+          "ar": "إتقان الأسبوع الثاني"
+        }
+      }
+    ],
+    "officialGoetheScore": false
+  },
+  "audioDurations": {
+    "audio/a1/week02/v1/19443d2e434e9a5162d36063.mp3": 14.371958,
+    "audio/a1/week02/v1/1d2a35873920f2990f9d67a7.mp3": 1.136583,
+    "audio/a1/week02/v1/28e0cc96163bf41865aa31ca.mp3": 1.275917,
+    "audio/a1/week02/v1/2e9819aa546166900079e916.mp3": 1.136583,
+    "audio/a1/week02/v1/4fd15c244fded365e06053d8.mp3": 1.2295,
+    "audio/a1/week02/v1/51d92a149ba10ade3acc2436.mp3": 1.461667,
+    "audio/a1/week02/v1/610dc30dfe2a801a2e2b607f.mp3": 1.693875,
+    "audio/a1/week02/v1/757e6fa21b707bd9a2fa374e.mp3": 1.136583,
+    "audio/a1/week02/v1/7e844d9640dafbc6fca2ff66.mp3": 1.693875,
+    "audio/a1/week02/v1/86c4d3dfe6dfdc89da3605ab.mp3": 1.740333,
+    "audio/a1/week02/v1/8f775ec0838130688d1e88e6.mp3": 1.368792,
+    "audio/a1/week02/v1/93fe0e4f7ff781dc76a8c89f.mp3": 1.601,
+    "audio/a1/week02/v1/b7009c6989e0e651c6d96bd7.mp3": 1.322375,
+    "audio/a1/week02/v1/fba58b28eaa435393d69c745.mp3": 15.761292
+  }
+}

@@ -3,12 +3,13 @@ import type {SQLiteDatabase} from 'expo-sqlite'
 import type {TFunction} from 'i18next'
 import type {Entry} from '@/schemas/libraries'
 import {VoiceManager} from '@/features/fritz/VoiceManager'
-import {enabled,prepareReward,unlock,useAds} from './manager'
+import {enabled,prepareReward,sdk,unlock,useAds} from './manager'
 import {RewardEntitlementService} from './policy'
 
 /** Standalone content that needs the 24 hour rewarded unlock. Curriculum activities are never gated. */
 export type Gated=Extract<Entry,{kind:'stories'|'podcasts'|'conversations'|'shadowing'}>
-export const gated=(e:Entry):e is Gated=>enabled.rewarded&&(e.kind==='stories'||'lines' in e||e.kind==='podcasts'&&e.format==='podcast')
+// Without an ad SDK (for example a test APK with no live ad IDs) nothing could ever be unlocked, so nothing is locked.
+export const gated=(e:Entry):e is Gated=>enabled.rewarded&&!!sdk&&(e.kind==='stories'||'lines' in e||e.kind==='podcasts'&&e.format==='podcast')
 
 let version=0
 export const snapshot=()=>version

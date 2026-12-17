@@ -17,8 +17,8 @@
     "android": {
       "package": "com.stimme.mrlazarus",
       "adaptiveIcon": {
-        "backgroundColor": "#000000",
-        "foregroundImage": "./assets/branding/stimme-launcher.png"
+        "backgroundColor": "#082a1a",
+        "foregroundImage": "./assets/branding/stimme-adaptive.png"
       },
       "predictiveBackGestureEnabled": false
     },
@@ -44,7 +44,7 @@
         "expo-splash-screen",
         {
           "image": "./assets/branding/splash-icon.png",
-          "imageWidth": 200,
+          "imageWidth": 150,
           "resizeMode": "contain",
           "backgroundColor": "#F5F0E4"
         }
@@ -63,6 +63,21 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "ads": {
+        "live": false,
+        "platform": "ANDROID"
+      },
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "supportsRTL": true,
+      "eas": {
+        "projectId": "f7a52ed5-b6dc-4fbb-9a3c-d64f874e5915"
+      }
     }
   }
 }

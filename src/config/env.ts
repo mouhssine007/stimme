@@ -53,7 +53,8 @@ export const env: PublicEnv = parsePublicEnv({
   appwriteProjectId: process.env.EXPO_PUBLIC_APPWRITE_PROJECT_ID,
   appwriteDatabaseId: process.env.EXPO_PUBLIC_APPWRITE_DATABASE_ID,
   contentBaseUrl: process.env.EXPO_PUBLIC_CONTENT_BASE_URL,
-  contentManifestUrl: process.env.EXPO_PUBLIC_CONTENT_MANIFEST_URL,
+  contentManifestUrl: (__DEV__ ? process.env.EXPO_PUBLIC_CONTENT_PREVIEW_MANIFEST_URL?.trim() : undefined)
+    || process.env.EXPO_PUBLIC_CONTENT_MANIFEST_URL,
   admobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
   admobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,
 });
@@ -65,3 +66,6 @@ export const isAppwriteConfigured = (e: PublicEnv = env) =>
   Boolean(e.appwriteEndpoint && e.appwriteProjectId);
 
 export const isRemoteContentConfigured = (e: PublicEnv = env) => Boolean(e.contentManifestUrl);
+
+export const isCurriculumPreview = __DEV__ && Boolean(env.contentManifestUrl) &&
+  env.contentManifestUrl === process.env.EXPO_PUBLIC_CONTENT_PREVIEW_MANIFEST_URL?.trim();

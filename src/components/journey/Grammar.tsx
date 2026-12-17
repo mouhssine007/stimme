@@ -5,6 +5,7 @@ import { Segments } from './ModuleFrame';
 import { engineLabels, type Language } from './engineLabels';
 import { C, Sheet, TipBox } from './ModuleKit';
 import { QuestionCard } from './QuestionCard';
+import { Track } from './AudioTools';
 import type { StudyProps } from './Study';
 import type { Learning } from '@/schemas/learning';
 
@@ -37,6 +38,7 @@ export function BlockView({ block, language }: { block: Block; language: Languag
   const examples = block.examples?.map((e, j) => <View key={j} style={s.example}>
     <GermanText style={block.type === 'mistake' ? s.right : undefined}>{block.type === 'mistake' ? '✓ ' : ''}{e.de}</GermanText>
     <AppText variant="small" tone="secondary">{e[language]}</AppText>
+    {e.audio && <Track path={e.audio} compact />}
   </View>);
   if (block.type === 'tip' || block.type === 'exception') return <TipBox title={block.title[language]}>
     {body ? <AppText>{body}</AppText> : null}{examples}

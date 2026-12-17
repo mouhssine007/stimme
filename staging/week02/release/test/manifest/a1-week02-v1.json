@@ -1,0 +1,196 @@
+{
+  "manifestVersion": "a1-week02-test-v1",
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-16T00:00:00.000Z",
+  "level": "A1",
+  "totalDays": 70,
+  "lessons": [
+    {
+      "id": "a1-day-001",
+      "day": 1,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-2e9431e30e78",
+      "path": "day001-2e9431e30e78/lesson.json",
+      "sha256": "2e9431e30e78dd1042de167ea470a8214b288da612c1dd480943d214e547714e",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": []
+    },
+    {
+      "id": "a1-day-002",
+      "day": 2,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-d4b0bc0162de",
+      "path": "day002-d4b0bc0162de/lesson.json",
+      "sha256": "d4b0bc0162de66caae5d5fd3912ec29253eb5b45801a9d2861cc0712e2ea8816",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-001"
+      ]
+    },
+    {
+      "id": "a1-day-003",
+      "day": 3,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-5a24977ab29e",
+      "path": "day003-5a24977ab29e/lesson.json",
+      "sha256": "5a24977ab29ed95fc81157ca0eca0dbc2777000c59a7808a752dd9d6a1a99b3b",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-002"
+      ]
+    },
+    {
+      "id": "a1-day-004",
+      "day": 4,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-7b2fb609f88c",
+      "path": "day004-7b2fb609f88c/lesson.json",
+      "sha256": "7b2fb609f88cd2b239aeb6300cc089b50fa3677dcc3e98ded4bbe9c9779a5fc3",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-003"
+      ]
+    },
+    {
+      "id": "a1-day-005",
+      "day": 5,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-6fba11885dd3",
+      "path": "day005-6fba11885dd3/lesson.json",
+      "sha256": "6fba11885dd387a7731d10fd39ffc3c2bfd6e867fa294ebe33d11c0f93d6591a",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-004"
+      ]
+    },
+    {
+      "id": "a1-day-006",
+      "day": 6,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-621dfb918f9a",
+      "path": "day006-621dfb918f9a/lesson.json",
+      "sha256": "621dfb918f9a330faec4d6110554b34d469a3bc0306fec2100596923ea0087b2",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-005"
+      ]
+    },
+    {
+      "id": "a1-day-007",
+      "day": 7,
+      "week": 1,
+      "kind": "assessment",
+      "contentVersion": "1.1.0-f78fd04f511e",
+      "path": "day007-f78fd04f511e/lesson.json",
+      "sha256": "f78fd04f511e2bb9401cc053bc5b135c0ab429e5bf7a549bdef743067fbafcfa",
+      "bundled": false,
+      "status": "published",
+      "prerequisites": [
+        "a1-day-006"
+      ]
+    },
+    {
+      "id": "a1-day-008",
+      "day": 8,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-008.json",
+      "sha256": "9712fe7ac4f6a969cc2cdf45c56b621226fa8726603b210a8b8dd1a29542efcb",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-007"
+      ]
+    },
+    {
+      "id": "a1-day-009",
+      "day": 9,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-009.json",
+      "sha256": "0f11ad5c88d2864801254b2893bd81d1dce8da9ede9d97f6ed184797807b025b",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-008"
+      ]
+    },
+    {
+      "id": "a1-day-010",
+      "day": 10,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-010.json",
+      "sha256": "4396aea3d8640b24274004f2916d9b92bb973badcebceec69284ccf4d24c4584",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-009"
+      ]
+    },
+    {
+      "id": "a1-day-011",
+      "day": 11,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-011.json",
+      "sha256": "88f0a63968d35485eccdb9b4109bf770a5866f922899caf75424369ca42de040",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-010"
+      ]
+    },
+    {
+      "id": "a1-day-012",
+      "day": 12,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-012.json",
+      "sha256": "ed98eb86f905b38ab34b6a14cc42c12755760de681c7f321fb88fc078c80dab6",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-011"
+      ]
+    },
+    {
+      "id": "a1-day-013",
+      "day": 13,
+      "week": 2,
+      "kind": "lesson",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-013.json",
+      "sha256": "3a4955a07f719a679c67201a63409021b843bf6f556090f3921fcd664cfb5fb0",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-012"
+      ]
+    },
+    {
+      "id": "a1-day-014",
+      "day": 14,
+      "week": 2,
+      "kind": "assessment",
+      "contentVersion": "week02-v1",
+      "path": "test/curriculum/a1/week02/v1/a1-day-014.json",
+      "sha256": "ffb2ff26b0fb645efe0dcc9c6727a0908bcaa5e7c63842c072aa5b10f0cf61fc",
+      "status": "published",
+      "prerequisites": [
+        "a1-day-013"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manifestVersion": "547db40c2e9e",
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-13T21:32:47.175Z",
+  "level": "A1",
+  "totalDays": 70,
+  "lessons": [
+    {
+      "id": "a1-day-001",
+      "day": 1,
+      "week": 1,
+      "kind": "lesson",
+      "contentVersion": "1.1.0-547db40c2e9e",
+      "path": "day001-547db40c2e9e/lesson.json",
+      "bundled": false,
+      "sha256": "3032d5160b4b16c9d6eb365ca522d2d068bbe8db06022d4f69840d4b9a19717f",
+      "status": "published"
+    }
+  ]
+}

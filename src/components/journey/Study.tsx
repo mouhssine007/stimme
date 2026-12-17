@@ -6,7 +6,7 @@ import { practiceDrills } from '@/features/curriculum/pronunciationPractice';
 import { Segments } from './ModuleFrame';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import Mic from 'lucide-react-native/icons/mic';
 import Languages from 'lucide-react-native/icons/languages';
 import { AppText, GermanText, TextField } from '@/components/ui';
@@ -83,7 +83,8 @@ export function Vocabulary({ lesson, language }: StudyProps) {
     } catch { fail(true); }
   }
   const color = article ? articleColors[article] : C.ink;
-  return <Segments language={language} options={['learn','front','review'] as const}>
+  return <>{lesson.learning?.vocabularyImage && <VocabularyImage key={lesson.id} lesson={lesson} language={language} />}
+    <Segments language={language} options={['learn','front','review'] as const}>
     {tab => tab === 'review' ? <>
       <AppText variant="label" center>{'\u2066'}{at + 1} / {words.length}{'\u2069'}</AppText>
       {wordQuestions(word).map(q => <QuestionCard key={q.id} q={q} language={language} />)}
@@ -134,7 +135,44 @@ export function Vocabulary({ lesson, language }: StudyProps) {
     {error && <AppText>{ui.unavailable}</AppText>}
     {tab === 'learn' && !!lesson.vocabularyExplanation[language] && <Sheet><AppText>{lesson.vocabularyExplanation[language]}</AppText></Sheet>}
     </>}
-  </Segments>;
+  </Segments></>;
+}
+
+function VocabularyImage({ lesson, language }: StudyProps) {
+  const activity = lesson.learning!.vocabularyImage!;
+  const [selected, select] = useState<string>();
+  const [measured, setMeasured] = useState(0);
+  const { width } = useWindowDimensions();
+  const imageWidth = measured || Math.max(1, width - 48);
+  const imageHeight = imageWidth * activity.height / activity.width;
+  const words = lessonWords(lesson);
+  const word = words.find(entry => entry.id === selected);
+  return <View>
+    <AppText>{activity.instructions[language]}</AppText>
+    <View onLayout={event => setMeasured(event.nativeEvent.layout.width)}
+      style={{ direction: 'ltr', width: '100%', height: imageHeight }}>
+      <ModuleArt name={activity.illustration} width={imageWidth} height={imageHeight} />
+      {activity.hotspots.map((spot, index) => <Pressable
+        key={index}
+        accessibilityRole="button"
+        accessibilityLabel={`${language === 'ar' ? 'الشخص' : 'Person'} ${index + 1}`}
+        accessibilityState={{ selected: selected === spot.wordId }}
+        onPress={() => select(spot.wordId)}
+        style={({ pressed }) => ({
+          position: 'absolute', left: imageWidth * spot.x - 22, top: imageHeight * spot.y - 22,
+          width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center',
+          backgroundColor: C.ink, borderColor: '#fff', borderWidth: 2,
+          opacity: pressed ? 0.65 : 1,
+        })}>
+        <AppText style={{ color: '#fff' }}>{index + 1}</AppText>
+      </Pressable>)}
+    </View>
+    {word && <View accessibilityLiveRegion="polite">
+      <GermanText>{[word.article, word.de].filter(Boolean).join(' ')}</GermanText>
+      <AppText>{word[language]}</AppText>
+      {word.audio && <Track path={word.audio} compact />}
+    </View>}
+  </View>;
 }
 
 const v = StyleSheet.create({

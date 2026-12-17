@@ -46,7 +46,7 @@ export function buildJourney(
   lessons: readonly (Pick<ManifestLesson, 'id' | 'day' | 'kind'> & Partial<Pick<ManifestLesson, 'status' | 'prerequisites'>>)[],
   completedIds: ReadonlySet<string>,
   inProgressIds: ReadonlySet<string> = new Set(),
-  preview = false,
+  preview: boolean | 'published' = false,
 ): JourneyWeek[] {
   // Drafts are never playable: they render exactly like an unpublished day.
   const byDay = new Map(lessons.filter((l) => (l.status ?? 'published') === 'published').map((l) => [l.day, l]));
@@ -62,7 +62,8 @@ export function buildJourney(
     else if (completedIds.has(entry.id)) state = 'completed';
     else {
       const prerequisitesMet = (entry.prerequisites ?? []).every((id) => completedIds.has(id));
-      state = (allEarlierCompleted && prerequisitesMet) || (preview && day <= DAYS_PER_WEEK && entry.status === 'published')
+      const previewable = entry.status === 'published' && (preview === 'published' || (preview && day <= DAYS_PER_WEEK));
+      state = (allEarlierCompleted && prerequisitesMet) || previewable
         ? 'available' : 'locked';
     }
 

@@ -70,6 +70,7 @@ export function QuestionCard({ q, language, value, onChange, exam, submitted, on
               else change(fields.map((_, k) => k === i ? option : input[k] ?? ''));
             }}>
             <View style={[s.dot, selected && s.dotOn, tint ? { borderColor: tint } : null]} />
+            {q.optionImages?.[j] && <ModuleArt name={q.optionImages[j]} width={88} height={96} />}
             <GermanText variant="body" style={[s.optionText, tint ? { color: tint, fontFamily: 'Manrope_600SemiBold' } : null]}>{option}</GermanText>
             {right && <View style={s.markDot}><AppText style={s.mark}>✓</AppText></View>}
           </Pressable>;

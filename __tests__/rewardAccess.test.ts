@@ -1,4 +1,5 @@
-jest.mock('react-native', () => ({ Alert: { alert: jest.fn() }, ActivityIndicator: 'x', View: 'v', AppState: { currentState: 'active', addEventListener: jest.fn() }, Platform: { OS: 'android' }, TurboModuleRegistry: { get: () => null } }));
+jest.mock('react-native', () => ({ Alert: { alert: jest.fn() }, ActivityIndicator: 'x', View: 'v', AppState: { currentState: 'active', addEventListener: jest.fn() }, Platform: { OS: 'android' }, TurboModuleRegistry: { get: () => ({}) } }));
+jest.mock('react-native-google-mobile-ads', () => ({}));
 jest.mock('expo-router', () => ({ useFocusEffect: jest.fn(), usePathname: jest.fn() }));
 jest.mock('expo-sqlite', () => ({ useSQLiteContext: jest.fn() }));
 jest.mock('react-i18next', () => ({ useTranslation: jest.fn() }));

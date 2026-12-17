@@ -1,0 +1,43 @@
+{
+  "cli": {
+    "version": ">= 28.5.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://fra.cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "6b1d6c25000ad7d1e230",
+        "EXPO_PUBLIC_CONTENT_BASE_URL": "https://pub-15a6c44f3f82412f8d22ce0e8574c441.r2.dev",
+        "EXPO_PUBLIC_CONTENT_MANIFEST_URL": "https://pub-15a6c44f3f82412f8d22ce0e8574c441.r2.dev/manifest/latest.json"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://fra.cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "6b1d6c25000ad7d1e230",
+        "EXPO_PUBLIC_CONTENT_BASE_URL": "https://pub-15a6c44f3f82412f8d22ce0e8574c441.r2.dev",
+        "EXPO_PUBLIC_CONTENT_MANIFEST_URL": "https://pub-15a6c44f3f82412f8d22ce0e8574c441.r2.dev/manifest/latest.json",
+        "STIMME_AD_MODE": "production",
+        "EXPO_PUBLIC_ADMOB_ANDROID_APP_ID": "ca-app-pub-5112215528283846~3476158531",
+        "ADMOB_ANDROID_BANNER_ID": "ca-app-pub-5112215528283846/9299330853",
+        "ADMOB_ANDROID_NATIVE_ID": "ca-app-pub-5112215528283846/7794677498",
+        "ADMOB_ANDROID_INTERSTITIAL_ID": "ca-app-pub-5112215528283846/9001828283",
+        "ADMOB_ANDROID_REWARDED_ID": "ca-app-pub-5112215528283846/7411534110",
+        "ADMOB_ANDROID_APP_OPEN_ID": "ca-app-pub-5112215528283846/9740340677"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

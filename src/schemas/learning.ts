@@ -14,6 +14,7 @@ const media = z.object({ audio: text.optional(), illustration: text.optional() }
 export const questionSchema = media.extend({
   id, type: z.enum(exerciseTypes), prompt: local, instructions: local.optional(), de: text.optional(),
   options: z.array(text).optional(), prompts: z.array(text).optional(), images: z.array(text).optional(),
+  optionImages: z.array(text).optional(),
   accepted: z.array(z.array(text).min(1)).min(1), caseSensitive: z.boolean().default(true),
   /** Typed answers only: ignore . , ! ? ; : and quotation marks when comparing. */
   ignorePunctuation: z.boolean().default(true),
@@ -25,6 +26,7 @@ export const questionSchema = media.extend({
   if (q.options && new Set(q.options).size !== q.options.length && !q.type.endsWith('Order')) fail('Duplicate options');
   if (q.type === 'boolean' && q.options?.length !== 2) fail('Two choices required');
   if (q.type === 'imageMatching' && q.images?.length !== q.accepted.length) fail('One image per answer');
+  if (q.optionImages && (q.type !== 'single' || q.optionImages.length !== q.options?.length)) fail('One image per choice');
   if (['matching','form','blanks'].includes(q.type) && q.prompts?.length !== q.accepted.length) fail('One label per answer');
   if (['listening','dictation'].includes(q.type) && !q.audio) fail('Audio required');
   if (q.options && !q.type.endsWith('Order') && q.accepted.some(group => group.some(a => !q.options!.includes(a)))) fail('Answer outside options');
@@ -32,7 +34,7 @@ export const questionSchema = media.extend({
 export const grammarBlock = z.object({
   type: z.enum(['rule','tip','mistake','table','diagram','exception','guidance','example']),
   title: local, body: local.optional(), rows: z.array(z.array(text).min(1)).optional(),
-  parts: z.array(text).optional(), examples: z.array(translated).optional(), incorrect: text.optional(),
+  parts: z.array(text).optional(), examples: z.array(translated.extend({ audio: text.optional() })).optional(), incorrect: text.optional(),
 });
 export const wordSchema = media.extend({
   id, ...translated.shape, article: z.enum(['der','die','das']).optional(), plural: text.optional(),
@@ -74,12 +76,21 @@ export const assessmentSchema = z.object({
   requireHumanReview: z.boolean().default(false),
 }).refine(a => a.questions.length || a.writing || a.speaking, 'Assessment requires tasks');
 export const learningSchema = z.object({
+  vocabularyImage: z.object({
+    illustration: text,
+    width: z.number().int().positive(),
+    height: z.number().int().positive(),
+    instructions: local,
+    hotspots: z.array(z.object({ wordId: id, x: z.number().min(.08).max(.92), y: z.number().min(.08).max(.92) })).min(1),
+  }).optional(),
   words: z.array(wordSchema).optional(), sounds: z.array(soundSchema).optional(),
   blocks: z.array(grammarBlock).optional(), tracks: z.array(trackSchema).optional(),
   passages: z.array(passageSchema).optional(), speaking: taskSchema.optional(), writing: taskSchema.optional(),
   practice: z.array(questionSchema).optional(), mastery: assessmentSchema.optional(),
   reviews: z.array(translated.extend({ id, kind: z.enum(['grammar','vocabulary']), audio: text.optional(), illustration: text.optional() })).optional(),
-});
+}).refine(learning => !learning.vocabularyImage ||
+  learning.vocabularyImage.hotspots.every(hotspot => learning.words?.some(word => word.id === hotspot.wordId)),
+'Every vocabulary image hotspot must reference a vocabulary word');
 export type Question = z.infer<typeof questionSchema>;
 export type ModuleType = typeof moduleTypes[number];
 export type Learning = z.infer<typeof learningSchema>;

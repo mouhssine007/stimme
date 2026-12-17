@@ -39,12 +39,17 @@ export function createContentRepository(
 ): CurriculumRepository & LessonRepository {
   const fetchImpl = config.fetchImpl ?? fetch;
   const timeoutMs = config.timeoutMs ?? 10_000;
+  // A preview server and production may both publish A1 with different lessons.
+  // The existing key is retained for callers without a remote source.
+  const manifestCacheKey = config.manifestUrl ? `A1:${config.manifestUrl}` : 'A1';
+  const manifestPath = __DEV__ && config.manifestUrl?.startsWith('https://')
+    ? new URL(config.manifestUrl).pathname : undefined;
 
   const parsedBundledManifest = CurriculumManifestSchema.parse(bundledManifest);
 
   async function getLocalManifest(): Promise<CurriculumManifest> {
     const row = await db.getFirstAsync<{ json: string }>(
-      "SELECT json FROM content_manifests WHERE level = 'A1'",
+      'SELECT json FROM content_manifests WHERE level = ?', manifestCacheKey,
     );
     if (row) {
       const cached = CurriculumManifestSchema.safeParse(cachedJson(row.json));
@@ -79,8 +84,11 @@ export function createContentRepository(
       const raw = await fetchJson(config.manifestUrl, fetchImpl, timeoutMs);
       const parsed = CurriculumManifestSchema.safeParse(raw);
       if (!parsed.success) {
+        if (manifestPath) console.warn('[curriculum] invalid remote manifest', manifestPath, issuesOf(parsed.error));
         return { ok: false, error: { kind: 'invalid_content', id: 'manifest', issues: issuesOf(parsed.error) } };
       }
+      if (manifestPath) console.info('[curriculum] validated remote manifest', manifestPath, parsed.data.manifestVersion,
+        parsed.data.lessons.filter(lesson => lesson.status === 'published').length);
       const local = await getLocalManifest();
       if (JSON.stringify(parsed.data) === JSON.stringify(local) && (!local.catalog || await getCatalog(local,true))) return { ok: true, value: local, source: 'remote' };
       // Validate and cache every published lesson before switching the active manifest, so a newly
@@ -92,15 +100,16 @@ export function createContentRepository(
       }
       await db.runAsync(
         `INSERT INTO content_manifests (level, manifest_version, json, source, fetched_at)
-         VALUES ('A1', ?, ?, 'remote', ?)
+         VALUES (?, ?, ?, 'remote', ?)
          ON CONFLICT(level) DO UPDATE SET manifest_version = excluded.manifest_version,
            json = excluded.json, source = excluded.source, fetched_at = excluded.fetched_at`,
-        parsed.data.manifestVersion,
+        manifestCacheKey, parsed.data.manifestVersion,
         JSON.stringify(parsed.data),
         Date.now(),
       );
       return { ok: true, value: parsed.data, source: 'remote' };
     } catch (e) {
+      if (manifestPath) console.info('[curriculum] remote manifest unavailable', manifestPath);
       return { ok: false, error: { kind: 'network', id: 'manifest', message: (e as Error).message } };
     }
   }

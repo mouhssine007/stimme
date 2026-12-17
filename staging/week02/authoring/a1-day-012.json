@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-012",
+  "level": "A1",
+  "week": 2,
+  "day": 12,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Menschen beschreiben",
+    "en": "Describing People",
+    "ar": "وصف الأشخاص"
+  },
+  "objectives": {
+    "en": "Practise describing people in everyday German.",
+    "ar": "تدرّب على موضوع «وصف الأشخاص» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day012.webp",
+  "prerequisites": [
+    "a1-day-011"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "groß",
+        "en": "tall / large",
+        "ar": "طويل القامة / كبير"
+      },
+      {
+        "id": "word-1",
+        "de": "klein",
+        "en": "short / small",
+        "ar": "قصير القامة / صغير"
+      },
+      {
+        "id": "word-2",
+        "de": "jung",
+        "en": "young",
+        "ar": "شاب / صغير السن"
+      },
+      {
+        "id": "word-3",
+        "de": "alt",
+        "en": "old",
+        "ar": "كبير السن / قديم"
+      },
+      {
+        "id": "word-4",
+        "de": "nett",
+        "en": "nice",
+        "ar": "لطيف"
+      },
+      {
+        "id": "word-5",
+        "de": "freundlich",
+        "en": "friendly",
+        "ar": "ودود"
+      },
+      {
+        "id": "word-6",
+        "de": "ruhig",
+        "en": "calm / quiet",
+        "ar": "هادئ"
+      },
+      {
+        "id": "word-7",
+        "de": "lustig",
+        "en": "funny",
+        "ar": "مرح"
+      },
+      {
+        "id": "word-8",
+        "de": "sportlich",
+        "en": "athletic",
+        "ar": "رياضي"
+      },
+      {
+        "id": "word-9",
+        "de": "müde",
+        "en": "tired",
+        "ar": "متعب"
+      },
+      {
+        "id": "word-10",
+        "de": "glücklich",
+        "en": "happy",
+        "ar": "سعيد"
+      },
+      {
+        "id": "word-11",
+        "de": "traurig",
+        "en": "sad",
+        "ar": "حزين"
+      },
+      {
+        "id": "word-12",
+        "de": "fleißig",
+        "en": "hardworking",
+        "ar": "مجتهد"
+      },
+      {
+        "id": "word-13",
+        "de": "hilfsbereit",
+        "en": "helpful",
+        "ar": "متعاون"
+      },
+      {
+        "id": "word-14",
+        "de": "schön",
+        "en": "beautiful",
+        "ar": "جميل"
+      },
+      {
+        "id": "word-15",
+        "de": "braun",
+        "en": "brown",
+        "ar": "بني"
+      },
+      {
+        "id": "word-16",
+        "de": "blau",
+        "en": "blue",
+        "ar": "أزرق"
+      },
+      {
+        "id": "word-17",
+        "de": "grün",
+        "en": "green",
+        "ar": "أخضر"
+      },
+      {
+        "id": "word-18",
+        "de": "schwarz",
+        "en": "black",
+        "ar": "أسود"
+      },
+      {
+        "id": "word-19",
+        "de": "blond",
+        "en": "blond",
+        "ar": "أشقر"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "An adjective after sein does not take an ending. Use Jahre alt for age and add neutral, observable details when describing an illustration.",
+          "ar": "الصفة التي تأتي بعد sein لا تتغير نهايتها. استخدم Jahre alt للتعبير عن العمر، واعتمد على تفاصيل مرئية ومحايدة في وصف الرسم."
+        },
+        "examples": [
+          {
+            "de": "Er ist groß.",
+            "en": "He is tall.",
+            "ar": "هو طويل القامة."
+          },
+          {
+            "de": "Sie ist freundlich.",
+            "en": "She is friendly.",
+            "ar": "هي ودودة."
+          },
+          {
+            "de": "Er ist zehn Jahre alt.",
+            "en": "He is ten years old.",
+            "ar": "عمره عشر سنوات."
+          },
+          {
+            "de": "Sie hat braune Augen.",
+            "en": "She has brown eyes.",
+            "ar": "عيناها بنيتان."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "ich",
+            "bin",
+            "müde"
+          ],
+          [
+            "du",
+            "bist",
+            "nett"
+          ],
+          [
+            "er",
+            "ist",
+            "groß"
+          ],
+          [
+            "sie",
+            "ist",
+            "freundlich"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "ß",
+        "ipa": "/s/",
+        "instructions": {
+          "en": "Listen for /s/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /s/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "groß",
+            "en": "tall / large",
+            "ar": "طويل القامة / كبير"
+          }
+        ]
+      },
+      {
+        "id": "sound-1",
+        "target": "au",
+        "ipa": "/aʊ̯/",
+        "instructions": {
+          "en": "Listen for /aʊ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /aʊ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "braun",
+            "en": "brown",
+            "ar": "بني"
+          }
+        ]
+      },
+      {
+        "id": "sound-2",
+        "target": "ü",
+        "ipa": "/yː/",
+        "instructions": {
+          "en": "Listen for /yː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /yː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "müde",
+            "en": "tired",
+            "ar": "متعب"
+          }
+        ]
+      },
+      {
+        "id": "sound-3",
+        "target": "ö",
+        "ipa": "/øː/",
+        "instructions": {
+          "en": "Listen for /øː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /øː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "schön",
+            "en": "beautiful",
+            "ar": "جميل"
+          }
+        ]
+      },
+      {
+        "id": "sound-4",
+        "target": "ch",
+        "ipa": "/ç/",
+        "instructions": {
+          "en": "Listen for /ç/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ç/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "freundlich",
+            "en": "friendly",
+            "ar": "ودود"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Narrator"
+        ],
+        "transcript": {
+          "de": "Mein Bruder heißt Jonas. Er ist 24 Jahre alt. Er ist groß und sportlich. Er hat braune Augen und schwarze Haare. Meine Schwester heißt Mia. Sie ist 19 Jahre alt. Sie ist freundlich und lustig. Meine Eltern sind sehr nett.",
+          "en": "My brother's name is Jonas. He is 24 years old. He is tall and athletic. He has brown eyes and black hair. My sister's name is Mia. She is 19 years old. She is friendly and funny. My parents are very nice.",
+          "ar": "اسم أخي يوناس. عمره 24 سنة. هو طويل القامة ورياضي. عيناه بنيتان وشعره أسود. اسم أختي ميا. عمرها 19 سنة. هي ودودة ومرحة. والداي لطيفان جدًا."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt der Bruder?",
+            "options": [
+              "Jonas",
+              "Paul",
+              "Tim",
+              "Thomas"
+            ],
+            "accepted": [
+              [
+                "Jonas"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Jonas",
+              "ar": "الإجابة الصحيحة: Jonas"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie alt ist er?",
+            "options": [
+              "19",
+              "24",
+              "21",
+              "29"
+            ],
+            "accepted": [
+              [
+                "24"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: 24",
+              "ar": "الإجابة الصحيحة: 24"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Welche Augenfarbe hat er?",
+            "options": [
+              "blau",
+              "grün",
+              "braun",
+              "grau"
+            ],
+            "accepted": [
+              [
+                "braun"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: braun",
+              "ar": "الإجابة الصحيحة: braun"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt die Schwester?",
+            "options": [
+              "Lea",
+              "Sara",
+              "Anna",
+              "Mia"
+            ],
+            "accepted": [
+              [
+                "Mia"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Mia",
+              "ar": "الإجابة الصحيحة: Mia"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie ist Mia?",
+            "options": [
+              "freundlich und lustig",
+              "ruhig und traurig",
+              "müde und ernst",
+              "groß und sportlich"
+            ],
+            "accepted": [
+              [
+                "freundlich und lustig"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: freundlich und lustig",
+              "ar": "الإجابة الصحيحة: freundlich und lustig"
+            },
+            "skill": "listening"
+          }
+        ],
+        "sourceLines": [
+          {
+            "speaker": "Narrator",
+            "de": "Mein Bruder heißt Jonas. Er ist 24 Jahre alt. Er ist groß und sportlich. Er hat braune Augen und schwarze Haare. Meine Schwester heißt Mia. Sie ist 19 Jahre alt. Sie ist freundlich und lustig. Meine Eltern sind sehr nett."
+          }
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Menschen beschreiben",
+          "en": "Describing People",
+          "ar": "وصف الأشخاص"
+        },
+        "paragraphs": [
+          {
+            "de": "Meine Großmutter heißt Helga. Sie ist 68 Jahre alt. Sie wohnt in Bremen. Sie ist ruhig und freundlich. Sie hat blaue Augen und eine Brille. Sie hat einen kleinen Hund. Meine Großmutter ist sehr hilfsbereit.",
+            "en": "My grandmother's name is Helga. She is 68 years old. She lives in Bremen. She is calm and friendly. She has blue eyes and glasses. She has a small dog. My grandmother is very helpful.",
+            "ar": "اسم جدتي هيلغا. عمرها 68 سنة. تسكن في بريمن. هي هادئة وودودة. عيناها زرقاوان وترتدي نظارات. لديها كلب صغير. جدتي متعاونة جدًا."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Er heißt Adam.",
+          "en": "His name is Adam.",
+          "ar": "اسمه آدم.",
+          "speaker": "A"
+        },
+        {
+          "de": "Er ist 26 Jahre alt.",
+          "en": "He is 26 years old.",
+          "ar": "عمره ست وعشرون سنة.",
+          "speaker": "A"
+        },
+        {
+          "de": "Er ist groß und sportlich.",
+          "en": "He is tall and athletic.",
+          "ar": "هو طويل القامة ورياضي.",
+          "speaker": "A"
+        },
+        {
+          "de": "Er hat braune Augen und schwarze Haare.",
+          "en": "He has brown eyes and black hair.",
+          "ar": "عيناه بنيتان وشعره أسود.",
+          "speaker": "A"
+        },
+        {
+          "de": "Er ist freundlich und hilfsbereit.",
+          "en": "He is friendly and helpful.",
+          "ar": "هو ودود ومتعاون.",
+          "speaker": "A"
+        }
+      ]
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Describe two people using age, appearance and personality.",
+        "ar": "صِف شخصين واذكر العمر والمظهر والطباع."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Das ist Paul. Er ist zwölf Jahre alt und sportlich. Das ist Sara. Sie ist zehn Jahre alt und freundlich.",
+          "en": "This is Paul. He is twelve years old and athletic. This is Sara. She is ten years old and friendly.",
+          "ar": "هذا باول. عمره اثنتا عشرة سنة وهو رياضي. هذه سارة. عمرها عشر سنوات وهي ودودة."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "person-photo",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the person matching the German description.",
+          "ar": "اختر الشخص المطابق للوصف الألماني."
+        },
+        "de": "Er ist jung und trägt eine gelbe Jacke.",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "accepted": [
+          [
+            "D"
+          ]
+        ],
+        "explanation": {
+          "en": "The boy at the far right is wearing a yellow jacket.",
+          "ar": "يرتدي الصبي في أقصى اليمين سترة صفراء."
+        },
+        "skill": "language",
+        "optionImages": [
+          "art/a1/week02/v1/day012-person-a.webp",
+          "art/a1/week02/v1/day012-person-b.webp",
+          "art/a1/week02/v1/day012-person-c.webp",
+          "art/a1/week02/v1/day012-person-d.webp"
+        ]
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Du ___ nett. (sein)",
+        "accepted": [
+          [
+            "bist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Du bist nett.",
+          "ar": "النموذج: Du bist nett."
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sie ___ freundlich. (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sie ist freundlich.",
+          "ar": "النموذج: Sie ist freundlich."
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wir ___ sportlich. (sein)",
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wir sind sportlich.",
+          "ar": "النموذج: Wir sind sportlich."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sie hat ___ Augen. (brown)",
+        "accepted": [
+          [
+            "braune"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sie hat braune Augen.",
+          "ar": "النموذج: Sie hat braune Augen."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Er ist zehn ___ alt.",
+        "accepted": [
+          [
+            "Jahre"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Er ist zehn Jahre alt.",
+          "ar": "النموذج: Er ist zehn Jahre alt."
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ihr ___ jung. (sein)",
+        "accepted": [
+          [
+            "seid"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ihr seid jung.",
+          "ar": "النموذج: Ihr seid jung."
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Meine Schwester ___ alt. (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Meine Schwester ist alt.",
+          "ar": "النموذج: Meine Schwester ist alt."
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Die Kinder ___ lustig. (sein)",
+        "accepted": [
+          [
+            "sind"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Die Kinder sind lustig.",
+          "ar": "النموذج: Die Kinder sind lustig."
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Das Kind ___ müde. (sein)",
+        "accepted": [
+          [
+            "ist"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Das Kind ist müde.",
+          "ar": "النموذج: Das Kind ist müde."
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "tall / large",
+          "ar": "طويل القامة / كبير"
+        },
+        "options": [
+          "groß",
+          "klein",
+          "jung",
+          "alt",
+          "nett"
+        ],
+        "accepted": [
+          [
+            "groß"
+          ]
+        ],
+        "explanation": {
+          "en": "groß means tall / large.",
+          "ar": "groß تعني طويل القامة / كبير."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "short / small",
+          "ar": "قصير القامة / صغير"
+        },
+        "options": [
+          "groß",
+          "klein",
+          "jung",
+          "alt",
+          "nett"
+        ],
+        "accepted": [
+          [
+            "klein"
+          ]
+        ],
+        "explanation": {
+          "en": "klein means short / small.",
+          "ar": "klein تعني قصير القامة / صغير."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "young",
+          "ar": "شاب / صغير السن"
+        },
+        "options": [
+          "groß",
+          "klein",
+          "jung",
+          "alt",
+          "nett"
+        ],
+        "accepted": [
+          [
+            "jung"
+          ]
+        ],
+        "explanation": {
+          "en": "jung means young.",
+          "ar": "jung تعني شاب / صغير السن."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "old",
+          "ar": "كبير السن / قديم"
+        },
+        "options": [
+          "groß",
+          "klein",
+          "jung",
+          "alt",
+          "nett"
+        ],
+        "accepted": [
+          [
+            "alt"
+          ]
+        ],
+        "explanation": {
+          "en": "alt means old.",
+          "ar": "alt تعني كبير السن / قديم."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "nice",
+          "ar": "لطيف"
+        },
+        "options": [
+          "groß",
+          "klein",
+          "jung",
+          "alt",
+          "nett"
+        ],
+        "accepted": [
+          [
+            "nett"
+          ]
+        ],
+        "explanation": {
+          "en": "nett means nice.",
+          "ar": "nett تعني لطيف."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "groß.",
+          "Er"
+        ],
+        "accepted": [
+          [
+            "Er ist groß."
+          ]
+        ],
+        "explanation": {
+          "en": "He is tall.",
+          "ar": "هو طويل القامة."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "freundlich.",
+          "Sie"
+        ],
+        "accepted": [
+          [
+            "Sie ist freundlich."
+          ]
+        ],
+        "explanation": {
+          "en": "She is friendly.",
+          "ar": "هي ودودة."
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "ist",
+          "zehn",
+          "Jahre",
+          "alt.",
+          "Er"
+        ],
+        "accepted": [
+          [
+            "Er ist zehn Jahre alt."
+          ]
+        ],
+        "explanation": {
+          "en": "He is ten years old.",
+          "ar": "عمره عشر سنوات."
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "hat",
+          "braune",
+          "Augen.",
+          "Sie"
+        ],
+        "accepted": [
+          [
+            "Sie hat braune Augen."
+          ]
+        ],
+        "explanation": {
+          "en": "She has brown eyes.",
+          "ar": "عيناها بنيتان."
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Er ist groß.",
+          "Sie ist freundlich.",
+          "Er ist zehn Jahre alt.",
+          "Sie hat braune Augen."
+        ],
+        "accepted": [
+          [
+            "Er ist groß."
+          ]
+        ],
+        "explanation": {
+          "en": "He is tall.",
+          "ar": "هو طويل القامة."
+        },
+        "skill": "listening",
+        "tts": "Er ist groß."
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt die Großmutter?",
+        "options": [
+          "Helga",
+          "Mia",
+          "Maria",
+          "Sandra"
+        ],
+        "accepted": [
+          [
+            "Helga"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Helga",
+          "ar": "الإجابة الصحيحة: Helga"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie alt ist sie?",
+        "options": [
+          "58",
+          "68",
+          "78",
+          "64"
+        ],
+        "accepted": [
+          [
+            "68"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: 68",
+          "ar": "الإجابة الصحيحة: 68"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt sie?",
+        "options": [
+          "Berlin",
+          "Bonn",
+          "Bremen",
+          "Hamburg"
+        ],
+        "accepted": [
+          [
+            "Bremen"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Bremen",
+          "ar": "الإجابة الصحيحة: Bremen"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Was trägt sie?",
+        "options": [
+          "einen Hut",
+          "eine Mütze",
+          "einen Schal",
+          "eine Brille"
+        ],
+        "accepted": [
+          [
+            "eine Brille"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: eine Brille",
+          "ar": "الإجابة الصحيحة: eine Brille"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Welches Haustier hat sie?",
+        "options": [
+          "einen Hund",
+          "eine Katze",
+          "einen Vogel",
+          "ein Kaninchen"
+        ],
+        "accepted": [
+          [
+            "einen Hund"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: einen Hund",
+          "ar": "الإجابة الصحيحة: einen Hund"
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "happy",
+            "ar": "سعيد"
+          },
+          "options": [
+            "glücklich",
+            "traurig",
+            "fleißig",
+            "hilfsbereit",
+            "schön"
+          ],
+          "accepted": [
+            [
+              "glücklich"
+            ]
+          ],
+          "explanation": {
+            "en": "glücklich means happy.",
+            "ar": "glücklich تعني سعيد."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "sad",
+            "ar": "حزين"
+          },
+          "options": [
+            "glücklich",
+            "traurig",
+            "fleißig",
+            "hilfsbereit",
+            "schön"
+          ],
+          "accepted": [
+            [
+              "traurig"
+            ]
+          ],
+          "explanation": {
+            "en": "traurig means sad.",
+            "ar": "traurig تعني حزين."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "hardworking",
+            "ar": "مجتهد"
+          },
+          "options": [
+            "glücklich",
+            "traurig",
+            "fleißig",
+            "hilfsbereit",
+            "schön"
+          ],
+          "accepted": [
+            [
+              "fleißig"
+            ]
+          ],
+          "explanation": {
+            "en": "fleißig means hardworking.",
+            "ar": "fleißig تعني مجتهد."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "helpful",
+            "ar": "متعاون"
+          },
+          "options": [
+            "glücklich",
+            "traurig",
+            "fleißig",
+            "hilfsbereit",
+            "schön"
+          ],
+          "accepted": [
+            [
+              "hilfsbereit"
+            ]
+          ],
+          "explanation": {
+            "en": "hilfsbereit means helpful.",
+            "ar": "hilfsbereit تعني متعاون."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "beautiful",
+            "ar": "جميل"
+          },
+          "options": [
+            "glücklich",
+            "traurig",
+            "fleißig",
+            "hilfsbereit",
+            "schön"
+          ],
+          "accepted": [
+            [
+              "schön"
+            ]
+          ],
+          "explanation": {
+            "en": "schön means beautiful.",
+            "ar": "schön تعني جميل."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "He is tall.",
+            "ar": "هو طويل القامة."
+          },
+          "accepted": [
+            [
+              "Er ist groß."
+            ]
+          ],
+          "explanation": {
+            "en": "He is tall.",
+            "ar": "هو طويل القامة."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "She is friendly.",
+            "ar": "هي ودودة."
+          },
+          "accepted": [
+            [
+              "Sie ist freundlich."
+            ]
+          ],
+          "explanation": {
+            "en": "She is friendly.",
+            "ar": "هي ودودة."
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "He is ten years old.",
+            "ar": "عمره عشر سنوات."
+          },
+          "accepted": [
+            [
+              "Er ist zehn Jahre alt."
+            ]
+          ],
+          "explanation": {
+            "en": "He is ten years old.",
+            "ar": "عمره عشر سنوات."
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "She has brown eyes.",
+            "ar": "عيناها بنيتان."
+          },
+          "accepted": [
+            [
+              "Sie hat braune Augen."
+            ]
+          ],
+          "explanation": {
+            "en": "She has brown eyes.",
+            "ar": "عيناها بنيتان."
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Die Kinder ___ lustig. (sein)",
+          "accepted": [
+            [
+              "sind"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Die Kinder sind lustig.",
+            "ar": "النموذج: Die Kinder sind lustig."
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "groß",
+        "en": "tall / large",
+        "ar": "طويل القامة / كبير",
+        "id": "recall-word-0",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "klein",
+        "en": "short / small",
+        "ar": "قصير القامة / صغير",
+        "id": "recall-word-1",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "jung",
+        "en": "young",
+        "ar": "شاب / صغير السن",
+        "id": "recall-word-2",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "alt",
+        "en": "old",
+        "ar": "كبير السن / قديم",
+        "id": "recall-word-3",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "nett",
+        "en": "nice",
+        "ar": "لطيف",
+        "id": "recall-word-4",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "freundlich",
+        "en": "friendly",
+        "ar": "ودود",
+        "id": "recall-word-5",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "ruhig",
+        "en": "calm / quiet",
+        "ar": "هادئ",
+        "id": "recall-word-6",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "lustig",
+        "en": "funny",
+        "ar": "مرح",
+        "id": "recall-word-7",
+        "kind": "vocabulary"
+      },
+      {
+        "de": "Er ist groß.",
+        "en": "He is tall.",
+        "ar": "هو طويل القامة.",
+        "id": "recall-rule-0",
+        "kind": "grammar"
+      },
+      {
+        "de": "Sie ist freundlich.",
+        "en": "She is friendly.",
+        "ar": "هي ودودة.",
+        "id": "recall-rule-1",
+        "kind": "grammar"
+      },
+      {
+        "de": "Er ist zehn Jahre alt.",
+        "en": "He is ten years old.",
+        "ar": "عمره عشر سنوات.",
+        "id": "recall-rule-2",
+        "kind": "grammar"
+      },
+      {
+        "de": "Sie hat braune Augen.",
+        "en": "She has brown eyes.",
+        "ar": "عيناها بنيتان.",
+        "id": "recall-rule-3",
+        "kind": "grammar"
+      }
+    ]
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  }
+}

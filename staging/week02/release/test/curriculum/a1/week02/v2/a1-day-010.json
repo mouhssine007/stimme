@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "a1-day-010",
+  "level": "A1",
+  "week": 2,
+  "day": 10,
+  "durationMinutes": 120,
+  "targetLanguage": "de",
+  "supportLanguages": [
+    "en",
+    "ar"
+  ],
+  "title": {
+    "de": "Ich habe Geschwister",
+    "en": "I Have Siblings",
+    "ar": "لدي إخوة وأخوات"
+  },
+  "objectives": {
+    "en": "Practise i have siblings in everyday German.",
+    "ar": "تدرّب على موضوع «لدي إخوة وأخوات» بالألمانية اليومية."
+  },
+  "illustration": "art/a1/week02/v1/day010.webp",
+  "prerequisites": [
+    "a1-day-009"
+  ],
+  "schedule": [
+    {
+      "section": "recall",
+      "minutes": 15
+    },
+    {
+      "section": "vocabulary",
+      "minutes": 20
+    },
+    {
+      "section": "grammar",
+      "minutes": 20
+    },
+    {
+      "section": "pronunciation",
+      "minutes": 10
+    },
+    {
+      "section": "listening",
+      "minutes": 10
+    },
+    {
+      "section": "reading",
+      "minutes": 10
+    },
+    {
+      "section": "speaking",
+      "minutes": 10
+    },
+    {
+      "section": "writing",
+      "minutes": 10
+    },
+    {
+      "section": "exercises",
+      "minutes": 10
+    },
+    {
+      "section": "mastery",
+      "minutes": 5
+    }
+  ],
+  "learning": {
+    "words": [
+      {
+        "id": "word-0",
+        "de": "haben",
+        "en": "to have",
+        "ar": "لديه / يملك",
+        "audio": "audio/a1/week02/v1/ec7d6338771ad91ff4dfa24c.mp3"
+      },
+      {
+        "id": "word-1",
+        "de": "Haustier",
+        "en": "pet",
+        "ar": "الحيوان الأليف",
+        "article": "das",
+        "plural": "die Haustiere",
+        "audio": "audio/a1/week02/v1/8795fecfdbefe92c2b137d2d.mp3"
+      },
+      {
+        "id": "word-2",
+        "de": "Hund",
+        "en": "dog",
+        "ar": "الكلب",
+        "article": "der",
+        "plural": "die Hunde",
+        "audio": "audio/a1/week02/v1/198b407d80a6354584f16015.mp3"
+      },
+      {
+        "id": "word-3",
+        "de": "Katze",
+        "en": "cat",
+        "ar": "القطة",
+        "article": "die",
+        "plural": "die Katzen",
+        "audio": "audio/a1/week02/v1/c57994f040b73fe1af576547.mp3"
+      },
+      {
+        "id": "word-4",
+        "de": "Vogel",
+        "en": "bird",
+        "ar": "الطائر",
+        "article": "der",
+        "plural": "die Vögel",
+        "audio": "audio/a1/week02/v1/8fdc91bf8788e915234e7638.mp3"
+      },
+      {
+        "id": "word-5",
+        "de": "Kaninchen",
+        "en": "rabbit",
+        "ar": "الأرنب",
+        "article": "das",
+        "plural": "die Kaninchen",
+        "audio": "audio/a1/week02/v1/267043072fe3c7c90141877a.mp3"
+      },
+      {
+        "id": "word-6",
+        "de": "Haus",
+        "en": "house",
+        "ar": "المنزل",
+        "article": "das",
+        "plural": "die Häuser",
+        "audio": "audio/a1/week02/v1/9bbec5a762aa6dae307259fe.mp3"
+      },
+      {
+        "id": "word-7",
+        "de": "Wohnung",
+        "en": "apartment",
+        "ar": "الشقة",
+        "article": "die",
+        "plural": "die Wohnungen",
+        "audio": "audio/a1/week02/v1/e098934fc88a41457ab9d7cb.mp3"
+      },
+      {
+        "id": "word-8",
+        "de": "Zimmer",
+        "en": "room",
+        "ar": "الغرفة",
+        "article": "das",
+        "plural": "die Zimmer",
+        "audio": "audio/a1/week02/v1/eef154f858542057d7a34567.mp3"
+      },
+      {
+        "id": "word-9",
+        "de": "Auto",
+        "en": "car",
+        "ar": "السيارة",
+        "article": "das",
+        "plural": "die Autos",
+        "audio": "audio/a1/week02/v1/247c640d417f192e04cae971.mp3"
+      },
+      {
+        "id": "word-10",
+        "de": "Fahrrad",
+        "en": "bicycle",
+        "ar": "الدراجة",
+        "article": "das",
+        "plural": "die Fahrräder",
+        "audio": "audio/a1/week02/v1/b352a07340a56de0ea82d7d4.mp3"
+      },
+      {
+        "id": "word-11",
+        "de": "Foto",
+        "en": "photograph",
+        "ar": "الصورة",
+        "article": "das",
+        "plural": "die Fotos",
+        "audio": "audio/a1/week02/v1/2984f3b1f165d83c41aa826e.mp3"
+      },
+      {
+        "id": "word-12",
+        "de": "Buch",
+        "en": "book",
+        "ar": "الكتاب",
+        "article": "das",
+        "plural": "die Bücher",
+        "audio": "day001-547db40c2e9e/d001-word-21.mp3"
+      },
+      {
+        "id": "word-13",
+        "de": "Garten",
+        "en": "garden",
+        "ar": "الحديقة",
+        "article": "der",
+        "plural": "die Gärten",
+        "audio": "audio/a1/week02/v1/6b58d6ac8070c59c358b0d0e.mp3"
+      },
+      {
+        "id": "word-14",
+        "de": "Frage",
+        "en": "question",
+        "ar": "السؤال",
+        "article": "die",
+        "plural": "die Fragen",
+        "audio": "audio/a1/week02/v1/01595de629d48a92cee63d3e.mp3"
+      },
+      {
+        "id": "word-15",
+        "de": "Antwort",
+        "en": "answer",
+        "ar": "الإجابة",
+        "article": "die",
+        "plural": "die Antworten",
+        "audio": "audio/a1/week02/v1/852c2f5dd351d2c1c1c8b313.mp3"
+      },
+      {
+        "id": "word-16",
+        "de": "allein",
+        "en": "alone",
+        "ar": "بمفرده",
+        "audio": "audio/a1/week02/v1/52c8d71ebaf9f2cea43e726e.mp3"
+      },
+      {
+        "id": "word-17",
+        "de": "zusammen",
+        "en": "together",
+        "ar": "معًا",
+        "audio": "audio/a1/week02/v1/5dd9217ca7eff00dc8fe6f7a.mp3"
+      },
+      {
+        "id": "word-18",
+        "de": "auch",
+        "en": "also",
+        "ar": "أيضًا",
+        "audio": "audio/a1/week02/v1/436712cd20d4fbc92ca2af4c.mp3"
+      },
+      {
+        "id": "word-19",
+        "de": "nur",
+        "en": "only",
+        "ar": "فقط",
+        "audio": "audio/a1/week02/v1/8f2c45b7f8903342bcf6a9d8.mp3"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "rule",
+        "title": {
+          "en": "Grammar in context",
+          "ar": "القواعد في السياق"
+        },
+        "body": {
+          "en": "Use habe with ich, hast with du, and hat with er or sie. After haben, masculine ein becomes einen and kein becomes keinen. Feminine and neuter forms stay unchanged here. Start yes/no questions with the verb.",
+          "ar": "مع ich نستخدم habe، ومع du نستخدم hast، ومع er أو sie نستخدم hat. بعد haben يتحول ein للمذكر إلى einen وkein إلى keinen، وتظل صيغتا المؤنث والمحايد هنا كما هما. يبدأ سؤال نعم أو لا بالفعل."
+        },
+        "examples": [
+          {
+            "de": "Ich habe einen Bruder.",
+            "en": "I have a brother.",
+            "ar": "لدي أخ.",
+            "audio": "audio/a1/week02/v1/15baa1726842a951d6abb4f1.mp3"
+          },
+          {
+            "de": "Ich habe eine Schwester.",
+            "en": "I have a sister.",
+            "ar": "لدي أخت.",
+            "audio": "audio/a1/week02/v1/14eca068487e1cffb247f66f.mp3"
+          },
+          {
+            "de": "Ich habe kein Haustier.",
+            "en": "I have no pet.",
+            "ar": "ليس لدي حيوان أليف.",
+            "audio": "audio/a1/week02/v1/f1e2c375532dc28217451ca0.mp3"
+          },
+          {
+            "de": "Hast du Geschwister?",
+            "en": "Do you have siblings?",
+            "ar": "هل لديك إخوة أو أخوات؟",
+            "audio": "audio/a1/week02/v1/27f2d5ac428662f0db5c1c35.mp3"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": {
+          "en": "Forms at a glance",
+          "ar": "الصيغ في لمحة"
+        },
+        "rows": [
+          [
+            "ich",
+            "habe"
+          ],
+          [
+            "du",
+            "hast"
+          ],
+          [
+            "er / sie / es",
+            "hat"
+          ],
+          [
+            "wir",
+            "haben"
+          ],
+          [
+            "ihr",
+            "habt"
+          ],
+          [
+            "sie / Sie",
+            "haben"
+          ]
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "id": "sound-0",
+        "target": "a",
+        "ipa": "/aː/",
+        "instructions": {
+          "en": "Listen for /aː/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /aː/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "haben",
+            "en": "to have",
+            "ar": "لديه / يملك",
+            "audio": "audio/a1/week02/v1/ec7d6338771ad91ff4dfa24c.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/ec7d6338771ad91ff4dfa24c.mp3"
+      },
+      {
+        "id": "sound-1",
+        "target": "d",
+        "ipa": "/t/",
+        "instructions": {
+          "en": "Listen for /t/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /t/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Hund",
+            "en": "dog",
+            "ar": "الكلب",
+            "audio": "audio/a1/week02/v1/324690d15ee8ed1bc16a3eba.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/324690d15ee8ed1bc16a3eba.mp3"
+      },
+      {
+        "id": "sound-2",
+        "target": "tz",
+        "ipa": "/ts/",
+        "instructions": {
+          "en": "Listen for /ts/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ts/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Katze",
+            "en": "cat",
+            "ar": "القطة",
+            "audio": "audio/a1/week02/v1/aa441b3d41f133b0c2eb6074.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/aa441b3d41f133b0c2eb6074.mp3"
+      },
+      {
+        "id": "sound-3",
+        "target": "v",
+        "ipa": "/f/",
+        "instructions": {
+          "en": "Listen for /f/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /f/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Vogel",
+            "en": "bird",
+            "ar": "الطائر",
+            "audio": "audio/a1/week02/v1/d2883a7b563a912e1c9ef607.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/d2883a7b563a912e1c9ef607.mp3"
+      },
+      {
+        "id": "sound-4",
+        "target": "äu",
+        "ipa": "/ɔʏ̯/",
+        "instructions": {
+          "en": "Listen for /ɔʏ̯/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ɔʏ̯/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Häuser",
+            "en": "houses",
+            "ar": "المنازل",
+            "audio": "audio/a1/week02/v1/0700cb8f0a1cf7cff0bb5d49.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/0700cb8f0a1cf7cff0bb5d49.mp3"
+      },
+      {
+        "id": "sound-5",
+        "target": "ch",
+        "ipa": "/ç/",
+        "instructions": {
+          "en": "Listen for /ç/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /ç/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Bücher",
+            "en": "books",
+            "ar": "الكتب",
+            "audio": "audio/a1/week02/v1/0808d2ff145895e3dcf764c4.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/0808d2ff145895e3dcf764c4.mp3"
+      },
+      {
+        "id": "sound-6",
+        "target": "d",
+        "ipa": "/t/",
+        "instructions": {
+          "en": "Listen for /t/, then say the word aloud.",
+          "ar": "انتبه إلى الصوت /t/، ثم انطق الكلمة بصوت مسموع."
+        },
+        "words": [
+          {
+            "de": "Fahrrad",
+            "en": "bicycle",
+            "ar": "الدراجة",
+            "audio": "audio/a1/week02/v1/8d58e5d165b6f48ecf77743c.mp3"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/8d58e5d165b6f48ecf77743c.mp3"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "listen",
+        "title": {
+          "en": "Family listening",
+          "ar": "الاستماع عن العائلة"
+        },
+        "instructions": {
+          "en": "Listen first without reading, then answer and check the transcript.",
+          "ar": "استمع أولًا دون قراءة، ثم أجب وراجع النص."
+        },
+        "speakers": [
+          "Emma",
+          "Paul"
+        ],
+        "transcript": {
+          "de": "Emma: Hast du Geschwister?\n\nPaul: Ja, ich habe einen Bruder und eine Schwester.\n\nEmma: Wie heißen sie?\n\nPaul: Mein Bruder heißt Max. Meine Schwester heißt Lisa.\n\nEmma: Hast du auch ein Haustier?\n\nPaul: Ja, ich habe einen Hund.\n\nEmma: Ich habe eine Katze.\n\nPaul: Wie heißt deine Katze?\n\nEmma: Sie heißt Mimi.",
+          "en": "Emma: Do you have siblings?\n\nPaul: Yes, I have a brother and a sister.\n\nEmma: What are their names?\n\nPaul: My brother's name is Max. My sister's name is Lisa.\n\nEmma: Do you also have a pet?\n\nPaul: Yes, I have a dog.\n\nEmma: I have a cat.\n\nPaul: What is your cat's name?\n\nEmma: Her name is Mimi.",
+          "ar": "إيما: هل لديك إخوة أو أخوات؟\n\nباول: نعم، لدي أخ وأخت.\n\nإيما: ما اسماهما؟\n\nباول: اسم أخي ماكس. واسم أختي ليزا.\n\nإيما: هل لديك أيضًا حيوان أليف؟\n\nباول: نعم، لدي كلب.\n\nإيما: لدي قطة.\n\nباول: ما اسم قطتك؟\n\nإيما: اسمها ميمي."
+        },
+        "questions": [
+          {
+            "id": "listen-0",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt Pauls Bruder?",
+            "options": [
+              "Max",
+              "Paul",
+              "Daniel",
+              "Tim"
+            ],
+            "accepted": [
+              [
+                "Max"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Max",
+              "ar": "الإجابة الصحيحة: Max"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-1",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt Pauls Schwester?",
+            "options": [
+              "Mimi",
+              "Lisa",
+              "Emma",
+              "Anna"
+            ],
+            "accepted": [
+              [
+                "Lisa"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Lisa",
+              "ar": "الإجابة الصحيحة: Lisa"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-2",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Was für ein Haustier hat Paul?",
+            "options": [
+              "eine Katze",
+              "einen Vogel",
+              "einen Hund",
+              "ein Kaninchen"
+            ],
+            "accepted": [
+              [
+                "einen Hund"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: einen Hund",
+              "ar": "الإجابة الصحيحة: einen Hund"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-3",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie heißt Emmas Katze?",
+            "options": [
+              "Lisa",
+              "Emma",
+              "Max",
+              "Mimi"
+            ],
+            "accepted": [
+              [
+                "Mimi"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: Mimi",
+              "ar": "الإجابة الصحيحة: Mimi"
+            },
+            "skill": "listening"
+          },
+          {
+            "id": "listen-4",
+            "type": "single",
+            "prompt": {
+              "en": "Choose the correct answer.",
+              "ar": "اختر الإجابة الصحيحة."
+            },
+            "de": "Wie viele Geschwister hat Paul?",
+            "options": [
+              "zwei",
+              "eins",
+              "drei",
+              "vier"
+            ],
+            "accepted": [
+              [
+                "zwei"
+              ]
+            ],
+            "explanation": {
+              "en": "Correct answer: zwei",
+              "ar": "الإجابة الصحيحة: zwei"
+            },
+            "skill": "listening"
+          }
+        ],
+        "audio": "audio/a1/week02/v1/f11eaf66de91ca87d316752a.mp3"
+      }
+    ],
+    "passages": [
+      {
+        "id": "reading",
+        "title": {
+          "de": "Ich habe Geschwister",
+          "en": "I Have Siblings",
+          "ar": "لدي إخوة وأخوات"
+        },
+        "paragraphs": [
+          {
+            "de": "Wir wohnen in Hamburg. Wir haben eine Wohnung. Ich habe zwei Brüder. Meine Schwester wohnt in Berlin. Wir haben einen Hund. Er heißt Bruno. Meine Eltern haben auch eine Katze.",
+            "en": "We live in Hamburg. We have an apartment. I have two brothers. My sister lives in Berlin. We have a dog. His name is Bruno. My parents also have a cat.",
+            "ar": "نسكن في هامبورغ. لدينا شقة. لدي أخوان. تسكن أختي في برلين. لدينا كلب اسمه برونو. لدى والديّ أيضًا قطة."
+          }
+        ],
+        "audio": "audio/a1/week02/v1/b60ca7e386075a3d6dbc35cf.mp3"
+      }
+    ],
+    "speaking": {
+      "id": "speak",
+      "instructions": {
+        "en": "Take turns, then repeat from memory.",
+        "ar": "تبادلا الأدوار، ثم كرّر من الذاكرة."
+      },
+      "lines": [
+        {
+          "de": "Hast du Geschwister?",
+          "en": "Do you have siblings?",
+          "ar": "هل لديك إخوة أو أخوات؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/27f2d5ac428662f0db5c1c35.mp3"
+        },
+        {
+          "de": "Ja, ich habe einen Bruder.",
+          "en": "Yes, I have a brother.",
+          "ar": "نعم، لدي أخ.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/2742073719289333e6ed2bf4.mp3"
+        },
+        {
+          "de": "Hast du eine Schwester?",
+          "en": "Do you have a sister?",
+          "ar": "هل لديك أخت؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/9b8ace33fd4f16b43fa0261d.mp3"
+        },
+        {
+          "de": "Nein, ich habe keine Schwester.",
+          "en": "No, I do not have a sister.",
+          "ar": "لا، ليست لدي أخت.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/f2fa14b066d9191d1a68888b.mp3"
+        },
+        {
+          "de": "Hast du ein Haustier?",
+          "en": "Do you have a pet?",
+          "ar": "هل لديك حيوان أليف؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/b4a6cf5834e447c8b5a717b0.mp3"
+        },
+        {
+          "de": "Ja, ich habe einen Hund.",
+          "en": "Yes, I have a dog.",
+          "ar": "نعم، لدي كلب.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/a5fd9d345c42f907dc9f0ebe.mp3"
+        },
+        {
+          "de": "Wie heißt dein Haustier?",
+          "en": "What is your pet’s name?",
+          "ar": "ما اسم حيوانك الأليف؟",
+          "speaker": "A",
+          "audio": "audio/a1/week02/v1/6ce14b053ff189caa82914ea.mp3"
+        },
+        {
+          "de": "Er heißt Bruno.",
+          "en": "His name is Bruno.",
+          "ar": "اسمه برونو.",
+          "speaker": "B",
+          "audio": "audio/a1/week02/v1/abcf38927cb4573e58e105b8.mp3"
+        }
+      ],
+      "audio": "audio/a1/week02/v1/69a758783fc887b0d1fd9428.mp3"
+    },
+    "writing": {
+      "id": "write",
+      "instructions": {
+        "en": "Write about siblings and pets, including something you do not have.",
+        "ar": "اكتب عن الإخوة والأخوات والحيوانات الأليفة، واذكر شيئًا ليس لديك."
+      },
+      "rubric": [
+        {
+          "en": "Include all requested information.",
+          "ar": "اذكر المعلومات المطلوبة كلها."
+        },
+        {
+          "en": "Check verb placement and article endings.",
+          "ar": "راجع موضع الفعل ونهايات أدوات الأسماء."
+        },
+        {
+          "en": "Check capitalization and punctuation.",
+          "ar": "راجع كتابة الأسماء بحرف كبير وعلامات الترقيم."
+        }
+      ],
+      "model": [
+        {
+          "de": "Ich habe einen Bruder und eine Schwester. Wir haben eine Katze. Ich habe keinen Hund.",
+          "en": "I have a brother and a sister. We have a cat. I do not have a dog.",
+          "ar": "لدي أخ وأخت. عندنا قطة. ليس لدي كلب."
+        }
+      ]
+    },
+    "practice": [
+      {
+        "id": "grammar-0",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich ___ einen Bruder. (haben)",
+        "accepted": [
+          [
+            "habe"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe einen Bruder.",
+          "ar": "النموذج: Ich habe einen Bruder."
+        }
+      },
+      {
+        "id": "grammar-1",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Du ___ eine Katze. (haben)",
+        "accepted": [
+          [
+            "hast"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Du hast eine Katze.",
+          "ar": "النموذج: Du hast eine Katze."
+        }
+      },
+      {
+        "id": "grammar-2",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Sie ___ einen Hund. (haben)",
+        "accepted": [
+          [
+            "hat"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Sie hat einen Hund.",
+          "ar": "النموذج: Sie hat einen Hund."
+        }
+      },
+      {
+        "id": "grammar-3",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Wir ___ zwei Kinder. (haben)",
+        "accepted": [
+          [
+            "haben"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Wir haben zwei Kinder.",
+          "ar": "النموذج: Wir haben zwei Kinder."
+        }
+      },
+      {
+        "id": "grammar-4",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ihr ___ ein Haus. (haben)",
+        "accepted": [
+          [
+            "habt"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ihr habt ein Haus.",
+          "ar": "النموذج: Ihr habt ein Haus."
+        }
+      },
+      {
+        "id": "grammar-5",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Hund. (+)",
+        "accepted": [
+          [
+            "einen"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe einen Hund.",
+          "ar": "النموذج: Ich habe einen Hund."
+        }
+      },
+      {
+        "id": "grammar-6",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Katze. (+)",
+        "accepted": [
+          [
+            "eine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe eine Katze.",
+          "ar": "النموذج: Ich habe eine Katze."
+        }
+      },
+      {
+        "id": "grammar-7",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Kaninchen. (+)",
+        "accepted": [
+          [
+            "ein"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe ein Kaninchen.",
+          "ar": "النموذج: Ich habe ein Kaninchen."
+        }
+      },
+      {
+        "id": "grammar-8",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Bruder. (−)",
+        "accepted": [
+          [
+            "keinen"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe keinen Bruder.",
+          "ar": "النموذج: Ich habe keinen Bruder."
+        }
+      },
+      {
+        "id": "grammar-9",
+        "type": "blank",
+        "prompt": {
+          "en": "Complete the sentence.",
+          "ar": "أكمل الجملة."
+        },
+        "de": "Ich habe ___ Geschwister. (−)",
+        "accepted": [
+          [
+            "keine"
+          ]
+        ],
+        "explanation": {
+          "en": "Model: Ich habe keine Geschwister.",
+          "ar": "النموذج: Ich habe keine Geschwister."
+        }
+      },
+      {
+        "id": "vocab-0",
+        "type": "single",
+        "prompt": {
+          "en": "to have",
+          "ar": "لديه / يملك"
+        },
+        "options": [
+          "haben",
+          "Haustier",
+          "Hund",
+          "Katze",
+          "Vogel"
+        ],
+        "accepted": [
+          [
+            "haben"
+          ]
+        ],
+        "explanation": {
+          "en": "haben means to have.",
+          "ar": "haben تعني لديه / يملك."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-1",
+        "type": "single",
+        "prompt": {
+          "en": "pet",
+          "ar": "الحيوان الأليف"
+        },
+        "options": [
+          "haben",
+          "Haustier",
+          "Hund",
+          "Katze",
+          "Vogel"
+        ],
+        "accepted": [
+          [
+            "Haustier"
+          ]
+        ],
+        "explanation": {
+          "en": "Haustier means pet.",
+          "ar": "Haustier تعني الحيوان الأليف."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-2",
+        "type": "single",
+        "prompt": {
+          "en": "dog",
+          "ar": "الكلب"
+        },
+        "options": [
+          "haben",
+          "Haustier",
+          "Hund",
+          "Katze",
+          "Vogel"
+        ],
+        "accepted": [
+          [
+            "Hund"
+          ]
+        ],
+        "explanation": {
+          "en": "Hund means dog.",
+          "ar": "Hund تعني الكلب."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-3",
+        "type": "single",
+        "prompt": {
+          "en": "cat",
+          "ar": "القطة"
+        },
+        "options": [
+          "haben",
+          "Haustier",
+          "Hund",
+          "Katze",
+          "Vogel"
+        ],
+        "accepted": [
+          [
+            "Katze"
+          ]
+        ],
+        "explanation": {
+          "en": "Katze means cat.",
+          "ar": "Katze تعني القطة."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "vocab-4",
+        "type": "single",
+        "prompt": {
+          "en": "bird",
+          "ar": "الطائر"
+        },
+        "options": [
+          "haben",
+          "Haustier",
+          "Hund",
+          "Katze",
+          "Vogel"
+        ],
+        "accepted": [
+          [
+            "Vogel"
+          ]
+        ],
+        "explanation": {
+          "en": "Vogel means bird.",
+          "ar": "Vogel تعني الطائر."
+        },
+        "skill": "language"
+      },
+      {
+        "id": "reorder-0",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "habe",
+          "einen",
+          "Bruder.",
+          "Ich"
+        ],
+        "accepted": [
+          [
+            "Ich habe einen Bruder."
+          ]
+        ],
+        "explanation": {
+          "en": "I have a brother.",
+          "ar": "لدي أخ."
+        }
+      },
+      {
+        "id": "reorder-1",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "habe",
+          "eine",
+          "Schwester.",
+          "Ich"
+        ],
+        "accepted": [
+          [
+            "Ich habe eine Schwester."
+          ]
+        ],
+        "explanation": {
+          "en": "I have a sister.",
+          "ar": "لدي أخت."
+        }
+      },
+      {
+        "id": "reorder-2",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "habe",
+          "kein",
+          "Haustier.",
+          "Ich"
+        ],
+        "accepted": [
+          [
+            "Ich habe kein Haustier."
+          ]
+        ],
+        "explanation": {
+          "en": "I have no pet.",
+          "ar": "ليس لدي حيوان أليف."
+        }
+      },
+      {
+        "id": "reorder-3",
+        "type": "sentenceOrder",
+        "prompt": {
+          "en": "Put the words in order.",
+          "ar": "رتّب الكلمات لتكوين جملة."
+        },
+        "options": [
+          "du",
+          "Geschwister?",
+          "Hast"
+        ],
+        "accepted": [
+          [
+            "Hast du Geschwister?"
+          ]
+        ],
+        "explanation": {
+          "en": "Do you have siblings?",
+          "ar": "هل لديك إخوة أو أخوات؟"
+        }
+      },
+      {
+        "id": "hear-and-select",
+        "type": "listening",
+        "prompt": {
+          "en": "Listen and choose the sentence.",
+          "ar": "استمع واختر الجملة."
+        },
+        "options": [
+          "Ich habe einen Bruder.",
+          "Ich habe eine Schwester.",
+          "Ich habe kein Haustier.",
+          "Hast du Geschwister?"
+        ],
+        "accepted": [
+          [
+            "Ich habe einen Bruder."
+          ]
+        ],
+        "explanation": {
+          "en": "I have a brother.",
+          "ar": "لدي أخ."
+        },
+        "skill": "listening",
+        "audio": "audio/a1/week02/v1/15baa1726842a951d6abb4f1.mp3"
+      },
+      {
+        "id": "read-0",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt die Familie?",
+        "options": [
+          "Hamburg",
+          "Berlin",
+          "Bonn",
+          "Köln"
+        ],
+        "accepted": [
+          [
+            "Hamburg"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Hamburg",
+          "ar": "الإجابة الصحيحة: Hamburg"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-1",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie viele Brüder hat die Person?",
+        "options": [
+          "eins",
+          "zwei",
+          "drei",
+          "vier"
+        ],
+        "accepted": [
+          [
+            "zwei"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: zwei",
+          "ar": "الإجابة الصحيحة: zwei"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-2",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wo wohnt die Schwester?",
+        "options": [
+          "Hamburg",
+          "Bonn",
+          "Berlin",
+          "Bremen"
+        ],
+        "accepted": [
+          [
+            "Berlin"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Berlin",
+          "ar": "الإجابة الصحيحة: Berlin"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-3",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Wie heißt der Hund?",
+        "options": [
+          "Mimi",
+          "Max",
+          "Paul",
+          "Bruno"
+        ],
+        "accepted": [
+          [
+            "Bruno"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: Bruno",
+          "ar": "الإجابة الصحيحة: Bruno"
+        },
+        "skill": "reading"
+      },
+      {
+        "id": "read-4",
+        "type": "single",
+        "prompt": {
+          "en": "Choose the correct answer.",
+          "ar": "اختر الإجابة الصحيحة."
+        },
+        "de": "Welches Haustier haben die Eltern auch?",
+        "options": [
+          "eine Katze",
+          "einen Vogel",
+          "ein Kaninchen",
+          "ein Pferd"
+        ],
+        "accepted": [
+          [
+            "eine Katze"
+          ]
+        ],
+        "explanation": {
+          "en": "Correct answer: eine Katze",
+          "ar": "الإجابة الصحيحة: eine Katze"
+        },
+        "skill": "reading"
+      }
+    ],
+    "mastery": {
+      "instructions": {
+        "en": "Answer from memory.",
+        "ar": "أجب من الذاكرة."
+      },
+      "questions": [
+        {
+          "id": "mastery-vocab-0",
+          "type": "single",
+          "prompt": {
+            "en": "bicycle",
+            "ar": "الدراجة"
+          },
+          "options": [
+            "Fahrrad",
+            "Foto",
+            "Buch",
+            "Garten",
+            "Frage"
+          ],
+          "accepted": [
+            [
+              "Fahrrad"
+            ]
+          ],
+          "explanation": {
+            "en": "Fahrrad means bicycle.",
+            "ar": "Fahrrad تعني الدراجة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-1",
+          "type": "single",
+          "prompt": {
+            "en": "photograph",
+            "ar": "الصورة"
+          },
+          "options": [
+            "Fahrrad",
+            "Foto",
+            "Buch",
+            "Garten",
+            "Frage"
+          ],
+          "accepted": [
+            [
+              "Foto"
+            ]
+          ],
+          "explanation": {
+            "en": "Foto means photograph.",
+            "ar": "Foto تعني الصورة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-2",
+          "type": "single",
+          "prompt": {
+            "en": "book",
+            "ar": "الكتاب"
+          },
+          "options": [
+            "Fahrrad",
+            "Foto",
+            "Buch",
+            "Garten",
+            "Frage"
+          ],
+          "accepted": [
+            [
+              "Buch"
+            ]
+          ],
+          "explanation": {
+            "en": "Buch means book.",
+            "ar": "Buch تعني الكتاب."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-3",
+          "type": "single",
+          "prompt": {
+            "en": "garden",
+            "ar": "الحديقة"
+          },
+          "options": [
+            "Fahrrad",
+            "Foto",
+            "Buch",
+            "Garten",
+            "Frage"
+          ],
+          "accepted": [
+            [
+              "Garten"
+            ]
+          ],
+          "explanation": {
+            "en": "Garten means garden.",
+            "ar": "Garten تعني الحديقة."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "mastery-vocab-4",
+          "type": "single",
+          "prompt": {
+            "en": "question",
+            "ar": "السؤال"
+          },
+          "options": [
+            "Fahrrad",
+            "Foto",
+            "Buch",
+            "Garten",
+            "Frage"
+          ],
+          "accepted": [
+            [
+              "Frage"
+            ]
+          ],
+          "explanation": {
+            "en": "Frage means question.",
+            "ar": "Frage تعني السؤال."
+          },
+          "skill": "language"
+        },
+        {
+          "id": "translate-0",
+          "type": "blank",
+          "prompt": {
+            "en": "I have a brother.",
+            "ar": "لدي أخ."
+          },
+          "accepted": [
+            [
+              "Ich habe einen Bruder."
+            ]
+          ],
+          "explanation": {
+            "en": "I have a brother.",
+            "ar": "لدي أخ."
+          }
+        },
+        {
+          "id": "translate-1",
+          "type": "blank",
+          "prompt": {
+            "en": "I have a sister.",
+            "ar": "لدي أخت."
+          },
+          "accepted": [
+            [
+              "Ich habe eine Schwester."
+            ]
+          ],
+          "explanation": {
+            "en": "I have a sister.",
+            "ar": "لدي أخت."
+          }
+        },
+        {
+          "id": "translate-2",
+          "type": "blank",
+          "prompt": {
+            "en": "I have no pet.",
+            "ar": "ليس لدي حيوان أليف."
+          },
+          "accepted": [
+            [
+              "Ich habe kein Haustier."
+            ]
+          ],
+          "explanation": {
+            "en": "I have no pet.",
+            "ar": "ليس لدي حيوان أليف."
+          }
+        },
+        {
+          "id": "translate-3",
+          "type": "blank",
+          "prompt": {
+            "en": "Do you have siblings?",
+            "ar": "هل لديك إخوة أو أخوات؟"
+          },
+          "accepted": [
+            [
+              "Hast du Geschwister?"
+            ]
+          ],
+          "explanation": {
+            "en": "Do you have siblings?",
+            "ar": "هل لديك إخوة أو أخوات؟"
+          }
+        },
+        {
+          "id": "exit-0",
+          "type": "blank",
+          "prompt": {
+            "en": "Complete the sentence.",
+            "ar": "أكمل الجملة."
+          },
+          "de": "Ich habe ___ Bruder. (−)",
+          "accepted": [
+            [
+              "keinen"
+            ]
+          ],
+          "explanation": {
+            "en": "Model: Ich habe keinen Bruder.",
+            "ar": "النموذج: Ich habe keinen Bruder."
+          }
+        }
+      ],
+      "minimumPercent": 80
+    },
+    "reviews": [
+      {
+        "de": "haben",
+        "en": "to have",
+        "ar": "لديه / يملك",
+        "id": "recall-word-0",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/ec7d6338771ad91ff4dfa24c.mp3"
+      },
+      {
+        "de": "das Haustier",
+        "en": "pet",
+        "ar": "الحيوان الأليف",
+        "id": "recall-word-1",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/8795fecfdbefe92c2b137d2d.mp3"
+      },
+      {
+        "de": "der Hund",
+        "en": "dog",
+        "ar": "الكلب",
+        "id": "recall-word-2",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/198b407d80a6354584f16015.mp3"
+      },
+      {
+        "de": "die Katze",
+        "en": "cat",
+        "ar": "القطة",
+        "id": "recall-word-3",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/c57994f040b73fe1af576547.mp3"
+      },
+      {
+        "de": "der Vogel",
+        "en": "bird",
+        "ar": "الطائر",
+        "id": "recall-word-4",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/8fdc91bf8788e915234e7638.mp3"
+      },
+      {
+        "de": "das Kaninchen",
+        "en": "rabbit",
+        "ar": "الأرنب",
+        "id": "recall-word-5",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/267043072fe3c7c90141877a.mp3"
+      },
+      {
+        "de": "das Haus",
+        "en": "house",
+        "ar": "المنزل",
+        "id": "recall-word-6",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/9bbec5a762aa6dae307259fe.mp3"
+      },
+      {
+        "de": "die Wohnung",
+        "en": "apartment",
+        "ar": "الشقة",
+        "id": "recall-word-7",
+        "kind": "vocabulary",
+        "audio": "audio/a1/week02/v1/e098934fc88a41457ab9d7cb.mp3"
+      },
+      {
+        "de": "Ich habe einen Bruder.",
+        "en": "I have a brother.",
+        "ar": "لدي أخ.",
+        "id": "recall-rule-0",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/15baa1726842a951d6abb4f1.mp3"
+      },
+      {
+        "de": "Ich habe eine Schwester.",
+        "en": "I have a sister.",
+        "ar": "لدي أخت.",
+        "id": "recall-rule-1",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/14eca068487e1cffb247f66f.mp3"
+      },
+      {
+        "de": "Ich habe kein Haustier.",
+        "en": "I have no pet.",
+        "ar": "ليس لدي حيوان أليف.",
+        "id": "recall-rule-2",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/f1e2c375532dc28217451ca0.mp3"
+      },
+      {
+        "de": "Hast du Geschwister?",
+        "en": "Do you have siblings?",
+        "ar": "هل لديك إخوة أو أخوات؟",
+        "id": "recall-rule-3",
+        "kind": "grammar",
+        "audio": "audio/a1/week02/v1/27f2d5ac428662f0db5c1c35.mp3"
+      }
+    ]
+  },
+  "localization": {
+    "default": "en",
+    "directions": {
+      "en": "ltr",
+      "ar": "rtl",
+      "de": "ltr"
+    },
+    "audioLanguage": "de-DE"
+  },
+  "audioDurations": {
+    "audio/a1/week02/v1/01595de629d48a92cee63d3e.mp3": 1.2295,
+    "audio/a1/week02/v1/0700cb8f0a1cf7cff0bb5d49.mp3": 1.043708,
+    "audio/a1/week02/v1/0808d2ff145895e3dcf764c4.mp3": 1.043708,
+    "audio/a1/week02/v1/14eca068487e1cffb247f66f.mp3": 1.740333,
+    "audio/a1/week02/v1/15baa1726842a951d6abb4f1.mp3": 1.647458,
+    "audio/a1/week02/v1/198b407d80a6354584f16015.mp3": 1.090167,
+    "audio/a1/week02/v1/247c640d417f192e04cae971.mp3": 1.2295,
+    "audio/a1/week02/v1/267043072fe3c7c90141877a.mp3": 1.41525,
+    "audio/a1/week02/v1/2742073719289333e6ed2bf4.mp3": 2.111833,
+    "audio/a1/week02/v1/27f2d5ac428662f0db5c1c35.mp3": 1.508125,
+    "audio/a1/week02/v1/2984f3b1f165d83c41aa826e.mp3": 1.2295,
+    "audio/a1/week02/v1/324690d15ee8ed1bc16a3eba.mp3": 0.950833,
+    "audio/a1/week02/v1/436712cd20d4fbc92ca2af4c.mp3": 0.950833,
+    "audio/a1/week02/v1/52c8d71ebaf9f2cea43e726e.mp3": 1.043708,
+    "audio/a1/week02/v1/5dd9217ca7eff00dc8fe6f7a.mp3": 1.090167,
+    "audio/a1/week02/v1/69a758783fc887b0d1fd9428.mp3": 13.753542,
+    "audio/a1/week02/v1/6b58d6ac8070c59c358b0d0e.mp3": 1.2295,
+    "audio/a1/week02/v1/6ce14b053ff189caa82914ea.mp3": 1.740333,
+    "audio/a1/week02/v1/852c2f5dd351d2c1c1c8b313.mp3": 1.275917,
+    "audio/a1/week02/v1/8795fecfdbefe92c2b137d2d.mp3": 1.368792,
+    "audio/a1/week02/v1/8d58e5d165b6f48ecf77743c.mp3": 1.136583,
+    "audio/a1/week02/v1/8f2c45b7f8903342bcf6a9d8.mp3": 0.8115,
+    "audio/a1/week02/v1/8fdc91bf8788e915234e7638.mp3": 1.183042,
+    "audio/a1/week02/v1/9b8ace33fd4f16b43fa0261d.mp3": 1.740333,
+    "audio/a1/week02/v1/9bbec5a762aa6dae307259fe.mp3": 1.2295,
+    "audio/a1/week02/v1/a5fd9d345c42f907dc9f0ebe.mp3": 1.926083,
+    "audio/a1/week02/v1/aa441b3d41f133b0c2eb6074.mp3": 1.090167,
+    "audio/a1/week02/v1/abcf38927cb4573e58e105b8.mp3": 1.601,
+    "audio/a1/week02/v1/b352a07340a56de0ea82d7d4.mp3": 1.2295,
+    "audio/a1/week02/v1/b4a6cf5834e447c8b5a717b0.mp3": 1.647458,
+    "audio/a1/week02/v1/b60ca7e386075a3d6dbc35cf.mp3": 12.282167,
+    "audio/a1/week02/v1/c57994f040b73fe1af576547.mp3": 1.183042,
+    "audio/a1/week02/v1/d2883a7b563a912e1c9ef607.mp3": 1.043708,
+    "audio/a1/week02/v1/e098934fc88a41457ab9d7cb.mp3": 1.183042,
+    "audio/a1/week02/v1/ec7d6338771ad91ff4dfa24c.mp3": 1.090167,
+    "audio/a1/week02/v1/eef154f858542057d7a34567.mp3": 1.183042,
+    "audio/a1/week02/v1/f11eaf66de91ca87d316752a.mp3": 17.765167,
+    "audio/a1/week02/v1/f1e2c375532dc28217451ca0.mp3": 1.78675,
+    "audio/a1/week02/v1/f2fa14b066d9191d1a68888b.mp3": 2.251167,
+    "day001-547db40c2e9e/d001-word-21.mp3": 1.262042
+  }
+}
